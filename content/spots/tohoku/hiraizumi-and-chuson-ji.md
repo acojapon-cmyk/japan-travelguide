@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 中尊寺金色堂：堂の内外を金箔でおおった1124年建立の阿弥陀堂。
+- 中尊寺の月見坂：杉並木の参道を歩いて本堂や金色堂へ。
+- 毛越寺：平安時代の浄土庭園が残る。大泉が池が中心。
+- 高館義経堂：源義経最期の地とされる丘。北上川を見渡せる。
+
+## Highlights
+
+- Konjikidō (Golden Hall) of Chūson-ji: an Amida hall built in 1124 and covered in gold leaf inside and out.
+- Tsukimizaka approach at Chūson-ji: a cedar-lined path up to the main hall and the Golden Hall.
+- Mōtsū-ji: a surviving Heian-period Pure Land garden centered on the Ōizumi-ga-ike pond.
+- Takadachi Gikeidō: the hill said to be where Minamoto no Yoshitsune died, overlooking the Kitakami River.
+
+## Lugares destacados
+
+- Konjikidō (Pabellón Dorado) del Chūson-ji: pabellón de Amida de 1124 cubierto de pan de oro por dentro y por fuera.
+- Cuesta Tsukimizaka del Chūson-ji: camino bordeado de cedros hasta el pabellón principal y el Pabellón Dorado.
+- Mōtsū-ji: jardín de la Tierra Pura del periodo Heian, centrado en el estanque Ōizumi-ga-ike.
+- Takadachi Gikeidō: colina donde se dice que murió Minamoto no Yoshitsune, con vistas al río Kitakami.
+
 ## 歴史・背景
 
 平安時代末期、奥州藤原氏が12世紀に栄華を築いた地。中尊寺の金色堂は1124年の建立と伝わる。2011年に世界遺産に登録された。

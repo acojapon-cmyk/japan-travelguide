@@ -1,10 +1,10 @@
 ---
-name_ja: 【若者・家族】京都国際マンガミュージアム
-name_en: 【Youth & family】Kyoto International Manga Museum
-name_es: 【Jóvenes y familias】Museo Internacional del Manga de Kioto
+name_ja: 京都国際マンガミュージアム
+name_en: Kyoto International Manga Museum
+name_es: Museo Internacional del Manga de Kioto
 region: kyoto
 order: 21
-kids: 子ども・若者
+kids: 若者・家族
 ---
 
 ## 歴史・背景

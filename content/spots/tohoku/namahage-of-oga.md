@@ -7,6 +7,27 @@ order: 10
 kids: 
 ---
 
+## 主な見どころ
+
+- なまはげ館：男鹿各地の150体以上のなまはげ面と衣装を展示。
+- 男鹿真山伝承館：古い民家で、なまはげの大晦日の行事を再現して見せる。
+- なまはげ柴灯まつり：2月に真山神社で開かれる冬の祭り。
+- 男鹿半島の景色：入道崎の灯台や寒風山からの眺め。
+
+## Highlights
+
+- Namahage Museum: over 150 Namahage masks and costumes from across Oga.
+- Oga Shinzan Folklore Museum: a reenactment of the New Year's Eve Namahage visit in an old farmhouse.
+- Namahage Sedo Festival: a winter festival held at Shinzan Shrine in February.
+- Oga Peninsula scenery: the Nyūdōzaki lighthouse and the view from Mt. Kanpū.
+
+## Lugares destacados
+
+- Museo Namahage: más de 150 máscaras y trajes de namahage de todo Oga.
+- Museo del Folclore Oga Shinzan: recreación de la visita de los namahage en Nochevieja en una antigua casa rural.
+- Festival Namahage Sedo: festival de invierno en el santuario Shinzan en febrero.
+- Paisaje de la península de Oga: el faro de Nyūdōzaki y la vista desde el monte Kanpū.
+
 ## 歴史・背景
 
 大晦日に鬼のような面をかぶった「なまはげ」が家々を訪ね、怠け者や泣く子を戒める行事。2018年に「来訪神：仮面・仮装の神々」の一つとしてユネスコ無形文化遺産に登録された。

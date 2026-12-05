@@ -1,10 +1,10 @@
 ---
-name_ja: 【若者・家族】新世界・通天閣
-name_en: [Youth & Families] Shinsekai & Tsūtenkaku
-name_es: [Jóvenes y familias] Shinsekai y Tsūtenkaku
+name_ja: 新世界・通天閣
+name_en: Shinsekai & Tsūtenkaku
+name_es: Shinsekai y Tsūtenkaku
 region: osaka
 order: 16
-kids: 子ども・若者
+kids: 若者・家族
 ---
 
 ## 歴史・背景

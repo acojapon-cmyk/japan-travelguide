@@ -7,6 +7,27 @@ order: 5
 kids: 
 ---
 
+## 主な見どころ
+
+- 伝承園：曲り家（L字型の民家）と、オシラサマを祀る御蚕神堂。
+- カッパ淵：カッパが住むという小川。
+- 遠野ふるさと村：曲り家が並ぶ昔の農村を再現。
+- とおの物語の館：『遠野物語』の昔話を語り部や展示で紹介。
+
+## Highlights
+
+- Denshōen: a magariya (L-shaped farmhouse) and a hall filled with Oshirasama deities.
+- Kappa-buchi: a stream said to be home to kappa water spirits.
+- Tōno Furusato Village: a recreated old farming village of magariya houses.
+- Tōno Monogatari no Yakata: folk tales from 'The Legends of Tōno' told through storytellers and exhibits.
+
+## Lugares destacados
+
+- Denshōen: una magariya (casa rural en forma de L) y un pabellón lleno de deidades Oshirasama.
+- Kappa-buchi: un arroyo donde se dice que viven los kappa, espíritus del agua.
+- Aldea Tōno Furusato: recreación de un antiguo pueblo agrícola de casas magariya.
+- Tōno Monogatari no Yakata: los cuentos de 'Las leyendas de Tōno' contados por narradores y exposiciones.
+
 ## 歴史・背景
 
 民俗学者の柳田国男が1910年に出版した『遠野物語』の舞台。河童や座敷わらしなどの伝承が残る。

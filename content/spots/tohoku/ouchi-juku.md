@@ -7,6 +7,27 @@ order: 18
 kids: 
 ---
 
+## 主な見どころ
+
+- 茅葺き屋根の町並み：江戸時代の宿場町に、茅葺きの家が街道沿いに並ぶ。
+- 見晴台：集落の端の高台から、町並み全体を見下ろせる。
+- ねぎそば（高遠そば）：箸の代わりに長ねぎ1本で食べる名物そば。
+- 大内宿雪まつり：2月に雪灯籠がともる冬の行事。
+
+## Highlights
+
+- Thatched-roof streetscape: an Edo-period post town with thatched houses lining the old road.
+- Lookout: a viewpoint at the end of the village overlooking the whole street.
+- Negi soba (Takatō soba): local soba eaten with a whole green onion instead of chopsticks.
+- Ōuchi-juku Snow Festival: a winter event in February with snow lanterns.
+
+## Lugares destacados
+
+- Calle de tejados de paja: antigua ciudad de posta del periodo Edo con casas de paja a lo largo del camino.
+- Mirador: un punto alto al final del pueblo con vista de toda la calle.
+- Negi soba (Takatō soba): soba local que se come con un puerro entero en lugar de palillos.
+- Festival de la Nieve de Ōuchi-juku: evento de invierno en febrero con faroles de nieve.
+
 ## 歴史・背景
 
 江戸時代に会津と日光を結ぶ街道の宿場町として栄えた。茅葺き屋根の家が通りの両側に並ぶ。

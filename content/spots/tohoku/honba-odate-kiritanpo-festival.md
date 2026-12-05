@@ -7,6 +7,27 @@ order: 12
 kids: 
 ---
 
+## 主な見どころ
+
+- きりたんぽ鍋の食べ比べ：地元の店や団体の鍋を味わえる。
+- たんぽ焼き体験：ご飯を杉の棒に付けて焼く体験。
+- 秋田の郷土料理・ご当地グルメの屋台。
+- 会場のニプロハチ公ドーム：木造の大きなドーム。
+
+## Highlights
+
+- Kiritanpo hot-pot tasting: compare hot pots from local restaurants and groups.
+- Tanpo grilling: try wrapping rice around a cedar stick and grilling it yourself.
+- Stalls of Akita home cooking and regional specialties.
+- The venue, Nipro Hachikō Dome: a large wooden dome.
+
+## Lugares destacados
+
+- Degustación de nabe de kiritanpo: comparar guisos de restaurantes y grupos locales.
+- Asado de tanpo: envolver arroz en un palo de cedro y asarlo uno mismo.
+- Puestos de cocina tradicional de Akita y especialidades regionales.
+- La sede, Nipro Hachikō Dome: una gran cúpula de madera.
+
 ## 歴史・背景
 
 きりたんぽの本場・大館で、新米の季節の10月に開かれる食の祭り。会場はニプロハチ公ドーム。きりたんぽ鍋や秋田の郷土料理、各地のご当地グルメの屋台が並ぶ。

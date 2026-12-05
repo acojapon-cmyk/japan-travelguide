@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- ねぶた祭（8月2〜7日）：巨大な灯籠の山車が夜の街を練り歩く。
+- ハネト：衣装を借りれば観光客も踊り手として参加できる。
+- ねぶたの家 ワ・ラッセ：青森駅近くの施設。一年中、実物のねぶたを間近に見られる。
+- 青森県立美術館・三内丸山遺跡：近くにあり、合わせて回りやすい。
+
+## Highlights
+
+- Nebuta Festival (August 2–7): giant illuminated lantern floats parade through the city at night.
+- Haneto dancers: visitors can join the dancing if they rent the costume.
+- Nebuta Museum WA-RASSE: near Aomori Station, where you can see real floats up close all year.
+- Aomori Museum of Art & Sannai-Maruyama Site: nearby and easy to combine.
+
+## Lugares destacados
+
+- Festival Nebuta (2–7 de agosto): enormes carrozas de faroles iluminados desfilan de noche por la ciudad.
+- Bailarines haneto: los visitantes pueden unirse al baile alquilando el traje.
+- Museo Nebuta WA-RASSE: cerca de la estación de Aomori, con carrozas reales para ver de cerca todo el año.
+- Museo de Arte de Aomori y yacimiento de Sannai-Maruyama: cercanos y fáciles de combinar.
+
 ## 歴史・背景
 
 毎年8月2日〜7日に行われる、巨大な灯籠（ねぶた）が街を練り歩く祭り。国の重要無形民俗文化財。

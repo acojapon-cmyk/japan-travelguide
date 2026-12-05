@@ -7,6 +7,27 @@ order: 13
 kids: 
 ---
 
+## 主な見どころ
+
+- 比内地鶏の親子丼：大館の名物料理。
+- きりたんぽ鍋：比内地鶏のだしで煮込む秋田の郷土鍋。
+- 焼き鳥：歯ごたえと濃い味が特徴。
+- 道の駅・駅周辺の店：大館の飲食店や土産店で加工品も買える。
+
+## Highlights
+
+- Hinai-jidori oyakodon (chicken and egg rice bowl): a signature Ōdate dish.
+- Kiritanpo hot pot: Akita's local hot pot simmered in Hinai-jidori broth.
+- Yakitori: known for its firm texture and rich flavor.
+- Local shops: restaurants and souvenir shops in Ōdate sell processed products too.
+
+## Lugares destacados
+
+- Oyakodon de Hinai-jidori (cuenco de arroz con pollo y huevo): plato típico de Ōdate.
+- Nabe de kiritanpo: el guiso local de Akita cocinado en caldo de Hinai-jidori.
+- Yakitori: conocido por su textura firme y su sabor intenso.
+- Tiendas locales: restaurantes y tiendas de recuerdos de Ōdate venden también productos elaborados.
+
 ## 歴史・背景
 
 国の天然記念物・比内鶏をルーツにする秋田の地鶏。比内鶏の雄とロード種の雌をかけ合わせて、食用に生まれた。きりたんぽ鍋のだしや、親子丼によく使われる。

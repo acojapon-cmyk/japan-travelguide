@@ -1,10 +1,10 @@
 ---
-name_ja: 【若者・家族】着物・浴衣体験（東山・嵐山）
-name_en: 【Youth & family】Kimono / yukata experience (Higashiyama, Arashiyama)
-name_es: 【Jóvenes y familias】Experiencia de kimono / yukata (Higashiyama, Arashiyama)
+name_ja: 着物・浴衣体験（東山・嵐山）
+name_en: Kimono / yukata experience (Higashiyama, Arashiyama)
+name_es: Experiencia de kimono / yukata (Higashiyama, Arashiyama)
 region: kyoto
 order: 18
-kids: 子ども・若者
+kids: 若者・家族
 ---
 
 ## 歴史・背景

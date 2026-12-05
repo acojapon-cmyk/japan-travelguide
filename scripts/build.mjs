@@ -166,8 +166,15 @@ function extraSections(extra) {
   return extra.map(s => `<section class="topic"><h2>${esc(s.heading)}</h2><div class="lb">${md(s.body)}</div></section>`).join('');
 }
 const KIDS = { ja: '子ども・若者向け', en: 'Kids & youth', es: 'Niños y jóvenes' };
-const YOUTH = { ja: '若者向け', en: 'Youth', es: 'Jóvenes' };
-const kidsBadge = k => !k ? '' : `<span class="badge">${(k === '若者' ? [YOUTH] : [KIDS]).map(o => LANGS.map(l => esc(o[l])).join(' · ')).join('')}</span>`;
+const AUDIENCE = {
+  '子ども・若者': KIDS,
+  '若者': { ja: '若者向け', en: 'Youth', es: 'Jóvenes' },
+  '子ども': { ja: '子ども向け', en: 'Kids', es: 'Niños' },
+  '家族': { ja: '家族向け', en: 'Family', es: 'Familias' },
+  '若者・家族': { ja: '若者・家族向け', en: 'Youth & family', es: 'Jóvenes y familias' },
+  '子ども・家族': { ja: '子ども・家族向け', en: 'Kids & family', es: 'Niños y familias' },
+};
+const kidsBadge = k => !k ? '' : `<span class="badge">${LANGS.map(l => esc((AUDIENCE[k] || { ja: k + '向け' })[l])).filter(Boolean).join(' · ')}</span>`;
 
 function layout({ depth, title, body, desc = '' }) {
   const up = depth ? '../'.repeat(depth) : './';

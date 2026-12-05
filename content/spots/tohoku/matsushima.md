@@ -7,6 +7,27 @@ order: 6
 kids: 
 ---
 
+## 主な見どころ
+
+- 松島湾の島々：約260の島が浮かぶ「日本三景」の一つ。
+- 遊覧船：湾内の島々を船から間近に見られる。
+- 瑞巌寺：伊達政宗が再興した寺。国宝の本堂。
+- 五大堂・福浦島：赤い橋を渡って行く小さなお堂と島。
+
+## Highlights
+
+- Islands of Matsushima Bay: about 260 islands, one of the Three Views of Japan.
+- Sightseeing cruises: see the bay's islands up close from the water.
+- Zuigan-ji: a temple restored by Date Masamune, with a National Treasure main hall.
+- Godaidō & Fukuura Island: a small hall and an island reached by red bridges.
+
+## Lugares destacados
+
+- Islas de la bahía de Matsushima: unas 260 islas, uno de los Tres Paisajes de Japón.
+- Cruceros turísticos: ver de cerca las islas de la bahía desde el agua.
+- Zuigan-ji: templo restaurado por Date Masamune, con un pabellón principal Tesoro Nacional.
+- Godaidō e isla Fukuura: un pequeño pabellón y una isla a los que se llega por puentes rojos.
+
 ## 歴史・背景
 
 日本三景の一つ。湾に約260の島が浮かぶ景勝地。伊達政宗ゆかりの瑞巌寺や、国宝の五大堂がある。

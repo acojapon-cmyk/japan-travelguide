@@ -1,10 +1,10 @@
 ---
-name_ja: 【子ども・家族】アドベンチャーワールド
-name_en: 【Children & family】Adventure World
-name_es: 【Niños y familias】Adventure World
+name_ja: アドベンチャーワールド
+name_en: Adventure World
+name_es: Adventure World
 region: wakayama
 order: 5
-kids: 子ども・若者
+kids: 子ども・家族
 ---
 
 ## 歴史・背景

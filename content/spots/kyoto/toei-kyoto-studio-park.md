@@ -1,7 +1,7 @@
 ---
 name_ja: 東映太秦映画村
-name_en: 【Children & youth】Toei Kyoto Studio Park
-name_es: 【Niños y jóvenes】Toei Kyoto Studio Park
+name_en: Toei Kyoto Studio Park
+name_es: Toei Kyoto Studio Park
 region: kyoto
 order: 19
 kids: 子ども・若者

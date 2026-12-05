@@ -7,6 +7,27 @@ order: 9
 kids: 
 ---
 
+## 主な見どころ
+
+- 武家屋敷通り：黒板塀としだれ桜が続く通り。青柳家・石黒家などを見学できる。
+- 桧木内川堤の桜並木：約2kmの桜のトンネル。
+- 角館樺細工伝承館：山桜の樹皮を使った伝統工芸「樺細工」の展示と実演。
+- 秋田内陸縦貫鉄道：のどかな田園風景を走るローカル線。
+
+## Highlights
+
+- Samurai District: a street of black wooden fences and weeping cherry trees, with houses such as the Aoyagi and Ishiguro residences open to visitors.
+- Hinokinai River cherry trees: a tunnel of cherry blossoms about 2 km long.
+- Kakunodate Kabazaiku Denshōkan: exhibits and demonstrations of kabazaiku, a traditional craft using wild-cherry bark.
+- Akita Nairiku Line: a local railway through peaceful countryside.
+
+## Lugares destacados
+
+- Barrio samurái: calle de vallas negras de madera y cerezos llorones, con casas abiertas al público como las de las familias Aoyagi e Ishiguro.
+- Cerezos del río Hinokinai: un túnel de cerezos de unos 2 km.
+- Kakunodate Kabazaiku Denshōkan: exposición y demostraciones del kabazaiku, artesanía con corteza de cerezo silvestre.
+- Línea Akita Nairiku: tren local que atraviesa un paisaje rural tranquilo.
+
 ## 歴史・背景
 
 17世紀に佐竹北家が整えた城下町で、武家屋敷が並ぶ。「みちのくの小京都」と呼ばれる。

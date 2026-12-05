@@ -7,6 +7,27 @@ order: 11
 kids: 
 ---
 
+## 主な見どころ
+
+- 秋田犬の里：大正時代の渋谷駅舎を模した建物。秋田犬ミュージアムと秋田犬の展示。
+- 秋田犬会館：秋田犬保存会の施設。博物室で秋田犬の歴史を紹介。
+- 望郷のハチ公像：生まれ故郷の方角を向いて立つ像。
+- 大館駅前のハチ公像：駅前で観光客を迎える像。
+
+## Highlights
+
+- Akita Inu no Sato: a building modeled on the Taishō-era Shibuya Station, with an Akita dog museum and dogs on display.
+- Akita Dog Hall: the Akita Dog Preservation Society's facility, with a museum room on the breed's history.
+- Bōkyō no Hachikō statue: a statue facing the direction of his birthplace.
+- Hachikō statue at Ōdate Station: welcoming visitors in front of the station.
+
+## Lugares destacados
+
+- Akita Inu no Sato: edificio inspirado en la estación de Shibuya de la era Taishō, con un museo del perro akita y perros en exhibición.
+- Sala del Perro Akita: instalación de la Sociedad de Preservación del Perro Akita, con una sala sobre la historia de la raza.
+- Estatua Bōkyō no Hachikō: una estatua mirando hacia su lugar de nacimiento.
+- Estatua de Hachikō frente a la estación de Ōdate: recibe a los visitantes.
+
 ## 歴史・背景
 
 忠犬ハチ公は、1923年11月10日に大館市大子内で生まれた秋田犬。東京の飼い主の死後も渋谷駅で待ち続け、1935年に亡くなった。大館には、秋田犬保存会の秋田犬会館（博物室）や、大館駅前の「秋田犬の里」（2019年開館）がある。

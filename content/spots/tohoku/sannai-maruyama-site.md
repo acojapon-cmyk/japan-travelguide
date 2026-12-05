@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 大型掘立柱建物：直径約1mの栗の柱6本で建てた大型建物を復元。
+- 大型竪穴建物：長さ約32mの集会所のような建物を復元。
+- さんまるミュージアム：出土した土器・土偶・ヒスイなどを展示。
+- 世界遺産「北海道・北東北の縄文遺跡群」の代表的な遺跡。
+
+## Highlights
+
+- Large pillar-supported building: a reconstruction built on six chestnut pillars about 1 m across.
+- Large pit dwelling: a reconstructed hall about 32 m long, perhaps used for gatherings.
+- Sanmaru Museum: excavated pottery, clay figurines (dogū), jade and more.
+- A key site of the World Heritage 'Jōmon Prehistoric Sites in Northern Japan.'
+
+## Lugares destacados
+
+- Gran edificio sobre pilares: reconstrucción sobre seis pilares de castaño de cerca de 1 m de diámetro.
+- Gran vivienda semisubterránea: sala reconstruida de unos 32 m de largo, quizá para reuniones.
+- Museo Sanmaru: cerámica, figurillas de arcilla (dogū), jade y otros hallazgos.
+- Yacimiento clave del Patrimonio Mundial 'Yacimientos prehistóricos Jōmon del norte de Japón'.
+
 ## 歴史・背景
 
 今から約5900〜4200年前の縄文時代の大規模な集落跡。2021年に「北海道・北東北の縄文遺跡群」の一つとして世界遺産に登録された。

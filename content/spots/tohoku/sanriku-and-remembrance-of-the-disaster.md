@@ -7,6 +7,27 @@ order: 8
 kids: 
 ---
 
+## 主な見どころ
+
+- 東日本大震災津波伝承館（岩手・陸前高田）：震災と津波の記録と教訓を伝える施設。
+- 奇跡の一本松（陸前高田）：津波に耐えた松をモニュメントとして保存。
+- 震災遺構 仙台市立荒浜小学校（宮城）：津波を受けた校舎を公開。
+- 東日本大震災・原子力災害伝承館（福島・双葉町）：地震・津波・原発事故の複合災害を伝える。
+
+## Highlights
+
+- Great East Japan Earthquake Tsunami Memorial Museum (Rikuzentakata, Iwate): records and lessons from the disaster.
+- Miracle Pine Tree (Rikuzentakata): a pine that survived the tsunami, preserved as a monument.
+- Arahama Elementary School disaster remains (Sendai, Miyagi): the school building hit by the tsunami, open to visitors.
+- Great East Japan Earthquake and Nuclear Disaster Memorial Museum (Futaba, Fukushima): the combined earthquake, tsunami and nuclear accident.
+
+## Lugares destacados
+
+- Museo Memorial del Tsunami del Gran Terremoto del Este de Japón (Rikuzentakata, Iwate): registros y lecciones del desastre.
+- Pino Milagroso (Rikuzentakata): un pino que resistió el tsunami, conservado como monumento.
+- Ruinas de la escuela primaria de Arahama (Sendai, Miyagi): el edificio golpeado por el tsunami, abierto al público.
+- Museo Memorial del Gran Terremoto del Este de Japón y el Desastre Nuclear (Futaba, Fukushima): el desastre combinado de terremoto, tsunami y accidente nuclear.
+
 ## 歴史・背景
 
 2011年3月11日の東日本大震災では、巨大な津波が東北の太平洋沿岸を襲った。各地に震災遺構や伝承施設が整備されている。

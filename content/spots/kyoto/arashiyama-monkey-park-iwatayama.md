@@ -1,10 +1,10 @@
 ---
-name_ja: 【家族】嵐山モンキーパークいわたやま
-name_en: 【Family】Arashiyama Monkey Park Iwatayama
-name_es: 【Familias】Arashiyama Monkey Park Iwatayama
+name_ja: 嵐山モンキーパークいわたやま
+name_en: Arashiyama Monkey Park Iwatayama
+name_es: Arashiyama Monkey Park Iwatayama
 region: kyoto
 order: 22
-kids: 子ども・若者
+kids: 家族
 ---
 
 ## 歴史・背景

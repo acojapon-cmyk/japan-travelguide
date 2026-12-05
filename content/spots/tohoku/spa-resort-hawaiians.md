@@ -1,11 +1,32 @@
 ---
 name_ja: スパリゾートハワイアンズ（福島県いわき市）
-name_en: 【Children & youth】Spa Resort Hawaiians (Iwaki, Fukushima)
-name_es: 【Niños y jóvenes】Spa Resort Hawaiians (Iwaki, Fukushima)
+name_en: Spa Resort Hawaiians (Iwaki, Fukushima)
+name_es: Spa Resort Hawaiians (Iwaki, Fukushima)
 region: tohoku
 order: 19
 kids: 子ども・若者
 ---
+
+## 主な見どころ
+
+- ウォーターパーク：屋内の大プールとウォータースライダー。一年中、水着で遊べる。
+- フラガールのショー：ポリネシアンショーが名物。
+- スプリングパーク：露天風呂を含む大きな温泉エリア。
+- 映画『フラガール』の舞台：炭鉱の町が観光で再生した歴史を伝えられる。
+
+## Highlights
+
+- Water park: large indoor pools and water slides, open in swimsuits all year.
+- Hula girl show: the famous Polynesian dance show.
+- Spring Park: a large hot-spring area including open-air baths.
+- Setting of the film 'Hula Girls': tells how a coal-mining town reinvented itself through tourism.
+
+## Lugares destacados
+
+- Parque acuático: grandes piscinas cubiertas y toboganes, abiertos en traje de baño todo el año.
+- Espectáculo de hula: el famoso espectáculo de danza polinesia.
+- Spring Park: amplia zona termal con baños al aire libre.
+- Escenario de la película 'Hula Girls': cuenta cómo una ciudad minera se reinventó con el turismo.
 
 ## 歴史・背景
 
