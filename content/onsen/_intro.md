@@ -14,4 +14,4 @@ Japan's hot springs differ by region in water quality, history and scenery. The 
 
 ## Español
 
-los onsen de Japón varían según la región en calidad del agua, historia y paisaje. Se dice que las "Tres Aguas Termales Famosas de Japón" son Kusatsu, Arima y Gero (nombradas, según la tradición, por el erudito confuciano del periodo Edo Hayashi Razan).
+Los onsen de Japón varían según la región en calidad del agua, historia y paisaje. Se dice que las "Tres Aguas Termales Famosas de Japón" son Kusatsu, Arima y Gero (nombradas, según la tradición, por el erudito confuciano del periodo Edo Hayashi Razan).
