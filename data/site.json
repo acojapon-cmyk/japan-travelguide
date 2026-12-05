@@ -21,9 +21,9 @@
     },
     {
       "key": "chubu",
-      "ja": "中部（北陸・東海）",
-      "en": "Chūbu (Hokuriku & Tōkai)",
-      "es": "Chūbu (Hokuriku y Tōkai)",
+      "ja": "中部（甲信越・北陸・東海）",
+      "en": "Chūbu (Kōshin'etsu, Hokuriku & Tōkai)",
+      "es": "Chūbu (Kōshin'etsu, Hokuriku y Tōkai)",
       "color": "#3f9e6e"
     },
     {
