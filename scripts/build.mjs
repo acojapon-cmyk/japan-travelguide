@@ -174,7 +174,7 @@ const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
 function mapSvg(highlight = [], { links = null, title = '', marker: useMarker = true, fillAll = false } = {}) {
   const hi = new Set(highlight);
   const [bx, by, bw, bh] = map.okinawaBox;
-  const paths = Object.entries(map.prefs).filter(([id]) => id !== '47' || hi.has(id) || links?.[id]).map(([id, p]) => {
+  const paths = Object.entries(map.prefs).filter(([id]) => id !== '47' || (hi.has(id) && !links)).map(([id, p]) => {
     const fill = links ? (links[id]?.color || '#e3e3e3') : (hi.has(id) || fillAll ? '#d23c2f' : '#dcdcdc');
     const shape = `<path d="${p.d}" fill="${fill}" stroke="#fff" stroke-width="1.2"><title>${esc(p.ja)} / ${esc(p.en)}</title></path>`;
     return links?.[id] ? `<a href="${links[id].href}">${shape}</a>` : shape;
@@ -189,7 +189,7 @@ function mapSvg(highlight = [], { links = null, title = '', marker: useMarker = 
     marker = `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(1)}" fill="none" stroke="#d23c2f" stroke-width="5" opacity=".85"/>`;
   }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${map.viewBox}" role="img" aria-label="${esc(title)}">` +
-    (hi.has('47') || links?.['47'] ? `<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" fill="none" stroke="#aaa" stroke-width="1.5"/>` : '') + `${paths}${marker}</svg>`;
+    '' + `${paths}${marker}</svg>`;
 }
 
 // ---------- ページ部品 ----------
