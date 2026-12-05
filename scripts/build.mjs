@@ -49,6 +49,8 @@ const TOPICS = [
     match: { ja: /^テーマ/, en: /^theme/i, es: /^tema/i } },
   { key: 'notes', ja: '補足', en: 'Notes', es: 'Notas',
     match: { ja: /^補足/, en: /^notes?$/i, es: /^notas?$/i } },
+  { key: 'sights', ja: '主な見どころ', en: 'Highlights', es: 'Lugares destacados',
+    match: { ja: /見どころ/, en: /^highlights/i, es: /^lugares destacados/i } },
 ];
 function classify(sections) {
   const out = {}; const extra = [];
@@ -74,7 +76,7 @@ function md(text) {
   return blocks.map(b => {
     const lines = b.split('\n').filter(l => l.trim());
     if (lines.length && lines.every(l => /^\s*[-・*]\s+/.test(l)))
-      return '<ul>' + lines.map(l => `<li>${inline(l.replace(/^\s*[-・*]\s+/, ''))}</li>`).join('') + '</ul>';
+      return '<ul>' + lines.map(l => `<li>${inline(l.replace(/^\s*[-・*]\s+/, '')).replace(/^([^：:<]{1,60}?)(：|: )/, '<strong>$1</strong>$2')}</li>`).join('') + '</ul>';
     return `<p>${lines.map(inline).join('<br>')}</p>`;
   }).join('\n');
 }
@@ -281,6 +283,7 @@ for (const r of regions) {
 <div class="head"><a href="${up}regions/${r.key}/"><img class="minimap" src="${up}assets/maps/${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120"></a>
 <h1>${t3(s.name)}</h1>
 <p class="region">${t3(r.name)}</p>${kidsBadge(s.kids)}</div>
+${topicSection(TOPICS[4], s.topics.sights)}
 ${topicSection(TOPICS[0], s.topics.hist)}
 ${topicSection(TOPICS[1], s.topics.pts)}
 ${extraSections(s.extra)}
