@@ -7,6 +7,27 @@ order: 14
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- スーパー・ニンテンドー・ワールド：マリオの世界を体験できるエリア。
+- ウィザーディング・ワールド・オブ・ハリー・ポッター：ホグワーツ城とホグズミード村。
+- ミニオン・パーク：子どもに人気のエリア。
+- エクスプレス・パス：人気アトラクションの待ち時間を短くする有料券。
+
+## Highlights
+
+- Super Nintendo World: step into the world of Mario.
+- The Wizarding World of Harry Potter: Hogwarts Castle and Hogsmeade village.
+- Minion Park: a favorite area for children.
+- Express Pass: a paid ticket to shorten waits for popular rides.
+
+## Lugares destacados
+
+- Super Nintendo World: entrar en el mundo de Mario.
+- El Mundo Mágico de Harry Potter: el castillo de Hogwarts y el pueblo de Hogsmeade.
+- Minion Park: una zona favorita de los niños.
+- Express Pass: entrada de pago para acortar las esperas en las atracciones populares.
+
 ## 歴史・背景
 
 2001年開業のテーマパーク。2021年にはゲームの世界を体験できるエリアが加わった。

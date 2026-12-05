@@ -7,6 +7,27 @@ order: 10
 kids: 
 ---
 
+## 主な見どころ
+
+- 大鳥居：高さ約24mの朱色の鳥居。
+- 平安神宮神苑：池と花の庭園。紅しだれ桜が有名。
+- 京都市京セラ美術館・国立近代美術館：岡崎の美術館群。
+- 琵琶湖疏水：明治の水路と、蹴上インクライン（桜の名所）。
+
+## Highlights
+
+- Great torii: a vermilion gate about 24 m tall.
+- Heian Jingū Shin'en garden: ponds and flowers, famous for weeping cherries.
+- Kyoto City Kyocera Museum of Art & National Museum of Modern Art: Okazaki's museum cluster.
+- Lake Biwa Canal: a Meiji-era waterway and the Keage Incline, a cherry-blossom spot.
+
+## Lugares destacados
+
+- Gran torii: puerta bermellón de unos 24 m.
+- Jardín Shin'en de Heian Jingū: estanques y flores, famoso por los cerezos llorones.
+- Museo de Arte Kyocera de Kioto y Museo Nacional de Arte Moderno: el conjunto de museos de Okazaki.
+- Canal del lago Biwa: vía de agua de la era Meiji y la Keage Incline, lugar de cerezos.
+
 ## 歴史・背景
 
 1895年に平安遷都1100年を記念して創建。大極殿を模した社殿と大鳥居が特徴。10月の時代祭は、平安神宮の祭り。

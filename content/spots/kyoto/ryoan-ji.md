@@ -7,6 +7,27 @@ order: 12
 kids: 
 ---
 
+## 主な見どころ
+
+- 石庭（方丈庭園）：白砂に15の石を配した枯山水。どこから見ても1つが隠れる。
+- 鏡容池：四季の花が美しい池。
+- つくばい：「吾唯足知」と刻まれた手水鉢（複製）。
+- 湯豆腐：境内の西源院で味わえる。
+
+## Highlights
+
+- Rock garden (Hōjō garden): 15 stones on white gravel; from any point one stone is hidden.
+- Kyōyōchi pond: beautiful in every season.
+- Tsukubai: a water basin carved with 'I learn only to be contented' (replica).
+- Yudōfu: simmered tofu served at Saigen-in on the grounds.
+
+## Lugares destacados
+
+- Jardín de rocas (jardín del Hōjō): 15 piedras sobre grava blanca; desde cualquier punto una queda oculta.
+- Estanque Kyōyōchi: precioso en todas las estaciones.
+- Tsukubai: pila con la inscripción 'Solo sé estar satisfecho' (réplica).
+- Yudōfu: tofu cocido que se sirve en Saigen-in, en el recinto.
+
 ## 歴史・背景
 
 1450年に細川勝元が創建した禅寺。枯山水の石庭は、白砂に15個の石を配した庭として知られ、世界遺産の一部。

@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- 千本鳥居：朱色の鳥居が二列に並ぶトンネル。
+- おもかる石：持ち上げた重さで願いがかなうか占う石。
+- 稲荷山の山頂：鳥居が続く参道を約2時間で一周。
+- 四ツ辻：途中の展望地から京都市街を一望。
+
+## Highlights
+
+- Senbon Torii: tunnels of vermilion torii gates in two rows.
+- Omokaru-ishi: a stone you lift to divine whether your wish will come true.
+- Summit of Mt. Inari: a loop of about two hours along torii-lined paths.
+- Yotsutsuji: a viewpoint along the way overlooking Kyoto.
+
+## Lugares destacados
+
+- Senbon Torii: túneles de torii bermellón en dos filas.
+- Omokaru-ishi: una piedra que se levanta para saber si se cumplirá un deseo.
+- Cima del monte Inari: un circuito de unas dos horas entre torii.
+- Yotsutsuji: mirador a medio camino con vistas de Kioto.
+
 ## 歴史・背景
 
 711年の創建と伝わる、全国の稲荷神社の総本宮。商売繁盛の神として信仰され、赤い鳥居が山の参道に連なる「千本鳥居」で知られる。

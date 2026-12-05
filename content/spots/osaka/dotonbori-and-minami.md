@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- グリコサイン：戎橋から見る道頓堀のシンボル。
+- 道頓堀の看板：巨大なカニやたこ焼きなど立体看板が並ぶ。
+- とんぼりリバークルーズ：道頓堀川を船でめぐる。
+- 法善寺横丁：苔におおわれた水掛不動と石畳の路地。
+
+## Highlights
+
+- Glico sign: Dōtonbori's symbol, seen from Ebisu Bridge.
+- Dōtonbori signs: giant 3D signs such as the crab and takoyaki.
+- Tombori River Cruise: a boat ride along the Dōtonbori Canal.
+- Hōzenji Yokochō: a stone-paved alley with the moss-covered Mizukake Fudō statue.
+
+## Lugares destacados
+
+- Cartel de Glico: el símbolo de Dōtonbori, visto desde el puente Ebisu.
+- Carteles de Dōtonbori: enormes carteles en 3D como el cangrejo y el takoyaki.
+- Tombori River Cruise: paseo en barco por el canal de Dōtonbori.
+- Hōzenji Yokochō: callejón empedrado con la estatua cubierta de musgo de Mizukake Fudō.
+
 ## 歴史・背景
 
 道頓堀は1610年代に開削された運河で、江戸時代には芝居小屋が並ぶ歓楽街になった。大阪は商業の中心で「天下の台所」と呼ばれた。

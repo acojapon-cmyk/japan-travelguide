@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 反橋（太鼓橋）：急な弧を描く朱塗りの橋。
+- 住吉造の本殿：神社建築の最古の様式の一つ。国宝の4棟。
+- 五所御前：「五」「大」「力」の小石を集めるお守り。
+- 初詣：大阪で最も参拝者が多い神社の一つ。
+
+## Highlights
+
+- Sorihashi (arched bridge): a steep vermilion arched bridge.
+- Sumiyoshi-zukuri main halls: one of the oldest styles of shrine architecture, four National Treasure buildings.
+- Gosho Gozen: collect pebbles marked 'five,' 'great' and 'strength' as a charm.
+- New Year visits: one of Osaka's busiest shrines at New Year.
+
+## Lugares destacados
+
+- Sorihashi (puente arqueado): un puente bermellón muy arqueado.
+- Pabellones de estilo Sumiyoshi-zukuri: uno de los estilos más antiguos, cuatro edificios Tesoro Nacional.
+- Gosho Gozen: reunir guijarros marcados con 'cinco', 'grande' y 'fuerza' como amuleto.
+- Visitas de Año Nuevo: uno de los santuarios más concurridos de Osaka.
+
 ## 歴史・背景
 
 伝承では3世紀の創建。海の神・航海安全の神を祀り、全国の住吉神社の総本社。反橋（太鼓橋）が有名。

@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- 金閣（舎利殿）：金箔におおわれた3層の楼閣。鏡湖池に映る姿。
+- 鏡湖池：池に浮かぶ島々と金閣の眺め。
+- 陸舟の松：足利義満が植えたと伝わる船の形の松。
+- 夕佳亭：茶室。庭園の散策路の途中にある。
+
+## Highlights
+
+- Golden Pavilion (Shariden): a three-story pavilion covered in gold leaf, reflected in the pond.
+- Kyōko-chi pond: islands and the pavilion's reflection.
+- Rikushū-no-matsu: a boat-shaped pine said to have been planted by Ashikaga Yoshimitsu.
+- Sekka-tei: a tea house along the garden path.
+
+## Lugares destacados
+
+- Pabellón de Oro (Shariden): pabellón de tres pisos cubierto de pan de oro, reflejado en el estanque.
+- Estanque Kyōko-chi: islas y el reflejo del pabellón.
+- Rikushū-no-matsu: pino en forma de barco que, según la tradición, plantó Ashikaga Yoshimitsu.
+- Sekka-tei: casa de té en el sendero del jardín.
+
 ## 歴史・背景
 
 1397年に足利義満が山荘・北山殿として造営し、没後に寺となった。1950年に放火で焼失し、1955年に再建された。外壁の金箔は1987年に張り替えられた。

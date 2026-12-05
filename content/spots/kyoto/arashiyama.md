@@ -7,6 +7,27 @@ order: 7
 kids: 
 ---
 
+## 主な見どころ
+
+- 渡月橋：桂川にかかる嵐山の象徴の橋。
+- 竹林の小径：竹林の中の散歩道。早朝が比較的すいている。
+- 天龍寺：世界遺産の禅寺。曹源池庭園。
+- 嵯峨野トロッコ列車・保津川下り：保津峡の渓谷を列車や舟で楽しむ。
+
+## Highlights
+
+- Togetsukyō Bridge: the symbol of Arashiyama over the Katsura River.
+- Bamboo Grove Path: a walk through bamboo; early morning is relatively quiet.
+- Tenryū-ji: a World Heritage Zen temple with the Sōgenchi garden.
+- Sagano Romantic Train & Hozugawa river boats: the Hozu Gorge by train or boat.
+
+## Lugares destacados
+
+- Puente Togetsukyō: el símbolo de Arashiyama sobre el río Katsura.
+- Sendero del bosque de bambú: paseo entre bambúes; temprano hay menos gente.
+- Tenryū-ji: templo zen Patrimonio Mundial con el jardín Sōgenchi.
+- Tren romántico de Sagano y barcas del río Hozu: la garganta de Hozu en tren o en barca.
+
 ## 歴史・背景
 
 平安時代から貴族の遊びの場だった景勝地。天龍寺は1339年に足利尊氏が後醍醐天皇を弔うために創建を決めた禅寺で、庭園は世界遺産の一部。

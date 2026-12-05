@@ -7,6 +7,27 @@ order: 16
 kids: 
 ---
 
+## 主な見どころ
+
+- 平等院鳳凰堂：10円硬貨に描かれた国宝の阿弥陀堂。
+- 鳳翔館：平等院のミュージアム。国宝の雲中供養菩薩像。
+- 平等院表参道：抹茶スイーツや宇治茶の店。
+- 宇治上神社：世界遺産。現存最古の神社建築とされる本殿。
+
+## Highlights
+
+- Byōdō-in Phoenix Hall: the National Treasure Amida hall shown on the 10-yen coin.
+- Hōshōkan: Byōdō-in's museum, with the National Treasure Bodhisattvas on Clouds.
+- Byōdō-in approach: shops for matcha sweets and Uji tea.
+- Ujigami Shrine: World Heritage; its main hall is considered the oldest surviving shrine building.
+
+## Lugares destacados
+
+- Pabellón del Fénix del Byōdō-in: el pabellón de Amida Tesoro Nacional que aparece en la moneda de 10 yenes.
+- Hōshōkan: museo del Byōdō-in, con los Bodhisattvas sobre nubes, Tesoro Nacional.
+- Camino al Byōdō-in: tiendas de dulces de matcha y té de Uji.
+- Santuario Ujigami: Patrimonio Mundial; su pabellón principal se considera el santuario más antiguo conservado.
+
 ## 歴史・背景
 
 平等院鳳凰堂は1053年に藤原頼通が建てた阿弥陀堂で、10円硬貨の絵柄としても知られる。宇治は「源氏物語」の最後の十帖（宇治十帖）の舞台でもあり、宇治茶の産地。

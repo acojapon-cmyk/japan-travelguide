@@ -7,6 +7,27 @@ order: 10
 kids: 
 ---
 
+## 主な見どころ
+
+- 心斎橋筋商店街：アーケードの大きな商店街。
+- アメリカ村：古着やストリートファッション。三角公園が中心。
+- 日本橋でんでんタウン：電気街・アニメ・ゲームの店。
+- オタロード：フィギュアやコスプレの店が集まる通り。
+
+## Highlights
+
+- Shinsaibashi-suji: a large covered shopping arcade.
+- Amerika-mura: vintage and street fashion, centered on Triangle Park.
+- Nipponbashi Den Den Town: electronics, anime and game shops.
+- Otaroad: a street of figure and cosplay shops.
+
+## Lugares destacados
+
+- Shinsaibashi-suji: una gran galería comercial cubierta.
+- Amerika-mura: ropa vintage y moda urbana, en torno al Parque Triángulo.
+- Nipponbashi Den Den Town: electrónica, anime y videojuegos.
+- Otaroad: calle de tiendas de figuras y cosplay.
+
 ## 歴史・背景
 
 心斎橋は大阪の代表的な商店街。アメリカ村は1970年代から若者文化の発信地。日本橋は電気街として発展し、現在はアニメ・ゲーム関連の店が多い。

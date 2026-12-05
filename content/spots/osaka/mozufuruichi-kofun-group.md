@@ -7,6 +7,27 @@ order: 5
 kids: 
 ---
 
+## 主な見どころ
+
+- 仁徳天皇陵古墳（大仙古墳）：全長約486mの日本最大の前方後円墳。
+- 堺市役所21階展望ロビー：古墳群を高い所から眺められる（無料）。
+- 大仙公園・堺市博物館：古墳の出土品やVR映像。
+- 古市古墳群：羽曳野・藤井寺の応神天皇陵古墳など。
+
+## Highlights
+
+- Tomb of Emperor Nintoku (Daisen Kofun): Japan's largest keyhole-shaped tomb, about 486 m long.
+- Sakai City Hall 21st-floor observation lobby: view the tombs from above (free).
+- Daisen Park & Sakai City Museum: excavated objects and VR films.
+- Furuichi tombs: in Habikino and Fujiidera, including the tomb of Emperor Ōjin.
+
+## Lugares destacados
+
+- Tumba del emperador Nintoku (Daisen Kofun): la mayor tumba en forma de cerradura de Japón, de unos 486 m.
+- Mirador del piso 21 del Ayuntamiento de Sakai: ver las tumbas desde arriba (gratis).
+- Parque Daisen y Museo de la Ciudad de Sakai: objetos hallados y películas de realidad virtual.
+- Tumbas de Furuichi: en Habikino y Fujiidera, como la del emperador Ōjin.
+
 ## 歴史・背景
 
 4〜5世紀に造られた古墳群で、2019年に世界遺産に登録。仁徳天皇陵古墳（大仙古墳）は墳丘の全長が約486mで、日本最大級。

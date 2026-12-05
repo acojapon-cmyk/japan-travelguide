@@ -7,6 +7,27 @@ order: 16
 kids: 若者・家族
 ---
 
+## 主な見どころ
+
+- 通天閣：展望台とビリケンさん（足の裏をなでると幸運とされる）。
+- 串カツ：「ソースの二度づけ禁止」が有名。
+- ジャンジャン横丁：昭和の雰囲気の路地。
+- 天王寺動物園：すぐ近くの動物園。
+
+## Highlights
+
+- Tsūtenkaku: the observation deck and Billiken (rubbing his soles is said to bring luck).
+- Kushikatsu: famous for its 'no double-dipping in the sauce' rule.
+- Jan Jan Yokochō: an alley with a Shōwa-era feel.
+- Tennōji Zoo: right nearby.
+
+## Lugares destacados
+
+- Tsūtenkaku: el mirador y Billiken (frotarle las plantas de los pies trae suerte).
+- Kushikatsu: famoso por la regla de 'no mojar dos veces en la salsa'.
+- Jan Jan Yokochō: callejón con aire de la era Shōwa.
+- Zoo de Tennōji: muy cerca.
+
 ## 歴史・背景
 
 通天閣は1912年に初代が建ち、現在の塔は戦後の1956年に再建された。庶民的な下町「新世界」にある。

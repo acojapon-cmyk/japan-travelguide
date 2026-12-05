@@ -7,6 +7,27 @@ order: 15
 kids: 
 ---
 
+## 主な見どころ
+
+- 約390mのアーケード：「京の台所」と呼ばれる約130店。
+- 京漬物・だし巻き卵・湯葉：京都らしい食材。
+- 錦天満宮：市場の東端にある神社。
+- 食べ歩きのルール：歩きながら食べず、店の前で食べる。
+
+## Highlights
+
+- A 390-m arcade: about 130 shops, known as 'Kyoto's Kitchen.'
+- Kyoto pickles, dashimaki omelet and yuba: classic Kyoto foods.
+- Nishiki Tenmangū: a shrine at the market's east end.
+- Eating rules: don't eat while walking; eat in front of the shop.
+
+## Lugares destacados
+
+- Una galería de 390 m: unas 130 tiendas, la 'Cocina de Kioto'.
+- Encurtidos de Kioto, tortilla dashimaki y yuba: alimentos típicos de Kioto.
+- Nishiki Tenmangū: santuario en el extremo este del mercado.
+- Normas: no comer caminando; comer frente a la tienda.
+
 ## 歴史・背景
 
 「京の台所」と呼ばれる商店街で、約400年の歴史があるとされる。漬物、出汁巻き玉子、京野菜など、京都の食文化が集まる。

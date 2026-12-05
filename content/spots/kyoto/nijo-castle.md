@@ -7,6 +7,27 @@ order: 5
 kids: 
 ---
 
+## 主な見どころ
+
+- 二の丸御殿：国宝。うぐいす張りの廊下と、狩野派の障壁画。
+- 大広間：大政奉還が表明された部屋。
+- 二の丸庭園：池と石を組み合わせた庭園。
+- 本丸と天守台：天守台から城内を見渡せる。
+
+## Highlights
+
+- Ninomaru Palace: a National Treasure with 'nightingale floors' and Kanō-school paintings.
+- Grand Hall: where the return of power to the emperor was announced.
+- Ninomaru Garden: a garden of ponds and arranged stones.
+- Honmaru & keep base: views over the castle grounds from the keep's stone base.
+
+## Lugares destacados
+
+- Palacio Ninomaru: Tesoro Nacional con 'suelos de ruiseñor' y pinturas de la escuela Kanō.
+- Gran Sala: donde se anunció la devolución del poder al emperador.
+- Jardín Ninomaru: jardín de estanques y piedras.
+- Honmaru y base del torreón: vistas del recinto desde la base de piedra.
+
 ## 歴史・背景
 
 1603年に徳川家康が京都の宿所として造営し、1626年に現在の姿が整った。1867年、15代将軍・徳川慶喜がここで大政奉還の意向を表明した。1994年に世界遺産に登録。

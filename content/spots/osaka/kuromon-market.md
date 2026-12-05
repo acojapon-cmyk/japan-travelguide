@@ -7,6 +7,27 @@ order: 8
 kids: 
 ---
 
+## 主な見どころ
+
+- 鮮魚・マグロ：店先で刺身や海鮮丼を味わえる。
+- ふぐ・カニ：冬の名物の専門店。
+- 果物・食べ歩き：串焼きやいちご大福など。
+- マナー：店で買った物は店先やイートインで食べる。
+
+## Highlights
+
+- Fresh fish & tuna: sashimi and seafood bowls at the stalls.
+- Fugu & crab: specialist shops for winter delicacies.
+- Fruit & street food: skewers, strawberry daifuku and more.
+- Etiquette: eat what you buy at the shop front or its eating area.
+
+## Lugares destacados
+
+- Pescado fresco y atún: sashimi y cuencos de marisco en los puestos.
+- Fugu y cangrejo: tiendas especializadas en manjares de invierno.
+- Fruta y comida callejera: brochetas, daifuku de fresa y más.
+- Etiqueta: comer lo comprado frente a la tienda o en su zona para comer.
+
 ## 歴史・背景
 
 「大阪の台所」と呼ばれる市場。19世紀前半ごろに始まったとされ、鮮魚や食材、食べ歩きの店が並ぶ。

@@ -7,6 +7,27 @@ order: 14
 kids: 
 ---
 
+## 主な見どころ
+
+- 三門：石川五右衛門の「絶景かな」で知られる門。上から京都を一望。
+- 水路閣：境内を通る明治のれんが造りの水道橋。
+- 方丈庭園：「虎の子渡し」と呼ばれる枯山水。
+- 哲学の道：銀閣寺まで約2kmの疎水沿いの散歩道。桜と紅葉。
+
+## Highlights
+
+- Sanmon gate: famous from the kabuki line 'What a superb view!'; climb it for a view of Kyoto.
+- Suirokaku: a Meiji-era brick aqueduct running through the grounds.
+- Hōjō garden: a dry landscape garden called 'Tiger Cubs Crossing.'
+- Philosopher's Path: a 2-km canal-side walk to Ginkaku-ji, lovely with cherry blossoms and autumn leaves.
+
+## Lugares destacados
+
+- Puerta Sanmon: famosa por la frase de kabuki '¡Qué vista tan magnífica!'; se sube para ver Kioto.
+- Suirokaku: acueducto de ladrillo de la era Meiji que cruza el recinto.
+- Jardín del Hōjō: jardín seco llamado 'Cruce de los cachorros de tigre'.
+- Camino del Filósofo: paseo de 2 km junto al canal hasta el Ginkaku-ji, con cerezos y hojas de otoño.
+
 ## 歴史・背景
 
 南禅寺は1291年に亀山法皇が離宮を禅寺にしたもの。境内の水路閣は、明治時代の琵琶湖疏水の一部。哲学の道は、哲学者・西田幾多郎らが散策したことから名づけられた。

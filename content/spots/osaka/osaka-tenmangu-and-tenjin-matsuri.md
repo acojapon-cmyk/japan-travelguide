@@ -7,6 +7,27 @@ order: 11
 kids: 
 ---
 
+## 主な見どころ
+
+- 大阪天満宮：学問の神・菅原道真を祀る。
+- 天神祭（7月24・25日）：25日の船渡御と奉納花火。
+- 天神橋筋商店街：日本一長いとされる約2.6kmの商店街。
+- 天満天神繁昌亭：落語の定席。
+
+## Highlights
+
+- Osaka Tenmangū: enshrines Sugawara no Michizane, god of learning.
+- Tenjin Matsuri (July 24–25): the boat procession and fireworks on the 25th.
+- Tenjinbashisuji shopping street: about 2.6 km, said to be Japan's longest.
+- Tenma Tenjin Hanjōtei: a dedicated rakugo theater.
+
+## Lugares destacados
+
+- Osaka Tenmangū: dedicado a Sugawara no Michizane, dios del saber.
+- Tenjin Matsuri (24–25 de julio): la procesión de barcos y los fuegos artificiales del 25.
+- Calle comercial Tenjinbashisuji: unos 2,6 km, considerada la más larga de Japón.
+- Tenma Tenjin Hanjōtei: teatro dedicado al rakugo.
+
 ## 歴史・背景
 
 菅原道真を祀る神社で、創建は10世紀半ばと伝わる。7月の天神祭は約1000年の歴史があり、日本三大祭の一つ。

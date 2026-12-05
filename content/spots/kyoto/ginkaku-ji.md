@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 観音殿（銀閣）：室町時代の楼閣。わび・さびの美。
+- 銀沙灘・向月台：白砂の砂盛りの庭。
+- 東求堂：書院造の原形とされる建物（特別公開時）。
+- 展望所：裏山の散策路から銀閣と京都の街を見下ろす。
+
+## Highlights
+
+- Kannon-den (Silver Pavilion): a Muromachi-period pavilion embodying wabi-sabi.
+- Ginshadan & Kōgetsudai: sculpted white-sand garden features.
+- Tōgu-dō: considered the prototype of the shoin style (during special openings).
+- Lookout: a hillside path overlooking the pavilion and Kyoto.
+
+## Lugares destacados
+
+- Kannon-den (Pabellón de Plata): pabellón del periodo Muromachi, ejemplo del wabi-sabi.
+- Ginshadan y Kōgetsudai: formas esculpidas en arena blanca.
+- Tōgu-dō: considerado el prototipo del estilo shoin (en aperturas especiales).
+- Mirador: sendero en la ladera con vistas al pabellón y a Kioto.
+
 ## 歴史・背景
 
 1482年に足利義政が山荘・東山殿の造営を始めた。義政の没後に寺となった。応仁の乱（1467〜1477）の後の時代に、簡素で落ち着いた東山文化が生まれた。

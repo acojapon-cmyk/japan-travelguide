@@ -7,6 +7,27 @@ order: 13
 kids: 
 ---
 
+## 主な見どころ
+
+- 吉本新喜劇：大阪のお笑いの代表的な舞台。
+- 漫才・落語：人気芸人の舞台。
+- よしもと漫才劇場：若手芸人の劇場が近くにある。
+- なんばグランド花月前の土産店：芸人グッズなど。
+
+## Highlights
+
+- Yoshimoto Shinkigeki: Osaka's signature slapstick comedy theater.
+- Manzai & rakugo: stand-up duos and storytellers on stage.
+- Yoshimoto Manzai Gekijō: a theater for up-and-coming comedians nearby.
+- Souvenir shops: comedian goods in front of the theater.
+
+## Lugares destacados
+
+- Yoshimoto Shinkigeki: la comedia de enredo característica de Osaka.
+- Manzai y rakugo: dúos cómicos y narradores en escena.
+- Yoshimoto Manzai Gekijō: teatro cercano de cómicos jóvenes.
+- Tiendas de recuerdos: artículos de cómicos frente al teatro.
+
 ## 歴史・背景
 
 吉本興業は1912年に大阪で創業。大阪の笑い文化（漫才・お笑い）の中心。

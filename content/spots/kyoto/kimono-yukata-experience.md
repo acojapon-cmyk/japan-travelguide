@@ -7,6 +7,27 @@ order: 18
 kids: 若者・家族
 ---
 
+## 主な見どころ
+
+- レンタル着物店：清水寺周辺や嵐山に店が多い。着付けと髪のセット。
+- 街歩き：二年坂・三年坂、八坂の塔周辺での散策。
+- 夏の浴衣：祇園祭などの夏祭りに浴衣で出かける。
+- 注意：着物での長距離移動や雨の日は無理をしない。
+
+## Highlights
+
+- Kimono rental shops: many near Kiyomizu-dera and in Arashiyama, with dressing and hair styling.
+- Strolling: walk around Ninenzaka, Sannenzaka and the Yasaka Pagoda.
+- Summer yukata: wear yukata to summer festivals such as Gion Matsuri.
+- Note: avoid long distances or rainy days in kimono.
+
+## Lugares destacados
+
+- Tiendas de alquiler de kimono: muchas cerca del Kiyomizu-dera y en Arashiyama, con vestido y peinado.
+- Paseo: Ninenzaka, Sannenzaka y la pagoda Yasaka.
+- Yukata en verano: ir con yukata a festivales como el Gion Matsuri.
+- Nota: evitar largos trayectos o días de lluvia en kimono.
+
 ## 歴史・背景
 
 着物は日本の伝統衣装。京都では、着付けをして街歩きができるレンタル店が多い。

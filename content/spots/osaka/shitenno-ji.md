@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- 中心伽藍：門・五重塔・金堂・講堂が一直線に並ぶ「四天王寺式」の配置。
+- 五重塔：内部を上ることができる。
+- 本坊庭園：極楽浄土をイメージした庭園。
+- 縁日・骨董市：毎月21・22日に境内に露店が並ぶ。
+
+## Highlights
+
+- Central precinct: gate, pagoda, main hall and lecture hall in a straight line, the 'Shitennō-ji style.'
+- Five-story pagoda: you can climb inside.
+- Honbō Garden: a garden evoking the Pure Land paradise.
+- Temple fairs & antique market: stalls on the 21st and 22nd of each month.
+
+## Lugares destacados
+
+- Recinto central: puerta, pagoda, pabellón principal y sala de lecturas en línea recta, el 'estilo Shitennō-ji'.
+- Pagoda de cinco pisos: se puede subir por dentro.
+- Jardín Honbō: un jardín que evoca el paraíso de la Tierra Pura.
+- Ferias y mercado de antigüedades: puestos los días 21 y 22 de cada mes.
+
 ## 歴史・背景
 
 593年に聖徳太子が創建したと伝わる、日本最初期の官寺の一つ。仏教が日本に根づく過程を象徴する。

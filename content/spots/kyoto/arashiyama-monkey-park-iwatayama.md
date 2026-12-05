@@ -7,6 +7,27 @@ order: 22
 kids: 家族
 ---
 
+## 主な見どころ
+
+- 山頂の広場：約120頭のニホンザルが自由に暮らす。
+- 京都市街の眺め：標高160mの山頂から街を一望。
+- 休憩所での餌やり：人が小屋の中に入り、金網越しにサルに餌をあげる。
+- 登り道：入口から山頂まで徒歩約20分の坂道。
+
+## Highlights
+
+- Summit area: about 120 Japanese macaques live freely.
+- View of Kyoto: the city from a summit 160 m up.
+- Feeding from the hut: people go inside the hut and feed the monkeys through the wire mesh.
+- The climb: about a 20-minute uphill walk from the entrance.
+
+## Lugares destacados
+
+- Explanada de la cima: unos 120 macacos japoneses viven en libertad.
+- Vista de Kioto: la ciudad desde una cima de 160 m.
+- Alimentación desde la caseta: las personas entran en la caseta y dan comida a los monos a través de la malla.
+- La subida: unos 20 minutos cuesta arriba desde la entrada.
+
 ## 歴史・背景
 
 嵐山の山上にある、野生のニホンザルを間近で見られる公園。

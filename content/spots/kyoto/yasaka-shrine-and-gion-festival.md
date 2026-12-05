@@ -7,6 +7,27 @@ order: 9
 kids: 
 ---
 
+## 主な見どころ
+
+- 西楼門：四条通の突き当たりの朱色の門。
+- 本殿：本殿と拝殿を一つの屋根でおおう独特の「祇園造」。国宝。
+- 祇園祭（7月）：山鉾巡行（17日・24日）と宵山。
+- 円山公園：となりの公園。しだれ桜が有名。
+
+## Highlights
+
+- West Gate: the vermilion gate at the end of Shijō-dōri.
+- Main hall: a National Treasure in the unique 'Gion-zukuri' style, with one roof over both halls.
+- Gion Matsuri (July): the float processions (17th and 24th) and the Yoiyama evenings.
+- Maruyama Park: next door, famous for its weeping cherry.
+
+## Lugares destacados
+
+- Puerta Oeste: la puerta bermellón al final de Shijō-dōri.
+- Pabellón principal: Tesoro Nacional del singular estilo 'Gion-zukuri', con un solo tejado para ambos pabellones.
+- Gion Matsuri (julio): los desfiles de carrozas (17 y 24) y las noches de Yoiyama.
+- Parque Maruyama: al lado, famoso por su cerezo llorón.
+
 ## 歴史・背景
 
 祇園祭は平安時代の869年に疫病を鎮めるために始まったと伝わる、八坂神社の祭り。7月に1か月続き、山鉾巡行はハイライト。

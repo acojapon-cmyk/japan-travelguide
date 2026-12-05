@@ -7,6 +7,27 @@ order: 6
 kids: 
 ---
 
+## 主な見どころ
+
+- 紫宸殿：即位礼などが行われた最も格式の高い建物。
+- 清涼殿・御常御殿：天皇の日常の御殿。
+- 御池庭：池泉回遊式の庭園。
+- 京都御苑：周りに広がる公園。予約不要で通年公開（月曜休みなど要確認）。
+
+## Highlights
+
+- Shishinden: the most formal hall, used for enthronement ceremonies.
+- Seiryōden & Otsune Goten: the emperor's living quarters.
+- Oike-niwa: a pond garden.
+- Kyoto Gyoen: the surrounding park; the palace is open year-round without reservation (check closing days such as Mondays).
+
+## Lugares destacados
+
+- Shishinden: el pabellón más solemne, usado para las ceremonias de entronización.
+- Seiryōden y Otsune Goten: las estancias cotidianas del emperador.
+- Oike-niwa: jardín con estanque.
+- Kyoto Gyoen: el parque que lo rodea; el palacio abre todo el año sin reserva (consultar días de cierre como los lunes).
+
 ## 歴史・背景
 
 1331年の光厳天皇の即位以来、1869年に東京へ移るまで、天皇の住まいとして使われた。現在の建物は主に幕末の1855年に再建されたもの。

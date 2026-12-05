@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 清水の舞台：釘を使わない木組みで支えられた本堂の舞台。
+- 音羽の滝：3筋の清水。寺の名前の由来。
+- 三重塔・仁王門：朱色の建物群。
+- 二年坂・三年坂：参道の石畳の坂道と土産店。
+
+## Highlights
+
+- Kiyomizu stage: the main hall's veranda, supported by wooden framework without nails.
+- Otowa Waterfall: three streams of pure water that gave the temple its name.
+- Three-story pagoda & Niōmon gate: vermilion buildings.
+- Ninenzaka & Sannenzaka: stone-paved slopes with souvenir shops.
+
+## Lugares destacados
+
+- Escenario de Kiyomizu: la terraza del pabellón principal, sostenida por un armazón de madera sin clavos.
+- Cascada Otowa: tres chorros de agua pura que dan nombre al templo.
+- Pagoda de tres pisos y puerta Niōmon: edificios bermellón.
+- Ninenzaka y Sannenzaka: cuestas empedradas con tiendas de recuerdos.
+
 ## 歴史・背景
 
 778年に創建されたと伝わる。現在の本堂は1633年に徳川家光が再建したもので、崖に張り出す「舞台造り」が特徴。1994年に「古都京都の文化財」の一部として世界遺産に登録された。

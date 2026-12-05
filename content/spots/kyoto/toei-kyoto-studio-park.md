@@ -7,6 +7,27 @@ order: 19
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- 江戸の町並みのオープンセット：時代劇の撮影に使われる町。
+- 忍者ショー・殺陣：役者による演技。
+- 変身体験：侍・町娘・忍者などの扮装。
+- お化け屋敷・からくり忍者屋敷：子どもに人気。
+
+## Highlights
+
+- Edo-period open sets: streets used for period-drama filming.
+- Ninja and sword-fight shows: performed by actors.
+- Costume experience: dress up as a samurai, townswoman, ninja and more.
+- Haunted house & ninja trick house: popular with children.
+
+## Lugares destacados
+
+- Decorados del periodo Edo: calles usadas para rodar dramas de época.
+- Espectáculos ninja y de esgrima: a cargo de actores.
+- Disfraces: vestirse de samurái, joven de la ciudad, ninja y más.
+- Casa encantada y casa ninja con trampas: populares entre los niños.
+
 ## 歴史・背景
 
 1975年に開村した、時代劇の撮影所を併設したテーマパーク。江戸の町並みのセットや、忍者・侍の体験が楽しめる。

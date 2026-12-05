@@ -7,6 +7,27 @@ order: 6
 kids: 
 ---
 
+## 主な見どころ
+
+- 空中庭園：2棟のビルをつなぐ屋上の円形展望台（屋外）。
+- 夜景：夕暮れから夜の大阪の街並み。
+- 滝見小路：地下の昭和レトロな飲食街。
+- 梅田の地下街：駅周辺の巨大な地下街。
+
+## Highlights
+
+- Floating Garden: a circular open-air rooftop deck linking two towers.
+- Night views: Osaka's cityscape from dusk into night.
+- Takimi Kōji: a retro Shōwa-style restaurant alley in the basement.
+- Umeda underground malls: the huge underground shopping area around the stations.
+
+## Lugares destacados
+
+- Jardín Flotante: mirador circular al aire libre que une dos torres.
+- Vistas nocturnas: la ciudad de Osaka del atardecer a la noche.
+- Takimi Kōji: callejón de restaurantes de aire retro Shōwa en el sótano.
+- Galerías subterráneas de Umeda: la enorme zona comercial bajo las estaciones.
+
 ## 歴史・背景
 
 1993年に完成した超高層ビル。2棟をつなぐ空中展望台がある。

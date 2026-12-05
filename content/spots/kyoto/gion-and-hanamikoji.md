@@ -7,6 +7,27 @@ order: 8
 kids: 
 ---
 
+## 主な見どころ
+
+- 花見小路：お茶屋が並ぶ石畳の通り（私道部分は撮影禁止の場所あり）。
+- 白川・巽橋：柳と石畳の美しい川沿い。
+- 祇園甲部歌舞練場・ギオンコーナー：舞妓の舞など伝統芸能を見られる。
+- 都をどり（春）：祇園甲部の芸舞妓による舞の公演。
+
+## Highlights
+
+- Hanamikōji: a stone-paved street of teahouses (photography is banned on some private lanes).
+- Shirakawa & Tatsumi Bridge: a beautiful canal with willows and cobblestones.
+- Gion Kōbu Kaburenjō & Gion Corner: see maiko dances and other traditional arts.
+- Miyako Odori (spring): dance performances by Gion Kōbu geiko and maiko.
+
+## Lugares destacados
+
+- Hanamikōji: calle empedrada de casas de té (en algunos callejones privados se prohíben las fotos).
+- Shirakawa y puente Tatsumi: un canal precioso con sauces y adoquines.
+- Gion Kōbu Kaburenjō y Gion Corner: danzas de maiko y otras artes tradicionales.
+- Miyako Odori (primavera): espectáculos de danza de geiko y maiko de Gion Kōbu.
+
 ## 歴史・背景
 
 八坂神社の門前町として発展し、江戸時代から茶屋が並ぶ花街になった。舞妓・芸妓が伝統芸能でもてなす文化が続いている。
