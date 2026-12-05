@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 陽明門：500以上の彫刻で飾られた国宝の門。
+- 三猿・眠り猫：「見ざる言わざる聞かざる」と、家康の墓所へ続く門の眠り猫。
+- 神橋・輪王寺・二荒山神社：世界遺産「日光の社寺」の構成資産。
+- 中禅寺湖・華厳の滝：奥日光の湖と、高さ約97mの滝。
+
+## Highlights
+
+- Yōmeimon Gate: a National Treasure gate decorated with over 500 carvings.
+- Three Wise Monkeys & Sleeping Cat: 'see no evil, speak no evil, hear no evil,' and the cat on the gate to Ieyasu's tomb.
+- Shinkyō Bridge, Rinnō-ji & Futarasan Shrine: parts of the World Heritage 'Shrines and Temples of Nikkō.'
+- Lake Chūzenji & Kegon Falls: the lake of Oku-Nikkō and a waterfall about 97 m high.
+
+## Lugares destacados
+
+- Puerta Yōmeimon: puerta Tesoro Nacional decorada con más de 500 tallas.
+- Los tres monos y el gato dormido: 'no ver, no decir, no oír', y el gato de la puerta hacia la tumba de Ieyasu.
+- Puente Shinkyō, Rinnō-ji y santuario Futarasan: parte del Patrimonio Mundial 'Santuarios y templos de Nikkō'.
+- Lago Chūzenji y cascada Kegon: el lago de Oku-Nikkō y una cascada de unos 97 m.
+
 ## 歴史・背景
 
 徳川家康を祀る神社。1617年に創建され、現在の豪華な社殿は1636年に3代将軍・徳川家光が整えた。1999年に「日光の社寺」として世界遺産に登録された。

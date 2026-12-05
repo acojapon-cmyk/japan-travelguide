@@ -7,6 +7,27 @@ order: 5
 kids: 
 ---
 
+## 主な見どころ
+
+- 楼門：日本三大楼門の一つとされる朱塗りの門。
+- 奥参道と奥宮：杉の巨木が並ぶ森の参道。
+- 要石：地震を起こす大ナマズを押さえるとされる石。
+- 鹿園：神の使いとされる鹿を飼育している。
+
+## Highlights
+
+- Rōmon gate: a vermilion gate counted among Japan's three great tower gates.
+- Oku-sandō & Okumiya: a forest approach lined with giant cedars, leading to the inner shrine.
+- Kaname-ishi: a stone said to hold down the giant catfish that causes earthquakes.
+- Deer park: deer, regarded as messengers of the gods.
+
+## Lugares destacados
+
+- Puerta Rōmon: puerta bermellón considerada una de las tres grandes de Japón.
+- Oku-sandō y Okumiya: camino por un bosque de cedros gigantes hasta el santuario interior.
+- Kaname-ishi: piedra que, según se cree, sujeta al gran siluro que provoca los terremotos.
+- Parque de ciervos: ciervos considerados mensajeros de los dioses.
+
 ## 歴史・背景
 
 武の神・タケミカヅチを祀る神社。創建は紀元前660年と伝わる、古い歴史をもつ。境内には「要石」がある。

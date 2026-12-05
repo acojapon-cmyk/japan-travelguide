@@ -7,6 +7,27 @@ order: 18
 kids: 
 ---
 
+## 主な見どころ
+
+- 谷中銀座商店街と「夕やけだんだん」：下町の商店街と夕日の名所の階段。
+- 谷中霊園：桜並木と、著名人の墓。
+- 根津神社：千本鳥居と、4〜5月のつつじ。
+- 古民家カフェ・寺町：寺が多く、古い家を活かした店が点在。
+
+## Highlights
+
+- Yanaka Ginza & 'Yūyake Dandan': an old-town shopping street and steps famous for sunsets.
+- Yanaka Cemetery: cherry-lined paths and graves of famous people.
+- Nezu Shrine: a tunnel of torii gates and azaleas in April–May.
+- Old-house cafés & temple town: many temples and shops in renovated old houses.
+
+## Lugares destacados
+
+- Yanaka Ginza y 'Yūyake Dandan': calle comercial de barrio y unas escaleras famosas por el atardecer.
+- Cementerio de Yanaka: caminos con cerezos y tumbas de personajes famosos.
+- Santuario Nezu: un túnel de torii y azaleas en abril–mayo.
+- Cafés en casas antiguas y barrio de templos: muchos templos y tiendas en casas antiguas rehabilitadas.
+
 ## 歴史・背景
 
 谷中は寺が多く集まる寺町で、関東大震災や戦災の被害が比較的少なく、古い町並みが残る。谷中ぎんざの商店街と夕焼けの名所「夕やけだんだん」、徳川慶喜が眠る谷中霊園で知られる。根津神社は1706年に5代将軍・徳川綱吉が社殿を造営したと伝わり、千駄木には森鷗外や夏目漱石が住んだ。

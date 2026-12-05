@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 海鮮丼・寿司：朝から営業する店が多い。
+- 卵焼き・串焼きなどの食べ歩き（店の前で食べるなどマナーに注意）。
+- 包丁・乾物・調理道具の専門店。
+- 築地本願寺：インド風の外観が特徴の寺。すぐ近く。
+
+## Highlights
+
+- Seafood bowls and sushi: many shops open from early morning.
+- Street snacks like tamagoyaki and grilled skewers (mind the etiquette, such as eating in front of the shop).
+- Specialty shops for kitchen knives, dried foods and cooking tools.
+- Tsukiji Hongan-ji: a nearby temple with an Indian-style exterior.
+
+## Lugares destacados
+
+- Cuencos de marisco y sushi: muchos locales abren desde primera hora.
+- Bocados como tamagoyaki y brochetas (respetar las normas, como comer frente a la tienda).
+- Tiendas de cuchillos, productos secos y utensilios de cocina.
+- Tsukiji Hongan-ji: templo cercano de fachada de estilo indio.
+
 ## 歴史・背景
 
 1923年の関東大震災後、日本橋の魚市場が築地に移り、1935年に開場。2018年に市場機能は豊洲へ移ったが、場外市場は今も営業している。

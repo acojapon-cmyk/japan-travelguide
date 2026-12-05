@@ -7,6 +7,27 @@ order: 6
 kids: 
 ---
 
+## 主な見どころ
+
+- 繰糸所：長さ約140mの建物に、生糸をとる機械が並ぶ。
+- 東置繭所・西置繭所：繭を保管した木骨れんが造りの倉庫。国宝。
+- 首長館（ブリュナ館）：フランス人技術者の住居。
+- ガイドツアー：建物の歴史を詳しく聞ける。
+
+## Highlights
+
+- Silk-reeling mill: a building about 140 m long lined with reeling machines.
+- East and West cocoon warehouses: timber-framed brick warehouses for storing cocoons, National Treasures.
+- Brunat House: the residence of the French engineer.
+- Guided tours: learn the buildings' history in detail.
+
+## Lugares destacados
+
+- Sala de devanado: un edificio de unos 140 m de largo lleno de máquinas de devanar seda.
+- Almacenes de capullos Este y Oeste: almacenes de ladrillo con estructura de madera, Tesoros Nacionales.
+- Casa Brunat: la residencia del ingeniero francés.
+- Visitas guiadas: conocer en detalle la historia de los edificios.
+
 ## 歴史・背景
 
 1872年に明治政府が設立した官営の製糸工場。フランス人技師の指導で造られ、レンガ造りの建物が残る。2014年に「富岡製糸場と絹産業遺産群」として世界遺産に登録された。

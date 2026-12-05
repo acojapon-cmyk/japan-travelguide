@@ -7,6 +7,27 @@ order: 7
 kids: 
 ---
 
+## 主な見どころ
+
+- 石段街：365段の石段の両側に旅館や店が並ぶ。
+- 伊香保神社：石段を上りきった先にある神社。
+- 河鹿橋：赤い太鼓橋。秋の紅葉が美しい。
+- 黄金の湯・白銀の湯：鉄分を含む茶褐色の湯と、無色の湯。
+
+## Highlights
+
+- Stone Step Street: 365 stone steps lined with inns and shops.
+- Ikaho Shrine: at the top of the steps.
+- Kajika Bridge: a red arched bridge, beautiful with autumn leaves.
+- 'Golden' and 'silver' waters: iron-rich brown water and clear water.
+
+## Lugares destacados
+
+- Calle de los escalones de piedra: 365 escalones bordeados de posadas y tiendas.
+- Santuario Ikaho: en lo alto de la escalera.
+- Puente Kajika: puente rojo arqueado, precioso con las hojas de otoño.
+- Aguas 'doradas' y 'plateadas': agua marrón rica en hierro y agua transparente.
+
 ## 歴史・背景
 
 約360段の石段の両側に旅館や店が並ぶ温泉街。金色に濁る「黄金の湯」と、透明な「白銀の湯」がある。

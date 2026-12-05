@@ -7,6 +7,27 @@ order: 23
 kids: 
 ---
 
+## 主な見どころ
+
+- 富岡八幡宮：「深川の八幡様」。江戸勧進相撲の発祥の地とされる。
+- 深川不動堂：護摩祈祷で知られる寺。
+- 清澄庭園：池の周りに名石を配した回遊式庭園。
+- 清澄白河のカフェ・東京都現代美術館：コーヒー店が集まる街とアートの拠点。
+
+## Highlights
+
+- Tomioka Hachimangū: 'Fukagawa's Hachiman,' said to be the birthplace of Edo's fund-raising sumo.
+- Fukagawa Fudōdō: a temple known for its goma fire rituals.
+- Kiyosumi Garden: a stroll garden with famous stones set around a pond.
+- Kiyosumi-Shirakawa cafés & Museum of Contemporary Art Tokyo: a neighborhood of coffee shops and an art hub.
+
+## Lugares destacados
+
+- Tomioka Hachimangū: el 'Hachiman de Fukagawa', considerado cuna del sumo benéfico de Edo.
+- Fukagawa Fudōdō: templo conocido por sus rituales de fuego goma.
+- Jardín Kiyosumi: jardín de paseo con piedras famosas alrededor de un estanque.
+- Cafés de Kiyosumi-Shirakawa y Museo de Arte Contemporáneo de Tokio: barrio de cafeterías y centro de arte.
+
 ## 歴史・背景
 
 江戸時代の深川は材木と水運の町で、富岡八幡宮（1627年創建）は江戸の勧進相撲の発祥の地とされる。松尾芭蕉は深川に庵を構えた。清澄庭園は明治期に整えられた庭園で、近年はコーヒー店とアートの街としても人気。

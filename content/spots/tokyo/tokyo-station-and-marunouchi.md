@@ -7,6 +7,27 @@ order: 13
 kids: 
 ---
 
+## 主な見どころ
+
+- 丸の内駅舎：1914年完成の赤れんが駅舎。2012年に創建時の姿に復原。
+- KITTE屋上庭園：駅舎とホームを見下ろせる無料の庭園。
+- 東京駅一番街：キャラクターストリートやラーメンストリート。
+- 行幸通り・皇居：駅から皇居へまっすぐ延びる通り。
+
+## Highlights
+
+- Marunouchi Station Building: a red-brick station from 1914, restored to its original look in 2012.
+- KITTE rooftop garden: a free garden overlooking the station building and platforms.
+- Tokyo Station Ichibangai: Character Street and Ramen Street.
+- Gyōkō-dōri & the Imperial Palace: an avenue running straight from the station to the palace.
+
+## Lugares destacados
+
+- Edificio Marunouchi de la estación: estación de ladrillo rojo de 1914, restaurada a su aspecto original en 2012.
+- Jardín en la azotea de KITTE: jardín gratuito con vista a la estación y los andenes.
+- Tokyo Station Ichibangai: la Calle de los Personajes y la Calle del Ramen.
+- Gyōkō-dōri y el Palacio Imperial: avenida que va directa de la estación al palacio.
+
 ## 歴史・背景
 
 1914年開業。赤レンガの駅舎は辰野金吾の設計で、2012年に創建当時の姿に復原された。皇居のすぐ近くに位置する。

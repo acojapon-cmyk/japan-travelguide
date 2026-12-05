@@ -7,6 +7,27 @@ order: 10
 kids: 
 ---
 
+## 主な見どころ
+
+- 東京都庁展望室：地上202mの展望室。無料で入れる。
+- 新宿御苑：日本庭園・イギリス風景式庭園・フランス式庭園を併せ持つ公園。
+- 歌舞伎町・思い出横丁：ネオンの繁華街と、昭和の雰囲気が残る飲み屋横丁。
+- 新宿駅：世界有数の乗降客数を誇る巨大ターミナル。
+
+## Highlights
+
+- Tokyo Metropolitan Government observation decks: 202 m up, free of charge.
+- Shinjuku Gyoen: a park combining Japanese, English landscape and French formal gardens.
+- Kabukichō & Omoide Yokochō: the neon entertainment district and an alley of tiny Shōwa-style bars.
+- Shinjuku Station: a giant terminal with one of the world's highest passenger counts.
+
+## Lugares destacados
+
+- Miradores del Gobierno Metropolitano de Tokio: a 202 m de altura y gratuitos.
+- Shinjuku Gyoen: parque que combina jardín japonés, paisajista inglés y francés.
+- Kabukichō y Omoide Yokochō: el barrio de ocio de neones y un callejón de bares diminutos de aire Shōwa.
+- Estación de Shinjuku: una enorme terminal con uno de los mayores números de pasajeros del mundo.
+
 ## 歴史・背景
 
 新宿駅は世界有数の乗降客数の駅。東京都庁は1991年完成（丹下健三設計）。新宿御苑は江戸時代の大名屋敷が起源で、1949年に一般公開された。歌舞伎町は戦後の復興計画で娯楽の街として整えられた。

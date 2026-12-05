@@ -7,6 +7,27 @@ order: 15
 kids: 
 ---
 
+## 主な見どころ
+
+- 屋上展望空間：地上約230mの屋外展望台からスクランブル交差点を見下ろす。
+- 夕景・夜景：夕暮れ時の時間帯が人気。
+- 日時指定チケット：人気の時間帯は早めの予約が必要。
+- ショップ・レストラン：渋谷駅直結のビル内。
+
+## Highlights
+
+- Rooftop observation space: an open-air deck about 230 m up, looking down on the Scramble Crossing.
+- Sunset and night views: the dusk time slots are the most popular.
+- Timed tickets: book early for popular times.
+- Shops and restaurants: in the building directly connected to Shibuya Station.
+
+## Lugares destacados
+
+- Mirador en la azotea: plataforma al aire libre a unos 230 m con vista al cruce Scramble.
+- Atardecer y vistas nocturnas: los horarios del atardecer son los más populares.
+- Entradas con hora: reservar con antelación para las horas populares.
+- Tiendas y restaurantes: en el edificio conectado directamente con la estación de Shibuya.
+
 ## 歴史・背景
 
 2019年に開業した渋谷駅直結の展望施設。渋谷のスクランブル交差点を上から見下ろせる。

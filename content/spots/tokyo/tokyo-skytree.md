@@ -7,6 +7,27 @@ order: 28
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- 天望デッキ（350m）・天望回廊（450m）：関東平野を一望。晴れた日は富士山も。
+- 東京ソラマチ：ふもとの商業施設。土産や飲食店。
+- すみだ水族館：ソラマチ内の水族館。
+- 夜のライトアップ：日によって色が変わる。
+
+## Highlights
+
+- Tembo Deck (350 m) & Tembo Galleria (450 m): views over the Kantō Plain, and Mt. Fuji on clear days.
+- Tokyo Solamachi: the shopping complex at its base, with souvenirs and restaurants.
+- Sumida Aquarium: inside Solamachi.
+- Night illumination: the colors change by day.
+
+## Lugares destacados
+
+- Tembo Deck (350 m) y Tembo Galleria (450 m): vistas de la llanura de Kantō y del monte Fuji en días despejados.
+- Tokyo Solamachi: el centro comercial al pie de la torre, con recuerdos y restaurantes.
+- Acuario Sumida: dentro de Solamachi.
+- Iluminación nocturna: los colores cambian según el día.
+
 ## 歴史・背景
 
 2012年開業の電波塔で、高さは634m。旧国名「武蔵（むさし）」にちなんだ数字。浅草からも近い。

@@ -7,6 +7,27 @@ order: 29
 kids: 若者
 ---
 
+## 主な見どころ
+
+- 竹下通り：クレープや雑貨、ファッションの店が並ぶ若者の街。
+- 表参道：ケヤキ並木と建築家による有名ブランドの建物。
+- キャットストリート：古着や個性的な店が並ぶ裏通り。
+- 明治神宮：駅のすぐそば。にぎやかな街と森の対比。
+
+## Highlights
+
+- Takeshita Street: a youth street of crêpes, accessories and fashion.
+- Omotesandō: a zelkova-lined avenue with brand buildings by famous architects.
+- Cat Street: a back street of vintage clothing and unique shops.
+- Meiji Jingū: right by the station, a contrast between bustling streets and forest.
+
+## Lugares destacados
+
+- Calle Takeshita: calle juvenil de crepes, accesorios y moda.
+- Omotesandō: avenida de olmos zelkova con edificios de marcas firmados por arquitectos famosos.
+- Cat Street: callejón de ropa vintage y tiendas originales.
+- Meiji Jingū: junto a la estación, un contraste entre la calle animada y el bosque.
+
 ## 歴史・背景
 
 若者のファッションの発信地として発展した街。「かわいい」文化の象徴として世界に知られる。

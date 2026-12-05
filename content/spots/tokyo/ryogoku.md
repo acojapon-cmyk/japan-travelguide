@@ -7,6 +7,27 @@ order: 14
 kids: 
 ---
 
+## 主な見どころ
+
+- 両国国技館：大相撲の東京場所（1・5・9月）が開かれる。
+- 相撲部屋の朝稽古：見学できる部屋もある（要予約・マナー厳守）。
+- ちゃんこ鍋：力士の食事として知られる鍋料理の店が多い。
+- すみだ北斎美術館：葛飾北斎の作品と生涯を紹介。
+
+## Highlights
+
+- Ryōgoku Kokugikan: home of the Tokyo sumo tournaments (January, May and September).
+- Morning sumo practice: some stables allow visitors (booking and strict etiquette needed).
+- Chanko-nabe: many restaurants serve the hot pot known as wrestlers' food.
+- Sumida Hokusai Museum: the works and life of Katsushika Hokusai.
+
+## Lugares destacados
+
+- Ryōgoku Kokugikan: sede de los torneos de sumo de Tokio (enero, mayo y septiembre).
+- Entrenamiento matutino de sumo: algunos establos admiten visitas (con reserva y etiqueta estricta).
+- Chanko-nabe: muchos restaurantes sirven el guiso conocido como comida de luchadores.
+- Museo Hokusai de Sumida: obras y vida de Katsushika Hokusai.
+
 ## 歴史・背景
 
 相撲は神事から生まれた日本の国技とされる。江戸時代に興行として発展し、両国は相撲の街になった。両国国技館は1985年に現在地に建てられた。

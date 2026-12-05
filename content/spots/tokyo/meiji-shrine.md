@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- 大鳥居：木造の鳥居としては日本最大級。
+- 鎮守の杜：人の手で植えられた約70ヘクタールの森。
+- 本殿：明治天皇と昭憲皇太后を祀る。
+- 明治神宮御苑：花菖蒲（6月）と清正井。
+
+## Highlights
+
+- Great torii: one of Japan's largest wooden torii gates.
+- The shrine forest: about 70 hectares of forest planted by people.
+- Main hall: enshrining Emperor Meiji and Empress Shōken.
+- Meiji Jingū Gyoen garden: irises in June and the Kiyomasa well.
+
+## Lugares destacados
+
+- Gran torii: uno de los mayores torii de madera de Japón.
+- El bosque del santuario: unas 70 hectáreas de bosque plantado por personas.
+- Pabellón principal: dedicado al emperador Meiji y la emperatriz Shōken.
+- Jardín Meiji Jingū Gyoen: lirios en junio y el pozo de Kiyomasa.
+
 ## 歴史・背景
 
 1920年創建。明治天皇と昭憲皇太后を祀る。森は全国から寄せられた約10万本の献木で造られた人工林で、約100年かけて自然の森に近づいた。

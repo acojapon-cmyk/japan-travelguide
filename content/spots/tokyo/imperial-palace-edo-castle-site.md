@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- 皇居外苑・二重橋：皇居正門前の石橋と鉄橋。定番の撮影場所。
+- 皇居東御苑：江戸城本丸・二の丸跡の庭園。天守台が残る。
+- 皇居一般参観：宮殿の外観などを見学できるツアー（要確認）。
+- 皇居ランニング・千鳥ヶ淵：一周約5kmの周回コースと、桜の名所の濠。
+
+## Highlights
+
+- Kōkyo Gaien & Nijūbashi: the bridges in front of the palace main gate, a classic photo spot.
+- East Gardens of the Imperial Palace: gardens on the site of Edo Castle's inner citadels, with the keep's stone base.
+- Imperial Palace tours: guided tours that include views of the palace buildings (check availability).
+- Palace running course & Chidorigafuchi: a loop of about 5 km and a moat famous for cherry blossoms.
+
+## Lugares destacados
+
+- Kōkyo Gaien y Nijūbashi: los puentes frente a la puerta principal del palacio, foto clásica.
+- Jardines del Este del Palacio Imperial: jardines sobre el antiguo recinto del castillo de Edo, con la base del torreón.
+- Visitas al Palacio Imperial: recorridos guiados con vistas de los edificios del palacio (consultar disponibilidad).
+- Circuito para correr y Chidorigafuchi: una vuelta de unos 5 km y un foso famoso por los cerezos.
+
 ## 歴史・背景
 
 1457年に太田道灌が築城。1590年に徳川家康が入り、1603年に江戸幕府を開く。1868年の明治維新後、天皇が京都から移り皇居となった。

@@ -7,6 +7,27 @@ order: 22
 kids: 
 ---
 
+## 主な見どころ
+
+- 太鼓橋：池にかかる半円形の赤い橋。
+- 藤まつり（4〜5月）：池の周りの藤棚が見ごろ。
+- 梅（2〜3月）：学問の神・菅原道真ゆかりの梅。
+- 東京スカイツリーの眺め：藤と橋とスカイツリーを一緒に撮れる。
+
+## Highlights
+
+- Taikobashi: semicircular red bridges over the pond.
+- Wisteria Festival (April–May): the wisteria trellises around the pond in full bloom.
+- Plum blossoms (February–March): plums associated with Sugawara no Michizane, god of learning.
+- View of Tokyo Skytree: photograph wisteria, bridge and Skytree together.
+
+## Lugares destacados
+
+- Taikobashi: puentes rojos semicirculares sobre el estanque.
+- Festival de las Glicinias (abril–mayo): las pérgolas de glicinias en plena floración.
+- Ciruelos (febrero–marzo): ligados a Sugawara no Michizane, dios del saber.
+- Vista de la Tokyo Skytree: glicinias, puente y Skytree en una misma foto.
+
 ## 歴史・背景
 
 1661年創建で、菅原道真を祀る。太鼓橋と池が有名で、スカイツリーを望める。4〜5月の藤まつりで知られる。

@@ -7,6 +7,27 @@ order: 8
 kids: 
 ---
 
+## 主な見どころ
+
+- メインデッキ（150m）・トップデッキ（250m）：東京の街を一望。
+- 外階段：約600段の階段でメインデッキまで登れる日がある。
+- 増上寺：ふもとにある徳川家の菩提寺。タワーとの組み合わせが撮影の定番。
+- 夜のライトアップ：オレンジ色の「ランドマークライト」など。
+
+## Highlights
+
+- Main Deck (150 m) & Top Deck (250 m): panoramic views of Tokyo.
+- Outdoor stairs: on some days you can climb about 600 steps to the Main Deck.
+- Zōjō-ji: the Tokugawa family temple at its foot; the temple-and-tower shot is a classic.
+- Night illumination: such as the orange 'Landmark Light.'
+
+## Lugares destacados
+
+- Main Deck (150 m) y Top Deck (250 m): vistas panorámicas de Tokio.
+- Escaleras exteriores: algunos días se pueden subir unos 600 escalones hasta el Main Deck.
+- Zōjō-ji: el templo de la familia Tokugawa al pie de la torre; la foto de templo y torre es un clásico.
+- Iluminación nocturna: como la 'Landmark Light' naranja.
+
 ## 歴史・背景
 
 1958年に完成した電波塔で、高さは333m。パリのエッフェル塔にヒントを得て造られ、戦後復興と高度経済成長の象徴になった。

@@ -7,6 +7,27 @@ order: 25
 kids: 
 ---
 
+## 主な見どころ
+
+- 宿場町通り商店街：日光街道の最初の宿場町の通り。
+- 千住大橋・芭蕉の碑：『おくのほそ道』の旅立ちの地。
+- 居酒屋・飲み屋街：地元の人でにぎわう昔ながらの店。
+- 旧日光街道の古い建物：名倉医院など、昔の面影を残す建物。
+
+## Highlights
+
+- Shukuba-machi shopping street: the street of the first post town on the Nikkō Kaidō.
+- Senju Ōhashi & Bashō monument: the starting point of 'The Narrow Road to the Deep North.'
+- Izakaya alleys: old-style bars full of locals.
+- Old buildings on the former Nikkō Kaidō: such as the Nagura clinic, with a feel of the past.
+
+## Lugares destacados
+
+- Calle comercial Shukuba-machi: la calle de la primera ciudad de posta del Nikkō Kaidō.
+- Senju Ōhashi y monumento a Bashō: punto de partida de 'Sendas de Oku'.
+- Callejones de izakaya: bares tradicionales llenos de vecinos.
+- Edificios antiguos del viejo Nikkō Kaidō: como la clínica Nagura, con aire de otra época.
+
 ## 歴史・背景
 
 江戸時代は日光街道の最初の宿場「千住宿」として栄えた。松尾芭蕉が1689年に『奥の細道』の旅に出発した地でもある。現在も商店街と居酒屋が人気。

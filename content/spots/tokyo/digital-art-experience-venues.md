@@ -7,6 +7,27 @@ order: 30
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- チームラボプラネッツ（豊洲）：水の中を裸足で歩く没入型アート。
+- チームラボボーダレス（麻布台ヒルズ）：作品が部屋の境界を越えて動く地図のないミュージアム。
+- 事前予約：日時指定チケットが基本。
+- 服装：プラネッツは水に入るため、ひざまでまくれる服が便利。
+
+## Highlights
+
+- teamLab Planets (Toyosu): immersive art where you walk barefoot through water.
+- teamLab Borderless (Azabudai Hills): a 'museum without a map' where artworks move between rooms.
+- Advance booking: timed tickets are the norm.
+- What to wear: at Planets you wade through water, so clothes you can roll up to the knee help.
+
+## Lugares destacados
+
+- teamLab Planets (Toyosu): arte inmersivo en el que se camina descalzo por el agua.
+- teamLab Borderless (Azabudai Hills): un 'museo sin mapa' donde las obras se mueven entre salas.
+- Reserva previa: lo habitual son entradas con fecha y hora.
+- Qué llevar: en Planets se camina por el agua, así que conviene ropa que se pueda remangar hasta la rodilla.
+
 ## 歴史・背景
 
 作品の中に入り込む体験型のデジタルアート施設が東京にある。花や自然など日本的なテーマの作品も多い。

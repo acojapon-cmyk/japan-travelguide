@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- ネモフィラ（4月下旬〜5月上旬）：みはらしの丘一面が青い花でおおわれる。
+- コキア（秋）：丸い草が緑から真っ赤に紅葉する。
+- サイクリングコース：広い園内を自転車で回れる。
+- プレジャーガーデン：観覧車などの遊園地エリア。
+
+## Highlights
+
+- Nemophila (late April to early May): Miharashi Hill is covered in blue flowers.
+- Kochia (autumn): round bushes that turn from green to bright red.
+- Cycling course: ride around the vast park by bicycle.
+- Pleasure Garden: an amusement area with a Ferris wheel.
+
+## Lugares destacados
+
+- Nemófilas (finales de abril a principios de mayo): la colina Miharashi se cubre de flores azules.
+- Kochia (otoño): arbustos redondos que pasan del verde al rojo intenso.
+- Ruta ciclista: recorrer en bicicleta el enorme parque.
+- Pleasure Garden: zona de atracciones con noria.
+
 ## 歴史・背景
 
 広い海辺の公園で、春の青いネモフィラ、秋の赤いコキアの丘が有名。

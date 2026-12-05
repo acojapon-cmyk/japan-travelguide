@@ -7,6 +7,27 @@ order: 20
 kids: 
 ---
 
+## 主な見どころ
+
+- かっぱ橋道具街：調理器具や食品サンプルの専門店が約170店並ぶ。
+- 食品サンプル作り体験：本物そっくりの料理模型を作れる店がある。
+- 蔵前のものづくりの店：革小物・文具・コーヒーなどの工房と店。
+- 隅田川テラス：川沿いの散歩道。
+
+## Highlights
+
+- Kappabashi Kitchen Town: about 170 shops for kitchen tools and plastic food samples.
+- Food-sample workshops: some shops let you make realistic replica dishes.
+- Kuramae makers: workshops and shops for leather goods, stationery, coffee and more.
+- Sumida River Terrace: a riverside walkway.
+
+## Lugares destacados
+
+- Kappabashi Kitchen Town: unas 170 tiendas de utensilios de cocina y réplicas de comida.
+- Talleres de réplicas de comida: en algunas tiendas se pueden hacer platos de imitación realistas.
+- Artesanos de Kuramae: talleres y tiendas de piel, papelería, café y más.
+- Terraza del río Sumida: paseo junto al río.
+
 ## 歴史・背景
 
 蔵前は江戸幕府の米蔵があったことが地名の由来。現在は革製品や文具などものづくりの店が多い。合羽橋は料理道具の専門店街として知られる。

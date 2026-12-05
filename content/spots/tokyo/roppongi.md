@@ -7,6 +7,27 @@ order: 17
 kids: 
 ---
 
+## 主な見どころ
+
+- 六本木ヒルズ・森美術館：展望台「東京シティビュー」と現代美術。
+- 国立新美術館：波打つガラスの外観の美術館。
+- 東京ミッドタウン・サントリー美術館：日本の古美術とデザイン。
+- 麻布台ヒルズ：近くにある新しい街区。
+
+## Highlights
+
+- Roppongi Hills & Mori Art Museum: the Tokyo City View observation deck and contemporary art.
+- The National Art Center, Tokyo: a museum with a wave-like glass façade.
+- Tokyo Midtown & Suntory Museum of Art: Japanese traditional art and design.
+- Azabudai Hills: a newer development nearby.
+
+## Lugares destacados
+
+- Roppongi Hills y Museo de Arte Mori: el mirador Tokyo City View y arte contemporáneo.
+- Centro Nacional de Arte de Tokio: museo con fachada de vidrio ondulada.
+- Tokyo Midtown y Museo de Arte Suntory: arte tradicional japonés y diseño.
+- Azabudai Hills: un complejo más nuevo cerca.
+
 ## 歴史・背景
 
 江戸時代は大名屋敷が多く、戦後は外国人が多く集まる夜の街として発展した。2003年の六本木ヒルズ、2007年の東京ミッドタウン・国立新美術館の開業で、アートと文化の街になった。

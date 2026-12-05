@@ -7,6 +7,27 @@ order: 24
 kids: 
 ---
 
+## 主な見どころ
+
+- 柴又帝釈天（題経寺）：本堂を囲む精巧な木彫りの彫刻ギャラリー。
+- 帝釈天参道：草だんごや煎餅の老舗が並ぶ。
+- 葛飾柴又寅さん記念館：映画『男はつらいよ』の世界を紹介。
+- 矢切の渡し：江戸川を手漕ぎ舟で渡る（運航日に注意）。
+
+## Highlights
+
+- Shibamata Taishakuten (Daikyō-ji): a gallery of intricate wood carvings around the main hall.
+- Taishakuten approach: old shops selling kusa-dango and rice crackers.
+- Tora-san Museum: the world of the film series 'Otoko wa Tsurai yo.'
+- Yagiri no Watashi: a hand-rowed ferry across the Edo River (check operating days).
+
+## Lugares destacados
+
+- Shibamata Taishakuten (Daikyō-ji): una galería de tallas de madera muy detalladas alrededor del pabellón principal.
+- Camino a Taishakuten: tiendas antiguas de kusa-dango y galletas de arroz.
+- Museo de Tora-san: el mundo de la serie de películas 'Otoko wa Tsurai yo'.
+- Yagiri no Watashi: un barco a remo que cruza el río Edo (consultar días de servicio).
+
 ## 歴史・背景
 
 柴又帝釈天（題経寺）は1629年の開基。映画『男はつらいよ』（1969年〜）の寅さんの舞台として知られる参道には草団子の店が並ぶ。江戸川の矢切の渡しは江戸時代以来の渡し舟とされる。

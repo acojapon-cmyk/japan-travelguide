@@ -7,6 +7,27 @@ order: 26
 kids: 
 ---
 
+## 主な見どころ
+
+- 都電荒川線（東京さくらトラム）：三ノ輪橋〜早稲田を走る、都内に残る唯一の都営路面電車。
+- 沿線のバラ：春と秋に線路沿いのバラが咲く。
+- 三ノ輪橋停留場：昭和レトロな雰囲気の始発駅と商店街ジョイフル三の輪。
+- 飛鳥山公園：桜の名所。王子駅前停留場からすぐ。
+
+## Highlights
+
+- Toden Arakawa Line (Tokyo Sakura Tram): Tokyo's last remaining city-run streetcar, from Minowabashi to Waseda.
+- Roses along the line: roses bloom beside the tracks in spring and autumn.
+- Minowabashi stop: a retro Shōwa-style terminus next to the Joyful Minowa shopping street.
+- Asukayama Park: a cherry-blossom spot right by the Ōji-ekimae stop.
+
+## Lugares destacados
+
+- Línea Toden Arakawa (Tokyo Sakura Tram): el último tranvía municipal de Tokio, de Minowabashi a Waseda.
+- Rosas junto a la vía: florecen en primavera y otoño.
+- Parada Minowabashi: terminal de aire retro Shōwa junto a la calle comercial Joyful Minowa.
+- Parque Asukayama: lugar de cerezos junto a la parada Ōji-ekimae.
+
 ## 歴史・背景
 
 東京に唯一残る路面電車で、荒川区の三ノ輪橋から早稲田まで走る。沿線にはバラの名所や下町の商店街がある。

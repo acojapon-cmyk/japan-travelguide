@@ -7,6 +7,27 @@ order: 5
 kids: 
 ---
 
+## 主な見どころ
+
+- スクランブル交差点：一度に多くの人が四方から渡る名所。
+- ハチ公像：待ち合わせの定番。秋田犬ハチの物語。
+- センター街・道玄坂：若者のファッションと飲食店。
+- 宮下公園（MIYASHITA PARK）：屋上公園のある商業施設。
+
+## Highlights
+
+- Scramble Crossing: the famous crossing where crowds walk from every direction at once.
+- Hachikō statue: the classic meeting place and the story of the Akita dog Hachi.
+- Center Gai & Dōgenzaka: youth fashion and restaurants.
+- MIYASHITA PARK: a shopping complex with a rooftop park.
+
+## Lugares destacados
+
+- Cruce Scramble: el famoso cruce donde la multitud camina desde todas las direcciones a la vez.
+- Estatua de Hachikō: el punto de encuentro clásico y la historia del perro akita Hachi.
+- Center Gai y Dōgenzaka: moda juvenil y restaurantes.
+- MIYASHITA PARK: centro comercial con un parque en la azotea.
+
 ## 歴史・背景
 
 江戸時代は郊外の村で、明治以降に鉄道の乗換駅として発展した。忠犬ハチ公（1923〜1935）は飼い主の帰りを駅で待ち続けた犬で、1934年に像が建てられた。スクランブル交差点は一度に数千人が渡ることもあるとされる。
