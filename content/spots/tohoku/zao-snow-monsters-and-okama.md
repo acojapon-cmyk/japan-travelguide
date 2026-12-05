@@ -4,6 +4,7 @@ name_en: Zaō (Yamagata, Miyagi): snow monsters & Okama
 name_es: Zaō (Yamagata, Miyagi): árboles de hielo y Okama
 region: tohoku
 order: 16
+onsen: はい
 kids: 
 ---
 

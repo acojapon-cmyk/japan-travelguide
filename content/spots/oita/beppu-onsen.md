@@ -4,6 +4,7 @@ name_en: Beppu Onsen (Ōita)
 name_es: Onsen de Beppu (Ōita)
 region: oita
 order: 5
+onsen: はい
 kids: 
 ---
 

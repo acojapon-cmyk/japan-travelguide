@@ -4,6 +4,7 @@ name_en: Ibusuki Sand Baths (Kagoshima)
 name_es: Baños de arena de Ibusuki (Kagoshima)
 region: kagoshima
 order: 9
+onsen: はい
 kids: 子ども・若者
 ---
 

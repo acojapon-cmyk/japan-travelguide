@@ -6,6 +6,27 @@ prefectures: 北海道
 order: 5
 ---
 
+## 主な見どころ
+
+- 地獄谷：噴気が立ちのぼる火山の谷と遊歩道。
+- 大湯沼川天然足湯：川の流れそのものが足湯。
+- 鬼の像：温泉街の守り神の鬼。
+- のぼりべつクマ牧場：ロープウェイで行くヒグマの施設。
+
+## Highlights
+
+- Jigokudani (Hell Valley): a steaming volcanic valley with walkways.
+- Ōyunuma River natural footbath: the stream itself is a footbath.
+- Oni statues: demon guardians of the spa town.
+- Noboribetsu Bear Park: brown bears, reached by ropeway.
+
+## Lugares destacados
+
+- Jigokudani (Valle del Infierno): un valle volcánico humeante con pasarelas.
+- Baño de pies natural del río Ōyunuma: el propio arroyo es un baño de pies.
+- Estatuas de oni: demonios guardianes del pueblo termal.
+- Parque de Osos de Noboribetsu: osos pardos, en teleférico.
+
 ## 歴史・背景
 
 「地獄谷」と呼ばれる火山の噴気地帯があり、多様な泉質で知られる。鬼をテーマにした街づくりも特徴。

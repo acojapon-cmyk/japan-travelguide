@@ -6,6 +6,27 @@ prefectures: 兵庫県
 order: 4
 ---
 
+## 主な見どころ
+
+- 外湯めぐり：7つの外湯を浴衣で巡る。宿泊者は「ゆめぱ」で入り放題。
+- 大谿川の柳並木：川沿いの石橋と柳。
+- 城崎温泉ロープウェイ：大師山から温泉街を一望。
+- 松葉ガニ（冬）：日本海のカニ料理。
+
+## Highlights
+
+- Soto-yu tour: visit seven public baths in yukata; hotel guests get the 'Yumepa' pass.
+- Willows along the Ōtani River: stone bridges and willows.
+- Kinosaki Ropeway: views over town from Mt. Daishi.
+- Matsuba crab (winter): Sea of Japan crab cuisine.
+
+## Lugares destacados
+
+- Ruta de baños públicos: siete baños en yukata; los huéspedes tienen el pase 'Yumepa'.
+- Sauces del río Ōtani: puentes de piedra y sauces.
+- Teleférico de Kinosaki: vistas del pueblo desde el monte Daishi.
+- Cangrejo Matsuba (invierno): cocina de cangrejo del mar de Japón.
+
 ## 歴史・背景
 
 7つの外湯をめぐる温泉街。志賀直哉の小説『城の崎にて』の舞台として知られる。

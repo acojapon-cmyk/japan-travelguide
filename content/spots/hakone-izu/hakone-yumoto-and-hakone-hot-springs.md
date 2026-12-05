@@ -4,6 +4,7 @@ name_en: Hakone-Yumoto & Hakone Hot Springs
 name_es: Hakone-Yumoto y los baños termales de Hakone
 region: hakone-izu
 order: 1
+onsen: はい
 kids: 
 ---
 

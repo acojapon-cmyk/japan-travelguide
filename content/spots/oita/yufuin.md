@@ -4,6 +4,7 @@ name_en: Yufuin Onsen
 name_es: Onsen de Yufuin
 region: oita
 order: 2
+onsen: はい
 kids: 
 ---
 

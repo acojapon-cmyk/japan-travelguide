@@ -6,6 +6,27 @@ prefectures: 山形県
 order: 7
 ---
 
+## 主な見どころ
+
+- 大正ロマンの木造旅館：銀山川の両岸に3〜4階建ての旅館が並ぶ。
+- 冬の雪景色とガス灯：夕暮れの景色が有名。
+- 白銀の滝：温泉街の奥の滝。
+- 延沢銀山遺跡：江戸時代の銀山の坑道跡。
+
+## Highlights
+
+- Taishō-romantic wooden inns: three- and four-story inns lining both banks of the Ginzan River.
+- Winter snow and gas lamps: the dusk scene is famous.
+- Shirogane Falls: a waterfall at the back of town.
+- Nobesawa Silver Mine ruins: Edo-period mine shafts.
+
+## Lugares destacados
+
+- Posadas de madera de estilo Taishō: posadas de tres y cuatro pisos a ambos lados del río Ginzan.
+- Nieve y farolas de gas en invierno: la escena del atardecer es famosa.
+- Cascada Shirogane: al fondo del pueblo.
+- Ruinas de la mina de plata de Nobesawa: túneles del periodo Edo.
+
 ## 歴史・背景
 
 大正〜昭和初期の木造旅館が川沿いに並ぶ。元は銀の鉱山の町。雪景色が特に人気。
