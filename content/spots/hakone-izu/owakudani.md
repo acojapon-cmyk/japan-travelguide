@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- 噴煙地：今も白い煙が上がる火山の谷。
+- 黒たまご：温泉池でゆでて殻が黒くなった卵。
+- 大涌谷くろたまご館：土産と軽食。
+- 箱根ジオミュージアム：箱根火山の成り立ちを紹介。
+
+## Highlights
+
+- Volcanic vents: a valley where white volcanic steam still rises.
+- Kuro-tamago: eggs boiled in hot-spring ponds until their shells turn black.
+- Ōwakudani Kurotamago-kan: souvenirs and snacks.
+- Hakone Geomuseum: how the Hakone volcano formed.
+
+## Lugares destacados
+
+- Fumarolas: un valle donde aún sale vapor volcánico blanco.
+- Kuro-tamago: huevos cocidos en pozas termales hasta que la cáscara se vuelve negra.
+- Ōwakudani Kurotamago-kan: recuerdos y tentempiés.
+- Hakone Geomuseum: cómo se formó el volcán de Hakone.
+
 ## 歴史・背景
 
 約3,000年前の箱根火山の噴火でできた火山地帯で、今も噴気が上がる。名物は温泉の熱で茹でる黒たまご。

@@ -7,6 +7,27 @@ order: 13
 kids: 
 ---
 
+## 主な見どころ
+
+- 夫婦岩：大注連縄で結ばれた大小2つの岩。
+- 日の出：夏至の頃は夫婦岩の間から日が昇る。
+- 二見興玉神社：カエルの置物が並ぶ神社。
+- 伊勢シーパラダイス：近くの水族館。
+
+## Highlights
+
+- Meoto Iwa (Wedded Rocks): two rocks joined by a thick sacred rope.
+- Sunrise: around the summer solstice the sun rises between the rocks.
+- Futami Okitama Shrine: a shrine lined with frog statues.
+- Ise Sea Paradise: a nearby aquarium.
+
+## Lugares destacados
+
+- Meoto Iwa (Rocas Casadas): dos rocas unidas por una gruesa cuerda sagrada.
+- Amanecer: cerca del solsticio de verano el sol sale entre las rocas.
+- Santuario Futami Okitama: santuario lleno de estatuas de ranas.
+- Ise Sea Paradise: un acuario cercano.
+
 ## 歴史・背景
 
 海上の岩を注連縄で結んだ夫婦岩で知られ、伊勢参りの前に身を清める場所とされてきた。

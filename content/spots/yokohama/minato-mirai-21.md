@@ -7,6 +7,27 @@ order: 6
 kids: 
 ---
 
+## 主な見どころ
+
+- 横浜ランドマークタワー・スカイガーデン：69階の展望フロア。
+- よこはまコスモワールド：大観覧車「コスモクロック21」の遊園地。
+- YOKOHAMA AIR CABIN：桜木町駅から運河の上を渡るロープウェイ。
+- 日本丸メモリアルパーク：帆船日本丸と横浜みなと博物館。
+
+## Highlights
+
+- Yokohama Landmark Tower Sky Garden: an observation floor on the 69th floor.
+- Yokohama Cosmo World: an amusement park with the Cosmo Clock 21 Ferris wheel.
+- YOKOHAMA AIR CABIN: a ropeway over the canal from Sakuragichō Station.
+- Nippon Maru Memorial Park: the sailing ship Nippon Maru and the Yokohama Port Museum.
+
+## Lugares destacados
+
+- Sky Garden de la Yokohama Landmark Tower: mirador en el piso 69.
+- Yokohama Cosmo World: parque de atracciones con la noria Cosmo Clock 21.
+- YOKOHAMA AIR CABIN: teleférico sobre el canal desde la estación de Sakuragichō.
+- Parque Memorial Nippon Maru: el velero Nippon Maru y el Museo del Puerto de Yokohama.
+
 ## 歴史・背景
 
 港湾の跡地などを再開発して造られた新しい都市で、横浜ランドマークタワー（1993年）や大観覧車が象徴。

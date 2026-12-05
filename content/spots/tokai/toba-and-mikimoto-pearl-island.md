@@ -7,6 +7,27 @@ order: 14
 kids: 
 ---
 
+## 主な見どころ
+
+- 真珠博物館：真珠のでき方と、真珠を使った美術工芸品。
+- 海女の実演：伝統的な白い磯着の海女が潜る様子を見られる。
+- 鳥羽水族館：ジュゴンなど多くの種類を展示する大きな水族館。
+- 海女小屋体験：海女さんが焼く海の幸を味わう（周辺の施設）。
+
+## Highlights
+
+- Pearl Museum: how pearls form, and works of art made with pearls.
+- Ama diver demonstrations: watch women divers in traditional white garments.
+- Toba Aquarium: a large aquarium with many species, including a dugong.
+- Ama hut experience: seafood grilled by ama divers (at nearby facilities).
+
+## Lugares destacados
+
+- Museo de la Perla: cómo se forman las perlas y obras de arte con perlas.
+- Demostraciones de las ama: buceadoras con la ropa blanca tradicional.
+- Acuario de Toba: un gran acuario con muchas especies, incluido un dugongo.
+- Cabaña de las ama: marisco asado por las buceadoras (en instalaciones cercanas).
+
 ## 歴史・背景
 
 御木本幸吉が1893年に半円真珠の養殖に成功したことで知られる。海女（あま）の漁の文化も残る。

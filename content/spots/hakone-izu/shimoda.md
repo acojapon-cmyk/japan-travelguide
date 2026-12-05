@@ -7,6 +7,27 @@ order: 10
 kids: 
 ---
 
+## 主な見どころ
+
+- 了仙寺・ペリーロード：日米和親条約の付録条約が結ばれた寺と、川沿いの石畳の道。
+- 下田開国博物館：開国の歴史資料。
+- 黒船遊覧船「サスケハナ」：黒船を模した船で下田湾を一周。
+- 白浜大浜海水浴場：白い砂浜の海岸。
+
+## Highlights
+
+- Ryōsen-ji & Perry Road: the temple where the supplementary treaty was signed, and a cobbled riverside lane.
+- Shimoda History Museum: records of Japan's opening.
+- Black Ship cruise 'Susquehanna': a replica black ship touring Shimoda Bay.
+- Shirahama Ōhama Beach: a white-sand beach.
+
+## Lugares destacados
+
+- Ryōsen-ji y Perry Road: el templo donde se firmó el tratado complementario y un callejón empedrado junto al río.
+- Museo de Historia de Shimoda: documentos sobre la apertura de Japón.
+- Crucero 'Susquehanna': réplica de barco negro que recorre la bahía de Shimoda.
+- Playa Shirahama Ōhama: playa de arena blanca.
+
 ## 歴史・背景
 
 1854年の日米和親条約で、函館とともに開港した港町。ペリー艦隊（黒船）が来航した。

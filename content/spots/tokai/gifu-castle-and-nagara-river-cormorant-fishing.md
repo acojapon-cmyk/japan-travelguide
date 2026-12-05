@@ -7,6 +7,27 @@ order: 10
 kids: 
 ---
 
+## 主な見どころ
+
+- 岐阜城：金華山の山頂の城。ロープウェイで登り、濃尾平野を一望。
+- 長良川鵜飼（5月11日〜10月15日）：鵜匠が鵜を操る漁を観覧船から見る。
+- 川原町：鵜飼の川沿いに古い町家が並ぶ。
+- 岐阜公園：信長居館跡の発掘と庭園。
+
+## Highlights
+
+- Gifu Castle: on the summit of Mt. Kinka, reached by ropeway, overlooking the Nōbi Plain.
+- Nagara River cormorant fishing (May 11 to October 15): watch cormorant masters fish from viewing boats.
+- Kawaramachi: old merchant houses along the river.
+- Gifu Park: excavations of Nobunaga's residence and a garden.
+
+## Lugares destacados
+
+- Castillo de Gifu: en la cima del monte Kinka, en teleférico, con vistas a la llanura de Nōbi.
+- Pesca con cormoranes del río Nagara (11 de mayo a 15 de octubre): verla desde barcas.
+- Kawaramachi: antiguas casas de comerciantes junto al río.
+- Parque de Gifu: excavaciones de la residencia de Nobunaga y un jardín.
+
 ## 歴史・背景
 
 岐阜城は織田信長が1567年に稲葉山城を攻略し、岐阜と改称した。「天下布武」を掲げた拠点とされる。長良川の鵜飼は約1,300年の歴史があると伝わり、5月中旬〜10月中旬に行われる。

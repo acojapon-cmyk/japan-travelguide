@@ -7,6 +7,30 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 兼六園：日本三名園の一つ。冬の雪吊りが有名。
+- 金沢城公園：石垣の博物館と呼ばれる多様な石垣と、復元された門や櫓。
+- ひがし茶屋街：江戸時代の茶屋建築が並ぶ。金箔の店も。
+- 近江町市場：海鮮丼や加賀野菜の市場。
+- 長町武家屋敷跡：土塀が続く武家屋敷の町並み。
+
+## Highlights
+
+- Kenroku-en: one of Japan's three great gardens, famous for its yukitsuri snow ropes in winter.
+- Kanazawa Castle Park: varied stone walls, called a 'museum of stone walls,' and reconstructed gates and turrets.
+- Higashi Chaya District: Edo-period teahouses, plus gold-leaf shops.
+- Ōmichō Market: seafood bowls and Kaga vegetables.
+- Nagamachi Samurai District: streets lined with earthen walls of samurai houses.
+
+## Lugares destacados
+
+- Kenroku-en: uno de los tres grandes jardines de Japón, famoso por las cuerdas yukitsuri en invierno.
+- Parque del castillo de Kanazawa: muros de piedra variados, el 'museo de muros de piedra', y puertas y torretas reconstruidas.
+- Barrio Higashi Chaya: casas de té del periodo Edo y tiendas de pan de oro.
+- Mercado Ōmichō: cuencos de marisco y verduras de Kaga.
+- Barrio samurái Nagamachi: calles con muros de tierra de casas samuráis.
+
 ## 歴史・背景
 
 1583年に前田利家が入城し、加賀百万石の城下町になった。兼六園は藩主が築いた回遊式庭園で日本三名園の一つ。ひがし茶屋街は1820年に町が整えられた。金沢は空襲を受けず、古い町並みが残った。

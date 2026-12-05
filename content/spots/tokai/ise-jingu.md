@@ -7,6 +7,27 @@ order: 12
 kids: 
 ---
 
+## 主な見どころ
+
+- 外宮（豊受大神宮）：先に外宮、次に内宮の順に参拝するのが習わし。
+- 内宮（皇大神宮）：宇治橋を渡り、五十鈴川の御手洗場で手を清める。
+- おはらい町・おかげ横丁：内宮前の門前町。赤福や伊勢うどん。
+- 式年遷宮：20年ごとに社殿を建て替える行事（次回は2033年予定）。
+
+## Highlights
+
+- Gekū (Outer Shrine): tradition is to visit the Outer Shrine first, then the Inner Shrine.
+- Naikū (Inner Shrine): cross the Uji Bridge and purify your hands at the Isuzu River.
+- Oharai-machi & Okage Yokochō: the shrine town before Naikū, with akafuku sweets and Ise udon.
+- Shikinen Sengū: the shrines are rebuilt every 20 years (next planned for 2033).
+
+## Lugares destacados
+
+- Gekū (santuario exterior): la tradición es visitar primero el exterior y luego el interior.
+- Naikū (santuario interior): cruzar el puente Uji y purificarse las manos en el río Isuzu.
+- Oharai-machi y Okage Yokochō: el pueblo ante Naikū, con dulces akafuku y udon de Ise.
+- Shikinen Sengū: los santuarios se reconstruyen cada 20 años (el próximo previsto para 2033).
+
 ## 歴史・背景
 
 天照大御神を祀る内宮と、豊受大御神を祀る外宮からなる。20年ごとに社殿を新しくする式年遷宮が約1,300年続くとされる（直近は2013年）。江戸時代には「おかげ参り」で多くの庶民が参拝した。

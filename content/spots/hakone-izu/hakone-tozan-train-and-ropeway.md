@@ -7,6 +7,27 @@ order: 5
 kids: 
 ---
 
+## 主な見どころ
+
+- 箱根登山電車：スイッチバックで急勾配を登る。6〜7月は沿線の紫陽花。
+- 箱根登山ケーブルカー：強羅〜早雲山。
+- 箱根ロープウェイ：大涌谷の上空を通り、晴れた日は富士山。
+- 箱根海賊船：ロープウェイの桃源台から芦ノ湖を渡る。
+
+## Highlights
+
+- Hakone Tozan Railway: climbs steep slopes with switchbacks; hydrangeas line the track in June–July.
+- Hakone Tozan Cable Car: from Gōra to Sōunzan.
+- Hakone Ropeway: passes over Ōwakudani, with Mt. Fuji on clear days.
+- Hakone Sightseeing Cruise (pirate ships): crosses Lake Ashi from Tōgendai.
+
+## Lugares destacados
+
+- Ferrocarril Hakone Tozan: sube pendientes pronunciadas en zigzag; hortensias en junio–julio.
+- Funicular Hakone Tozan: de Gōra a Sōunzan.
+- Teleférico de Hakone: pasa sobre Ōwakudani, con el Fuji en días despejados.
+- Cruceros 'pirata' de Hakone: cruzan el lago Ashi desde Tōgendai.
+
 ## 歴史・背景
 
 箱根湯本から強羅へ急な山を登る登山電車は、日本屈指の急勾配を走る。ロープウェイと組み合わせて周遊する。

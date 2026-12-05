@@ -7,6 +7,27 @@ order: 11
 kids: 
 ---
 
+## 主な見どころ
+
+- 河津桜まつり（2月上旬〜3月上旬）：川沿い約4kmの早咲きの桜。
+- 河津七滝：7つの滝をめぐる遊歩道。
+- 河津バガテル公園：フランス式のバラ園。
+- 峰温泉大噴湯公園：温泉が噴き上がる公園。
+
+## Highlights
+
+- Kawazu Cherry Blossom Festival (early February to early March): early-blooming cherries along about 4 km of river.
+- Kawazu Seven Waterfalls: a trail past seven waterfalls.
+- Kawazu Bagatelle Park: a French-style rose garden.
+- Mine Onsen geyser park: a hot-spring geyser.
+
+## Lugares destacados
+
+- Festival del cerezo de Kawazu (principios de febrero a principios de marzo): cerezos tempranos a lo largo de unos 4 km de río.
+- Siete cascadas de Kawazu: sendero junto a siete cascadas.
+- Parque Bagatelle de Kawazu: rosaleda de estilo francés.
+- Parque del géiser de Mine Onsen: un géiser de agua termal.
+
 ## 歴史・背景
 
 早咲きの河津桜は例年2月ごろから見頃を迎える。温泉地としても知られる。

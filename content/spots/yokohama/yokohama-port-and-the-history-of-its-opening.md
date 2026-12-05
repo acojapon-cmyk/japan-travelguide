@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 横浜開港資料館：開港当時の記録と、日米和親条約締結の地に立つ玉楠の木。
+- 大さん橋：屋上が広場になった客船ターミナル。夜景の名所。
+- 横浜税関（クイーンの塔）と神奈川県庁（キングの塔）：歴史的な塔。
+- 日本新聞博物館・シルク博物館：開港で発展した産業を紹介。
+
+## Highlights
+
+- Yokohama Archives of History: records from the port opening, with the tamagusu tree at the site of the 1854 treaty.
+- Ōsanbashi Pier: a cruise terminal with a rooftop plaza, famous for night views.
+- Customs 'Queen's Tower' and Kanagawa Prefectural Office 'King's Tower': historic towers.
+- Newspaper Museum & Silk Museum: industries that grew with the port.
+
+## Lugares destacados
+
+- Archivos Históricos de Yokohama: documentos de la apertura del puerto y el árbol tamagusu en el lugar del tratado de 1854.
+- Muelle Ōsanbashi: terminal de cruceros con plaza en la azotea, famosa por las vistas nocturnas.
+- Aduana 'Torre de la Reina' y gobierno de Kanagawa 'Torre del Rey': torres históricas.
+- Museo del Periódico y Museo de la Seda: industrias que crecieron con el puerto.
+
 ## 歴史・背景
 
 1853年のペリー来航の後、1858年の条約で開港が決まり、1859年に横浜が開港した。小さな漁村だった横浜は、外国人居留地ができて国際貿易港へと発展した。

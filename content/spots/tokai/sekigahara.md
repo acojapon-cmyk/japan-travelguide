@@ -7,6 +7,27 @@ order: 11
 kids: 
 ---
 
+## 主な見どころ
+
+- 岐阜関ケ原古戦場記念館：映像と展示で合戦を体感。
+- 陣跡めぐり：石田三成陣跡（笹尾山）や徳川家康最後陣地など。
+- 決戦地：両軍が激突した地の石碑。
+- レンタサイクル：広い古戦場を自転車で回れる。
+
+## Highlights
+
+- Gifu Sekigahara Battlefield Memorial Museum: experience the battle through films and exhibits.
+- Camp sites: Ishida Mitsunari's camp (Sasaoyama), Tokugawa Ieyasu's final camp and others.
+- Decisive Battlefield: the monument where the armies clashed.
+- Rental bicycles: tour the wide battlefield by bike.
+
+## Lugares destacados
+
+- Museo Memorial del Campo de Batalla de Sekigahara: vivir la batalla con películas y exposiciones.
+- Campamentos: el de Ishida Mitsunari (Sasaoyama), el último de Tokugawa Ieyasu y otros.
+- Lugar de la batalla decisiva: el monumento donde chocaron los ejércitos.
+- Bicicletas de alquiler: recorrer en bici el amplio campo de batalla.
+
 ## 歴史・背景
 
 1600年に徳川家康の東軍と石田三成の西軍が戦った天下分け目の戦いの地。徳川の江戸幕府への道を開いた。

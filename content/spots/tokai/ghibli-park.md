@@ -7,6 +7,30 @@ order: 6
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- ジブリの大倉庫：映画の名場面の展示と、企画展示室。
+- どんどこ森：『となりのトトロ』のサツキとメイの家。
+- もののけの里・魔女の谷：『もののけ姫』『魔女の宅急便』などの世界。
+- 青春の丘：『耳をすませば』の地球屋など。
+- チケット：日時指定の事前予約制。
+
+## Highlights
+
+- Ghibli's Grand Warehouse: famous film scenes and special exhibitions.
+- Dondoko Forest: Satsuki and Mei's House from 'My Neighbor Totoro.'
+- Mononoke Village & Valley of Witches: the worlds of 'Princess Mononoke,' 'Kiki's Delivery Service' and more.
+- Hill of Youth: the World Emporium from 'Whisper of the Heart' and more.
+- Tickets: date-and-time reservations in advance.
+
+## Lugares destacados
+
+- Gran Almacén de Ghibli: escenas famosas de películas y exposiciones especiales.
+- Bosque Dondoko: la casa de Satsuki y Mei de 'Mi vecino Totoro'.
+- Aldea Mononoke y Valle de las Brujas: los mundos de 'La princesa Mononoke', 'Nicky, la aprendiz de bruja' y más.
+- Colina de la Juventud: la tienda Chikyūya de 'Susurros del corazón' y más.
+- Entradas: reserva previa con fecha y hora.
+
 ## 歴史・背景
 
 2022年に愛・地球博記念公園内に開園した、アニメ映画の世界を再現したパーク。

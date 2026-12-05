@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 箱根関所：江戸時代の関所を当時の工法で復元。資料館も。
+- 旧街道杉並木：芦ノ湖沿いの約500mの杉並木。
+- 箱根旧街道の石畳：江戸時代の石畳道を歩ける。
+- 甘酒茶屋：旧街道沿いの茅葺きの茶屋。
+
+## Highlights
+
+- Hakone Checkpoint: an Edo-period checkpoint rebuilt with original methods, with a museum.
+- Old cedar avenue: about 500 m of cedars along Lake Ashi.
+- Stone-paved old Tōkaidō: walk an Edo-period cobbled road.
+- Amazake-chaya: a thatched teahouse on the old road.
+
+## Lugares destacados
+
+- Control de Hakone: control del periodo Edo reconstruido con técnicas originales, con museo.
+- Avenida de cedros: unos 500 m de cedros junto al lago Ashi.
+- Antiguo Tōkaidō empedrado: caminar por una calzada del periodo Edo.
+- Amazake-chaya: casa de té con techo de paja junto al camino antiguo.
+
 ## 歴史・背景
 
 1619年に江戸幕府が設置した関所。「入り鉄砲に出女」を取り締まったと伝えられ、江戸を守る役割をもった。杉並木の旧東海道が残る。

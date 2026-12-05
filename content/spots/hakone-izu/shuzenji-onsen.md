@@ -7,6 +7,27 @@ order: 9
 kids: 
 ---
 
+## 主な見どころ
+
+- 修禅寺：807年に空海が開いたと伝わる寺。
+- 独鈷の湯：空海が湧かせたという伝説の温泉（現在は足湯風に見学）。
+- 竹林の小径：桂川沿いの竹林の散歩道。
+- 桂川の朱塗りの橋：温泉街を流れる川にかかる橋。
+
+## Highlights
+
+- Shuzen-ji: a temple said to have been founded by Kūkai in 807.
+- Tokko-no-yu: the spring Kūkai is said to have brought forth (now viewed as a landmark).
+- Bamboo Grove Path: a walk through bamboo along the Katsura River.
+- Vermilion bridges over the Katsura River: crossing the river through the hot-spring town.
+
+## Lugares destacados
+
+- Shuzen-ji: templo que, según la tradición, fundó Kūkai en 807.
+- Tokko-no-yu: la fuente que según la leyenda hizo brotar Kūkai (hoy se contempla como monumento).
+- Sendero del bosque de bambú: paseo entre bambúes junto al río Katsura.
+- Puentes bermellón sobre el río Katsura: cruzan el río por el pueblo termal.
+
 ## 歴史・背景
 
 807年に弘法大師が開いたと伝わる古い温泉地。鎌倉幕府の2代将軍・源頼家が幽閉・暗殺された地としても知られる。

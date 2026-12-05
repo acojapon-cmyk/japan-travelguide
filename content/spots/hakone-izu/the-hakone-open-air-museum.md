@@ -7,6 +7,27 @@ order: 6
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- 野外展示：広い芝生の園内に約120点の彫刻。
+- ピカソ館：ピカソの陶芸などを展示。
+- 幸せをよぶシンフォニー彫刻：ステンドグラスの塔の中を登れる。
+- 足湯：園内で温泉の足湯に入れる。
+
+## Highlights
+
+- Outdoor exhibits: about 120 sculptures on wide lawns.
+- Picasso Pavilion: Picasso's ceramics and more.
+- Symphonic Sculpture: climb inside a stained-glass tower.
+- Footbath: a hot-spring footbath inside the museum.
+
+## Lugares destacados
+
+- Exposición al aire libre: unas 120 esculturas en amplios jardines.
+- Pabellón Picasso: cerámicas de Picasso y más.
+- Escultura Sinfónica: subir por dentro de una torre de vidrieras.
+- Baño de pies: un baño de pies termal dentro del museo.
+
 ## 歴史・背景
 
 1969年に開館した、日本初の野外美術館とされる。広い庭園に彫刻が並ぶ。

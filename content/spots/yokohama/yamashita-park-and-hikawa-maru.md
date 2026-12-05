@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- 山下公園：海沿いの公園。バラの季節が美しい。
+- 氷川丸：1930年竣工の貨客船。船内のアール・デコ様式の内装を見学できる。
+- 「赤い靴はいてた女の子」像：童謡にちなむ像。
+- シーバス：山下公園から横浜駅方面へ行く水上バス。
+
+## Highlights
+
+- Yamashita Park: a seaside park, beautiful in rose season.
+- Hikawa Maru: a passenger-cargo liner completed in 1930; tour its Art Deco interiors.
+- 'Girl in Red Shoes' statue: based on a well-known children's song.
+- Sea Bass: a water bus from Yamashita Park toward Yokohama Station.
+
+## Lugares destacados
+
+- Parque Yamashita: parque junto al mar, precioso en temporada de rosas.
+- Hikawa Maru: buque mixto de 1930 con interiores art déco que se pueden visitar.
+- Estatua de la 'niña de los zapatos rojos': basada en una conocida canción infantil.
+- Sea Bass: autobús acuático del parque Yamashita hacia la estación de Yokohama.
+
 ## 歴史・背景
 
 山下公園は1923年の関東大震災の瓦礫を埋め立てて造られ、1930年に開園した。氷川丸は1930年に就航した貨客船で、現在は保存・公開されている。

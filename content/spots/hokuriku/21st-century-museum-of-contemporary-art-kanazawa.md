@@ -7,6 +7,27 @@ order: 7
 kids: 若者
 ---
 
+## 主な見どころ
+
+- スイミング・プール（レアンドロ・エルリッヒ）：プールの水面の上と下から見られる人気作品。
+- 円形の建物：ガラス張りで、まわりのどこからでも入れる設計。
+- 無料の交流ゾーン：作品の一部は無料で見られる。
+- 兼六園・金沢城：歩いてすぐで、合わせて回りやすい。
+
+## Highlights
+
+- The Swimming Pool (Leandro Erlich): a popular work you view from above and below the water's surface.
+- Circular building: glass-walled and open from every side.
+- Free public zone: some works can be seen free of charge.
+- Kenroku-en & Kanazawa Castle: a short walk away and easy to combine.
+
+## Lugares destacados
+
+- La Piscina (Leandro Erlich): obra muy popular que se ve desde encima y debajo de la superficie del agua.
+- Edificio circular: de vidrio y con acceso desde todos los lados.
+- Zona pública gratuita: algunas obras se pueden ver gratis.
+- Kenroku-en y castillo de Kanazawa: a pocos pasos y fáciles de combinar.
+
 ## 歴史・背景
 
 2004年開館の現代美術館。円形で、どの方向からも入れる設計。「プールの底に立つように見える」作品が人気。

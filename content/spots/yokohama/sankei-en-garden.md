@@ -7,6 +7,27 @@ order: 7
 kids: 
 ---
 
+## 主な見どころ
+
+- 旧燈明寺三重塔：京都から移築した室町時代の塔。庭園のシンボル。
+- 臨春閣：紀州徳川家の別荘とされる数寄屋風の建物。
+- 内苑の建築群：全国から移築された歴史的建造物が並ぶ。
+- 季節の花：梅・桜・蓮・紅葉。
+
+## Highlights
+
+- Former Tōmyō-ji three-story pagoda: a Muromachi-period pagoda moved from Kyoto, the garden's symbol.
+- Rinshunkaku: a sukiya-style villa associated with the Kishū Tokugawa family.
+- Inner garden buildings: historic structures relocated from across Japan.
+- Seasonal flowers: plum, cherry, lotus and autumn leaves.
+
+## Lugares destacados
+
+- Pagoda de tres pisos del antiguo Tōmyō-ji: pagoda del periodo Muromachi traída de Kioto, símbolo del jardín.
+- Rinshunkaku: villa de estilo sukiya asociada a la familia Tokugawa de Kishū.
+- Edificios del jardín interior: construcciones históricas trasladadas desde todo Japón.
+- Flores de temporada: ciruelos, cerezos, lotos y hojas de otoño.
+
 ## 歴史・背景
 
 1906年に実業家・原三溪が公開した日本庭園。京都や鎌倉などから移築した歴史的建築が点在する。

@@ -7,6 +7,27 @@ order: 16
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- 伊賀流忍者博物館：からくり屋敷と、忍者の道具の展示。
+- 忍術ショー：手裏剣や鎖鎌の実演。
+- 手裏剣打ち体験：実際に投げてみられる。
+- 伊賀上野城：高い石垣で知られる城。
+
+## Highlights
+
+- Iga-ryū Ninja Museum: a trick house and displays of ninja tools.
+- Ninja show: demonstrations of shuriken and kusarigama.
+- Shuriken throwing: try it yourself.
+- Iga Ueno Castle: known for its very high stone walls.
+
+## Lugares destacados
+
+- Museo Ninja Iga-ryū: una casa con trampas y herramientas ninja.
+- Espectáculo ninja: demostraciones de shuriken y kusarigama.
+- Lanzamiento de shuriken: probar uno mismo.
+- Castillo de Iga Ueno: conocido por sus altísimos muros de piedra.
+
 ## 歴史・背景
 
 伊賀は忍者の里として知られ、伊賀流忍者博物館がある。松尾芭蕉の生誕地でもある。

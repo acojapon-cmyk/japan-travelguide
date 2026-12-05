@@ -7,6 +7,27 @@ order: 8
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- マイカップヌードルファクトリー：カップのデザインと具材を選んで、自分だけのカップヌードルを作れる。
+- インスタントラーメン ヒストリーキューブ：世界のインスタント麺の歴史を展示。
+- 安藤百福ヒストリー：発明者の生涯と「発想」を紹介。
+- チキンラーメンファクトリー：小麦粉から麺を作る体験（要予約）。
+
+## Highlights
+
+- My CUPNOODLES Factory: design your own cup and choose the ingredients for your original Cup Noodles.
+- Instant Noodles History Cube: the history of instant noodles around the world.
+- Momofuku Ando Story: the inventor's life and creative thinking.
+- Chicken Ramen Factory: make noodles from flour (reservation required).
+
+## Lugares destacados
+
+- My CUPNOODLES Factory: diseñar el propio vaso y elegir los ingredientes de tus Cup Noodles.
+- Instant Noodles History Cube: la historia de los fideos instantáneos en el mundo.
+- Historia de Momofuku Ando: la vida del inventor y su forma de pensar.
+- Chicken Ramen Factory: hacer fideos a partir de harina (con reserva).
+
 ## 歴史・背景
 
 インスタントラーメンの発明者・安藤百福を紹介する施設。1971年のカップヌードル発売までの歴史を展示し、自分でカップヌードルを作る体験ができる。

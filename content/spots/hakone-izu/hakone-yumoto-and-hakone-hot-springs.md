@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 箱根湯本駅前商店街：まんじゅうや干物など土産店が並ぶ。
+- 日帰り温泉：湯本・強羅などに立ち寄り湯が多い。
+- 早雲寺：北条氏ゆかりの寺。
+- 箱根フリーパス：電車・バス・船・ロープウェイが乗り放題の切符。
+
+## Highlights
+
+- Hakone-Yumoto station street: souvenir shops selling manjū, dried fish and more.
+- Day-trip hot springs: many in Yumoto, Gōra and elsewhere.
+- Sōun-ji: a temple tied to the Hōjō clan.
+- Hakone Freepass: unlimited rides on trains, buses, boats and the ropeway.
+
+## Lugares destacados
+
+- Calle frente a la estación de Hakone-Yumoto: tiendas de manjū, pescado seco y más.
+- Onsen de día: muchos en Yumoto, Gōra y otros lugares.
+- Sōun-ji: templo ligado al clan Hōjō.
+- Hakone Freepass: viajes ilimitados en tren, autobús, barco y teleférico.
+
 ## 歴史・背景
 
 箱根は古くから湯治場として知られ、江戸時代には東海道の宿場と温泉地として栄えた。箱根湯本、強羅、仙石原など温泉地が点在する。

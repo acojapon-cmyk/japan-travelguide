@@ -7,6 +7,27 @@ order: 8
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- 隠し階段・落とし穴：外からは2階建てに見えるが内部は複雑な構造。
+- 見学はガイド付きの予約制。
+- 寺町寺院群：周辺に寺が集まる町並み。
+- にし茶屋街：近くの茶屋街。
+
+## Highlights
+
+- Hidden staircases and pitfalls: it looks two-storied from outside, but the inside is a maze.
+- Visits are by guided tour with reservation.
+- Teramachi temple district: a neighborhood of many temples nearby.
+- Nishi Chaya District: a nearby teahouse district.
+
+## Lugares destacados
+
+- Escaleras ocultas y trampas: parece de dos pisos por fuera, pero por dentro es un laberinto.
+- Las visitas son guiadas y con reserva.
+- Barrio de templos Teramachi: muchos templos en los alrededores.
+- Barrio Nishi Chaya: un barrio de casas de té cercano.
+
 ## 歴史・背景
 
 正式名は妙立寺。迷路のような構造や隠し階段など、防御の工夫が多い。「忍者寺」は通称で、忍者との関係はない。

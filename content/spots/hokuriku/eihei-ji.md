@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- 七堂伽藍：山の斜面に建つ修行の建物が回廊でつながる。
+- 傘松閣：天井に230枚の花鳥の絵がある大広間。
+- 修行僧の姿：今も約100人の雲水が修行する（撮影マナーに注意）。
+- 参籠（宿坊）・坐禅体験：予約制の体験。
+
+## Highlights
+
+- Shichidō Garan: training halls on the mountainside connected by covered corridors.
+- Sanshōkaku: a hall whose ceiling is covered with 230 paintings of flowers and birds.
+- Monks in training: about 100 monks still train here (mind photo etiquette).
+- Temple stay and zazen: experiences by reservation.
+
+## Lugares destacados
+
+- Shichidō Garan: pabellones de práctica en la ladera unidos por corredores cubiertos.
+- Sanshōkaku: sala con un techo de 230 pinturas de flores y aves.
+- Monjes en formación: unos 100 monjes siguen practicando aquí (cuidado con las fotos).
+- Estancia en el templo y zazen: experiencias con reserva.
+
 ## 歴史・背景
 
 1244年に道元が開いた曹洞宗の大本山。修行僧が今も厳しい修行を続ける。

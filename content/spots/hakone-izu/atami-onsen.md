@@ -7,6 +7,27 @@ order: 7
 kids: 
 ---
 
+## 主な見どころ
+
+- 熱海サンビーチ：夜はライトアップされる海辺。
+- MOA美術館：国宝を含む日本美術と、相模湾を望む建物。
+- 熱海海上花火大会：年に何度も開かれる海の花火。
+- 来宮神社：樹齢2000年以上とされる大楠。
+
+## Highlights
+
+- Atami Sun Beach: a seafront lit up at night.
+- MOA Museum of Art: Japanese art including National Treasures, in a building overlooking Sagami Bay.
+- Atami Marine Fireworks: held several times a year over the sea.
+- Kinomiya Shrine: a camphor tree said to be over 2,000 years old.
+
+## Lugares destacados
+
+- Playa Atami Sun Beach: frente al mar iluminado por la noche.
+- Museo de Arte MOA: arte japonés con Tesoros Nacionales, en un edificio con vistas a la bahía de Sagami.
+- Fuegos artificiales marinos de Atami: varias veces al año sobre el mar.
+- Santuario Kinomiya: un alcanforero considerado de más de 2.000 años.
+
 ## 歴史・背景
 
 江戸時代には徳川家康が湯治に訪れたと伝わる。明治以降は別荘地・保養地として栄え、戦後は新婚旅行や団体旅行の人気地となった。近年は若い世代にも再び人気。

@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- 本宮：三種の神器の一つ・草薙神剣を祀る。
+- 大楠：弘法大師が植えたと伝わる楠の巨木。
+- 信長塀：織田信長が桶狭間の戦勝のお礼に奉納した塀。
+- 宮きしめん：境内で名古屋名物のきしめんを食べられる。
+
+## Highlights
+
+- Main shrine: enshrines Kusanagi-no-tsurugi, one of the Three Sacred Treasures.
+- Giant camphor tree: said to have been planted by Kōbō Daishi.
+- Nobunaga Wall: offered by Oda Nobunaga in thanks for victory at Okehazama.
+- Miya kishimen: eat Nagoya's flat kishimen noodles on the grounds.
+
+## Lugares destacados
+
+- Santuario principal: guarda la Kusanagi-no-tsurugi, uno de los Tres Tesoros Sagrados.
+- Alcanforero gigante: según la tradición, plantado por Kōbō Daishi.
+- Muro de Nobunaga: ofrecido por Oda Nobunaga en agradecimiento por la victoria de Okehazama.
+- Miya kishimen: comer los fideos planos kishimen de Nagoya en el recinto.
+
 ## 歴史・背景
 
 約1,900年の歴史があると伝わる。三種の神器の一つ「草薙神剣」を祀る。

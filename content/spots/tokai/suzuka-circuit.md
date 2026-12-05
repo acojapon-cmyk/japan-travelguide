@@ -7,6 +7,27 @@ order: 17
 kids: 若者
 ---
 
+## 主な見どころ
+
+- F1日本グランプリ：世界的なレースの舞台。
+- モートピア：子ども向けのアトラクションの遊園地。
+- コース体験：イベント日にサーキットを走るツアーなど。
+- 立体交差のある8の字コース：世界でも珍しいレイアウト。
+
+## Highlights
+
+- Formula 1 Japanese Grand Prix: the stage of a world-class race.
+- Motopia: an amusement park with rides for children.
+- Track experiences: tours on the circuit on event days.
+- Figure-eight layout with a crossover: rare among world circuits.
+
+## Lugares destacados
+
+- Gran Premio de Japón de Fórmula 1: escenario de una carrera mundial.
+- Motopia: parque de atracciones para niños.
+- Experiencias en pista: recorridos por el circuito en días de eventos.
+- Trazado en forma de ocho con cruce elevado: raro entre los circuitos del mundo.
+
 ## 歴史・背景
 
 1962年に開設された、日本を代表する国際レーシングコース。日本グランプリが開かれる。

@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- 繊維機械館：豊田佐吉の自動織機の実演。
+- 自動車館：自動車づくりの技術の変遷を実演・展示。
+- テクノランド：子ども向けの体験型展示。
+- 赤れんがの建物：豊田紡織の工場を活用した近代化遺産。
+
+## Highlights
+
+- Textile Machinery Pavilion: demonstrations of Sakichi Toyoda's automatic looms.
+- Automobile Pavilion: demonstrations and exhibits on how car-making technology evolved.
+- Technoland: hands-on exhibits for children.
+- Red-brick buildings: an industrial-heritage site in the former Toyoda spinning mill.
+
+## Lugares destacados
+
+- Pabellón de Maquinaria Textil: demostraciones de los telares automáticos de Sakichi Toyoda.
+- Pabellón del Automóvil: demostraciones y exposiciones sobre la evolución de la fabricación de coches.
+- Technoland: exposiciones prácticas para niños.
+- Edificios de ladrillo rojo: patrimonio industrial en la antigua hilandería Toyoda.
+
 ## 歴史・背景
 
 トヨタグループの源流は豊田佐吉の自動織機。繊維機械から自動車へ発展した、日本のものづくりの歴史を紹介する。
