@@ -2,7 +2,7 @@
 name_ja: くまモン（熊本）
 name_en: Kumamon (Kumamoto)
 name_es: Kumamon (Kumamoto)
-region: kyushu
+region: kumamoto
 order: 10
 kids: 子ども・若者
 ---

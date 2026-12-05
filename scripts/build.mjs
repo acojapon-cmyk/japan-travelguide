@@ -181,7 +181,8 @@ function mapSvg(highlight = [], { links = null, title = '', marker: useMarker = 
   }).join('');
   let marker = '';
   if (hi.size && !links && useMarker) {
-    const nums = [...hi].flatMap(id => (map.prefs[id]?.d.match(/-?\d+(\.\d+)?/g) || []).map(Number));
+    const mk = hi.size > 1 ? [...hi].filter(id => id !== '47') : [...hi];
+    const nums = mk.flatMap(id => (map.prefs[id]?.d.match(/-?\d+(\.\d+)?/g) || []).map(Number));
     const xs = nums.filter((_, i) => i % 2 === 0), ys = nums.filter((_, i) => i % 2 === 1);
     const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
     const r = Math.max(28, Math.hypot(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) / 2 + 8);

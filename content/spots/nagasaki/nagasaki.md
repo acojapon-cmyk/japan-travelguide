@@ -2,7 +2,7 @@
 name_ja: 長崎
 name_en: Nagasaki
 name_es: Nagasaki
-region: kyushu
+region: nagasaki
 order: 2
 kids: 
 ---

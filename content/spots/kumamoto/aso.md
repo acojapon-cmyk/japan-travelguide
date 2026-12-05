@@ -2,7 +2,7 @@
 name_ja: 阿蘇
 name_en: Aso
 name_es: Aso
-region: kyushu
+region: kumamoto
 order: 4
 kids: 
 ---

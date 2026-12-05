@@ -2,7 +2,7 @@
 name_ja: ハウステンボス（長崎）
 name_en: Huis Ten Bosch (Nagasaki)
 name_es: Huis Ten Bosch (Nagasaki)
-region: kyushu
+region: nagasaki
 order: 8
 kids: 子ども・若者
 ---

@@ -2,7 +2,7 @@
 name_ja: 太宰府天満宮（福岡）
 name_en: Dazaifu Tenmangū (Fukuoka)
 name_es: Dazaifu Tenmangū (Fukuoka)
-region: kyushu
+region: fukuoka
 order: 1
 kids: 
 ---

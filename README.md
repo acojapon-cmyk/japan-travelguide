@@ -82,8 +82,12 @@ kids: 子ども・若者              ← 対象の印。「子ども・若者�
 | 東京 | `tokyo` | 和歌山 | `wakayama` |
 | 横浜 | `yokohama` | 中国地方 | `chugoku` |
 | 箱根・伊豆 | `hakone-izu` | 四国 | `shikoku` |
-| 北陸 | `hokuriku` | 九州 | `kyushu` |
-| 東海 | `tokai` | | |
+| 北陸 | `hokuriku` | 東海 | `tokai` |
+| 福岡 | `fukuoka` | | |
+| 佐賀 | `saga` | 長崎 | `nagasaki` |
+| 熊本 | `kumamoto` | 大分 | `oita` |
+| 宮崎 | `miyazaki` | 鹿児島 | `kagoshima` |
+| 沖縄 | `okinawa` | | |
 
 地域のテーマや補足は `content/regions/` の中のファイルで直せます。書き方はスポットと同じです。
 地図で色を付ける都道府県は、`prefectures:` の行に「東京都, 神奈川県」のように書きます。
