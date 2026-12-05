@@ -3,7 +3,7 @@ name_ja: 鳴子温泉（宮城）
 name_en: Naruko Onsen (Miyagi)
 name_es: Onsen de Naruko (Miyagi)
 prefectures: 宮城県
-order: 12
+order: 5
 ---
 
 ## 主な見どころ

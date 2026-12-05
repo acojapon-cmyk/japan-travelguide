@@ -3,7 +3,7 @@ name_ja: 草津温泉（群馬）
 name_en: Kusatsu Onsen (Gunma)
 name_es: Onsen de Kusatsu (Gunma)
 prefectures: 群馬県
-order: 1
+order: 13
 ---
 
 ## 主な見どころ

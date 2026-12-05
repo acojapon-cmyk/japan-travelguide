@@ -4,7 +4,6 @@ name_en: Atami Onsen (Shizuoka)
 name_es: Onsen de Atami (Shizuoka)
 region: hakone-izu
 order: 7
-onsen: はい
 kids: 
 ---
 

@@ -3,7 +3,7 @@ name_ja: 城崎温泉（兵庫）
 name_en: Kinosaki Onsen (Hyōgo)
 name_es: Onsen de Kinosaki (Hyōgo)
 prefectures: 兵庫県
-order: 4
+order: 24
 ---
 
 ## 主な見どころ

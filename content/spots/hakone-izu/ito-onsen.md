@@ -4,7 +4,6 @@ name_en: Itō Onsen (Shizuoka)
 name_es: Onsen de Itō (Shizuoka)
 region: hakone-izu
 order: 8
-onsen: はい
 kids: 
 ---
 

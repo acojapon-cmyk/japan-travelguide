@@ -3,7 +3,7 @@ name_ja: 有馬温泉（兵庫）
 name_en: Arima Onsen (Hyōgo)
 name_es: Onsen de Arima (Hyōgo)
 prefectures: 兵庫県
-order: 2
+order: 25
 ---
 
 ## 主な見どころ

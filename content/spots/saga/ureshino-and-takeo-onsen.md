@@ -4,7 +4,6 @@ name_en: Ureshino Onsen & Takeo Onsen
 name_es: Onsen de Ureshino y de Takeo
 region: saga
 order: 4
-onsen: はい
 kids: 
 ---
 

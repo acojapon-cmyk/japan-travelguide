@@ -4,7 +4,6 @@ name_en: Shuzenji Onsen (Shizuoka)
 name_es: Onsen de Shuzenji (Shizuoka)
 region: hakone-izu
 order: 9
-onsen: はい
 kids: 
 ---
 

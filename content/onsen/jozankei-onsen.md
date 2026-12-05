@@ -3,7 +3,7 @@ name_ja: 定山渓温泉（北海道）
 name_en: Jōzankei Onsen (Hokkaido)
 name_es: Onsen de Jōzankei (Hokkaido)
 prefectures: 北海道
-order: 8
+order: 1
 ---
 
 ## 主な見どころ

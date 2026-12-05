@@ -3,7 +3,7 @@ name_ja: 野沢温泉（長野）
 name_en: Nozawa Onsen (Nagano)
 name_es: Onsen de Nozawa (Nagano)
 prefectures: 長野県
-order: 16
+order: 18
 ---
 
 ## 主な見どころ

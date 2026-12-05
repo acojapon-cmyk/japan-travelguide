@@ -3,7 +3,7 @@ name_ja: 乳頭温泉郷（秋田）
 name_en: Nyūtō Onsenkyō (Akita)
 name_es: Nyūtō Onsenkyō (Akita)
 prefectures: 秋田県
-order: 11
+order: 6
 ---
 
 ## 主な見どころ

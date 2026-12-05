@@ -3,7 +3,7 @@ name_ja: 山代温泉・山中温泉（石川・加賀）
 name_en: Yamashiro & Yamanaka Onsen (Kaga, Ishikawa)
 name_es: Onsen de Yamashiro y Yamanaka (Kaga, Ishikawa)
 prefectures: 石川県
-order: 20
+order: 16
 ---
 
 ## 主な見どころ

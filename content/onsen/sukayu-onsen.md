@@ -3,7 +3,7 @@ name_ja: 酸ヶ湯温泉（青森）
 name_en: Sukayu Onsen (Aomori)
 name_es: Onsen de Sukayu (Aomori)
 prefectures: 青森県
-order: 10
+order: 4
 ---
 
 ## 主な見どころ

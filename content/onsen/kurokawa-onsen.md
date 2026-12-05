@@ -3,7 +3,7 @@ name_ja: 黒川温泉（熊本）
 name_en: Kurokawa Onsen (Kumamoto)
 name_es: Onsen de Kurokawa (Kumamoto)
 prefectures: 熊本県
-order: 6
+order: 31
 ---
 
 ## 主な見どころ

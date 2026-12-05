@@ -3,7 +3,7 @@ name_ja: 洞爺湖温泉（北海道）
 name_en: Lake Tōya Onsen (Hokkaido)
 name_es: Onsen del lago Tōya (Hokkaido)
 prefectures: 北海道
-order: 9
+order: 2
 ---
 
 ## 主な見どころ

@@ -4,7 +4,6 @@ name_en: Ikaho Onsen & the stone-step street (Gunma)
 name_es: Ikaho Onsen y la calle de los escalones de piedra (Gunma)
 region: kita-kanto
 order: 7
-onsen: はい
 kids: 
 ---
 

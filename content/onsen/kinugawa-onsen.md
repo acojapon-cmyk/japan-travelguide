@@ -3,7 +3,7 @@ name_ja: 鬼怒川温泉（栃木）
 name_en: Kinugawa Onsen (Tochigi)
 name_es: Onsen de Kinugawa (Tochigi)
 prefectures: 栃木県
-order: 14
+order: 10
 ---
 
 ## 主な見どころ

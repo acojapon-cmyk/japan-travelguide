@@ -3,7 +3,7 @@ name_ja: 四万温泉（群馬）
 name_en: Shima Onsen (Gunma)
 name_es: Onsen de Shima (Gunma)
 prefectures: 群馬県
-order: 15
+order: 11
 ---
 
 ## 主な見どころ

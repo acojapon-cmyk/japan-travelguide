@@ -3,7 +3,7 @@ name_ja: 渋温泉・地獄谷野猿公苑（長野）
 name_en: Shibu Onsen & Jigokudani Monkey Park (Nagano)
 name_es: Onsen de Shibu y Parque de Monos de Jigokudani (Nagano)
 prefectures: 長野県
-order: 17
+order: 19
 kids: 家族
 ---
 

@@ -3,7 +3,7 @@ name_ja: 登別温泉（北海道）
 name_en: Noboribetsu Onsen (Hokkaido)
 name_es: Onsen de Noboribetsu (Hokkaido)
 prefectures: 北海道
-order: 5
+order: 3
 ---
 
 ## 主な見どころ

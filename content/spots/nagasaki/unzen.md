@@ -4,7 +4,6 @@ name_en: Unzen (hot springs & 'hells')
 name_es: Unzen (aguas termales e 'infiernos')
 region: nagasaki
 order: 4
-onsen: はい
 kids: 
 ---
 

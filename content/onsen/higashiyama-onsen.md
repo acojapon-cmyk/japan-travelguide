@@ -3,7 +3,7 @@ name_ja: 東山温泉（福島・会津）
 name_en: Higashiyama Onsen (Aizu, Fukushima)
 name_es: Onsen de Higashiyama (Aizu, Fukushima)
 prefectures: 福島県
-order: 13
+order: 9
 ---
 
 ## 主な見どころ

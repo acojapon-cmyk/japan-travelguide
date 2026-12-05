@@ -3,7 +3,7 @@ name_ja: 玉造温泉（島根）
 name_en: Tamatsukuri Onsen (Shimane)
 name_es: Onsen de Tamatsukuri (Shimane)
 prefectures: 島根県
-order: 21
+order: 27
 ---
 
 ## 主な見どころ

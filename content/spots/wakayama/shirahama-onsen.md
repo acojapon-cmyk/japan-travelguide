@@ -4,7 +4,6 @@ name_en: Shirahama Onsen
 name_es: Shirahama Onsen
 region: wakayama
 order: 4
-onsen: はい
 kids: 
 ---
 

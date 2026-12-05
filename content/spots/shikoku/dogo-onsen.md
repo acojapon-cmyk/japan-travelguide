@@ -4,7 +4,6 @@ name_en: Dōgo Onsen (Matsuyama)
 name_es: Onsen de Dōgo (Matsuyama)
 region: shikoku
 order: 2
-onsen: はい
 kids: 
 ---
 

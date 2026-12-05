@@ -3,7 +3,7 @@ name_ja: 和倉温泉（石川）
 name_en: Wakura Onsen (Ishikawa)
 name_es: Onsen de Wakura (Ishikawa)
 prefectures: 石川県
-order: 19
+order: 17
 ---
 
 ## 主な見どころ

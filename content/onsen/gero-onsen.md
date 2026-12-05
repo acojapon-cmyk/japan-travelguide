@@ -3,7 +3,7 @@ name_ja: 下呂温泉（岐阜）
 name_en: Gero Onsen (Gifu)
 name_es: Onsen de Gero (Gifu)
 prefectures: 岐阜県
-order: 3
+order: 20
 ---
 
 ## 主な見どころ

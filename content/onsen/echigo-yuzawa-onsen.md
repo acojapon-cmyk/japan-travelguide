@@ -3,7 +3,7 @@ name_ja: 越後湯沢温泉（新潟）
 name_en: Echigo-Yuzawa Onsen (Niigata)
 name_es: Onsen de Echigo-Yuzawa (Niigata)
 prefectures: 新潟県
-order: 18
+order: 15
 ---
 
 ## 主な見どころ
