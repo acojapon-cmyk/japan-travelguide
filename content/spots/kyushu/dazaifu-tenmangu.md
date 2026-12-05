@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 本殿：学問の神・菅原道真の墓所の上に建つ重要文化財。124年ぶりの大改修を終えた。
+- 飛梅：京都から道真を追って飛んできたという伝説の梅。
+- 参道と梅ヶ枝餅：焼きたての名物餅。
+- 九州国立博物館：アジアとの交流の歴史を紹介。参道から歩いて行ける。
+
+## Highlights
+
+- Main hall: an Important Cultural Property built over the grave of Sugawara no Michizane, god of learning, recently restored in its first major renovation in 124 years.
+- Tobiume: the legendary plum tree said to have flown from Kyoto after Michizane.
+- Approach & umegae-mochi: freshly grilled local rice cakes.
+- Kyushu National Museum: the history of exchange with Asia, a walk from the approach.
+
+## Lugares destacados
+
+- Pabellón principal: Bien Cultural Importante construido sobre la tumba de Sugawara no Michizane, dios del saber, recién restaurado en su primera gran renovación en 124 años.
+- Tobiume: el ciruelo que, según la leyenda, voló desde Kioto siguiendo a Michizane.
+- El camino y el umegae-mochi: pastelitos de arroz recién asados.
+- Museo Nacional de Kyushu: la historia del intercambio con Asia, a pie desde el camino.
+
 ## 歴史・背景
 
 学問の神・菅原道真（845〜903）を祀る。道真は左遷され大宰府で没した。大宰府は古代に九州を治め、外交の窓口でもあった役所。

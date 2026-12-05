@@ -7,6 +7,30 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- グラバー園：幕末の洋館群と港の眺め。
+- 大浦天主堂：現存する日本最古級の教会。国宝。
+- 出島：オランダ商館を復元した施設。
+- 稲佐山：「世界新三大夜景」の夜景。
+- 長崎原爆資料館・平和公園：平和祈念像。
+
+## Highlights
+
+- Glover Garden: late Edo Western houses and harbor views.
+- Ōura Church: one of Japan's oldest surviving churches, a National Treasure.
+- Dejima: the reconstructed Dutch trading post.
+- Mt. Inasa: a night view named among the 'new three great night views of the world.'
+- Nagasaki Atomic Bomb Museum & Peace Park: the Peace Statue.
+
+## Lugares destacados
+
+- Jardín Glover: casas occidentales de finales de Edo y vistas al puerto.
+- Iglesia de Ōura: una de las iglesias más antiguas de Japón, Tesoro Nacional.
+- Dejima: la factoría holandesa reconstruida.
+- Monte Inasa: una vista nocturna entre las 'nuevas tres grandes del mundo'.
+- Museo de la Bomba Atómica y Parque de la Paz: la Estatua de la Paz.
+
 ## 歴史・背景
 
 出島は1636年に築造され、鎖国下で西洋（オランダ）との唯一の貿易窓口となった。大浦天主堂は1864年建立で、1865年に潜伏キリシタンが信仰を告白した。1945年8月9日に原爆が投下された。

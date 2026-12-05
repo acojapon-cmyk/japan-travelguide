@@ -7,6 +7,27 @@ order: 9
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- 砂むし会館「砂楽」：浴衣を着て温かい砂に埋まる体験。
+- 摺ヶ浜の海岸：海辺で砂むしを体験できる。
+- 知林ヶ島：干潮時に砂の道でつながる島。
+- 開聞岳と池田湖：「薩摩富士」と大きなカルデラ湖。
+
+## Highlights
+
+- Saraku sand-bath hall: wear a yukata and be buried in warm sand.
+- Surigahama beach: the sand baths are right by the sea.
+- Chirin-ga-shima: an island linked by a sandbar at low tide.
+- Mt. Kaimon & Lake Ikeda: the 'Satsuma Fuji' and a large caldera lake.
+
+## Lugares destacados
+
+- Sala de baños de arena Saraku: con yukata, enterrarse en arena caliente.
+- Playa de Surigahama: los baños de arena están junto al mar.
+- Chirin-ga-shima: isla unida por un banco de arena con marea baja.
+- Monte Kaimon y lago Ikeda: el 'Fuji de Satsuma' y un gran lago de caldera.
+
 ## 歴史・背景
 
 地熱で温まった海辺の砂に埋まる、地元ならではの入浴文化。

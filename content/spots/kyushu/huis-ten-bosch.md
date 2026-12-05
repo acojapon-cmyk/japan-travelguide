@@ -7,6 +7,27 @@ order: 8
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- オランダの街並み：運河と風車、レンガの建物を再現したテーマパーク。
+- 花のイベント：春のチューリップなど季節の花。
+- 光の王国：冬を中心とした大規模なイルミネーション。
+- アトラクション・ホテル：パーク内に宿泊施設もある。
+
+## Highlights
+
+- Dutch townscape: a theme park recreating canals, windmills and brick buildings.
+- Flower events: tulips in spring and other seasonal flowers.
+- Kingdom of Light: large-scale illuminations, especially in winter.
+- Attractions & hotels: there are hotels inside the park.
+
+## Lugares destacados
+
+- Paisaje holandés: un parque temático que recrea canales, molinos y edificios de ladrillo.
+- Eventos de flores: tulipanes en primavera y otras flores de temporada.
+- Reino de la Luz: grandes iluminaciones, sobre todo en invierno.
+- Atracciones y hoteles: hay hoteles dentro del parque.
+
 ## 歴史・背景
 
 1992年開業。江戸時代にオランダと交流した長崎の歴史を背景に、オランダの街並みを再現したテーマパーク。

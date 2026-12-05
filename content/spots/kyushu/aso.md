@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 中岳火口：噴煙を上げる活火山の火口（火山活動により立入規制あり）。
+- 草千里ヶ浜：草原と池、乗馬体験。
+- 大観峰：外輪山からカルデラと阿蘇五岳を一望。
+- 阿蘇神社：熊本地震後に復旧した楼門。
+
+## Highlights
+
+- Nakadake crater: an active, smoking crater (access is restricted depending on volcanic activity).
+- Kusasenri: grassland with a pond and horseback riding.
+- Daikanbō: a viewpoint on the outer rim overlooking the caldera and Aso's five peaks.
+- Aso Shrine: its tower gate restored after the Kumamoto earthquakes.
+
+## Lugares destacados
+
+- Cráter Nakadake: un cráter activo que humea (el acceso se restringe según la actividad volcánica).
+- Kusasenri: pradera con un estanque y paseos a caballo.
+- Daikanbō: mirador en el borde exterior con vista de la caldera y los cinco picos de Aso.
+- Santuario de Aso: su puerta restaurada tras los terremotos de Kumamoto.
+
 ## 歴史・背景
 
 世界最大級のカルデラ（東西約18km、南北約25km）を持つ火山地帯。草原は野焼きなど人の手で維持されてきた。

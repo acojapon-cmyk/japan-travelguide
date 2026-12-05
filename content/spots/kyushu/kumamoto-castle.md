@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- 天守閣：熊本地震から復旧し、内部は展示施設として公開。
+- 特別見学通路：高い位置から復旧工事の様子を見られる通路。
+- 武者返しの石垣：上に行くほど反り返る石垣。
+- 桜の馬場 城彩苑：城のふもとの飲食・土産店と歴史施設。
+
+## Highlights
+
+- Main keep: restored after the Kumamoto earthquakes, with exhibits inside.
+- Special viewing walkway: an elevated path showing the ongoing restoration work.
+- Musha-gaeshi walls: stone walls that curve outward toward the top.
+- Sakuranobaba Jōsaien: restaurants, shops and a history center below the castle.
+
+## Lugares destacados
+
+- Torreón principal: restaurado tras los terremotos de Kumamoto, con exposiciones dentro.
+- Pasarela especial: un camino elevado para ver las obras de restauración.
+- Muros musha-gaeshi: muros de piedra que se curvan hacia fuera en lo alto.
+- Sakuranobaba Jōsaien: restaurantes, tiendas y un centro de historia al pie del castillo.
+
 ## 歴史・背景
 
 1607年に加藤清正が完成させた名城。2016年の熊本地震で大きな被害を受けたが、復旧が進み、天守閣は2021年に復旧が完了した。
