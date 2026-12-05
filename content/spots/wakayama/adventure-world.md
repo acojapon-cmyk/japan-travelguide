@@ -7,6 +7,27 @@ order: 5
 kids: 子ども・家族
 ---
 
+## 主な見どころ
+
+- マリンワールド：イルカのショー。
+- サファリワールド：ケニア号（列車型の乗り物）やバスで草食・肉食動物を間近に。
+- ふれあい広場：動物とのふれあい。
+- 白浜温泉：近くの温泉地と合わせて泊まりで楽しめる。
+
+## Highlights
+
+- Marine World: dolphin shows.
+- Safari World: see herbivores and carnivores up close from the Kenya-gō train or buses.
+- Petting areas: get close to animals.
+- Shirahama Onsen: combine with the nearby hot-spring town for an overnight stay.
+
+## Lugares destacados
+
+- Marine World: espectáculos de delfines.
+- Safari World: ver herbívoros y carnívoros de cerca desde el tren Kenya-gō o autobuses.
+- Zonas de contacto: acercarse a los animales.
+- Shirahama Onsen: combinar con el pueblo termal cercano para pasar la noche.
+
 ## 歴史・背景
 
 白浜にある、動物園・水族館・遊園地が一体になったテーマパーク。1978年に開園。

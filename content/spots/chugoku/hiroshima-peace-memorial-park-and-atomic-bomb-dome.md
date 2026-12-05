@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 原爆ドーム：被爆した建物を保存。世界遺産。
+- 広島平和記念資料館：被爆の実相を伝える資料館。
+- 原爆死没者慰霊碑：平和の灯と原爆ドームを一直線に望む。
+- 原爆の子の像：千羽鶴が捧げられる像（佐々木禎子さんの物語）。
+
+## Highlights
+
+- Atomic Bomb Dome: a preserved building hit by the bomb, a World Heritage site.
+- Hiroshima Peace Memorial Museum: conveys the reality of the bombing.
+- Cenotaph for the A-bomb Victims: aligned with the Peace Flame and the Dome.
+- Children's Peace Monument: offered thousands of paper cranes (the story of Sadako Sasaki).
+
+## Lugares destacados
+
+- Cúpula de la Bomba Atómica: edificio alcanzado por la bomba, conservado, Patrimonio Mundial.
+- Museo Memorial de la Paz de Hiroshima: muestra la realidad del bombardeo.
+- Cenotafio de las víctimas: alineado con la Llama de la Paz y la Cúpula.
+- Monumento a la Paz de los Niños: rodeado de miles de grullas de papel (la historia de Sadako Sasaki).
+
 ## 歴史・背景
 
 1945年8月6日、世界で初めて実戦で原子爆弾が投下された。原爆ドームは旧広島県産業奨励館（1915年完成）で、被爆の姿を保存し、1996年に世界遺産に登録された。

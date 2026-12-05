@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 龍源寺間歩：一般公開されている坑道。
+- 大森の町並み：代官所跡や商家が並ぶ鉱山町。
+- 石見銀山世界遺産センター：銀山の歴史と技術を紹介。
+- 大久保間歩：ガイドツアーで入る大規模な坑道（予約制・期間限定）。
+
+## Highlights
+
+- Ryūgenji Mabu: a mine shaft open to the public.
+- Ōmori town: a mining town of the magistrate's office site and merchant houses.
+- Iwami Ginzan World Heritage Center: the mine's history and technology.
+- Ōkubo Mabu: a large shaft entered on guided tours (reservation, seasonal).
+
+## Lugares destacados
+
+- Ryūgenji Mabu: un túnel de mina abierto al público.
+- Pueblo de Ōmori: ciudad minera con la antigua oficina del magistrado y casas de comerciantes.
+- Centro del Patrimonio Mundial de Iwami Ginzan: historia y técnica de la mina.
+- Ōkubo Mabu: un gran túnel con visitas guiadas (con reserva, por temporada).
+
 ## 歴史・背景
 
 1526年に発見され、16〜17世紀に世界の銀の産出の大きな部分を担ったとされる。2007年に世界遺産に登録。自然環境への負荷が小さい採掘が評価された。

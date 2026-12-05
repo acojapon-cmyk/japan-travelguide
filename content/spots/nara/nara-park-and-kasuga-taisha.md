@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- 奈良の鹿：約1,300頭の鹿。鹿せんべいをあげられる（かむ・押すことがあるので注意）。
+- 春日大社：朱色の社殿と約3,000基の灯籠。
+- 若草山：山頂から奈良の街を一望。1月の山焼き。
+- 奈良国立博物館：仏教美術の博物館。秋の正倉院展。
+
+## Highlights
+
+- Nara's deer: about 1,300 deer; you can feed them shika-senbei (they may nip or push).
+- Kasuga Taisha: vermilion halls and about 3,000 lanterns.
+- Mt. Wakakusa: a view over Nara from the top; the grass is burned in January.
+- Nara National Museum: Buddhist art, with the Shōsōin exhibition in autumn.
+
+## Lugares destacados
+
+- Los ciervos de Nara: unos 1.300; se les pueden dar galletas shika-senbei (a veces muerden o empujan).
+- Kasuga Taisha: pabellones bermellón y unos 3.000 faroles.
+- Monte Wakakusa: vista de Nara desde la cima; la hierba se quema en enero.
+- Museo Nacional de Nara: arte budista, con la exposición del Shōsōin en otoño.
+
 ## 歴史・背景
 
 奈良公園は明治時代に整備された広い公園で、約1000頭の鹿が暮らす。春日大社は768年の創建と伝わり、鹿は神の使いとされてきた。

@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 祖谷のかずら橋：シラクチカズラで編んだ長さ45mのつり橋。
+- 琵琶の滝：かずら橋のすぐそばの滝。
+- 大歩危・小歩危：渓谷の遊覧船。
+- 奥祖谷二重かずら橋：さらに奥にある男橋・女橋。
+
+## Highlights
+
+- Iya Vine Bridge: a 45-m suspension bridge woven from vines.
+- Biwa Falls: a waterfall right next to the bridge.
+- Ōboke & Koboke: sightseeing boats through the gorge.
+- Oku-Iya Double Vine Bridges: the 'husband and wife' bridges farther up the valley.
+
+## Lugares destacados
+
+- Puente de lianas de Iya: puente colgante de 45 m tejido con lianas.
+- Cascada Biwa: justo al lado del puente.
+- Ōboke y Koboke: barcos turísticos por la garganta.
+- Puentes dobles de lianas de Oku-Iya: los puentes 'marido y mujer', más arriba en el valle.
+
 ## 歴史・背景
 
 山深い祖谷渓に架かるつる橋。平家の落人が追っ手から逃れるため、切り落としやすい植物の橋にしたという伝承がある。

@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 大仏殿：世界最大級の木造建築。
+- 奈良の大仏（盧舎那仏）：高さ約15mの銅造の仏像。
+- 柱の穴くぐり：大仏の鼻の穴と同じ大きさとされる穴。
+- 南大門・二月堂：運慶・快慶の金剛力士像と、奈良の街を見渡す二月堂の舞台。
+
+## Highlights
+
+- Great Buddha Hall: one of the largest wooden buildings in the world.
+- Great Buddha (Vairocana): a bronze statue about 15 m tall.
+- Pillar hole: said to be the size of the Buddha's nostril; crawling through brings luck.
+- Nandaimon & Nigatsudō: the guardian statues by Unkei and Kaikei, and Nigatsudō's veranda overlooking Nara.
+
+## Lugares destacados
+
+- Pabellón del Gran Buda: uno de los mayores edificios de madera del mundo.
+- Gran Buda (Vairocana): estatua de bronce de unos 15 m.
+- Agujero del pilar: del tamaño de la nariz del Buda, según se dice; pasar por él trae suerte.
+- Nandaimon y Nigatsudō: las estatuas guardianas de Unkei y Kaikei, y la terraza del Nigatsudō sobre Nara.
+
 ## 歴史・背景
 
 8世紀に聖武天皇が国を守るために建立を始め、752年に大仏の開眼供養が行われた。大仏殿は戦火で焼け、現在の建物は1709年に再建されたもので、創建時より小さい。

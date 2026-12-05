@@ -7,6 +7,27 @@ order: 8
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- 馬の背：高さ約47mの砂の丘。頂上から日本海を望む。
+- 風紋：風が砂に描く模様。
+- らくだ・サンドボード・パラグライダー：砂丘のアクティビティ。
+- 砂の美術館：砂で作る巨大な彫刻の展示（テーマは毎年変わる）。
+
+## Highlights
+
+- Uma-no-se: a sand ridge about 47 m high, with views of the Sea of Japan.
+- Fūmon: ripple patterns drawn in the sand by the wind.
+- Camels, sandboarding & paragliding: dune activities.
+- Sand Museum: giant sand sculptures (the theme changes each year).
+
+## Lugares destacados
+
+- Uma-no-se: una cresta de arena de unos 47 m con vista al mar de Japón.
+- Fūmon: ondas que el viento dibuja en la arena.
+- Camellos, sandboard y parapente: actividades en las dunas.
+- Museo de Arena: enormes esculturas de arena (el tema cambia cada año).
+
 ## 歴史・背景
 
 日本海沿いに広がる日本最大級の砂丘。長い年月をかけて砂が海岸に積もってできた。

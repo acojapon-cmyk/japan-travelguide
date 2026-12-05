@@ -7,6 +7,27 @@ order: 9
 kids: 若者
 ---
 
+## 主な見どころ
+
+- 千光寺と坂の町：ロープウェイで登り、尾道水道を見下ろす。
+- 猫の細道：猫と小さな店が並ぶ路地。
+- しまなみ海道サイクリング：尾道〜今治の約70km。橋を自転車で渡る。
+- 因島・生口島：レモンや瀬戸田の町並みと耕三寺。
+
+## Highlights
+
+- Senkō-ji & the hillside town: take the ropeway up and look down on the Onomichi Channel.
+- Cat Alley: a lane of cats and small shops.
+- Shimanami Kaidō cycling: about 70 km from Onomichi to Imabari, crossing bridges by bike.
+- Innoshima & Ikuchijima: lemons, the Setoda townscape and Kōsan-ji temple.
+
+## Lugares destacados
+
+- Senkō-ji y la ciudad en ladera: subir en teleférico y ver el canal de Onomichi.
+- Callejón de los Gatos: callejón de gatos y tiendas pequeñas.
+- Ciclismo por el Shimanami Kaidō: unos 70 km de Onomichi a Imabari, cruzando puentes en bici.
+- Innoshima e Ikuchijima: limones, el pueblo de Setoda y el templo Kōsan-ji.
+
 ## 歴史・背景
 
 広島県尾道から愛媛県今治まで、瀬戸内の島々を橋でつなぐ道（1999年全通）。サイクリングの人気コース。

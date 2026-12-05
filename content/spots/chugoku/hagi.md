@@ -7,6 +7,27 @@ order: 5
 kids: 
 ---
 
+## 主な見どころ
+
+- 萩城下町：武家屋敷や白壁・なまこ壁の町並み。
+- 松下村塾（松陰神社）：吉田松陰が若者を教えた塾。世界遺産。
+- 萩反射炉：明治日本の産業革命遺産の一つ。
+- 萩焼：やわらかな色の焼き物。窯元で作陶体験も。
+
+## Highlights
+
+- Hagi castle town: samurai houses and white and namako-patterned walls.
+- Shōka Sonjuku (Shōin Shrine): the school where Yoshida Shōin taught young men, a World Heritage site.
+- Hagi Reverberatory Furnace: part of the Meiji Industrial Revolution World Heritage.
+- Hagi ware: softly colored pottery, with hands-on pottery at kilns.
+
+## Lugares destacados
+
+- Ciudad castillo de Hagi: casas samuráis y muros blancos con dibujo namako.
+- Shōka Sonjuku (santuario Shōin): la escuela donde Yoshida Shōin enseñaba a los jóvenes, Patrimonio Mundial.
+- Horno de reverbero de Hagi: parte del Patrimonio Mundial de la Revolución Industrial Meiji.
+- Cerámica de Hagi: de colores suaves, con talleres en los hornos.
+
 ## 歴史・背景
 
 毛利氏の城下町。幕末に吉田松陰の松下村塾から高杉晋作・伊藤博文らが育ち、明治維新を動かした。「明治日本の産業革命遺産」（2015年登録）の一部。

@@ -7,6 +7,27 @@ order: 6
 kids: 
 ---
 
+## 主な見どころ
+
+- 倉敷川の柳並木：白壁となまこ壁の蔵屋敷。
+- くらしき川舟流し：小舟で川をめぐる。
+- 大原美術館：1930年開館の日本初の西洋美術中心の私立美術館。
+- 倉敷アイビースクエア：紡績工場を活用した施設。デニムの店も。
+
+## Highlights
+
+- Willows along the Kurashiki River: storehouses with white and namako-patterned walls.
+- Kurashiki river boat: a small boat ride along the canal.
+- Ōhara Museum of Art: opened in 1930, Japan's first private museum centered on Western art.
+- Kurashiki Ivy Square: a former spinning mill, plus denim shops nearby.
+
+## Lugares destacados
+
+- Sauces del río Kurashiki: almacenes con muros blancos y dibujo namako.
+- Barca del río Kurashiki: paseo en barca por el canal.
+- Museo de Arte Ōhara: abierto en 1930, el primer museo privado de Japón centrado en arte occidental.
+- Kurashiki Ivy Square: una antigua hilandería, con tiendas de tela vaquera cerca.
+
 ## 歴史・背景
 
 江戸時代に幕府直轄領として栄え、蔵と白壁、柳並木の町並みが残る。のち紡績で栄え、1930年に大原美術館が開館した。

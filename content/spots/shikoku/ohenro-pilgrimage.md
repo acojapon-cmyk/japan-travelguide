@@ -7,6 +7,27 @@ order: 1
 kids: 
 ---
 
+## 主な見どころ
+
+- 第1番札所 霊山寺（徳島）：お遍路の出発点。白衣や金剛杖などの道具がそろう。
+- お接待：地元の人が遍路にお茶や食べ物をふるまう文化。
+- 納経帳：札所ごとに朱印と墨書をいただく。
+- 区切り打ち：全行程約1,400kmを、数回に分けて回る方法もある。
+
+## Highlights
+
+- Temple 1, Ryōzen-ji (Tokushima): the starting point, where you can get the white robe, staff and other gear.
+- Osettai: the custom of locals offering tea or food to pilgrims.
+- Nōkyōchō: a book for collecting a stamp and calligraphy at each temple.
+- Kugiri-uchi: you can split the whole route of about 1,400 km into several trips.
+
+## Lugares destacados
+
+- Templo 1, Ryōzen-ji (Tokushima): el punto de partida, donde se consigue la túnica blanca, el bastón y otros útiles.
+- Osettai: la costumbre local de ofrecer té o comida a los peregrinos.
+- Nōkyōchō: libro para reunir un sello y una caligrafía en cada templo.
+- Kugiri-uchi: se puede dividir la ruta completa de unos 1.400 km en varios viajes.
+
 ## 歴史・背景
 
 平安時代初期の僧・空海（弘法大師）ゆかりの88の寺を巡る巡礼。全行程は約1,200km以上。白衣・菅笠・金剛杖の遍路姿で歩く人が今もいる。

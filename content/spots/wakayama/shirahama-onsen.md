@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 白良浜：白い砂浜の海水浴場。
+- 崎の湯：太平洋の目の前の露天風呂。
+- 円月島：中央に穴の開いた島。夕日の名所。
+- 三段壁・千畳敷：断崖と岩畳の海岸景観。
+
+## Highlights
+
+- Shirarahama Beach: a white-sand swimming beach.
+- Saki-no-yu: an open-air bath facing the Pacific.
+- Engetsu Island: an island with a hole in the middle, famous for sunsets.
+- Sandanbeki & Senjōjiki: cliffs and rock terraces along the coast.
+
+## Lugares destacados
+
+- Playa Shirarahama: playa de arena blanca.
+- Saki-no-yu: baño al aire libre frente al Pacífico.
+- Isla Engetsu: isla con un agujero en el centro, famosa por los atardeceres.
+- Sandanbeki y Senjōjiki: acantilados y terrazas de roca en la costa.
+
 ## 歴史・背景
 
 日本三古湯の一つとされ、約1300年前から知られると伝わる。海沿いの景色が美しく、白い砂浜と温泉の組み合わせが人気。

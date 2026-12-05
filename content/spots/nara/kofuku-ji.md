@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- 国宝館：阿修羅像をはじめ多くの国宝の仏像を展示。
+- 五重塔：高さ約50mの塔。現在は約120年ぶりの大規模修理中（見え方を事前に確認）。
+- 中金堂：2018年に再建された中心の建物。
+- 東金堂：国宝の建物と仏像。
+
+## Highlights
+
+- National Treasure Museum: many National Treasure statues, including the famous Ashura.
+- Five-story pagoda: about 50 m tall, now under its first major repair in about 120 years (check what is visible).
+- Central Golden Hall: the main hall, rebuilt in 2018.
+- Eastern Golden Hall: a National Treasure building with Buddhist statues.
+
+## Lugares destacados
+
+- Museo de Tesoros Nacionales: muchas estatuas Tesoro Nacional, como el famoso Ashura.
+- Pagoda de cinco pisos: unos 50 m, ahora en su primera gran restauración en unos 120 años (consultar qué se puede ver).
+- Pabellón Dorado Central: el pabellón principal, reconstruido en 2018.
+- Pabellón Dorado Oriental: edificio Tesoro Nacional con estatuas budistas.
+
 ## 歴史・背景
 
 藤原氏の氏寺として710年の平城京遷都のころに現在地へ移された。五重塔は1426年ごろの再建で、阿修羅像（国宝）で知られる。

@@ -7,6 +7,27 @@ order: 6
 kids: 
 ---
 
+## 主な見どころ
+
+- 奈良町の格子の家：町家の暮らしを見られる無料施設。
+- 元興寺：世界遺産。飛鳥時代の瓦が今も屋根に残る。
+- 庚申さん（身代わり猿）：軒先に吊るされた赤いお守り。
+- 町家カフェ・雑貨店：古い町家を活かした店。
+
+## Highlights
+
+- Naramachi Kōshi-no-ie: a free house showing traditional townhouse life.
+- Gangō-ji: World Heritage; Asuka-period tiles remain on its roof.
+- Kōshin-san (migawari-zaru): red monkey charms hung from the eaves.
+- Townhouse cafés & shops: shops in renovated machiya.
+
+## Lugares destacados
+
+- Naramachi Kōshi-no-ie: casa gratuita que muestra la vida en una casa tradicional.
+- Gangō-ji: Patrimonio Mundial; aún conserva tejas del periodo Asuka.
+- Kōshin-san (migawari-zaru): amuletos rojos de mono colgados de los aleros.
+- Cafés y tiendas en machiya: negocios en casas antiguas rehabilitadas.
+
 ## 歴史・背景
 
 奈良の旧市街で、元興寺の境内を中心に、江戸〜明治期の町家が残る。

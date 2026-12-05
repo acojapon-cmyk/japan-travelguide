@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- 大鳥居：海に立つ朱色の鳥居。干潮時は歩いて近づける。
+- 厳島神社の回廊：満潮時は海に浮かぶように見える社殿。
+- 弥山：ロープウェイと登山で山頂へ。瀬戸内海の眺め。
+- 表参道商店街：もみじ饅頭と焼き牡蠣。
+
+## Highlights
+
+- Great torii: the vermilion gate standing in the sea; walk up to it at low tide.
+- Itsukushima Shrine corridors: the shrine seems to float at high tide.
+- Mt. Misen: ropeway and hiking to the summit, with views of the Seto Inland Sea.
+- Omotesandō shopping street: momiji-manjū cakes and grilled oysters.
+
+## Lugares destacados
+
+- Gran torii: la puerta bermellón en el mar; con marea baja se llega a pie.
+- Corredores del santuario Itsukushima: con marea alta parece flotar.
+- Monte Misen: teleférico y caminata hasta la cima, con vistas al mar Interior de Seto.
+- Calle Omotesandō: pastelitos momiji-manjū y ostras a la parrilla.
+
 ## 歴史・背景
 
 6世紀末の創建と伝わる。12世紀に平清盛が、海上に浮かぶ現在の社殿群を整えた。1996年に世界遺産に登録。島全体が信仰の対象とされてきた。

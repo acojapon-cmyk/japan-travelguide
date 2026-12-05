@@ -7,6 +7,27 @@ order: 6
 kids: 子ども・若者
 ---
 
+## 主な見どころ
+
+- 渦潮観潮船：船で渦潮を間近に見る。大潮の時期が見ごろ。
+- 渦の道：大鳴門橋の橋桁の中の遊歩道。ガラス床から渦を見下ろす。
+- 大塚国際美術館：世界の名画を陶板で原寸再現。
+- 鳴門金時・鳴門わかめ：地元の名産。
+
+## Highlights
+
+- Whirlpool boats: see the whirlpools up close; best during spring tides.
+- Uzu-no-michi: a walkway inside the Ōnaruto Bridge with glass floors above the whirlpools.
+- Otsuka Museum of Art: full-size ceramic reproductions of world masterpieces.
+- Naruto kintoki & Naruto wakame: local sweet potatoes and seaweed.
+
+## Lugares destacados
+
+- Barcos de los remolinos: verlos de cerca; mejor en mareas vivas.
+- Uzu-no-michi: pasarela dentro del puente Ōnaruto con suelo de vidrio sobre los remolinos.
+- Museo de Arte Otsuka: reproducciones en cerámica a tamaño real de obras maestras del mundo.
+- Naruto kintoki y Naruto wakame: boniatos y algas locales.
+
 ## 歴史・背景
 
 鳴門海峡は潮の満ち引きで速い流れが生まれ、最大で直径20m前後の渦ができる。

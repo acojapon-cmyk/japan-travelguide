@@ -7,6 +7,27 @@ order: 2
 kids: 
 ---
 
+## 主な見どころ
+
+- 熊野本宮大社と大斎原の大鳥居：高さ約34mの日本一の大鳥居。
+- 熊野速玉大社：朱色の社殿と、御神木のナギ。
+- 熊野那智大社・青岸渡寺：三重塔と那智の滝を一緒に望む景色。
+- 那智の滝：落差133mの日本一の名瀑。
+
+## Highlights
+
+- Kumano Hongū Taisha & Ōyunohara's torii: Japan's largest torii, about 34 m tall.
+- Kumano Hayatama Taisha: vermilion halls and a sacred nagi tree.
+- Kumano Nachi Taisha & Seiganto-ji: the classic view of the pagoda with Nachi Falls.
+- Nachi Falls: Japan's tallest single-drop waterfall at 133 m.
+
+## Lugares destacados
+
+- Kumano Hongū Taisha y el torii de Ōyunohara: el torii más grande de Japón, de unos 34 m.
+- Kumano Hayatama Taisha: pabellones bermellón y un árbol sagrado nagi.
+- Kumano Nachi Taisha y Seiganto-ji: la vista clásica de la pagoda con la cascada de Nachi.
+- Cascada de Nachi: la mayor caída única de Japón, 133 m.
+
 ## 歴史・背景
 
 熊野本宮大社・熊野速玉大社・熊野那智大社の総称。古くから信仰を集め、貴族や庶民が参詣した。2004年に世界遺産に登録。那智の滝は落差約133mで、一段の滝として日本一とされる。

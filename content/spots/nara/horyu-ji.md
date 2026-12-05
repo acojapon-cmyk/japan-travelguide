@@ -7,6 +7,27 @@ order: 4
 kids: 
 ---
 
+## 主な見どころ
+
+- 西院伽藍：現存する世界最古の木造建築群とされる金堂・五重塔。
+- 大宝蔵院：百済観音像や玉虫厨子など国宝を展示。
+- 夢殿：聖徳太子を偲ぶ八角形の堂（東院伽藍）。
+- 中宮寺：隣にある寺。弥勒菩薩半跏思惟像。
+
+## Highlights
+
+- Western precinct: the Kondō and five-story pagoda, considered the world's oldest surviving wooden buildings.
+- Daihōzōin: National Treasures such as the Kudara Kannon and the Tamamushi Shrine.
+- Yumedono: an octagonal hall honoring Prince Shōtoku (Eastern precinct).
+- Chūgū-ji: the neighboring temple, with a pensive Maitreya statue.
+
+## Lugares destacados
+
+- Recinto occidental: el Kondō y la pagoda de cinco pisos, considerados los edificios de madera más antiguos del mundo.
+- Daihōzōin: Tesoros Nacionales como el Kannon de Kudara y el relicario Tamamushi.
+- Yumedono: pabellón octogonal en honor del príncipe Shōtoku (recinto oriental).
+- Chūgū-ji: el templo vecino, con una estatua de Maitreya pensativo.
+
 ## 歴史・背景
 
 607年に聖徳太子が創建したと伝わる。現存する世界最古級の木造建築群があり、1993年に日本初の世界遺産（文化遺産）として登録された。

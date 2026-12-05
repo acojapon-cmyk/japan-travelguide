@@ -7,6 +7,27 @@ order: 3
 kids: 
 ---
 
+## 主な見どころ
+
+- 天守：徳川御三家・紀州徳川家の城。最上階から和歌山市街と紀ノ川を望む。
+- 紅葉渓庭園（西之丸庭園）：池泉回遊式の大名庭園。
+- 御橋廊下：傾斜のある屋根付きの橋を復元。
+- 桜：春は城内が桜の名所。
+
+## Highlights
+
+- Keep: the castle of the Kishū Tokugawa, one of the three senior Tokugawa branches; views of the city and Kii River from the top.
+- Momijidani Garden (Nishinomaru Garden): a daimyō stroll garden with a pond.
+- Ohashi-rōka: a reconstructed sloping covered bridge.
+- Cherry blossoms: the castle grounds are a spring cherry-blossom spot.
+
+## Lugares destacados
+
+- Torreón: el castillo de los Tokugawa de Kishū, una de las tres ramas principales; vistas de la ciudad y el río Kii.
+- Jardín Momijidani (jardín Nishinomaru): jardín de paseo de un daimio con estanque.
+- Ohashi-rōka: puente cubierto inclinado reconstruido.
+- Cerezos: el recinto es un lugar de cerezos en primavera.
+
 ## 歴史・背景
 
 1585年に豊臣秀吉の弟・秀長の命で築城が始まった。江戸時代には徳川御三家の一つ、紀州徳川家の居城となり、8代将軍の徳川吉宗はこの藩の出身。

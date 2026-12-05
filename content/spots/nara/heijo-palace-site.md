@@ -7,6 +7,27 @@ order: 5
 kids: 
 ---
 
+## 主な見どころ
+
+- 第一次大極殿：復原された天皇の儀式の建物。
+- 朱雀門：都の正門を復原。前に広場。
+- 平城宮跡歴史公園・遣唐使船：復原された遣唐使船の展示。
+- 平城宮跡資料館：発掘された木簡や遺物を展示。
+
+## Highlights
+
+- Former Audience Hall (Daigokuden): a reconstruction of the hall for imperial ceremonies.
+- Suzakumon Gate: the reconstructed main gate of the capital, with a plaza in front.
+- Heijō Palace Historical Park & envoy ship: a reconstructed ship of the missions to Tang China.
+- Heijō Palace Site Museum: excavated wooden tablets and artifacts.
+
+## Lugares destacados
+
+- Antigua Sala de Audiencias (Daigokuden): reconstrucción de la sala de ceremonias imperiales.
+- Puerta Suzakumon: la puerta principal reconstruida de la capital, con una plaza delante.
+- Parque Histórico del Palacio Heijō y barco de embajadores: reconstrucción de un barco de las misiones a la China Tang.
+- Museo del Palacio Heijō: tablillas de madera y objetos excavados.
+
 ## 歴史・背景
 
 710年に都が置かれた平城京の中心部の跡。2010年には遷都1300年を記念して、大極殿が復元された。
