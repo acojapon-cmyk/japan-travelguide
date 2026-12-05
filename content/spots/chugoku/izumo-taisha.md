@@ -1,0 +1,32 @@
+---
+name_ja: 出雲大社（島根）
+name_en: Izumo Taisha (Shimane)
+name_es: Izumo Taisha (Shimane)
+region: chugoku
+order: 3
+kids: 
+---
+
+## 歴史・背景
+
+日本神話で、大国主命が国を譲る代わりに建てられた社と伝わる。縁結びの神として知られ、旧暦10月は全国の神が集まる「神在月」とされる。
+
+## History & background
+
+In Japanese mythology, said to have been built for Ōkuninushi in return for his yielding the land. Known as a god of matchmaking; in the tenth month of the old calendar, gods from all over Japan are said to gather ("Kamiarizuki").
+
+## Historia y contexto
+
+En la mitología japonesa, se dice que se construyó para Ōkuninushi a cambio de que cediera la tierra. Es conocido como dios de los matrimonios; en el décimo mes del calendario antiguo se dice que se reúnen aquí los dioses de todo Japón ("Kamiarizuki").
+
+## 外国人向けの説明ポイント
+
+巨大な注連縄。参拝は他の多くの神社と違い「二礼四拍手一礼」。神話と神道の世界観を説明できる。
+
+## Points to explain to foreign visitors
+
+A huge shimenawa rope. Unlike most shrines, worship here is "two bows, four claps, one bow." You can explain mythology and the Shinto worldview.
+
+## Puntos de explicación para visitantes extranjeros
+
+Una enorme soga shimenawa. A diferencia de la mayoría de santuarios, se reza con "dos reverencias, cuatro palmadas y una reverencia". Permite explicar la mitología y la visión sintoísta del mundo.

@@ -1,0 +1,32 @@
+---
+name_ja: 四万十川（高知）
+name_en: Shimanto River (Kōchi)
+name_es: Río Shimanto (Kōchi)
+region: shikoku
+order: 7
+kids: 子ども・若者
+---
+
+## 歴史・背景
+
+「日本最後の清流」とも呼ばれる四国最長の川。本流にダムがないことが特徴。
+
+## History & background
+
+Called "Japan's last clear stream," it is Shikoku's longest river. Its main stream has no dams.
+
+## Historia y contexto
+
+Llamado "el último río cristalino de Japón", es el más largo de Shikoku. Su cauce principal no tiene presas.
+
+## 外国人向けの説明ポイント
+
+カヌーや川遊び、沈下橋の散策。自然と暮らしの共生を体験できる。
+
+## Points to explain to foreign visitors
+
+Canoeing, river play, and strolling over the chinka-bashi (submersible bridges). Experience coexistence of nature and daily life.
+
+## Puntos de explicación para visitantes extranjeros
+
+Piragüismo, juegos en el río y paseos por los puentes sumergibles (chinka-bashi). Permite vivir la convivencia entre naturaleza y vida cotidiana.

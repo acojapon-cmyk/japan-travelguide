@@ -1,0 +1,15 @@
+{
+  "title": {
+    "ja": "日本 地域別観光ガイド",
+    "en": "Japan Regional Travel Guide",
+    "es": "Guía turística de Japón por regiones"
+  },
+  "areas": [
+    { "key": "hokkaido-tohoku", "ja": "北海道・東北", "en": "Hokkaido & Tōhoku", "es": "Hokkaido y Tōhoku", "color": "#4a90c2" },
+    { "key": "kanto", "ja": "関東", "en": "Kantō", "es": "Kantō", "color": "#d9822b" },
+    { "key": "chubu", "ja": "中部（北陸・東海）", "en": "Chūbu (Hokuriku & Tōkai)", "es": "Chūbu (Hokuriku y Tōkai)", "color": "#3f9e6e" },
+    { "key": "kansai", "ja": "関西", "en": "Kansai", "es": "Kansai", "color": "#b5485d" },
+    { "key": "chugoku-shikoku", "ja": "中国・四国", "en": "Chūgoku & Shikoku", "es": "Chūgoku y Shikoku", "color": "#8a6bbf" },
+    { "key": "kyushu", "ja": "九州", "en": "Kyushu", "es": "Kyushu", "color": "#c9a227" }
+  ]
+}
