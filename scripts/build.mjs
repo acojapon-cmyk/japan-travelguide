@@ -280,6 +280,19 @@ function spotItem(s, up) {
         return `<li><a href="regions/${r.key}/"><img src="assets/maps/${r.key}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(r.name)}</span><span class="cnt">${n}</span></a></li>`;
       }).join('') + '</ul></section>';
   }).join('');
+  // 都道府県プルダウン（地図でタップしにくい県用）
+  const ROMA = 'Hokkaido,Aomori,Iwate,Miyagi,Akita,Yamagata,Fukushima,Ibaraki,Tochigi,Gunma,Saitama,Chiba,Tokyo,Kanagawa,Niigata,Toyama,Ishikawa,Fukui,Yamanashi,Nagano,Gifu,Shizuoka,Aichi,Mie,Shiga,Kyoto,Osaka,Hyogo,Nara,Wakayama,Tottori,Shimane,Okayama,Hiroshima,Yamaguchi,Tokushima,Kagawa,Ehime,Kochi,Fukuoka,Saga,Nagasaki,Kumamoto,Oita,Miyazaki,Kagoshima,Okinawa'.split(',');
+  const ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
+  const prefOpts = ROMA.map((en, i) => {
+    const id = String(i + 1), ja = map.prefs[id]?.ja || '';
+    const label = `${ja} / ${en}${ES[en] ? ' / ' + ES[en] : ''}`;
+    let rs = regions.filter(r => r.prefs.includes(id));
+    rs = rs.filter(r => !rs.some(c => c.parent === r.key));
+    if (!rs.length) return `<option disabled>${esc(label)}（準備中 / coming soon / próximamente）</option>`;
+    return rs.map(r => `<option value="regions/${r.key}/">${esc(label)}${rs.length > 1 ? `（${esc(r.name.ja.replace(/（.*?）/g, ''))} / ${esc(r.name.en.replace(/\s*\(.*?\)/g, ''))}）` : ''}</option>`).join('');
+  }).join('');
+  const prefSelect = `<p class="prefsel"><label for="pref">${t3({ ja: '都道府県から選ぶ', en: 'Choose a prefecture', es: 'Elija una prefectura' })}</label>
+<select id="pref" onchange="if(this.value)location.href=this.value"><option value="">— 都道府県 / Prefecture / Prefectura —</option>${prefOpts}</select></p>`;
   const body = `
 <section class="search">
   <label for="q" class="sr">${t3({ ja: '検索', en: 'Search', es: 'Buscar' })}</label>
@@ -290,7 +303,8 @@ function spotItem(s, up) {
 </section>
 <div id="browse">
 <section class="bigmap">${mapSvg([], { links, title: 'Japan' })}
-<p class="small">${t3({ ja: '地図をタップして地域を選べます', en: 'Tap the map to choose a region', es: 'Toque el mapa para elegir una región' })}</p></section>
+<p class="small">${t3({ ja: '地図をタップして地域を選べます', en: 'Tap the map to choose a region', es: 'Toque el mapa para elegir una región' })}</p>
+${prefSelect}</section>
 ${areaHtml}
 <section class="area"><h2>${t3({ ja: 'テーマ別', en: 'By theme', es: 'Por tema' })}</h2><ul class="regions themes">
 <li><a href="onsen/"><img src="assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
