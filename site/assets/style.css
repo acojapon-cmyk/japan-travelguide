@@ -88,3 +88,8 @@ table.tl td .l-ja{font-weight:500}
 table.tl .l-en,table.tl .l-es{color:#555;font-size:.82em;line-height:1.45}
 table.tl .l-en{border-left:3px solid var(--en);padding-left:6px}table.tl .l-es{border-left:3px solid var(--es);padding-left:6px}
 table.tl th.y .l-en,table.tl th.y .l-es{border:0;padding:0;font-weight:400}
+table.tl .tag{display:inline-block;margin-top:6px;font-style:normal;font-size:.68rem;font-weight:700;border-radius:4px;padding:1px 5px;color:#fff;background:#888}
+table.tl .tag span{display:inline;border:0!important;padding:0!important;color:#fff!important;font-size:1em!important}
+table.tl .tag span+span::before{content:" / "}
+table.tl tr.cat-econ .tag{background:#b8860b}table.tl tr.cat-soc .tag{background:#7b5ea7}
+table.tl tr.cat-econ td:not(.w){background:#fffaeb!important}table.tl tr.cat-soc td:not(.w){background:#f6f1fb!important}

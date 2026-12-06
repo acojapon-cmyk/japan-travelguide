@@ -9,6 +9,7 @@ title_es: Cronología de la historia de Japón
 ・「## 時代名（日本語） / 英語 / スペイン語」で時代の見出し。
 ・その下の「期間: 日本語 / 英語 / スペイン語」が時代の年代。
 ・「### 年」で1行（年は日本語・英語・スペイン語に共通。「約3万8000年前」のような文字も可）。
+・「- 分類: 経済」「- 分類: 社会」と書くと、年の下に色付きの小さな札が付きます（省略可）。
 ・行の中に「- 日本:」「- Japan:」「- Japón:」で日本の出来事、
   「- 世界:」「- World:」「- Mundo:」で同じころの世界の主な出来事（なければ省略可）。
 ・世界の出来事の年が違う場合は、文の頭に年を書いてください（例「610年ごろ　…」）。
@@ -117,6 +118,12 @@ title_es: Cronología de la historia de Japón
 - World: 676: Silla unifies the Korean Peninsula.
 - Mundo: 676: Silla unifica la península de Corea.
 
+### 708
+- 分類: 経済
+- 日本: 和同開珎がつくられ、本格的にお金が使われ始める。
+- Japan: Wadō Kaichin coins are minted, and money comes into wider use.
+- Japón: Se acuñan las monedas Wadō Kaichin y el dinero empieza a usarse más.
+
 ## 奈良時代 / Nara period / Período Nara
 期間: 710〜794 / 710–794 / 710–794
 
@@ -127,6 +134,12 @@ title_es: Cronología de la historia de Japón
 - 世界: 711年　イスラム勢力がイベリア半島に進出。
 - World: 711: Muslim forces enter the Iberian Peninsula.
 - Mundo: 711: las fuerzas musulmanas entran en la península ibérica.
+
+### 743
+- 分類: 経済
+- 日本: 墾田永年私財法。開いた土地の私有が認められ、のちの荘園（貴族や寺社の私有地）が広がるもとになる。
+- Japan: A law allows newly cleared land to be owned privately, leading to the spread of private estates (shōen) of nobles and temples.
+- Japón: Una ley permite la propiedad privada de las tierras roturadas, origen de los grandes dominios privados (shōen) de nobles y templos.
 
 ### 752
 - 日本: 東大寺の大仏の開眼供養。753年に唐の僧・鑑真が来日。
@@ -225,6 +238,15 @@ title_es: Cronología de la historia de Japón
 - World: 1368: the Ming dynasty is founded; 1392: the Joseon dynasty begins in Korea.
 - Mundo: 1368: se funda la dinastía Ming; 1392: comienza la dinastía Joseon en Corea.
 
+### 1428
+- 分類: 社会
+- 日本: 正長の土一揆。近江・京都周辺の農民が借金の帳消し（徳政）を求めて立ち上がる。
+- Japan: The Shōchō uprising: peasants around Ōmi and Kyoto rise up demanding cancellation of debts.
+- Japón: La revuelta de Shōchō: los campesinos de Ōmi y Kioto se alzan exigiendo la cancelación de deudas.
+- 世界: 1429年　ジャンヌ・ダルクがオルレアンを解放。
+- World: 1429: Joan of Arc relieves Orléans.
+- Mundo: 1429: Juana de Arco libera Orleans.
+
 ### 1429
 - 日本: 尚巴志が沖縄を統一し、琉球王国ができる。
 - Japan: Shō Hashi unifies Okinawa, founding the Ryūkyū Kingdom.
@@ -240,6 +262,15 @@ title_es: Cronología de la historia de Japón
 - 世界: 1453年　東ローマ帝国が滅亡。1450年ごろ　グーテンベルクの活版印刷。
 - World: 1453: the Byzantine Empire falls; c. 1450: Gutenberg's printing press.
 - Mundo: 1453: cae el Imperio bizantino; c. 1450: la imprenta de Gutenberg.
+
+### 1485・1488
+- 分類: 社会
+- 日本: 山城国一揆（1485年）で武士を追い出し自治。加賀の一向一揆（1488年）では浄土真宗の門徒が約100年にわたり国を治める。
+- Japan: In the Yamashiro uprising (1485) locals expel warriors and govern themselves; in the Kaga Ikkō uprising (1488) followers of Jōdo Shinshū Buddhism rule the province for about a century.
+- Japón: En la revuelta de Yamashiro (1485) los habitantes expulsan a los guerreros y se autogobiernan; en la de Kaga (1488) los seguidores del budismo Jōdo Shinshū gobiernan la provincia durante casi un siglo.
+- 世界: 1479年　スペイン王国が成立。
+- World: 1479: the Kingdom of Spain is formed.
+- Mundo: 1479: se forma el Reino de España.
 
 ### 1543
 - 日本: 種子島にポルトガル人が来て鉄砲が伝わる。
@@ -276,6 +307,15 @@ title_es: Cronología de la historia de Japón
 - World: 1581: the Netherlands declares independence from Spain.
 - Mundo: 1581: los Países Bajos declaran su independencia de España.
 
+### 1582・1588
+- 分類: 経済
+- 日本: 豊臣秀吉が全国で検地（太閤検地）を行い、1588年に刀狩で農民から武器を取り上げる。武士と農民の身分が分かれていく。
+- Japan: Hideyoshi surveys land nationwide (Taikō kenchi) and in 1588 confiscates farmers' weapons ('sword hunt'), separating warriors from farmers.
+- Japón: Hideyoshi realiza un catastro nacional (Taikō kenchi) y en 1588 confisca las armas de los campesinos («caza de espadas»), separando guerreros y campesinos.
+- 世界: 1582年　ローマ教皇がグレゴリオ暦を定める。
+- World: 1582: the Pope introduces the Gregorian calendar.
+- Mundo: 1582: el papa introduce el calendario gregoriano.
+
 ### 1590
 - 日本: 豊臣秀吉が全国を統一。1583年に大坂城を築き、千利休が茶の湯を大成する。
 - Japan: Toyotomi Hideyoshi unifies Japan; he built Osaka Castle from 1583, and Sen no Rikyū perfects the tea ceremony.
@@ -311,6 +351,12 @@ title_es: Cronología de la historia de Japón
 - World: 1620: the Mayflower reaches America; from 1642: the English Civil War.
 - Mundo: 1620: el Mayflower llega a América; desde 1642: la guerra civil inglesa.
 
+### 1642
+- 分類: 社会
+- 日本: 寛永の大飢饉。冷害などで多くの人が亡くなり、幕府は農民を守る政策を進める。
+- Japan: The Kan'ei famine: cold weather and crop failure kill many, and the shogunate adopts policies to protect farmers.
+- Japón: La hambruna de Kan'ei: el frío y las malas cosechas causan muchas muertes, y el shogunato adopta políticas para proteger a los campesinos.
+
 ### 1688
 - 日本: 元禄文化。松尾芭蕉『おくのほそ道』（1689年の旅）、井原西鶴、近松門左衛門。
 - Japan: Genroku culture: Matsuo Bashō's Narrow Road to the Deep North (journey of 1689), Ihara Saikaku and Chikamatsu Monzaemon.
@@ -327,6 +373,12 @@ title_es: Cronología de la historia de Japón
 - World: from the 1760s: the Industrial Revolution begins in Britain.
 - Mundo: desde la década de 1760: comienza la Revolución Industrial en Gran Bretaña.
 
+### 1732
+- 分類: 社会
+- 日本: 享保の大飢饉。西日本でイナゴなどの害虫が大発生。翌年、江戸で初めての打ちこわし。
+- Japan: The Kyōhō famine: locust swarms devastate western Japan; the next year Edo sees its first riots against rice merchants (uchikowashi).
+- Japón: La hambruna de Kyōhō: plagas de langostas arrasan el oeste de Japón; al año siguiente Edo vive sus primeros disturbios contra los comerciantes de arroz (uchikowashi).
+
 ### 1774
 - 日本: 杉田玄白らが『解体新書』を出版し、蘭学が広まる。
 - Japan: Sugita Genpaku and others publish a translated Dutch anatomy book, and Western learning spreads.
@@ -335,6 +387,15 @@ title_es: Cronología de la historia de Japón
 - World: 1776: American Declaration of Independence; 1789: the French Revolution.
 - Mundo: 1776: Declaración de Independencia de EE. UU.; 1789: la Revolución francesa.
 
+### 1782〜1787
+- 分類: 社会
+- 日本: 天明の大飢饉。浅間山の噴火（1783年）や冷害で東北を中心に多くの人が亡くなり、各地で百姓一揆・打ちこわしが起きる。
+- Japan: The Tenmei famine: the eruption of Mount Asama (1783) and cold summers kill many, especially in Tohoku, and peasant uprisings and riots break out.
+- Japón: La hambruna de Tenmei: la erupción del monte Asama (1783) y los veranos fríos causan muchas muertes, sobre todo en Tohoku, y estallan revueltas campesinas y disturbios.
+- 世界: 1783年　アイスランドのラキ火山が噴火し、北半球で異常気象。
+- World: 1783: Iceland's Laki volcano erupts, disrupting the climate of the Northern Hemisphere.
+- Mundo: 1783: erupción del volcán Laki en Islandia, que altera el clima del hemisferio norte.
+
 ### 1830年代 / 1830s / Década de 1830
 - 日本: 化政文化。葛飾北斎『富嶽三十六景』、歌川広重『東海道五十三次』など浮世絵が人気。
 - Japan: Kasei culture: ukiyo-e prints such as Hokusai's Thirty-six Views of Mount Fuji and Hiroshige's Fifty-three Stations of the Tōkaidō.
@@ -342,6 +403,15 @@ title_es: Cronología de la historia de Japón
 - 世界: 1840年　中国とイギリスのアヘン戦争。1810〜20年代　中南米の国々が独立。
 - World: 1840: the Opium War between China and Britain; 1810s–20s: Latin American countries win independence.
 - Mundo: 1840: guerra del Opio entre China y Gran Bretaña; décadas de 1810–20: independencia de los países latinoamericanos.
+
+### 1833〜1839
+- 分類: 社会
+- 日本: 天保の大飢饉。1837年、大坂で元役人の大塩平八郎が貧しい人々を救うため反乱を起こす。
+- Japan: The Tenpō famine; in 1837 the former Osaka official Ōshio Heihachirō rebels to help the poor.
+- Japón: La hambruna de Tenpō; en 1837 el exfuncionario de Osaka Ōshio Heihachirō se rebela para ayudar a los pobres.
+- 世界: 1834年　ドイツ関税同盟が発足。
+- World: 1834: the German Customs Union (Zollverein) is formed.
+- Mundo: 1834: se forma la Unión Aduanera Alemana (Zollverein).
 
 ### 1853
 - 日本: ペリーが浦賀に来航。1854年に開国、1858年に日米修好通商条約。
@@ -378,6 +448,15 @@ title_es: Cronología de la historia de Japón
 - World: 1876: Bell invents the telephone; 1879: Edison's practical light bulb.
 - Mundo: 1876: Bell inventa el teléfono; 1879: Edison desarrolla la bombilla práctica.
 
+### 1873
+- 分類: 経済
+- 日本: 地租改正。土地の価格をもとにお金で税を納める仕組みに変わり、各地で反対一揆も起きる。1872年に学制、1873年に徴兵令。
+- Japan: The land-tax reform: taxes are now paid in money based on land value, provoking protests; universal education (1872) and conscription (1873) are introduced.
+- Japón: La reforma del impuesto sobre la tierra: se paga en dinero según el valor del terreno, lo que provoca protestas; se introducen la educación universal (1872) y el servicio militar (1873).
+- 世界: 1873年　ヨーロッパ・アメリカで長い大不況が始まる。
+- World: 1873: a long depression begins in Europe and the US.
+- Mundo: 1873: comienza una larga depresión en Europa y EE. UU.
+
 ### 1889
 - 日本: 大日本帝国憲法が発布される。1890年、第1回帝国議会。
 - Japan: The Meiji Constitution is promulgated; the first Imperial Diet meets in 1890.
@@ -405,6 +484,15 @@ title_es: Cronología de la historia de Japón
 - World: 1914–18: World War I; 1917: the Russian Revolution.
 - Mundo: 1914–18: Primera Guerra Mundial; 1917: Revolución rusa.
 
+### 1918
+- 分類: 社会
+- 日本: 米騒動。米の値段が急に上がり、富山から全国に暴動が広がる。
+- Japan: The Rice Riots: soaring rice prices spark riots that spread from Toyama across Japan.
+- Japón: Los disturbios del arroz: la subida del precio del arroz provoca revueltas que se extienden desde Toyama a todo Japón.
+- 世界: 1918〜20年　スペインかぜが世界で大流行。
+- World: 1918–20: the Spanish flu pandemic.
+- Mundo: 1918–20: pandemia de la gripe española.
+
 ### 1923
 - 日本: 関東大震災。東京・横浜が大きな被害を受ける。1925年に普通選挙法（男子）。
 - Japan: The Great Kantō Earthquake devastates Tokyo and Yokohama; universal male suffrage is enacted in 1925.
@@ -415,6 +503,15 @@ title_es: Cronología de la historia de Japón
 
 ## 昭和時代 / Shōwa period / Período Shōwa
 期間: 1926〜1989 / 1926–1989 / 1926–1989
+
+### 1927・1930
+- 分類: 経済
+- 日本: 昭和金融恐慌（1927年）で銀行が次々に休業。世界恐慌の影響で昭和恐慌（1930年）となり、農村が特に苦しむ。
+- Japan: Banks fail in the Shōwa financial crisis (1927); the Great Depression then brings the Shōwa Depression (1930), hitting farming villages hardest.
+- Japón: Quiebran bancos en la crisis financiera de Shōwa (1927); la Gran Depresión trae la depresión de Shōwa (1930), que golpea sobre todo a las aldeas.
+- 世界: 1929年　ニューヨーク株式市場の大暴落から世界恐慌へ。
+- World: 1929: the Wall Street Crash leads to the Great Depression.
+- Mundo: 1929: el crac de Wall Street desemboca en la Gran Depresión.
 
 ### 1931
 - 日本: 満州事変。1937年に日中戦争が始まる。
@@ -440,6 +537,24 @@ title_es: Cronología de la historia de Japón
 - World: 1949: the People's Republic of China is founded; 1950: the Korean War.
 - Mundo: 1949: se funda la República Popular China; 1950: la guerra de Corea.
 
+### 1947
+- 分類: 経済
+- 日本: 農地改革で多くの小作農が自分の土地を持つ。財閥解体も進む。
+- Japan: Land reform makes many tenant farmers landowners; the zaibatsu conglomerates are broken up.
+- Japón: La reforma agraria convierte a muchos arrendatarios en propietarios; se disuelven los conglomerados zaibatsu.
+- 世界: 1947年　アメリカがヨーロッパ復興のマーシャル・プランを発表。
+- World: 1947: the US announces the Marshall Plan for European recovery.
+- Mundo: 1947: EE. UU. anuncia el Plan Marshall para la reconstrucción de Europa.
+
+### 1955〜1973
+- 分類: 経済
+- 日本: 高度経済成長。1956年の経済白書は「もはや戦後ではない」と書いた。1960年に所得倍増計画、1968年にGNP（国民総生産）が資本主義国で世界2位に。テレビ・洗濯機・冷蔵庫（三種の神器）が家庭に広まる。
+- Japan: Rapid economic growth: a 1956 white paper declared 'the postwar period is over'; the 1960 Income Doubling Plan followed, and in 1968 Japan's GNP became the second largest in the capitalist world. TVs, washing machines and refrigerators (the 'three sacred treasures') spread into homes.
+- Japón: El alto crecimiento económico: un libro blanco de 1956 declaró «la posguerra ha terminado»; en 1960 llegó el Plan de Duplicación de la Renta, y en 1968 el PNB de Japón fue el segundo del mundo capitalista. Televisores, lavadoras y neveras (los «tres tesoros sagrados») llegan a los hogares.
+- 世界: 1957年　ソ連が人工衛星スプートニクを打ち上げる。
+- World: 1957: the Soviet Union launches Sputnik.
+- Mundo: 1957: la URSS lanza el Sputnik.
+
 ### 1964
 - 日本: 東京オリンピック、東海道新幹線が開業。高度経済成長の時代。
 - Japan: The Tokyo Olympics and the opening of the Tōkaidō Shinkansen, in an era of rapid economic growth.
@@ -456,24 +571,87 @@ title_es: Cronología de la historia de Japón
 - World: 1973: the oil crisis; 1975: the Vietnam War ends.
 - Mundo: 1973: crisis del petróleo; 1975: termina la guerra de Vietnam.
 
+### 1973
+- 分類: 経済
+- 日本: 石油危機（オイルショック）で物価が急上昇し、トイレットペーパーの買い占め騒ぎも起きる。高度成長が終わる。
+- Japan: The oil crisis sends prices soaring, with panic buying of toilet paper; the era of rapid growth ends.
+- Japón: La crisis del petróleo dispara los precios, con compras de pánico de papel higiénico; termina el rápido crecimiento.
+- 世界: 1971年　ニクソン・ショック（ドルと金の交換停止）。
+- World: 1971: the Nixon shock ends the dollar's convertibility into gold.
+- Mundo: 1971: el «shock de Nixon» pone fin a la convertibilidad del dólar en oro.
+
+### 1986〜1991
+- 分類: 経済
+- 日本: バブル景気。1985年のプラザ合意後の金融緩和で株や土地の値段が急上昇する。1989年末に日経平均株価が最高値（3万8915円）。
+- Japan: The bubble economy: after the 1985 Plaza Accord, easy money sends stock and land prices soaring; the Nikkei peaks at 38,915 at the end of 1989.
+- Japón: La economía de burbuja: tras el Acuerdo del Plaza (1985), el dinero fácil dispara las acciones y el suelo; el Nikkei alcanza su máximo (38.915) a finales de 1989.
+- 世界: 1986年　チェルノブイリ原発事故。
+- World: 1986: the Chernobyl nuclear disaster.
+- Mundo: 1986: el desastre nuclear de Chernóbil.
+
 ## 平成時代 / Heisei period / Período Heisei
 期間: 1989〜2019 / 1989–2019 / 1989–2019
+
+### 1989
+- 分類: 経済
+- 日本: 消費税（3%）が始まる。
+- Japan: The consumption tax (3%) is introduced.
+- Japón: Se introduce el impuesto al consumo (3 %).
+- 世界: 1989年　ベルリンの壁崩壊、中国で天安門事件。
+- World: 1989: the Berlin Wall falls; the Tiananmen Square incident in China.
+- Mundo: 1989: cae el muro de Berlín; incidente de Tiananmén en China.
+
+### 1991〜
+- 分類: 経済
+- 日本: バブル崩壊。株と土地の値段が大きく下がり、不良債権を抱えた銀行の経営難から長い不況（「失われた30年」）に入る。
+- Japan: The bubble bursts: stock and land prices crash, banks struggle with bad loans, and Japan enters a long slump ('the lost decades').
+- Japón: Estalla la burbuja: caen las acciones y el suelo, los bancos sufren por los préstamos incobrables y Japón entra en un largo estancamiento («las décadas perdidas»).
+- 世界: 1991年　ソ連解体。1993年　EU発足。
+- World: 1991: the Soviet Union dissolves; 1993: the EU is established.
+- Mundo: 1991: se disuelve la URSS; 1993: se establece la UE.
 
 ### 1995
 - 日本: 阪神・淡路大震災。
 - Japan: The Great Hanshin-Awaji Earthquake.
 - Japón: El gran terremoto de Hanshin-Awaji.
-- 世界: 1989年　ベルリンの壁崩壊。1991年　ソ連解体。1993年　EU発足。
-- World: 1989: the Berlin Wall falls; 1991: the Soviet Union dissolves; 1993: the EU is established.
-- Mundo: 1989: cae el muro de Berlín; 1991: se disuelve la URSS; 1993: se establece la UE.
+- 世界: 1995年　WTO（世界貿易機関）が発足。
+- World: 1995: the World Trade Organization is founded.
+- Mundo: 1995: se funda la Organización Mundial del Comercio.
+
+### 1997
+- 分類: 経済
+- 日本: 消費税が5%に。山一證券や北海道拓殖銀行が破綻する。
+- Japan: The consumption tax rises to 5%; Yamaichi Securities and Hokkaido Takushoku Bank collapse.
+- Japón: El impuesto al consumo sube al 5 %; quiebran Yamaichi Securities y el Hokkaido Takushoku Bank.
+- 世界: 1997年　アジア通貨危機。香港が中国に返還。
+- World: 1997: the Asian financial crisis; Hong Kong returns to China.
+- Mundo: 1997: crisis financiera asiática; Hong Kong vuelve a China.
+
+### 2008
+- 分類: 経済
+- 日本: リーマンショックで輸出が急減し、派遣切りなど雇用不安が広がる。
+- Japan: After the Lehman shock, exports plunge and layoffs of temporary workers spread.
+- Japón: Tras la quiebra de Lehman, las exportaciones se desploman y se extienden los despidos de trabajadores temporales.
+- 世界: 2001年　アメリカ同時多発テロ。2008年　アメリカの投資銀行リーマン・ブラザーズが破綻し、世界金融危機に。
+- World: 2001: the September 11 attacks; 2008: the US investment bank Lehman Brothers collapses, triggering the global financial crisis.
+- Mundo: 2001: atentados del 11 de septiembre; 2008: quiebra el banco de inversión Lehman Brothers y estalla la crisis financiera mundial.
 
 ### 2011
 - 日本: 東日本大震災と福島第一原発事故。
 - Japan: The Great East Japan Earthquake and the Fukushima Daiichi nuclear accident.
 - Japón: El gran terremoto del este de Japón y el accidente nuclear de Fukushima Daiichi.
-- 世界: 2001年　アメリカ同時多発テロ。2008年　世界金融危機。
-- World: 2001: the September 11 attacks; 2008: the global financial crisis.
-- Mundo: 2001: atentados del 11 de septiembre; 2008: crisis financiera mundial.
+- 世界: 2010〜12年　中東・北アフリカで「アラブの春」。
+- World: 2010–12: the Arab Spring in the Middle East and North Africa.
+- Mundo: 2010–12: la Primavera Árabe en Oriente Medio y el norte de África.
+
+### 2014
+- 分類: 経済
+- 日本: 消費税が8%に。
+- Japan: The consumption tax rises to 8%.
+- Japón: El impuesto al consumo sube al 8 %.
+- 世界: 2015年　パリ協定（気候変動）が採択される。
+- World: 2015: the Paris Agreement on climate change is adopted.
+- Mundo: 2015: se adopta el Acuerdo de París sobre el cambio climático.
 
 ## 令和時代 / Reiwa period / Período Reiwa
 期間: 2019〜 / 2019– / 2019–
@@ -485,6 +663,21 @@ title_es: Cronología de la historia de Japón
 - 世界: 2020年〜　新型コロナウイルス感染症が世界的に流行。
 - World: from 2020: the COVID-19 pandemic.
 - Mundo: desde 2020: la pandemia de COVID-19.
+
+### 2019年10月 / Oct 2019 / oct. 2019
+- 分類: 経済
+- 日本: 消費税が10%に（食料品などは8%の軽減税率）。
+- Japan: The consumption tax rises to 10% (8% reduced rate for food and some items).
+- Japón: El impuesto al consumo sube al 10 % (tipo reducido del 8 % para alimentos y otros).
+
+### 2024
+- 分類: 経済
+- 日本: 日経平均株価が34年ぶりにバブル期の最高値を超える。新しい紙幣（渋沢栄一の1万円札など）が発行される。
+- Japan: The Nikkei finally beats its 1989 bubble-era peak after 34 years; new banknotes (such as the ¥10,000 note with Shibusawa Eiichi) are issued.
+- Japón: El Nikkei supera por fin su máximo de la burbuja de 1989, 34 años después; se emiten nuevos billetes (como el de 10.000 yenes con Shibusawa Eiichi).
+- 世界: 2024年　パリオリンピック・パラリンピック。
+- World: 2024: the Paris Olympics and Paralympics.
+- Mundo: 2024: Juegos Olímpicos y Paralímpicos de París.
 
 ### 2025
 - 日本: 大阪・関西万博が開かれる。
