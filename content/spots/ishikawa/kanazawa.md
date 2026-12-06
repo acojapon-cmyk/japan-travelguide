@@ -1,7 +1,7 @@
 ---
-name_ja: 金沢（兼六園・金沢城・ひがし茶屋街）
-name_en: Kanazawa (Kenroku-en, Kanazawa Castle, Higashi Chaya District)
-name_es: Kanazawa (Kenroku-en, castillo de Kanazawa, barrio de Higashi Chaya)
+name_ja: 金沢（まち全体と回り方）
+name_en: Kanazawa (overview and getting around)
+name_es: Kanazawa (visión general y cómo recorrerla)
 yomi: かなざわ
 region: ishikawa
 order: 1
@@ -46,12 +46,12 @@ Maeda Toshiie entró en 1583 y la convirtió en la ciudad castillo del dominio d
 
 ## 外国人向けの説明ポイント
 
-武家文化と工芸（金箔、九谷焼）。茶屋の歴史と茶道・和菓子の体験。
+武家文化と工芸（金箔、九谷焼）。茶屋の歴史と茶道・和菓子の体験。東京から北陸新幹線で約2時間半。見どころの多くは兼六園・金沢城を中心に歩ける範囲にあり、周遊バスが便利です。各見どころは個別ページを参照。
 
 ## Points to explain to foreign visitors
 
-Samurai culture and crafts (gold leaf, Kutani ware). Experience the history of teahouses, tea ceremony and wagashi.
+Samurai culture and crafts (gold leaf, Kutani ware). Experience the history of teahouses, tea ceremony and wagashi. About 2.5 hours from Tokyo by Hokuriku Shinkansen. Most sights are within walking distance of Kenroku-en and the castle, and loop buses are handy. See the individual pages for each sight.
 
 ## Puntos de explicación para visitantes extranjeros
 
-Cultura samurái y artesanía (pan de oro, porcelana Kutani). Se pueden vivir la historia de las casas de té, la ceremonia del té y los dulces japoneses.
+Cultura samurái y artesanía (pan de oro, porcelana Kutani). Se pueden vivir la historia de las casas de té, la ceremonia del té y los dulces japoneses. A unas 2,5 horas de Tokio en el Hokuriku Shinkansen. La mayoría de los lugares están a pie de Kenroku-en y el castillo, y los autobuses circulares son prácticos. Consulte las páginas de cada lugar.
