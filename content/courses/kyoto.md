@@ -128,6 +128,44 @@ title_es: Itinerarios recomendados en Kioto
 - 移動 | バス | 市バスで四条河原町まで約30分。タクシーなら約20分 / About 30 min by city bus to Shijō-Kawaramachi; about 20 min by taxi / Unos 30 min en autobús hasta Shijō-Kawaramachi; unos 20 min en taxi
 - 17:00 | kyoto/gion-and-hanamikoji | 最後の夜は鴨川の夕暮れと祇園白川・先斗町で / Spend the last evening by the Kamo River at dusk, in Gion Shirakawa and Pontochō / Pase la última tarde junto al río Kamo al atardecer, en Gion Shirakawa y Pontochō
 
+## 子ども・若者向けプラン（2日） / Kids & young people plan (2 days) / Plan para niños y jóvenes (2 días)
+
+- 日本語: 鉄道・水族館・時代劇のテーマパーク・マンガ・食べ歩きなど、子ども連れや若い人が楽しめる場所を中心にした2日間です。1日目は京都駅の西側と太秦、2日目は東山と街なか。京都国際マンガミュージアムと京都鉄道博物館は水曜日が休みのことが多いので、日程に注意してください。
+- English: Two days built around places children and young people enjoy: trains, an aquarium, a samurai-drama theme park, manga and street food. Day 1 covers the area west of Kyoto Station and Uzumasa, Day 2 Higashiyama and downtown. The Kyoto International Manga Museum and the Kyoto Railway Museum are usually closed on Wednesdays, so plan accordingly.
+- Español: Dos días centrados en lugares que gustan a niños y jóvenes: trenes, un acuario, un parque temático de dramas de samuráis, manga y comida callejera. El día 1 recorre el oeste de la estación de Kioto y Uzumasa, y el día 2 Higashiyama y el centro. El Museo Internacional del Manga y el Museo del Ferrocarril suelen cerrar los miércoles, así que téngalo en cuenta.
+
+### 1日目　鉄道博物館・水族館と映画村 / Day 1: Railway Museum, aquarium and the film studio park / Día 1: Museo del Ferrocarril, acuario y parque de estudios de cine
+- 移動 | 電車 | 京都駅からJR嵯峨野線で1駅、梅小路京都西駅まで約3分（京都駅から歩いても約20分） / One stop (about 3 min) on the JR Sagano Line from Kyoto Station to Umekōji-Kyōtonishi (or about 20 min on foot from Kyoto Station) / Una parada (unos 3 min) en la línea JR Sagano de la estación de Kioto a Umekōji-Kyōtonishi (o unos 20 min a pie)
+- 10:00 | kyoto/kyoto-railway-museum | 本物の新幹線やSLがずらり。運転シミュレーターやSLの乗車体験も / Real shinkansen and steam locomotives; driving simulators and a short steam-train ride / Shinkansen y locomotoras de vapor reales; simuladores de conducción y un breve viaje en tren de vapor
+- 移動 | 徒歩 | 梅小路公園の中を歩いて約10分 / About 10 min on foot through Umekōji Park / Unos 10 min a pie por el parque Umekōji
+- 12:00 | 京都水族館 / Kyoto Aquarium / Acuario de Kioto | 京都の川の生き物（オオサンショウウオ）やイルカのパフォーマンス。お昼は館内や梅小路公園で / Kyoto's river creatures (giant salamanders) and dolphin shows; lunch inside or in Umekōji Park / Criaturas de los ríos de Kioto (salamandras gigantes) y espectáculos de delfines; almuerzo dentro o en el parque Umekōji
+- 移動 | 電車 | 梅小路京都西駅からJR嵯峨野線で太秦駅まで約10分、そこから徒歩約13分 / About 10 min on the JR Sagano Line from Umekōji-Kyōtonishi to Uzumasa, then about 13 min on foot / Unos 10 min en la línea JR Sagano de Umekōji-Kyōtonishi a Uzumasa y unos 13 min a pie
+- 14:00 | kyoto/toei-kyoto-studio-park | 江戸の町並みのセットで忍者ショーやお化け屋敷、時代劇の衣装体験 / Ninja shows, a haunted house and samurai costume dress-up on Edo-period street sets / Espectáculos ninja, casa del terror y disfraces de samurái en decorados de calles de Edo
+- 移動 | 電車 | JR太秦駅から京都駅まで約15分。四条方面へは嵐電 太秦広隆寺駅から四条大宮駅まで約12分 / About 15 min from JR Uzumasa to Kyoto Station; to Shijō, about 12 min on the Randen from Uzumasa-Kōryūji to Shijō-Ōmiya / Unos 15 min de JR Uzumasa a la estación de Kioto; hacia Shijō, unos 12 min en el Randen de Uzumasa-Kōryūji a Shijō-Ōmiya
+
+### 2日目　千本鳥居・着物と食べ歩き・マンガ / Day 2: Torii gates, kimono, street food and manga / Día 2: Torii, kimono, comida callejera y manga
+- 移動 | 電車 | 京都駅からJR奈良線で稲荷駅まで約5分 / About 5 min from Kyoto Station to Inari on the JR Nara Line / Unos 5 min de la estación de Kioto a Inari por la línea JR Nara
+- 8:00 | kyoto/fushimi-inari-taisha | 千本鳥居は写真映えスポット。きつねの絵馬やいなり寿司も / The Senbon Torii are perfect for photos; fox-shaped ema and inari sushi too / Los Senbon Torii son perfectos para fotos; también ema con forma de zorro e inari sushi
+- 移動 | タクシー | 清水寺の近く（五条坂）まで約15分 / About 15 min to near Kiyomizu-dera (Gojōzaka) / Unos 15 min hasta cerca de Kiyomizu-dera (Gojōzaka)
+- 10:00 | kyoto/kimono-yukata-experience | 清水寺の近くで着物をレンタル（予約がおすすめ。返却時間に注意） / Rent a kimono near Kiyomizu-dera (booking recommended; mind the return time) / Alquile un kimono cerca de Kiyomizu-dera (se recomienda reservar; atención a la hora de devolución)
+- 10:45 | kyoto/kiyomizu-dera | 着物姿で清水の舞台へ / Visit the famous stage in kimono / Visite el famoso escenario en kimono
+- 移動 | 徒歩 | 産寧坂・二年坂を食べ歩きしながら下って約20分 / About 20 min down Sannenzaka and Ninenzaka, snacking along the way / Unos 20 min bajando Sannenzaka y Ninenzaka, picoteando por el camino
+- 12:00 | kyoto/gion-and-hanamikoji | 祇園の町並みで写真を撮って、着物を返却 / Photos in the streets of Gion, then return the kimono / Fotos en las calles de Gion y devolución del kimono
+- 移動 | 徒歩 | 四条通を西へ約15分 / About 15 min west along Shijō-dōri / Unos 15 min hacia el oeste por Shijō-dōri
+- 13:00 | kyoto/nishiki-market | お昼は食べ歩きで。だし巻き、豆乳ドーナツ、たこたまごなど / Lunch on the go: rolled omelette, soy-milk doughnuts, baby octopus with a quail egg and more / Almuerzo de picoteo: tortilla enrollada, rosquillas de leche de soja, pulpito con huevo de codorniz y más
+- 移動 | 地下鉄 | 地下鉄烏丸線 四条駅から烏丸御池駅まで1駅、すぐ前（歩いても約15分） / One stop on the Karasuma subway line from Shijō to Karasuma-Oike; the museum is right by the exit (about 15 min on foot) / Una parada en la línea de metro Karasuma de Shijō a Karasuma-Oike; el museo está junto a la salida (unos 15 min a pie)
+- 14:00 | kyoto/kyoto-international-manga-museum | 約5万冊のマンガの壁から好きな本を読める。似顔絵コーナーも（17時まで、水曜休みが多い） / Read from walls of some 50,000 manga; there is also a portrait-drawing corner (until 5 pm, usually closed Wednesdays) / Lea de paredes con unos 50.000 mangas; también hay un rincón de retratos (hasta las 17 h; suele cerrar los miércoles)
+- 移動 | 徒歩 | 鴨川まで約20分 / About 20 min to the Kamo River / Unos 20 min hasta el río Kamo
+- 17:30 | 鴨川・先斗町 / Kamo River and Pontochō / Río Kamo y Pontochō | 川沿いに座って夕暮れを眺め、夜ごはんは先斗町や木屋町で / Sit by the river at sunset, then dinner in Pontochō or Kiyamachi / Siéntese junto al río al atardecer y cene en Pontochō o Kiyamachi
+
+### もう1日あれば / With one more day / Con un día más
+- 日本語: 嵐山で、竹林の小径・渡月橋と、山の上でサルに会える嵐山モンキーパークいわたやまへ。午後は嵐電で北野白梅町へ行き、金閣寺へ。
+- English: Spend it in Arashiyama: the bamboo path, Togetsukyō Bridge and the Iwatayama Monkey Park on the hilltop. In the afternoon take the Randen to Kitano-Hakubaichō and visit Kinkaku-ji.
+- Español: Páselo en Arashiyama: el sendero de bambú, el puente Togetsukyō y el parque de monos Iwatayama en la cima. Por la tarde tome el Randen hasta Kitano-Hakubaichō y visite Kinkaku-ji.
+- 9:00 | kyoto/arashiyama
+- 10:30 | kyoto/arashiyama-monkey-park-iwatayama
+- 14:30 | kyoto/kinkaku-ji
+
 ## 時間があれば足をのばして / If you have more time / Si tiene más tiempo
 
 - 日本語: 半日〜1日あれば、次のような場所もおすすめです。宇治（平等院と抹茶、JR奈良線で京都駅から約20分）、貴船・鞍馬（叡山電車で山あいの神社と寺）、大原（三千院・宝泉院、京都駅からバスで約1時間）、二条城と京都御所（地下鉄で回りやすい）、京都鉄道博物館（梅小路、子ども連れに人気）、天橋立・伊根の舟屋（丹後、1泊がおすすめ）。
