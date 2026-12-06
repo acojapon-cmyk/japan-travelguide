@@ -65,3 +65,17 @@ h2.withmap img{width:44px;height:44px;flex:none;background:#fff;border:1px solid
 .prefsel label{display:block;font-size:.9em;margin-bottom:4px}
 .prefsel select{width:100%;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff}
 .prefsel label span{display:block}
+/* 日本史年表 */
+.eranav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 16px}
+.eranav a{font-size:.8rem;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;color:inherit}
+.era{scroll-margin-top:8px}
+.era .span{margin:-4px 0 8px;color:#666;font-size:.85rem}.era .span span{margin-right:.6em}
+table.tl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:.9rem;table-layout:fixed}
+table.tl th,table.tl td{padding:8px;border-top:1px solid var(--line);vertical-align:top;text-align:left}
+table.tl thead th{background:#f3f1ec;font-size:.8rem;border-top:0}
+table.tl th.y,table.tl thead th:first-child{width:5.5em}
+table.tl td.w,table.tl th.w{background:#f7f9fc}
+table.tl span{display:block}table.tl span+span{margin-top:4px}
+table.tl .l-en,table.tl .l-es{color:#555;font-size:.85em}
+table.tl .l-en{border-left:3px solid var(--en);padding-left:6px}table.tl .l-es{border-left:3px solid var(--es);padding-left:6px}
+table.tl thead span+span{margin-top:0}

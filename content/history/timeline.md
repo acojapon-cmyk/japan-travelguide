@@ -1,0 +1,495 @@
+---
+title_ja: 日本史年表
+title_en: Timeline of Japanese History
+title_es: Cronología de la historia de Japón
+---
+
+<!--
+書き方:
+・「## 時代名（日本語） / 英語 / スペイン語」で時代の見出し。
+・その下の「期間: 日本語 / 英語 / スペイン語」が時代の年代。
+・「### 年」で1行（年は日本語・英語・スペイン語に共通。「約3万8000年前」のような文字も可）。
+・行の中に「- 日本:」「- Japan:」「- Japón:」で日本の出来事、
+  「- 世界:」「- World:」「- Mundo:」で同じころの世界の主な出来事（なければ省略可）。
+・世界の出来事の年が違う場合は、文の頭に年を書いてください（例「610年ごろ　…」）。
+-->
+
+## 旧石器時代 / Paleolithic period / Período Paleolítico
+期間: 約3万8000年前〜約1万6000年前 / c. 38,000–16,000 years ago / hace c. 38.000–16.000 años
+
+### 約3万8000年前 / c. 38,000 years ago / hace c. 38.000 años
+- 日本: 人々が日本列島で暮らし始める。打製石器を使い、狩りをして移動しながら生活。
+- Japan: People begin living on the Japanese archipelago, using chipped stone tools and moving around as hunters.
+- Japón: Comienzan a vivir personas en el archipiélago japonés; usan herramientas de piedra tallada y viven como cazadores nómadas.
+- 世界: 約4万年前〜　ヨーロッパでクロマニョン人が洞窟壁画を描く（ラスコーは約2万年前）。
+- World: c. 40,000 BP on: Cro-Magnon people in Europe paint caves (Lascaux c. 20,000 BP).
+- Mundo: Desde hace c. 40.000 años: los cromañones pintan cuevas en Europa (Lascaux, hace c. 20.000 años).
+
+## 縄文時代 / Jōmon period / Período Jōmon
+期間: 約1万6000年前〜紀元前10世紀ごろ / c. 16,000 years ago – c. 10th century BC / hace c. 16.000 años – c. siglo X a. C.
+
+### 約1万6000年前 / c. 16,000 years ago / hace c. 16.000 años
+- 日本: 縄文土器が作られ始める。世界でも最も古い土器の一つ。
+- Japan: Jōmon pottery begins, among the oldest pottery in the world.
+- Japón: Comienza la cerámica Jōmon, una de las más antiguas del mundo.
+- 世界: 約1万2000年前〜　西アジアで農耕・牧畜が始まる。
+- World: c. 12,000 BP on: farming and herding begin in West Asia.
+- Mundo: Desde hace c. 12.000 años: comienzan la agricultura y la ganadería en Asia occidental.
+
+### 約5900〜4200年前 / c. 5,900–4,200 years ago / hace c. 5.900–4.200 años
+- 日本: 三内丸山（青森）に大きな集落が営まれる。
+- Japan: A large settlement flourishes at Sannai-Maruyama (Aomori).
+- Japón: Florece un gran poblado en Sannai-Maruyama (Aomori).
+- 世界: 前3000年ごろ　メソポタミア・エジプトで文明が生まれる。前2500年ごろ　ギザのピラミッド。
+- World: c. 3000 BC: civilizations arise in Mesopotamia and Egypt; c. 2500 BC: the Pyramids of Giza.
+- Mundo: c. 3000 a. C.: surgen las civilizaciones de Mesopotamia y Egipto; c. 2500 a. C.: pirámides de Guiza.
+
+## 弥生時代 / Yayoi period / Período Yayoi
+期間: 紀元前10世紀ごろ〜3世紀中ごろ / c. 10th century BC – mid-3rd century AD / c. siglo X a. C. – mediados del siglo III
+
+### 紀元前10世紀ごろ / c. 10th century BC / c. siglo X a. C.
+- 日本: 大陸から稲作が伝わり、九州北部から広がる。金属器も使われ始める。
+- Japan: Rice farming arrives from the continent and spreads from northern Kyushu; metal tools come into use.
+- Japón: El cultivo del arroz llega del continente y se extiende desde el norte de Kyushu; se empiezan a usar metales.
+- 世界: 前6〜前5世紀　孔子・釈迦が活躍。前5世紀　ギリシャのアテネで民主政。
+- World: 6th–5th c. BC: Confucius and the Buddha; 5th c. BC: democracy in Athens.
+- Mundo: Siglos VI–V a. C.: Confucio y Buda; siglo V a. C.: democracia en Atenas.
+
+### 57
+- 日本: 倭の奴国の王が中国の後漢に使いを送り、金印を授かる（志賀島で発見）。
+- Japan: The king of Na in Wa sends envoys to Han China and receives a gold seal (found on Shikanoshima).
+- Japón: El rey de Na, en Wa, envía emisarios a la China Han y recibe un sello de oro (hallado en Shikanoshima).
+- 世界: 前221年　秦の始皇帝が中国を統一。前27年　ローマ帝国が始まる。
+- World: 221 BC: Qin Shi Huang unifies China; 27 BC: the Roman Empire begins.
+- Mundo: 221 a. C.: Qin Shi Huang unifica China; 27 a. C.: comienza el Imperio romano.
+
+### 239
+- 日本: 邪馬台国の女王・卑弥呼が魏に使いを送る。
+- Japan: Queen Himiko of Yamatai sends envoys to the Wei kingdom in China.
+- Japón: La reina Himiko de Yamatai envía emisarios al reino de Wei, en China.
+- 世界: 220年　中国で後漢が滅び三国時代（魏・呉・蜀）へ。
+- World: 220: the Han dynasty falls and China enters the Three Kingdoms period.
+- Mundo: 220: cae la dinastía Han y China entra en el período de los Tres Reinos.
+
+## 古墳時代 / Kofun period / Período Kofun
+期間: 3世紀中ごろ〜7世紀ごろ / mid-3rd – 7th century / mediados del siglo III – siglo VII
+
+### 3世紀後半〜 / Late 3rd century on / Desde finales del siglo III
+- 日本: 大きな前方後円墳が造られ、ヤマト王権が各地の豪族をまとめていく。
+- Japan: Large keyhole-shaped burial mounds are built as the Yamato kingship unites regional clans.
+- Japón: Se construyen grandes túmulos en forma de cerradura mientras el reino de Yamato une a los clanes regionales.
+- 世界: 375年　ゲルマン人の大移動が始まる。395年　ローマ帝国が東西に分かれる。
+- World: 375: the Germanic migrations begin; 395: the Roman Empire splits into East and West.
+- Mundo: 375: comienzan las migraciones germánicas; 395: el Imperio romano se divide en Oriente y Occidente.
+
+### 538
+- 日本: 百済から仏教が伝わる（552年説もある）。
+- Japan: Buddhism arrives from the Korean kingdom of Baekje (some say 552).
+- Japón: El budismo llega desde el reino coreano de Baekje (otros dicen 552).
+- 世界: 476年　西ローマ帝国が滅亡。
+- World: 476: the Western Roman Empire falls.
+- Mundo: 476: cae el Imperio romano de Occidente.
+
+## 飛鳥時代 / Asuka period / Período Asuka
+期間: 592〜710 / 592–710 / 592–710
+
+### 604
+- 日本: 聖徳太子が十七条の憲法を定める。607年に遣隋使を送り、法隆寺を建てる。
+- Japan: Prince Shōtoku issues the Seventeen-Article Constitution; in 607 he sends envoys to Sui China and builds Hōryū-ji.
+- Japón: El príncipe Shōtoku promulga la Constitución de 17 artículos; en 607 envía emisarios a la China Sui y construye el Hōryū-ji.
+- 世界: 589年　隋が中国を統一。610年ごろ　ムハンマドがイスラム教を開く。
+- World: 589: Sui unifies China; c. 610: Muhammad begins preaching Islam.
+- Mundo: 589: Sui unifica China; c. 610: Mahoma comienza a predicar el islam.
+
+### 645
+- 日本: 大化の改新。天皇中心の国づくりが始まる。
+- Japan: The Taika Reforms begin building a state centered on the emperor.
+- Japón: Las reformas Taika inician un Estado centrado en el emperador.
+- 世界: 618年　中国で唐が建国。
+- World: 618: the Tang dynasty is founded in China.
+- Mundo: 618: se funda la dinastía Tang en China.
+
+### 701
+- 日本: 大宝律令が完成し、法律による政治の仕組みが整う。国名「日本」が使われ始める。
+- Japan: The Taihō Code establishes government by law; the name 'Nihon' comes into use.
+- Japón: El Código Taihō establece un gobierno basado en leyes; empieza a usarse el nombre «Nihon».
+- 世界: 676年　新羅が朝鮮半島を統一。
+- World: 676: Silla unifies the Korean Peninsula.
+- Mundo: 676: Silla unifica la península de Corea.
+
+## 奈良時代 / Nara period / Período Nara
+期間: 710〜794 / 710–794 / 710–794
+
+### 710
+- 日本: 都が平城京（奈良）に移る。712年『古事記』、720年『日本書紀』ができる。
+- Japan: The capital moves to Heijō-kyō (Nara); the Kojiki (712) and Nihon Shoki (720) are compiled.
+- Japón: La capital se traslada a Heijō-kyō (Nara); se compilan el Kojiki (712) y el Nihon Shoki (720).
+- 世界: 711年　イスラム勢力がイベリア半島に進出。
+- World: 711: Muslim forces enter the Iberian Peninsula.
+- Mundo: 711: las fuerzas musulmanas entran en la península ibérica.
+
+### 752
+- 日本: 東大寺の大仏の開眼供養。753年に唐の僧・鑑真が来日。
+- Japan: The Great Buddha of Tōdai-ji is consecrated; the Chinese monk Jianzhen (Ganjin) arrives in 753.
+- Japón: Se consagra el Gran Buda del Tōdai-ji; el monje chino Jianzhen (Ganjin) llega en 753.
+- 世界: 751年　タラス河畔の戦いで製紙法が西方へ伝わるきっかけに。
+- World: 751: after the Battle of Talas, papermaking begins spreading west.
+- Mundo: 751: tras la batalla de Talas, la fabricación de papel empieza a extenderse hacia el oeste.
+
+## 平安時代 / Heian period / Período Heian
+期間: 794〜1185ごろ / 794 – c. 1185 / 794 – c. 1185
+
+### 794
+- 日本: 桓武天皇が都を平安京（京都）に移す。
+- Japan: Emperor Kanmu moves the capital to Heian-kyō (Kyoto).
+- Japón: El emperador Kanmu traslada la capital a Heian-kyō (Kioto).
+- 世界: 800年　フランク王国のカール大帝が西ローマ皇帝となる。
+- World: 800: Charlemagne of the Franks is crowned emperor of the West.
+- Mundo: 800: Carlomagno, rey de los francos, es coronado emperador de Occidente.
+
+### 806
+- 日本: 空海が唐から帰国し真言宗を開く（最澄は天台宗）。
+- Japan: Kūkai returns from Tang China and founds Shingon Buddhism (Saichō founds Tendai).
+- Japón: Kūkai regresa de la China Tang y funda el budismo Shingon (Saichō funda el Tendai).
+- 世界: 9世紀　カンボジアでアンコール朝が始まる。
+- World: 9th c.: the Angkor empire begins in Cambodia.
+- Mundo: Siglo IX: comienza el imperio de Angkor en Camboya.
+
+### 894
+- 日本: 遣唐使が停止され、日本独自の「国風文化」が育つ。かな文字が広まる。
+- Japan: Missions to Tang China end, and a distinctly Japanese culture grows; kana script spreads.
+- Japón: Terminan las misiones a la China Tang y crece una cultura propiamente japonesa; se difunde la escritura kana.
+- 世界: 907年　唐が滅びる。918年　朝鮮で高麗が建国。
+- World: 907: the Tang dynasty falls; 918: Goryeo is founded in Korea.
+- Mundo: 907: cae la dinastía Tang; 918: se funda Goryeo en Corea.
+
+### 1000年ごろ / c. 1000 / c. 1000
+- 日本: 藤原道長の摂関政治が全盛。紫式部『源氏物語』、清少納言『枕草子』。
+- Japan: Fujiwara no Michinaga's regency at its height; Murasaki Shikibu writes The Tale of Genji and Sei Shōnagon The Pillow Book.
+- Japón: Apogeo de la regencia de Fujiwara no Michinaga; Murasaki Shikibu escribe La historia de Genji y Sei Shōnagon El libro de la almohada.
+- 世界: 960年　中国で宋が建国。962年　神聖ローマ帝国が始まる。
+- World: 960: the Song dynasty is founded in China; 962: the Holy Roman Empire begins.
+- Mundo: 960: se funda la dinastía Song en China; 962: comienza el Sacro Imperio Romano Germánico.
+
+### 1053
+- 日本: 平等院鳳凰堂が建てられる。極楽浄土への信仰が広まる。
+- Japan: The Phoenix Hall of Byōdō-in is built as faith in the Pure Land spreads.
+- Japón: Se construye el Pabellón del Fénix del Byōdō-in mientras se extiende la fe en la Tierra Pura.
+- 世界: 1066年　ノルマン人がイングランドを征服。1096年　第1回十字軍。
+- World: 1066: the Norman conquest of England; 1096: the First Crusade.
+- Mundo: 1066: conquista normanda de Inglaterra; 1096: primera cruzada.
+
+### 1167
+- 日本: 平清盛が武士として初めて太政大臣になる。1185年、壇ノ浦の戦いで平氏が滅亡。
+- Japan: Taira no Kiyomori becomes the first warrior to serve as Grand Minister; in 1185 the Taira are destroyed at Dan-no-ura.
+- Japón: Taira no Kiyomori es el primer guerrero en ser Gran Ministro; en 1185 los Taira son derrotados en Dan-no-ura.
+- 世界: 1163年　パリのノートルダム大聖堂の建設が始まる。
+- World: 1163: construction of Notre-Dame de Paris begins.
+- Mundo: 1163: comienza la construcción de Notre-Dame de París.
+
+## 鎌倉時代 / Kamakura period / Período Kamakura
+期間: 1185ごろ〜1333 / c. 1185–1333 / c. 1185–1333
+
+### 1192
+- 日本: 源頼朝が征夷大将軍となる。鎌倉に武士の政権（幕府）が開かれる。
+- Japan: Minamoto no Yoritomo becomes shogun; a warrior government (shogunate) is established in Kamakura.
+- Japón: Minamoto no Yoritomo se convierte en shogun; se establece un gobierno guerrero (shogunato) en Kamakura.
+- 世界: 1206年　チンギス・ハンがモンゴルを統一。1215年　イギリスでマグナ・カルタ。
+- World: 1206: Genghis Khan unites the Mongols; 1215: Magna Carta in England.
+- Mundo: 1206: Gengis Kan une a los mongoles; 1215: Carta Magna en Inglaterra.
+
+### 1274・1281
+- 日本: 元（モンゴル）軍が2度九州に攻めてくる（元寇）。
+- Japan: Mongol (Yuan) forces invade Kyushu twice.
+- Japón: Las fuerzas mongolas (Yuan) invaden Kyushu dos veces.
+- 世界: 1271年　フビライが国号を元とする。マルコ・ポーロが元を訪れる。
+- World: 1271: Kublai Khan names his dynasty Yuan; Marco Polo visits China.
+- Mundo: 1271: Kublai Kan llama Yuan a su dinastía; Marco Polo visita China.
+
+## 南北朝・室町時代 / Nanboku-chō & Muromachi periods / Períodos Nanboku-chō y Muromachi
+期間: 1336〜1573 / 1336–1573 / 1336–1573
+
+### 1336
+- 日本: 朝廷が南朝（吉野）と北朝（京都）に分かれる。1338年、足利尊氏が室町幕府を開く。
+- Japan: The imperial court splits into Southern (Yoshino) and Northern (Kyoto) courts; in 1338 Ashikaga Takauji founds the Muromachi shogunate.
+- Japón: La corte se divide en la del Sur (Yoshino) y la del Norte (Kioto); en 1338 Ashikaga Takauji funda el shogunato Muromachi.
+- 世界: 1339年　英仏の百年戦争が始まる。1347年〜　ヨーロッパでペスト（黒死病）が大流行。
+- World: 1339: the Hundred Years' War between England and France begins; from 1347: the Black Death in Europe.
+- Mundo: 1339: comienza la guerra de los Cien Años entre Inglaterra y Francia; desde 1347: peste negra en Europa.
+
+### 1397
+- 日本: 足利義満が金閣を建てる。1392年に南北朝が統一される。
+- Japan: Ashikaga Yoshimitsu builds the Golden Pavilion; the two courts were reunited in 1392.
+- Japón: Ashikaga Yoshimitsu construye el Pabellón Dorado; las dos cortes se reunificaron en 1392.
+- 世界: 1368年　中国で明が建国。1392年　朝鮮王朝が始まる。
+- World: 1368: the Ming dynasty is founded; 1392: the Joseon dynasty begins in Korea.
+- Mundo: 1368: se funda la dinastía Ming; 1392: comienza la dinastía Joseon en Corea.
+
+### 1429
+- 日本: 尚巴志が沖縄を統一し、琉球王国ができる。
+- Japan: Shō Hashi unifies Okinawa, founding the Ryūkyū Kingdom.
+- Japón: Shō Hashi unifica Okinawa y funda el reino de Ryūkyū.
+- 世界: 1405年〜　明の鄭和が大艦隊でアフリカまで航海。
+- World: from 1405: Ming admiral Zheng He sails great fleets as far as Africa.
+- Mundo: desde 1405: el almirante Ming Zheng He navega con grandes flotas hasta África.
+
+### 1467
+- 日本: 応仁の乱が始まり、戦国時代へ。1489年ごろ足利義政の銀閣。
+- Japan: The Ōnin War begins, leading into the Warring States period; Ashikaga Yoshimasa's Silver Pavilion follows around 1489.
+- Japón: Comienza la guerra de Ōnin, que da paso a la época de los Estados en guerra; hacia 1489, el Pabellón de Plata de Ashikaga Yoshimasa.
+- 世界: 1453年　東ローマ帝国が滅亡。1450年ごろ　グーテンベルクの活版印刷。
+- World: 1453: the Byzantine Empire falls; c. 1450: Gutenberg's printing press.
+- Mundo: 1453: cae el Imperio bizantino; c. 1450: la imprenta de Gutenberg.
+
+### 1543
+- 日本: 種子島にポルトガル人が来て鉄砲が伝わる。
+- Japan: Portuguese arrive at Tanegashima, bringing firearms.
+- Japón: Los portugueses llegan a Tanegashima y traen las armas de fuego.
+- 世界: 1492年　コロンブスがアメリカ大陸に到達。1517年　ルターの宗教改革。
+- World: 1492: Columbus reaches the Americas; 1517: Luther's Reformation.
+- Mundo: 1492: Colón llega a América; 1517: la Reforma de Lutero.
+
+### 1549
+- 日本: フランシスコ・ザビエルが鹿児島に来てキリスト教を伝える。
+- Japan: Francis Xavier arrives in Kagoshima and introduces Christianity.
+- Japón: Francisco Javier llega a Kagoshima e introduce el cristianismo.
+- 世界: 1521年　スペインがアステカ王国を征服。1533年　インカ帝国を征服。
+- World: 1521: Spain conquers the Aztec Empire; 1533: the Inca Empire.
+- Mundo: 1521: España conquista el Imperio azteca; 1533: el Imperio inca.
+
+### 1560
+- 日本: 桶狭間の戦いで織田信長が今川義元を破る。1573年、室町幕府が滅ぶ。
+- Japan: Oda Nobunaga defeats Imagawa Yoshimoto at Okehazama; the Muromachi shogunate ends in 1573.
+- Japón: Oda Nobunaga derrota a Imagawa Yoshimoto en Okehazama; el shogunato Muromachi termina en 1573.
+- 世界: 1571年　スペインがマニラを拠点にアジア貿易。レパントの海戦。
+- World: 1571: Spain makes Manila its Asian trade base; the Battle of Lepanto.
+- Mundo: 1571: España hace de Manila su base comercial en Asia; batalla de Lepanto.
+
+## 安土桃山時代 / Azuchi-Momoyama period / Período Azuchi-Momoyama
+期間: 1573〜1603 / 1573–1603 / 1573–1603
+
+### 1576
+- 日本: 織田信長が安土城を築く。1582年、本能寺の変で信長が倒れる。
+- Japan: Oda Nobunaga builds Azuchi Castle; in 1582 he dies in the Honnō-ji Incident.
+- Japón: Oda Nobunaga construye el castillo de Azuchi; en 1582 muere en el incidente de Honnō-ji.
+- 世界: 1581年　オランダがスペインから独立を宣言。
+- World: 1581: the Netherlands declares independence from Spain.
+- Mundo: 1581: los Países Bajos declaran su independencia de España.
+
+### 1590
+- 日本: 豊臣秀吉が全国を統一。1583年に大坂城を築き、千利休が茶の湯を大成する。
+- Japan: Toyotomi Hideyoshi unifies Japan; he built Osaka Castle from 1583, and Sen no Rikyū perfects the tea ceremony.
+- Japón: Toyotomi Hideyoshi unifica Japón; construyó el castillo de Osaka desde 1583 y Sen no Rikyū perfecciona la ceremonia del té.
+- 世界: 1588年　イギリスがスペインの無敵艦隊を破る。
+- World: 1588: England defeats the Spanish Armada.
+- Mundo: 1588: Inglaterra derrota a la Armada Invencible española.
+
+### 1600
+- 日本: 関ヶ原の戦いで徳川家康が勝利する。
+- Japan: Tokugawa Ieyasu wins the Battle of Sekigahara.
+- Japón: Tokugawa Ieyasu vence en la batalla de Sekigahara.
+- 世界: 1600年　イギリスが東インド会社を設立。
+- World: 1600: England founds the East India Company.
+- Mundo: 1600: Inglaterra funda la Compañía de las Indias Orientales.
+
+## 江戸時代 / Edo period / Período Edo
+期間: 1603〜1868 / 1603–1868 / 1603–1868
+
+### 1603
+- 日本: 徳川家康が江戸に幕府を開く。1613年、伊達政宗が支倉常長をスペイン・ローマへ送る。
+- Japan: Tokugawa Ieyasu founds the shogunate in Edo; in 1613 Date Masamune sends Hasekura Tsunenaga to Spain and Rome.
+- Japón: Tokugawa Ieyasu funda el shogunato en Edo; en 1613 Date Masamune envía a Hasekura Tsunenaga a España y Roma.
+- 世界: 1616年　中国で後金（のちの清）が建国。シェイクスピアとセルバンテスが亡くなる。
+- World: 1616: the Later Jin (later Qing) is founded in China; Shakespeare and Cervantes die.
+- Mundo: 1616: se funda el Jin posterior (luego Qing) en China; muere Shakespeare (y Cervantes).
+
+### 1639
+- 日本: 鎖国が完成する。1637年に島原・天草一揆。長崎の出島でオランダ・中国とだけ貿易。
+- Japan: The closed-country policy is completed after the 1637 Shimabara Rebellion; trade continues only with the Dutch and Chinese at Nagasaki.
+- Japón: Se completa el aislamiento tras la rebelión de Shimabara (1637); solo se comercia con holandeses y chinos en Nagasaki.
+- 世界: 1620年　メイフラワー号がアメリカに到着。1642年〜　イギリスのピューリタン革命。
+- World: 1620: the Mayflower reaches America; from 1642: the English Civil War.
+- Mundo: 1620: el Mayflower llega a América; desde 1642: la guerra civil inglesa.
+
+### 1688
+- 日本: 元禄文化。松尾芭蕉『おくのほそ道』（1689年の旅）、井原西鶴、近松門左衛門。
+- Japan: Genroku culture: Matsuo Bashō's Narrow Road to the Deep North (journey of 1689), Ihara Saikaku and Chikamatsu Monzaemon.
+- Japón: Cultura Genroku: Senda hacia tierras hondas de Matsuo Bashō (viaje de 1689), Ihara Saikaku y Chikamatsu Monzaemon.
+- 世界: 1688年　イギリスの名誉革命。1687年　ニュートンが万有引力を発表。
+- World: 1688: England's Glorious Revolution; 1687: Newton publishes the law of universal gravitation.
+- Mundo: 1688: Revolución Gloriosa en Inglaterra; 1687: Newton publica la ley de la gravitación universal.
+
+### 1716
+- 日本: 徳川吉宗が享保の改革を行う。
+- Japan: Tokugawa Yoshimune carries out the Kyōhō Reforms.
+- Japón: Tokugawa Yoshimune lleva a cabo las reformas Kyōhō.
+- 世界: 1760年代〜　イギリスで産業革命が始まる。
+- World: from the 1760s: the Industrial Revolution begins in Britain.
+- Mundo: desde la década de 1760: comienza la Revolución Industrial en Gran Bretaña.
+
+### 1774
+- 日本: 杉田玄白らが『解体新書』を出版し、蘭学が広まる。
+- Japan: Sugita Genpaku and others publish a translated Dutch anatomy book, and Western learning spreads.
+- Japón: Sugita Genpaku y otros publican un libro de anatomía traducido del holandés y se difunde el saber occidental.
+- 世界: 1776年　アメリカ独立宣言。1789年　フランス革命。
+- World: 1776: American Declaration of Independence; 1789: the French Revolution.
+- Mundo: 1776: Declaración de Independencia de EE. UU.; 1789: la Revolución francesa.
+
+### 1830年代 / 1830s / Década de 1830
+- 日本: 化政文化。葛飾北斎『富嶽三十六景』、歌川広重『東海道五十三次』など浮世絵が人気。
+- Japan: Kasei culture: ukiyo-e prints such as Hokusai's Thirty-six Views of Mount Fuji and Hiroshige's Fifty-three Stations of the Tōkaidō.
+- Japón: Cultura Kasei: grabados ukiyo-e como Treinta y seis vistas del monte Fuji de Hokusai y Cincuenta y tres estaciones del Tōkaidō de Hiroshige.
+- 世界: 1840年　中国とイギリスのアヘン戦争。1810〜20年代　中南米の国々が独立。
+- World: 1840: the Opium War between China and Britain; 1810s–20s: Latin American countries win independence.
+- Mundo: 1840: guerra del Opio entre China y Gran Bretaña; décadas de 1810–20: independencia de los países latinoamericanos.
+
+### 1853
+- 日本: ペリーが浦賀に来航。1854年に開国、1858年に日米修好通商条約。
+- Japan: Commodore Perry arrives at Uraga; Japan opens in 1854 and signs a commercial treaty with the US in 1858.
+- Japón: El comodoro Perry llega a Uraga; Japón se abre en 1854 y firma un tratado comercial con EE. UU. en 1858.
+- 世界: 1861年　アメリカの南北戦争が始まる。
+- World: 1861: the American Civil War begins.
+- Mundo: 1861: comienza la guerra de Secesión estadounidense.
+
+### 1867
+- 日本: 徳川慶喜が大政奉還。1868年に戊辰戦争が始まり、江戸幕府が終わる。
+- Japan: Tokugawa Yoshinobu returns power to the emperor; the Boshin War begins in 1868 and the Edo shogunate ends.
+- Japón: Tokugawa Yoshinobu devuelve el poder al emperador; en 1868 comienza la guerra Boshin y termina el shogunato Edo.
+- 世界: 1869年　スエズ運河が開通。アメリカ大陸横断鉄道が完成。
+- World: 1869: the Suez Canal opens; the US transcontinental railroad is completed.
+- Mundo: 1869: se abre el canal de Suez; se completa el ferrocarril transcontinental de EE. UU.
+
+## 明治時代 / Meiji period / Período Meiji
+期間: 1868〜1912 / 1868–1912 / 1868–1912
+
+### 1868
+- 日本: 明治維新。江戸を東京と改め、1869年に天皇が東京へ移る。
+- Japan: The Meiji Restoration: Edo is renamed Tokyo, and the emperor moves there in 1869.
+- Japón: Restauración Meiji: Edo pasa a llamarse Tokio y el emperador se traslada allí en 1869.
+- 世界: 1871年　ドイツ帝国が成立。
+- World: 1871: the German Empire is founded.
+- Mundo: 1871: se funda el Imperio alemán.
+
+### 1871
+- 日本: 廃藩置県。藩がなくなり、府県が置かれる（今の47都道府県のもと）。1872年、新橋〜横浜に鉄道。
+- Japan: Domains are abolished and prefectures created (the basis of today's 47); in 1872 the first railway opens between Shinbashi and Yokohama.
+- Japón: Se abolen los dominios y se crean prefecturas (base de las 47 actuales); en 1872 se abre el primer ferrocarril entre Shinbashi y Yokohama.
+- 世界: 1876年　ベルが電話を発明。1879年　エジソンが電球を実用化。
+- World: 1876: Bell invents the telephone; 1879: Edison's practical light bulb.
+- Mundo: 1876: Bell inventa el teléfono; 1879: Edison desarrolla la bombilla práctica.
+
+### 1889
+- 日本: 大日本帝国憲法が発布される。1890年、第1回帝国議会。
+- Japan: The Meiji Constitution is promulgated; the first Imperial Diet meets in 1890.
+- Japón: Se promulga la Constitución Meiji; en 1890 se reúne la primera Dieta Imperial.
+- 世界: 1889年　パリ万博でエッフェル塔が完成。
+- World: 1889: the Eiffel Tower is completed for the Paris World's Fair.
+- Mundo: 1889: se termina la torre Eiffel para la Exposición Universal de París.
+
+### 1894・1904
+- 日本: 日清戦争（1894〜95年）と日露戦争（1904〜05年）。
+- Japan: The First Sino-Japanese War (1894–95) and the Russo-Japanese War (1904–05).
+- Japón: La primera guerra sino-japonesa (1894–95) y la guerra ruso-japonesa (1904–05).
+- 世界: 1896年　第1回近代オリンピック（アテネ）。1903年　ライト兄弟が初飛行。
+- World: 1896: the first modern Olympics (Athens); 1903: the Wright brothers' first flight.
+- Mundo: 1896: primeros Juegos Olímpicos modernos (Atenas); 1903: primer vuelo de los hermanos Wright.
+
+## 大正時代 / Taishō period / Período Taishō
+期間: 1912〜1926 / 1912–1926 / 1912–1926
+
+### 1914
+- 日本: 第一次世界大戦に参戦。大正デモクラシーの風潮が広がる。
+- Japan: Japan enters World War I; the spirit of 'Taishō democracy' spreads.
+- Japón: Japón entra en la Primera Guerra Mundial; se extiende el espíritu de la «democracia Taishō».
+- 世界: 1914〜18年　第一次世界大戦。1917年　ロシア革命。
+- World: 1914–18: World War I; 1917: the Russian Revolution.
+- Mundo: 1914–18: Primera Guerra Mundial; 1917: Revolución rusa.
+
+### 1923
+- 日本: 関東大震災。東京・横浜が大きな被害を受ける。1925年に普通選挙法（男子）。
+- Japan: The Great Kantō Earthquake devastates Tokyo and Yokohama; universal male suffrage is enacted in 1925.
+- Japón: El gran terremoto de Kantō devasta Tokio y Yokohama; en 1925 se aprueba el sufragio universal masculino.
+- 世界: 1920年　国際連盟が発足。
+- World: 1920: the League of Nations is founded.
+- Mundo: 1920: se funda la Sociedad de Naciones.
+
+## 昭和時代 / Shōwa period / Período Shōwa
+期間: 1926〜1989 / 1926–1989 / 1926–1989
+
+### 1931
+- 日本: 満州事変。1937年に日中戦争が始まる。
+- Japan: The Manchurian Incident; full-scale war with China begins in 1937.
+- Japón: El incidente de Manchuria; en 1937 comienza la guerra a gran escala con China.
+- 世界: 1929年　世界恐慌。1939年　第二次世界大戦が始まる。
+- World: 1929: the Great Depression; 1939: World War II begins.
+- Mundo: 1929: la Gran Depresión; 1939: comienza la Segunda Guerra Mundial.
+
+### 1941〜1945
+- 日本: 太平洋戦争。1945年に沖縄戦、広島（8月6日）・長崎（8月9日）に原爆が投下され、8月15日に終戦。
+- Japan: The Pacific War; in 1945 come the Battle of Okinawa and the atomic bombings of Hiroshima (6 Aug) and Nagasaki (9 Aug), and the war ends on 15 August.
+- Japón: La guerra del Pacífico; en 1945 llegan la batalla de Okinawa y las bombas atómicas sobre Hiroshima (6 de agosto) y Nagasaki (9 de agosto), y la guerra termina el 15 de agosto.
+- 世界: 1945年　ドイツが降伏。国際連合が発足。
+- World: 1945: Germany surrenders; the United Nations is founded.
+- Mundo: 1945: Alemania se rinde; se funda la ONU.
+
+### 1946
+- 日本: 日本国憲法が公布される（1947年施行）。1951年にサンフランシスコ平和条約。
+- Japan: The postwar Constitution is promulgated (in force 1947); the San Francisco Peace Treaty is signed in 1951.
+- Japón: Se promulga la Constitución de posguerra (vigente en 1947); en 1951 se firma el Tratado de Paz de San Francisco.
+- 世界: 1949年　中華人民共和国が成立。1950年　朝鮮戦争。
+- World: 1949: the People's Republic of China is founded; 1950: the Korean War.
+- Mundo: 1949: se funda la República Popular China; 1950: la guerra de Corea.
+
+### 1964
+- 日本: 東京オリンピック、東海道新幹線が開業。高度経済成長の時代。
+- Japan: The Tokyo Olympics and the opening of the Tōkaidō Shinkansen, in an era of rapid economic growth.
+- Japón: Los Juegos Olímpicos de Tokio y la inauguración del Tōkaidō Shinkansen, en una era de rápido crecimiento económico.
+- 世界: 1962年　キューバ危機。1969年　アポロ11号が月面着陸。
+- World: 1962: the Cuban Missile Crisis; 1969: Apollo 11 lands on the Moon.
+- Mundo: 1962: crisis de los misiles de Cuba; 1969: el Apolo 11 llega a la Luna.
+
+### 1970
+- 日本: 大阪万博。1972年に沖縄が日本に返還される。
+- Japan: Expo '70 in Osaka; Okinawa is returned to Japan in 1972.
+- Japón: Expo '70 en Osaka; Okinawa vuelve a Japón en 1972.
+- 世界: 1973年　石油危機。1975年　ベトナム戦争が終わる。
+- World: 1973: the oil crisis; 1975: the Vietnam War ends.
+- Mundo: 1973: crisis del petróleo; 1975: termina la guerra de Vietnam.
+
+## 平成時代 / Heisei period / Período Heisei
+期間: 1989〜2019 / 1989–2019 / 1989–2019
+
+### 1995
+- 日本: 阪神・淡路大震災。
+- Japan: The Great Hanshin-Awaji Earthquake.
+- Japón: El gran terremoto de Hanshin-Awaji.
+- 世界: 1989年　ベルリンの壁崩壊。1991年　ソ連解体。1993年　EU発足。
+- World: 1989: the Berlin Wall falls; 1991: the Soviet Union dissolves; 1993: the EU is established.
+- Mundo: 1989: cae el muro de Berlín; 1991: se disuelve la URSS; 1993: se establece la UE.
+
+### 2011
+- 日本: 東日本大震災と福島第一原発事故。
+- Japan: The Great East Japan Earthquake and the Fukushima Daiichi nuclear accident.
+- Japón: El gran terremoto del este de Japón y el accidente nuclear de Fukushima Daiichi.
+- 世界: 2001年　アメリカ同時多発テロ。2008年　世界金融危機。
+- World: 2001: the September 11 attacks; 2008: the global financial crisis.
+- Mundo: 2001: atentados del 11 de septiembre; 2008: crisis financiera mundial.
+
+## 令和時代 / Reiwa period / Período Reiwa
+期間: 2019〜 / 2019– / 2019–
+
+### 2019
+- 日本: 天皇の代替わりで元号が「令和」に。2021年に東京オリンピック・パラリンピック（1年延期）。
+- Japan: A new emperor and the era name 'Reiwa'; the Tokyo Olympics and Paralympics are held in 2021 after a one-year delay.
+- Japón: Nuevo emperador y nueva era «Reiwa»; los Juegos Olímpicos y Paralímpicos de Tokio se celebran en 2021 tras un año de retraso.
+- 世界: 2020年〜　新型コロナウイルス感染症が世界的に流行。
+- World: from 2020: the COVID-19 pandemic.
+- Mundo: desde 2020: la pandemia de COVID-19.
+
+### 2025
+- 日本: 大阪・関西万博が開かれる。
+- Japan: Expo 2025 Osaka, Kansai is held.
+- Japón: Se celebra la Expo 2025 de Osaka, Kansai.
+- 世界: 2022年　ロシアがウクライナに侵攻。
+- World: 2022: Russia invades Ukraine.
+- Mundo: 2022: Rusia invade Ucrania.

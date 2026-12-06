@@ -171,6 +171,35 @@ if (errors.length) {
   process.exit(1);
 }
 
+// ---------- 日本史年表 ----------
+// content/history/timeline.md を読み込む（書き方はファイル先頭の説明を参照）
+function readTimeline(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const KEY = { '日本': ['jp', 'ja'], 'Japan': ['jp', 'en'], 'Japón': ['jp', 'es'], '世界': ['w', 'ja'], 'World': ['w', 'en'], 'Mundo': ['w', 'es'] };
+  const eras = []; let era = null, row = null;
+  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+  body.split('\n').forEach((line, n) => {
+    let x;
+    if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { era = { name: tri(x[1]), span: null, rows: [] }; eras.push(era); row = null; }
+    else if ((x = line.match(/^期間\s*[:：]\s*(.+)$/)) && era) era.span = tri(x[1]);
+    else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
+      if (!era) { errors.push(`${rel(file)} ${n + 1}行目: 「## 時代名」より前に「###」があります。`); return; }
+      row = { year: tri(x[1]), jp: {}, w: {} }; era.rows.push(row);
+    } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && row) {
+      const k = KEY[x[1].trim()];
+      if (!k) errors.push(`${rel(file)} ${n + 1}行目: 「${x[1]}」は使えません（日本/Japan/Japón/世界/World/Mundo）。`);
+      else row[k[0]][k[1]] = x[2].trim();
+    }
+  });
+  return { title: { ja: meta.title_ja || '日本史年表', en: meta.title_en || 'Timeline of Japanese History', es: meta.title_es || 'Cronología de la historia de Japón' }, eras };
+}
+const timeline = readTimeline(path.join(ROOT, 'content/history/timeline.md'));
+
 // ---------- 地図 ----------
 const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
 function prefBox(ids) {
@@ -342,6 +371,7 @@ ${areaHtml}
 <section class="area"><h2>${t3({ ja: 'テーマ別', en: 'By theme', es: 'Por tema' })}</h2><ul class="regions themes">
 <li><a href="onsen/"><img src="assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
 <li><a href="food/"><img src="assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '地域の名物料理', en: 'Regional specialty foods', es: 'Gastronomía regional' })}</span><span class="cnt">${foodAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
+${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 </ul></section>
 </div>
 <script src="assets/search.js" defer></script>`;
@@ -437,6 +467,22 @@ ${foodAreas.filter(a => a.items.length).map(a => `<section><h2 class="withmap"><
 ${topicSection(T.sights, f.topics.sights)}${topicSection(T.origin, f.topics.origin)}${topicSection(T.cautions, f.topics.cautions)}${topicSection(T.hist, f.topics.hist)}${topicSection(T.pts, f.topics.pts)}${extraSections(f.extra)}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>` }));
   });
+}
+
+// 日本史年表ページ
+if (timeline) {
+  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  write('assets/maps/history.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M14 10v44" stroke="#d23c2f" stroke-width="4"/>' +
+    [14, 26, 38, 50].map((y, i) => `<circle cx="14" cy="${y}" r="5" fill="#d23c2f"/><rect x="24" y="${y - 3}" width="${[28, 22, 30, 18][i]}" height="6" rx="3" fill="#bbb"/>`).join('') + '</svg>');
+  const cell = o => LANGS.filter(l => o[l] && (l === 'ja' || o[l] !== o.ja)).map(l => `<span class="l-${l}" lang="${l}">${esc(o[l])}</span>`).join('');
+  const nav = timeline.eras.map((e, i) => `<a href="#era${i + 1}">${esc(e.name.ja)}</a>`).join('');
+  const head = `<tr><th>${t3({ ja: '年', en: 'Year', es: 'Año' })}</th><th>${t3({ ja: '日本の出来事', en: 'Japan', es: 'Japón' })}</th><th class="w">${t3({ ja: '世界の主な出来事', en: 'World', es: 'Mundo' })}</th></tr>`;
+  const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}
+<table class="tl"><thead>${head}</thead><tbody>${e.rows.map(r => `<tr><th class="y">${cell(r.year)}</th><td>${cell(r.jp)}</td><td class="w">${cell(r.w)}</td></tr>`).join('')}</tbody></table></section>`).join('');
+  write('history/index.html', layout({ depth: 1, title: `${timeline.title.ja} | ${timeline.title.en} | ${timeline.title.es}`, desc: timeline.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<h1>${t3(timeline.title)}</h1>
+<nav class="eranav">${nav}</nav>
+${eras}` }));
 }
 
 // 使い方ページ
