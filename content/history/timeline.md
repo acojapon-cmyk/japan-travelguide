@@ -669,31 +669,34 @@ title_es: Cronología de la historia de Japón
 - 日本: 消費税が10%に（食料品などは8%の軽減税率）。
 - Japan: The consumption tax rises to 10% (8% reduced rate for food and some items).
 - Japón: El impuesto al consumo sube al 10 % (tipo reducido del 8 % para alimentos y otros).
+- 世界: 2022年　ロシアがウクライナに侵攻。
+- World: 2022: Russia invades Ukraine.
+- Mundo: 2022: Rusia invade Ucrania.
 
 ### 2024
 - 分類: 経済
 - 日本: 日経平均株価が34年ぶりにバブル期の最高値を超える。新しい紙幣（渋沢栄一の1万円札など）が発行される。
 - Japan: The Nikkei finally beats its 1989 bubble-era peak after 34 years; new banknotes (such as the ¥10,000 note with Shibusawa Eiichi) are issued.
 - Japón: El Nikkei supera por fin su máximo de la burbuja de 1989, 34 años después; se emiten nuevos billetes (como el de 10.000 yenes con Shibusawa Eiichi).
-- 世界: 2024年　パリオリンピック・パラリンピック。
-- World: 2024: the Paris Olympics and Paralympics.
-- Mundo: 2024: Juegos Olímpicos y Paralímpicos de París.
+- 世界: 2023年10月　ハマスがイスラエルを攻撃し、イスラエルがガザ地区へ侵攻。多くの市民が犠牲になる。2024年　パリオリンピック・パラリンピック。
+- World: Oct 2023: Hamas attacks Israel, and Israel invades the Gaza Strip; many civilians are killed. 2024: the Paris Olympics and Paralympics.
+- Mundo: Octubre de 2023: Hamás ataca Israel e Israel invade la Franja de Gaza; mueren muchos civiles. 2024: Juegos Olímpicos y Paralímpicos de París.
 
 ### 2025
 - 日本: 大阪・関西万博が開かれる。
 - Japan: Expo 2025 Osaka, Kansai is held.
 - Japón: Se celebra la Expo 2025 de Osaka, Kansai.
-- 世界: 2022年　ロシアがウクライナに侵攻。
-- World: 2022: Russia invades Ukraine.
-- Mundo: 2022: Rusia invade Ucrania.
+- 世界: 2025年6月　イスラエルとイランが交戦し、アメリカもイランの核施設を空爆。10月　アメリカの仲介でガザ停戦が始まるが、その後も攻撃が続き不安定な状態。
+- World: June 2025: Israel and Iran go to war, and the US bombs Iranian nuclear sites; October: a US-brokered ceasefire begins in Gaza, but strikes continue and it remains fragile.
+- Mundo: Junio de 2025: Israel e Irán entran en guerra y EE. UU. bombardea instalaciones nucleares iraníes; octubre: comienza un alto el fuego en Gaza mediado por EE. UU., pero siguen los ataques y sigue siendo frágil.
 
 ### 2026年2月 / Feb 2026 / feb. 2026
 - 日本: 衆議院選挙で自民党が316議席を得て、1党だけで3分の2を超える。ミラノ・コルティナ冬季五輪で日本は冬季最多のメダル24個（フィギュアのペア「りくりゅう」が日本初の金）。
 - Japan: In the general election the LDP wins 316 seats, a two-thirds majority on its own. At the Milan Cortina Winter Olympics Japan wins a record 24 medals, including its first-ever pairs figure-skating gold (Miura and Kihara).
 - Japón: En las elecciones generales el PLD obtiene 316 escaños, dos tercios por sí solo. En los Juegos de Invierno de Milán-Cortina, Japón logra un récord de 24 medallas, incluido su primer oro en patinaje por parejas (Miura y Kihara).
-- 世界: 2026年1月　アメリカ軍がベネズエラのマドゥロ大統領を拘束。4月　アルテミス2号が半世紀ぶりの有人月周回飛行。
-- World: Jan 2026: US forces capture Venezuelan President Maduro; April: Artemis II makes the first crewed lunar flyby in over 50 years.
-- Mundo: Enero de 2026: fuerzas de EE. UU. capturan al presidente venezolano Maduro; abril: Artemis II realiza el primer sobrevuelo tripulado de la Luna en más de 50 años.
+- 世界: 2026年1月　アメリカ軍がベネズエラのマドゥロ大統領を拘束。2月28日　アメリカとイスラエルがイランを攻撃し、最高指導者ハメネイ師が死亡。戦争が広がり、ホルムズ海峡の通航が止まって原油価格が上がる。4月　アルテミス2号が半世紀ぶりの有人月周回飛行。
+- World: Jan 2026: US forces capture Venezuelan President Maduro; 28 Feb: the US and Israel strike Iran, killing Supreme Leader Khamenei; the war spreads and shipping through the Strait of Hormuz is disrupted, raising oil prices; April: Artemis II makes the first crewed lunar flyby in over 50 years.
+- Mundo: Enero de 2026: fuerzas de EE. UU. capturan al presidente venezolano Maduro; 28 de febrero: EE. UU. e Israel atacan Irán y muere el líder supremo Jamenei; la guerra se extiende y se interrumpe el paso por el estrecho de Ormuz, lo que encarece el petróleo; abril: Artemis II realiza el primer sobrevuelo tripulado de la Luna en más de 50 años.
 
 ### 2026年7月 / Jul 2026 / jul. 2026
 - 分類: 社会
