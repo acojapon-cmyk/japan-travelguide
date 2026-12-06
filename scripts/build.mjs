@@ -171,6 +171,34 @@ if (errors.length) {
 
 // ---------- 地図 ----------
 const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
+function prefBox(ids) {
+  const nums = ids.flatMap(id => (map.prefs[id]?.d.match(/-?\d+(\.\d+)?/g) || []).map(Number));
+  const xs = nums.filter((_, i) => i % 2 === 0), ys = nums.filter((_, i) => i % 2 === 1);
+  return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+}
+// 対象の県と近隣だけを拡大して表示する地図（地方・県・スポットページの右上用）
+function zoomMapSvg(highlight = [], { title = '' } = {}) {
+  const hi = new Set(highlight);
+  const ids = hi.size > 1 ? [...hi].filter(id => id !== '47') : [...hi];
+  if (!ids.length) return mapSvg(highlight, { title });
+  // 離島（小さい島）は拡大範囲の計算から外し、本土部分に合わせる
+  const polys = ids.flatMap(id => (map.prefs[id]?.d || '').split('M').filter(Boolean).map(seg => {
+    const n = (seg.match(/-?\d+(\.\d+)?/g) || []).map(Number), pts = [];
+    for (let i = 0; i + 1 < n.length; i += 2) pts.push([n[i], n[i + 1]]);
+    let a = 0; pts.forEach(([x, y], i) => { const [x2, y2] = pts[(i + 1) % pts.length]; a += x * y2 - x2 * y; });
+    return { id, pts, a: Math.abs(a / 2) };
+  }));
+  const maxA = {}; polys.forEach(q => { maxA[q.id] = Math.max(maxA[q.id] || 0, q.a); });
+  const keep = polys.filter(q => q.a >= maxA[q.id] * 0.3).flatMap(q => q.pts);
+  const xs = keep.map(q => q[0]), ys = keep.map(q => q[1]);
+  const [x0, y0, x1, y1] = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+  const size = Math.max(Math.max(x1 - x0, y1 - y0) * (ids.length > 1 ? 1.9 : 2.4), 30);
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  const sw = (1.2 * size / 336 * 1.6).toFixed(2);
+  const paths = Object.entries(map.prefs).filter(([id]) => id !== '47' || hi.has(id)).map(([id, p]) =>
+    `<path d="${p.d}" fill="${hi.has(id) ? '#d23c2f' : '#d6d6d6'}" stroke="#fff" stroke-width="${sw}" stroke-linejoin="round"><title>${esc(p.ja)} / ${esc(p.en)}</title></path>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${(cx - size / 2).toFixed(1)} ${(cy - size / 2).toFixed(1)} ${size.toFixed(1)} ${size.toFixed(1)}" role="img" aria-label="${esc(title)}"><rect x="${(cx - size / 2).toFixed(1)}" y="${(cy - size / 2).toFixed(1)}" width="${size.toFixed(1)}" height="${size.toFixed(1)}" fill="#eef5fa"/>${paths}</svg>`;
+}
 function mapSvg(highlight = [], { links = null, title = '', marker: useMarker = true, fillAll = false } = {}) {
   const hi = new Set(highlight);
   const [bx, by, bw, bh] = map.okinawaBox;
@@ -254,7 +282,10 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.cpSync(path.join(ROOT, 'site'), OUT, { recursive: true });
 
 // 地域ごとの地図画像
-for (const r of regions) write(`assets/maps/${r.key}.svg`, mapSvg(r.prefs, { title: r.name.en }));
+for (const r of regions) {
+  write(`assets/maps/${r.key}.svg`, mapSvg(r.prefs, { title: r.name.en }));
+  write(`assets/maps/zoom-${r.key}.svg`, zoomMapSvg(r.prefs, { title: r.name.en }));
+}
 
 const children = r => regions.filter(c => c.parent === r.key);
 const topRegions = regions.filter(r => !r.parent);
@@ -333,7 +364,7 @@ for (const r of regions) {
   const crumbs = `<nav class="crumbs"><a href="${up}">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a>${parent ? ` › <a href="${up}regions/${parent.key}/">${esc(parent.name.ja)}</a>` : ''}</nav>`;
   const subs = children(r);
   const body = `${crumbs}
-<div class="head"><img class="minimap" src="${up}assets/maps/${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120">
+<div class="head"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120">
 <h1>${t3(r.name)}</h1></div>
 ${topicSection(TOPICS[2], r.topics.theme)}
 ${subs.length ? `<section><ul class="regions">${subs.map(c => `<li><a href="${up}regions/${c.key}/"><img src="${up}assets/maps/${c.key}.svg" alt="" width="64" height="64"><span class="nm">${t3(c.name)}</span><span class="cnt">${c.spots.length}</span></a></li>`).join('')}</ul></section>` : ''}
@@ -350,7 +381,7 @@ for (const r of regions) {
     const parent = r.parent ? regionByKey[r.parent] : null;
     const prev = r.spots[i - 1], next = r.spots[i + 1];
     const body = `<nav class="crumbs"><a href="${up}">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a>${parent ? ` › <a href="${up}regions/${parent.key}/">${esc(parent.name.ja)}</a>` : ''} › <a href="${up}regions/${r.key}/">${esc(r.name.ja)}</a></nav>
-<div class="head"><a href="${up}regions/${r.key}/"><img class="minimap" src="${up}assets/maps/${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120"></a>
+<div class="head"><a href="${up}regions/${r.key}/"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120"></a>
 <h1>${t3(s.name)}</h1>
 <p class="region">${t3(r.name)}</p>${kidsBadge(s.kids)}</div>
 ${topicSection(TOPICS[4], s.topics.sights)}
@@ -368,7 +399,7 @@ ${extraSections(s.extra)}
   const intro = readIntro('content/onsen/_intro.md');
   const allP = [...new Set(onsen.flatMap(o => o.prefs))];
   write('assets/maps/onsen.svg', mapSvg(allP, { title: 'Onsen', marker: false }));
-  for (const o of onsen) write(`assets/maps/onsen-${o.slug}.svg`, mapSvg(o.prefs, { title: o.name.en }));
+  for (const o of onsen) { write(`assets/maps/onsen-${o.slug}.svg`, mapSvg(o.prefs, { title: o.name.en })); write(`assets/maps/zoom-onsen-${o.slug}.svg`, zoomMapSvg(o.prefs, { title: o.name.en })); }
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
   const title = intro?.title || { ja: '全国の有名温泉地', en: 'Famous Hot-Spring Areas', es: 'Zonas termales' };
   write('onsen/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
@@ -379,7 +410,7 @@ ${onsenSpots.length ? `<section><h2>${t3({ ja: '観光スポットに載って�
   onsen.forEach((o, i) => {
     const prev = onsen[i - 1], next = onsen[i + 1];
     write(`onsen/${o.slug}/index.html`, layout({ depth: 2, title: `${o.name.ja} | ${o.name.en} | ${o.name.es}`, desc: plain(o.topics.hist?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../">${esc(title.ja)}</a></nav>
-<div class="head"><img class="minimap" src="../../assets/maps/onsen-${o.slug}.svg" alt="" width="120" height="120"><h1>${t3(o.name)}</h1></div>
+<div class="head"><img class="minimap" src="../../assets/maps/zoom-onsen-${o.slug}.svg" alt="" width="120" height="120"><h1>${t3(o.name)}</h1></div>
 ${topicSection(T.sights, o.topics.sights)}${topicSection(T.hist, o.topics.hist)}${topicSection(T.pts, o.topics.pts)}${extraSections(o.extra)}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>` }));
   });
