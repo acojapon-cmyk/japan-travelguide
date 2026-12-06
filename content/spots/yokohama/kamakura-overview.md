@@ -1,9 +1,9 @@
 ---
-name_ja: 近郊：鎌倉（日帰り）
-name_en: Day trip: Kamakura
-name_es: Excursión de un día: Kamakura
-yomi: きんこう：かまくら
-region: tokyo
+name_ja: 鎌倉（古都の全体像と回り方）
+name_en: Kamakura (overview and how to get around)
+name_es: Kamakura (visión general y cómo recorrerla)
+yomi: かまくら
+region: yokohama
 order: 7
 kids: 
 ---
@@ -43,12 +43,12 @@ En Kamakura, Minamoto no Yoritomo fundó a finales del siglo XII el gobierno mil
 
 ## 外国人向けの説明ポイント
 
-武士の政治の始まりと、禅の文化を語れる。大仏、禅寺、鶴岡八幡宮の参道など。日光は「北関東」の章を参照。
+武士の政治の始まりと、禅の文化を語れる。大仏、禅寺、鶴岡八幡宮の参道など。東京から電車で約1時間。北鎌倉駅で降りて禅寺を回り、鶴岡八幡宮、江ノ電で長谷（大仏・長谷寺）へ進むのが定番の1日コースです。各スポットは個別ページを参照。
 
 ## Points to explain to foreign visitors
 
-Tell of the start of samurai rule and Zen culture. Great Buddha, Zen temples, the approach to Tsurugaoka Hachimangū, etc. For Nikkō, see the "Northern Kantō" chapter.
+Tell of the start of samurai rule and Zen culture. Great Buddha, Zen temples, the approach to Tsurugaoka Hachimangū, etc. About an hour from Tokyo by train. A classic day: start at Kita-Kamakura for the Zen temples, walk to Tsurugaoka Hachimangū, then take the Enoden to Hase (Great Buddha, Hase-dera). See the individual pages for each spot.
 
 ## Puntos de explicación para visitantes extranjeros
 
-Permite contar el inicio del poder samurái y la cultura zen. Gran Buda, templos zen, el camino de acceso a Tsurugaoka Hachimangū, etc. Sobre Nikkō, véase el capítulo "Kantō septentrional".
+Permite contar el inicio del poder samurái y la cultura zen. Gran Buda, templos zen, el camino de acceso a Tsurugaoka Hachimangū, etc. A una hora de Tokio en tren. Ruta clásica: empezar en Kita-Kamakura por los templos zen, caminar a Tsurugaoka Hachimangū y tomar el Enoden hasta Hase (Gran Buda, Hase-dera). Consulte las páginas de cada lugar.

@@ -9,15 +9,15 @@ prefectures: 神奈川県
 
 ## テーマ
 
-開国で生まれた港町、洋館と異文化交流、そして未来都市。東京から電車で約30分前後で行ける。
+開国で生まれた港町・横浜、武士の都だった古都・鎌倉、工業と文化の町・川崎。洋館と異文化交流、禅寺と大仏、そして未来都市。東京から電車で30分〜1時間ほどで行ける。
 
 ## Theme
 
-A port town born of Japan's opening, Western-style houses and cultural exchange, and a city of the future. About 30 minutes from Tokyo by train.
+Yokohama, the port town born of Japan's opening; Kamakura, the old samurai capital; and Kawasaki, a city of industry and culture. Western-style houses and cultural exchange, Zen temples and the Great Buddha, and a city of the future. 30 minutes to an hour from Tokyo by train.
 
 ## Tema
 
-Ciudad portuaria nacida de la apertura de Japón, casas de estilo occidental e intercambio cultural, y una ciudad del futuro. A unos 30 minutos de Tokio en tren.
+Yokohama, la ciudad portuaria nacida de la apertura de Japón; Kamakura, la antigua capital samurái; y Kawasaki, ciudad de industria y cultura. Casas occidentales e intercambio cultural, templos zen y el Gran Buda, y una ciudad del futuro. De 30 minutos a una hora de Tokio en tren.
 
 ## 歴史・成り立ち
 
