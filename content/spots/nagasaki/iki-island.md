@@ -5,6 +5,7 @@ name_es: Isla de Iki
 region: nagasaki
 order: 10
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

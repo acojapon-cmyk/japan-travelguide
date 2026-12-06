@@ -5,6 +5,7 @@ name_es: Iglesias de las islas Gotō
 region: nagasaki
 order: 5
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

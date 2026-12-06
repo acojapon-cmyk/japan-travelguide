@@ -5,6 +5,7 @@ name_es: Isla Kōri
 region: okinawa
 order: 7
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

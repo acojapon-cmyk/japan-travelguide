@@ -5,6 +5,7 @@ name_es: Amami Ōshima
 region: kagoshima
 order: 7
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ

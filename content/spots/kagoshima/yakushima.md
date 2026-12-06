@@ -5,6 +5,7 @@ name_es: Yakushima
 region: kagoshima
 order: 4
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

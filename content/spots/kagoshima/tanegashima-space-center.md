@@ -5,6 +5,7 @@ name_es: Centro Espacial de Tanegashima (Kagoshima)
 region: kagoshima
 order: 7
 kids: 子ども・若者
+island: はい
 ---
 
 ## 主な見どころ

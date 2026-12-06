@@ -5,6 +5,7 @@ name_es: Isla de Awaji y remolinos de Naruto
 region: hyogo
 order: 6
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ

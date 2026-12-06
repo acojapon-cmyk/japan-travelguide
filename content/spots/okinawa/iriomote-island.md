@@ -5,6 +5,7 @@ name_es: Isla Iriomote
 region: okinawa
 order: 11
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

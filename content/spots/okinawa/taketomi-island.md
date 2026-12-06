@@ -5,6 +5,7 @@ name_es: Isla Taketomi
 region: okinawa
 order: 6
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

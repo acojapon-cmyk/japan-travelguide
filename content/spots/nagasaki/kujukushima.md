@@ -5,6 +5,7 @@ name_es: Islas Kujūku (Sasebo)
 region: nagasaki
 order: 8
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ

@@ -5,6 +5,7 @@ name_es: Isla Ishigaki y bahía de Kabira
 region: okinawa
 order: 9
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ

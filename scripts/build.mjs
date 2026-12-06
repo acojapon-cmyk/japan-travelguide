@@ -276,6 +276,8 @@ const AUDIENCE = {
   '若者・家族': { ja: '若者・家族向け', en: 'Youth & family', es: 'Jóvenes y familias' },
   '子ども・家族': { ja: '子ども・家族向け', en: 'Kids & family', es: 'Niños y familias' },
 };
+const isIsland = s => /^(はい|yes|true)$/i.test(s.meta.island || '');
+const ISLAND_T = { ja: '島・離島', en: 'Islands', es: 'Islas' };
 const kidsBadge = k => !k ? '' : `<span class="badge">${LANGS.map(l => esc((AUDIENCE[k] || { ja: k + '向け' })[l])).filter(Boolean).join(' · ')}</span>`;
 
 function layout({ depth, title, body, desc = '' }) {
@@ -374,6 +376,7 @@ ${areaHtml}
 <section class="area"><h2>${t3({ ja: 'テーマ別', en: 'By theme', es: 'Por tema' })}</h2><ul class="regions themes">
 <li><a href="onsen/"><img src="assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
 <li><a href="food/"><img src="assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '地域の名物料理', en: 'Regional specialty foods', es: 'Gastronomía regional' })}</span><span class="cnt">${foodAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
+<li><a href="islands/"><img src="assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 </ul></section>
 </div>
@@ -403,7 +406,8 @@ for (const r of regions) {
 <h1>${t3(r.name)}</h1></div>
 ${topicSection(T.theme, r.topics.theme)}
 ${subs.length ? `<section><ul class="regions">${subs.map(c => `<li><a href="${up}regions/${c.key}/"><img src="${up}assets/maps/${c.key}.svg" alt="" width="64" height="64"><span class="nm">${t3(c.name)}</span><span class="cnt">${c.spots.length}</span></a></li>`).join('')}</ul></section>` : ''}
-${r.spots.length ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2><ul class="spots">${r.spots.map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
+${r.spots.some(s => !isIsland(s)) ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2><ul class="spots">${r.spots.filter(s => !isIsland(s)).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
+${r.spots.some(isIsland) ? `<section><h2>${t3(ISLAND_T)}</h2><ul class="spots">${r.spots.filter(isIsland).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
 ${topicSection(T.origins, r.topics.origins)}
 ${topicSection(T.notes, r.topics.notes)}
 ${extraSections(r.extra)}`;
@@ -470,6 +474,18 @@ ${foodAreas.filter(a => a.items.length).map(a => `<section><h2 class="withmap"><
 ${topicSection(T.sights, f.topics.sights)}${topicSection(T.origin, f.topics.origin)}${topicSection(T.cautions, f.topics.cautions)}${topicSection(T.hist, f.topics.hist)}${topicSection(T.pts, f.topics.pts)}${extraSections(f.extra)}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>` }));
   });
+}
+
+// 島の一覧ページ
+{
+  const isl = allSpots.filter(isIsland);
+  const prefsOf = [...new Set(isl.flatMap(x => x.region.prefs))];
+  write('assets/maps/islands.svg', mapSvg(prefsOf, { title: 'Islands', marker: false }));
+  const title = { ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' };
+  const groups = regions.filter(r => r.spots.some(isIsland));
+  write('islands/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/islands.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+${groups.map(r => `<section><h2 class="withmap"><img src="../assets/maps/${r.key}.svg" alt="" width="48" height="48" loading="lazy"><a href="../regions/${r.key}/">${t3(r.name)}</a></h2><ul class="spots">${r.spots.filter(isIsland).map(x => spotItem(x, '../')).join('')}</ul></section>`).join('')}` }));
 }
 
 // 日本史年表ページ

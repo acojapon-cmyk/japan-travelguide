@@ -5,6 +5,7 @@ name_es: Hirado
 region: nagasaki
 order: 7
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

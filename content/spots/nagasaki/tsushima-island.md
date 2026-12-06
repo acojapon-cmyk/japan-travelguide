@@ -5,6 +5,7 @@ name_es: Isla de Tsushima
 region: nagasaki
 order: 11
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

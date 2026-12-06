@@ -5,6 +5,7 @@ name_es: Isla Nokonoshima (ciudad de Fukuoka)
 region: fukuoka
 order: 11
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ

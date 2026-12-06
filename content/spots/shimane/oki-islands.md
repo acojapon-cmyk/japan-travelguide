@@ -5,6 +5,7 @@ name_es: Islas Oki
 region: shimane
 order: 9
 kids: 若者・家族
+island: はい
 ---
 
 ## 主な見どころ

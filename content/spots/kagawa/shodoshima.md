@@ -5,6 +5,7 @@ name_es: Shōdoshima (olivos, garganta Kankakei)
 region: kagawa
 order: 5
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ

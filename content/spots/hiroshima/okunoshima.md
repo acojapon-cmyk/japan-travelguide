@@ -5,6 +5,7 @@ name_es: Ōkunoshima, la isla de los conejos (Takehara)
 region: hiroshima
 order: 7
 kids: 子ども・家族
+island: はい
 ---
 
 ## 主な見どころ

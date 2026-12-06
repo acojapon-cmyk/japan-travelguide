@@ -5,6 +5,7 @@ name_es: Gunkanjima (isla de Hashima)
 region: nagasaki
 order: 3
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

@@ -5,6 +5,7 @@ name_es: Isla Shikanoshima y Umi-no-Nakamichi (ciudad de Fukuoka)
 region: fukuoka
 order: 13
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ

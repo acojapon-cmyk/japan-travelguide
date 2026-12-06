@@ -5,6 +5,7 @@ name_es: Miyajima y santuario Itsukushima
 region: hiroshima
 order: 4
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

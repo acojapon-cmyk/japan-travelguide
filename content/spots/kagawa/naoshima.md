@@ -5,6 +5,7 @@ name_es: Naoshima (Kagawa)
 region: kagawa
 order: 5
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

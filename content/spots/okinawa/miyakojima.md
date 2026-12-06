@@ -5,6 +5,7 @@ name_es: Isla Miyakojima
 region: okinawa
 order: 10
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ

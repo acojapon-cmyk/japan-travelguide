@@ -5,6 +5,7 @@ name_es: Isla de Sado (mina de oro de Sado)
 region: niigata
 order: 1
 kids: 
+island: はい
 ---
 
 ## 主な見どころ

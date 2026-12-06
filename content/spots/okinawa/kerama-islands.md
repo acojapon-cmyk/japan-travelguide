@@ -5,6 +5,7 @@ name_es: Islas Kerama (Zamami, Tokashiki)
 region: okinawa
 order: 12
 kids: 家族
+island: はい
 ---
 
 ## 主な見どころ
