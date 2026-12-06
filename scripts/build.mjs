@@ -475,9 +475,11 @@ if (timeline) {
   write('assets/maps/history.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M14 10v44" stroke="#d23c2f" stroke-width="4"/>' +
     [14, 26, 38, 50].map((y, i) => `<circle cx="14" cy="${y}" r="5" fill="#d23c2f"/><rect x="24" y="${y - 3}" width="${[28, 22, 30, 18][i]}" height="6" rx="3" fill="#bbb"/>`).join('') + '</svg>');
   const cell = o => LANGS.filter(l => o[l] && (l === 'ja' || o[l] !== o.ja)).map(l => `<span class="l-${l}" lang="${l}">${esc(o[l])}</span>`).join('');
-  const nav = timeline.eras.map((e, i) => `<a href="#era${i + 1}">${esc(e.name.ja)}</a>`).join('');
+  const ERA_COLORS = ['#8d6e63', '#a1887f', '#7cb342', '#558b2f', '#00897b', '#00838f', '#c2185b', '#6d4c41', '#5e35b1', '#3949ab', '#f9a825', '#ef6c00', '#2e7d32', '#1565c0', '#455a64', '#d23c2f'];
+  const col = i => ERA_COLORS[i % ERA_COLORS.length];
+  const nav = timeline.eras.map((e, i) => `<a href="#era${i + 1}" style="--c:${col(i)}">${esc(e.name.ja)}</a>`).join('');
   const head = `<tr><th>${t3({ ja: '年', en: 'Year', es: 'Año' })}</th><th>${t3({ ja: '日本の出来事', en: 'Japan', es: 'Japón' })}</th><th class="w">${t3({ ja: '世界の主な出来事', en: 'World', es: 'Mundo' })}</th></tr>`;
-  const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}
+  const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}" style="--c:${col(i)}"><div class="erahead"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}</div>
 <table class="tl"><thead>${head}</thead><tbody>${e.rows.map(r => `<tr><th class="y">${cell(r.year)}</th><td>${cell(r.jp)}</td><td class="w">${cell(r.w)}</td></tr>`).join('')}</tbody></table></section>`).join('');
   write('history/index.html', layout({ depth: 1, title: `${timeline.title.ja} | ${timeline.title.en} | ${timeline.title.es}`, desc: timeline.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(timeline.title)}</h1>
