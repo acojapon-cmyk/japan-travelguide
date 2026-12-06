@@ -2,6 +2,7 @@
 name_ja: 黒川温泉（南小国町）
 name_en: Kurokawa Onsen (Minamioguni)
 name_es: Onsen de Kurokawa (Minamioguni)
+yomi: くろかわおんせん
 region: kumamoto
 order: 6
 kids: 

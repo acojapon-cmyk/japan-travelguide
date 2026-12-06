@@ -2,6 +2,7 @@
 name_ja: 東京駅・丸の内
 name_en: Tokyo Station & Marunouchi
 name_es: Estación de Tokio y Marunouchi
+yomi: とうきょうえき・まるのうち
 region: tokyo
 order: 13
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 奥尻島
 name_en: Okushiri Island
 name_es: Isla Okushiri
+yomi: おくしりとう
 region: hokkaido
 order: 11
 kids: 家族

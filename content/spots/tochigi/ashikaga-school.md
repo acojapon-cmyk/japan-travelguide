@@ -2,6 +2,7 @@
 name_ja: 足利学校（栃木）
 name_en: Ashikaga School (Tochigi)
 name_es: Escuela de Ashikaga (Tochigi)
+yomi: あしかががっこう
 region: tochigi
 order: 3
 kids: 

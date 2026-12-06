@@ -2,6 +2,7 @@
 name_ja: 鶴岡市立加茂水族館（クラゲ）
 name_en: Kamo Aquarium (jellyfish, Tsuruoka)
 name_es: Acuario Kamo (medusas, Tsuruoka)
+yomi: つるおかしりつかもすいぞくかん
 region: yamagata
 order: 7
 kids: 子ども・家族

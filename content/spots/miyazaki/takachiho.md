@@ -2,6 +2,7 @@
 name_ja: 高千穂峡・高千穂神社
 name_en: Takachiho Gorge & Takachiho Shrine
 name_es: Garganta y santuario de Takachiho
+yomi: たかちほきょう・たかちほじんじゃ
 region: miyazaki
 order: 1
 kids: 

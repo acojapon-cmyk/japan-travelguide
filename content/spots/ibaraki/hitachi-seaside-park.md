@@ -2,6 +2,7 @@
 name_ja: 国営ひたち海浜公園（茨城）
 name_en: Hitachi Seaside Park (Ibaraki)
 name_es: Parque Hitachi Seaside (Ibaraki)
+yomi: こくえいひたちかいひんこうえん
 region: ibaraki
 order: 2
 kids: 

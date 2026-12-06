@@ -2,6 +2,7 @@
 name_ja: 富士急ハイランド
 name_en: Fuji-Q Highland
 name_es: Fuji-Q Highland
+yomi: ふじきゅうはいらんど
 region: yamanashi
 order: 4
 kids: 若者

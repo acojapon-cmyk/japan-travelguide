@@ -2,6 +2,7 @@
 name_ja: 平安神宮・岡崎エリア
 name_en: Heian Jingū & Okazaki area
 name_es: Heian Jingū y la zona de Okazaki
+yomi: へいあんじんぐう・おかざきえりあ
 region: kyoto
 order: 10
 kids: 

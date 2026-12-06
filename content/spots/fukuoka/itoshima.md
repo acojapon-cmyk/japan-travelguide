@@ -2,6 +2,7 @@
 name_ja: 糸島
 name_en: Itoshima
 name_es: Itoshima
+yomi: いとしま
 region: fukuoka
 order: 8
 kids: 

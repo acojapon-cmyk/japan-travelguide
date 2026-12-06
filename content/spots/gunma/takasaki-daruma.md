@@ -2,6 +2,7 @@
 name_ja: 高崎だるま（少林山達磨寺）
 name_en: Takasaki daruma dolls (Shōrinzan Darumaji)
 name_es: Muñecos daruma de Takasaki (templo Shōrinzan Darumaji)
+yomi: たかさきだるま
 region: gunma
 order: 8
 kids: 家族

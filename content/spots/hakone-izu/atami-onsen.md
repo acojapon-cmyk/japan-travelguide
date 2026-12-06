@@ -2,6 +2,7 @@
 name_ja: 熱海温泉（静岡）
 name_en: Atami Onsen (Shizuoka)
 name_es: Onsen de Atami (Shizuoka)
+yomi: あたみおんせん
 region: hakone-izu
 order: 7
 kids: 

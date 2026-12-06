@@ -2,6 +2,7 @@
 name_ja: ならまち
 name_en: Naramachi
 name_es: Naramachi
+yomi: ならまち
 region: nara
 order: 6
 kids: 

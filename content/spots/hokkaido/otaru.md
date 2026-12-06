@@ -2,6 +2,7 @@
 name_ja: 小樽
 name_en: Otaru
 name_es: Otaru
+yomi: おたる
 region: hokkaido
 order: 3
 kids: 

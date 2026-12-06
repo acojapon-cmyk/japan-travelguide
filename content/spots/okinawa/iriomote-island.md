@@ -2,6 +2,7 @@
 name_ja: 西表島
 name_en: Iriomote Island
 name_es: Isla Iriomote
+yomi: いりおもてしま
 region: okinawa
 order: 11
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 徳之島・沖永良部島
 name_en: Tokunoshima & Okinoerabu Islands
 name_es: Islas Tokunoshima y Okinoerabu
+yomi: とくのしま・おきのえらぶじま
 region: kagoshima
 order: 12
 kids: 家族

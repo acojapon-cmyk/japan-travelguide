@@ -2,6 +2,7 @@
 name_ja: 清津峡渓谷トンネル
 name_en: Kiyotsu Gorge Tunnel
 name_es: Túnel de la garganta de Kiyotsu
+yomi: きよつきょうけいこくとんねる
 region: niigata
 order: 5
 kids: 若者

@@ -2,6 +2,7 @@
 name_ja: 明治神宮（渋谷・原宿）
 name_en: Meiji Shrine (Shibuya / Harajuku)
 name_es: Santuario Meiji (Shibuya / Harajuku)
+yomi: めいじじんぐう
 region: tokyo
 order: 2
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 志賀島と海の中道（福岡市）
 name_en: Shikanoshima Island & Umi-no-Nakamichi (Fukuoka City)
 name_es: Isla Shikanoshima y Umi-no-Nakamichi (ciudad de Fukuoka)
+yomi: しかのしまとうみのなかみち
 region: fukuoka
 order: 13
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 住吉大社
 name_en: Sumiyoshi Taisha
 name_es: Sumiyoshi Taisha
+yomi: すみよしたいしゃ
 region: osaka
 order: 4
 kids: 

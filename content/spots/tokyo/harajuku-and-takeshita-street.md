@@ -2,6 +2,7 @@
 name_ja: 原宿・竹下通り
 name_en: Harajuku & Takeshita Street
 name_es: Harajuku y calle Takeshita
+yomi: はらじゅく・たけしたどおり
 region: tokyo
 order: 29
 kids: 若者

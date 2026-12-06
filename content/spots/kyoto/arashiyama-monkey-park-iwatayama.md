@@ -2,6 +2,7 @@
 name_ja: 嵐山モンキーパークいわたやま
 name_en: Arashiyama Monkey Park Iwatayama
 name_es: Arashiyama Monkey Park Iwatayama
+yomi: あらしやまもんきーぱーくいわたやま
 region: kyoto
 order: 22
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 白神山地
 name_en: Shirakami-Sanchi
 name_es: Shirakami-Sanchi
+yomi: しらかみさんち
 region: aomori
 order: 10
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 甑島（薩摩川内市）
 name_en: Koshikijima Islands (Satsumasendai)
 name_es: Islas Koshikijima (Satsumasendai)
+yomi: こしきしま
 region: kagoshima
 order: 11
 kids: 若者・家族

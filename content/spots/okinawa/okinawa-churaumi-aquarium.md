@@ -2,6 +2,7 @@
 name_ja: 沖縄美ら海水族館
 name_en: Okinawa Churaumi Aquarium
 name_es: Acuario Churaumi de Okinawa
+yomi: おきなわちゅらうみすいぞくかん
 region: okinawa
 order: 2
 kids: 

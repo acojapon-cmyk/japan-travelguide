@@ -2,6 +2,7 @@
 name_ja: 石垣島と川平湾
 name_en: Ishigaki Island & Kabira Bay
 name_es: Isla Ishigaki y bahía de Kabira
+yomi: いしがきじまとかびらわん
 region: okinawa
 order: 9
 kids: 家族

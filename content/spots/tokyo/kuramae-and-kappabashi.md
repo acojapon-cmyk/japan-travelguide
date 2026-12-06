@@ -2,6 +2,7 @@
 name_ja: 蔵前・合羽橋（台東区）
 name_en: Kuramae & Kappabashi (Taitō)
 name_es: Kuramae y Kappabashi (Taitō)
+yomi: くらまえ・かっぱばし
 region: tokyo
 order: 20
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 対馬
 name_en: Tsushima Island
 name_es: Isla de Tsushima
+yomi: つしま
 region: nagasaki
 order: 11
 kids: 

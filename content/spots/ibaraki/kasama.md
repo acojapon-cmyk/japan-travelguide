@@ -2,6 +2,7 @@
 name_ja: 笠間（笠間稲荷・笠間焼）
 name_en: Kasama (Kasama Inari Shrine, Kasama ware)
 name_es: Kasama (santuario Kasama Inari, cerámica Kasama)
+yomi: かさま
 region: ibaraki
 order: 9
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 縮景園（広島市）
 name_en: Shukkeien Garden (Hiroshima City)
 name_es: Jardín Shukkeien (ciudad de Hiroshima)
+yomi: しゅくけいえん
 region: hiroshima
 order: 3
 kids: 家族

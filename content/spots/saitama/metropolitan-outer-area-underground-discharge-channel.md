@@ -2,6 +2,7 @@
 name_ja: 首都圏外郭放水路（地下神殿）
 name_en: Metropolitan Area Outer Underground Discharge Channel
 name_es: Canal subterráneo de descarga del área metropolitana
+yomi: しゅとけんがいかくほうすいろ
 region: saitama
 order: 5
 kids: 

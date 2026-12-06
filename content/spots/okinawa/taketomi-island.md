@@ -2,6 +2,7 @@
 name_ja: 竹富島
 name_en: Taketomi Island
 name_es: Isla Taketomi
+yomi: たけとみじま
 region: okinawa
 order: 6
 kids: 

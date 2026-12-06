@@ -2,6 +2,7 @@
 name_ja: 築地場外市場
 name_en: Tsukiji Outer Market
 name_es: Mercado exterior de Tsukiji
+yomi: つきじじょうがいいちば
 region: tokyo
 order: 4
 kids: 

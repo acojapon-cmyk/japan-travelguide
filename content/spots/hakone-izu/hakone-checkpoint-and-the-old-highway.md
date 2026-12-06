@@ -2,6 +2,7 @@
 name_ja: 箱根関所と旧街道
 name_en: Hakone Checkpoint & the Old Highway
 name_es: Control de Hakone y el antiguo camino
+yomi: はこねせきしょときゅうかいどう
 region: hakone-izu
 order: 4
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 荒川・都電荒川線（東京さくらトラム）
 name_en: Arakawa & Toden Arakawa Line (Tokyo Sakura Tram)
 name_es: Arakawa y la línea Toden Arakawa (Tokyo Sakura Tram)
+yomi: あらかわ・とでんあらかわせん
 region: tokyo
 order: 26
 kids: 

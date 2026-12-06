@@ -2,6 +2,7 @@
 name_ja: 龍安寺（石庭）
 name_en: Ryōan-ji (rock garden)
 name_es: Ryōan-ji (jardín de rocas)
+yomi: りょうあんじ
 region: kyoto
 order: 12
 kids: 

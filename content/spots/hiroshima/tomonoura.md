@@ -2,6 +2,7 @@
 name_ja: 鞆の浦（福山市）
 name_en: Tomonoura (Fukuyama City)
 name_es: Tomonoura (Fukuyama)
+yomi: とものうら
 region: hiroshima
 order: 9
 kids: 家族

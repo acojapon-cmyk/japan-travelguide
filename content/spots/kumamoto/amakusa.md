@@ -2,6 +2,7 @@
 name_ja: 天草
 name_en: Amakusa
 name_es: Amakusa
+yomi: あまくさ
 region: kumamoto
 order: 4
 kids: 

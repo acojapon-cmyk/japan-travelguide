@@ -2,6 +2,7 @@
 name_ja: 日南海岸とサンメッセ日南
 name_en: Nichinan Coast & Sun Messe Nichinan
 name_es: Costa de Nichinan y Sun Messe Nichinan
+yomi: にちなんかいがんとさんめっせにちなん
 region: miyazaki
 order: 5
 kids: 家族

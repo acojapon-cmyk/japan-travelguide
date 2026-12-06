@@ -2,6 +2,7 @@
 name_ja: 銀山温泉
 name_en: Ginzan Onsen
 name_es: Onsen de Ginzan
+yomi: ぎんざんおんせん
 region: yamagata
 order: 3
 kids: 

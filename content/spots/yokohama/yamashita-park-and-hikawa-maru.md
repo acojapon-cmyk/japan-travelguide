@@ -2,6 +2,7 @@
 name_ja: 山下公園・氷川丸
 name_en: Yamashita Park & Hikawa Maru
 name_es: Parque Yamashita y Hikawa Maru
+yomi: やましたこうえん・ひかわまる
 region: yokohama
 order: 2
 kids: 

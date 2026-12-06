@@ -2,6 +2,7 @@
 name_ja: 郡上八幡（岐阜）
 name_en: Gujō-Hachiman (Gifu)
 name_es: Gujō-Hachiman (Gifu)
+yomi: ぐじょうはちまん
 region: tokai
 order: 9
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 札幌
 name_en: Sapporo
 name_es: Sapporo
+yomi: さっぽろ
 region: hokkaido
 order: 2
 kids: 

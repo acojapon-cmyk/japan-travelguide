@@ -2,6 +2,7 @@
 name_ja: 伊東温泉（静岡）
 name_en: Itō Onsen (Shizuoka)
 name_es: Onsen de Itō (Shizuoka)
+yomi: いとうおんせん
 region: hakone-izu
 order: 8
 kids: 

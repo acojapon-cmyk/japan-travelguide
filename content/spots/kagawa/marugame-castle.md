@@ -2,6 +2,7 @@
 name_ja: 丸亀城
 name_en: Marugame Castle
 name_es: Castillo de Marugame
+yomi: まるがめじょう
 region: kagawa
 order: 4
 kids: 

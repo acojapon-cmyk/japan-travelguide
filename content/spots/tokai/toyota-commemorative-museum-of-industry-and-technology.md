@@ -2,6 +2,7 @@
 name_ja: トヨタ産業技術記念館（愛知）
 name_en: Toyota Commemorative Museum of Industry and Technology (Aichi)
 name_es: Museo Conmemorativo de la Industria y la Tecnología de Toyota (Aichi)
+yomi: とよたさんぎょうぎじゅつきねんかん
 region: tokai
 order: 3
 kids: 

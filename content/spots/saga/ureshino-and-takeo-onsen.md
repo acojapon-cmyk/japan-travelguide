@@ -2,6 +2,7 @@
 name_ja: 嬉野温泉・武雄温泉
 name_en: Ureshino Onsen & Takeo Onsen
 name_es: Onsen de Ureshino y de Takeo
+yomi: うれしのおんせん・たけおおんせん
 region: saga
 order: 4
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 国際通り・第一牧志公設市場
 name_en: Kokusai-dōri & Makishi Public Market
 name_es: Kokusai-dōri y mercado público de Makishi
+yomi: こくさいどおり・だいいちまきしこうせついちば
 region: okinawa
 order: 3
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 近江八幡（八幡堀）
 name_en: Ōmi-Hachiman (Hachiman Canal)
 name_es: Ōmi-Hachiman (canal Hachiman)
+yomi: おうみはちまん
 region: shiga
 order: 4
 kids: 

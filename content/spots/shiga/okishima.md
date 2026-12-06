@@ -2,6 +2,7 @@
 name_ja: 沖島（近江八幡市）
 name_en: Okishima Island (Ōmihachiman)
 name_es: Isla Okishima (Ōmihachiman)
+yomi: おきしま
 region: shiga
 order: 8
 kids: 家族

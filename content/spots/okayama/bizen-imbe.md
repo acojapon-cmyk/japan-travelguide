@@ -2,6 +2,7 @@
 name_ja: 備前焼の里 伊部（備前市）
 name_en: Imbe, Home of Bizen Ware (Bizen City)
 name_es: Imbe, cuna de la cerámica de Bizen (Bizen)
+yomi: びぜんやきのさと いべ
 region: okayama
 order: 5
 kids: 家族

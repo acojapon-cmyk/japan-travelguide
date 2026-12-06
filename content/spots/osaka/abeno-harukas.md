@@ -2,6 +2,7 @@
 name_ja: あべのハルカス
 name_en: Abeno Harukas
 name_es: Abeno Harukas
+yomi: あべのはるかす
 region: osaka
 order: 7
 kids: 

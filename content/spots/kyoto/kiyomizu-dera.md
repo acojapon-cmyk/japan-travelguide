@@ -2,6 +2,7 @@
 name_ja: 清水寺
 name_en: Kiyomizu-dera
 name_es: Kiyomizu-dera
+yomi: きよみずでら
 region: kyoto
 order: 1
 kids: 

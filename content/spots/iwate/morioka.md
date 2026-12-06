@@ -2,6 +2,7 @@
 name_ja: 盛岡（赤レンガ館・石割桜・わんこそば）
 name_en: Morioka (Red Brick Bank, Ishiwari-zakura, wanko soba)
 name_es: Morioka (banco de ladrillo rojo, Ishiwari-zakura, wanko soba)
+yomi: もりおか
 region: iwate
 order: 3
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 白浜温泉
 name_en: Shirahama Onsen
 name_es: Shirahama Onsen
+yomi: しらはまおんせん
 region: wakayama
 order: 4
 kids: 

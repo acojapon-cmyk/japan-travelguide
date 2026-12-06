@@ -2,6 +2,7 @@
 name_ja: 東京ディズニーリゾート（千葉県浦安市）
 name_en: Tokyo Disney Resort (Urayasu, Chiba)
 name_es: Tokyo Disney Resort (Urayasu, Chiba)
+yomi: とうきょうでぃずにーりぞーと
 region: tokyo
 order: 9
 kids: 

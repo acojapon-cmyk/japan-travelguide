@@ -2,6 +2,7 @@
 name_ja: 浦富海岸（岩美町）
 name_en: Uradome Coast (Iwami Town)
 name_es: Costa de Uradome (Iwami)
+yomi: うらどめかいがん
 region: tottori
 order: 2
 kids: 若者・家族

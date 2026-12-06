@@ -2,6 +2,7 @@
 name_ja: 湯田温泉（山口市）
 name_en: Yuda Onsen (Yamaguchi City)
 name_es: Onsen de Yuda (Yamaguchi)
+yomi: ゆだおんせん
 region: yamaguchi
 order: 5
 kids: 

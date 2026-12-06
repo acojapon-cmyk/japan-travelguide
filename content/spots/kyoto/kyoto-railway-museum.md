@@ -2,6 +2,7 @@
 name_ja: 京都鉄道博物館
 name_en: Kyoto Railway Museum
 name_es: Museo del Ferrocarril de Kioto
+yomi: きょうとてつどうはくぶつかん
 region: kyoto
 order: 20
 kids: 子ども・若者

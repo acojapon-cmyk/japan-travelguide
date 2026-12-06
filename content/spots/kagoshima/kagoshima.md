@@ -2,6 +2,7 @@
 name_ja: 鹿児島（桜島・仙巌園）
 name_en: Kagoshima (Sakurajima & Sengan-en)
 name_es: Kagoshima (Sakurajima y Sengan-en)
+yomi: かごしま
 region: kagoshima
 order: 6
 kids: 

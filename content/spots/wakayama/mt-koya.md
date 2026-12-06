@@ -2,6 +2,7 @@
 name_ja: 高野山
 name_en: Mt. Kōya (Kōyasan)
 name_es: Monte Kōya (Kōyasan)
+yomi: こうやさん
 region: wakayama
 order: 1
 kids: 

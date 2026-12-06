@@ -2,6 +2,7 @@
 name_ja: 渋谷
 name_en: Shibuya
 name_es: Shibuya
+yomi: しぶや
 region: tokyo
 order: 5
 kids: 

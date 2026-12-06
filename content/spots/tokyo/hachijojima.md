@@ -2,6 +2,7 @@
 name_ja: 八丈島（東京都）
 name_en: Hachijōjima Island (Tokyo)
 name_es: Isla Hachijōjima (Tokio)
+yomi: はちじょうじま
 region: tokyo
 order: 35
 kids: 家族

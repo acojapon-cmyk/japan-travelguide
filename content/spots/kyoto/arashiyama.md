@@ -2,6 +2,7 @@
 name_ja: 嵐山（渡月橋・竹林の小径・天龍寺）
 name_en: Arashiyama (Togetsukyō Bridge, Bamboo Grove, Tenryū-ji)
 name_es: Arashiyama (puente Togetsukyō, sendero de bambú, Tenryū-ji)
+yomi: あらしやま
 region: kyoto
 order: 7
 kids: 

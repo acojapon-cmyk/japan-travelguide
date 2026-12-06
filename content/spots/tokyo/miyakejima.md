@@ -2,6 +2,7 @@
 name_ja: 三宅島（東京都）
 name_en: Miyakejima Island (Tokyo)
 name_es: Isla Miyakejima (Tokio)
+yomi: みやけじま
 region: tokyo
 order: 34
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 仙台七夕まつりとSENDAI光のページェント
 name_en: Sendai Tanabata Festival & Pageant of Starlight
 name_es: Festival Tanabata de Sendai y Pageant of Starlight
+yomi: せんだいたなばたまつりとせんだいひかりのぺーじぇんと
 region: miyagi
 order: 1.4
 kids: 家族

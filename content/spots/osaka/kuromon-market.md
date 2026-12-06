@@ -2,6 +2,7 @@
 name_ja: 黒門市場
 name_en: Kuromon Market
 name_es: Mercado Kuromon
+yomi: くろもんいちば
 region: osaka
 order: 8
 kids: 

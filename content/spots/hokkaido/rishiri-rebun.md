@@ -2,6 +2,7 @@
 name_ja: 利尻島・礼文島
 name_en: Rishiri & Rebun Islands
 name_es: Islas Rishiri y Rebun
+yomi: りしりとう・れぶんとう
 region: hokkaido
 order: 10
 kids: 若者・家族

@@ -2,6 +2,7 @@
 name_ja: 富良野・美瑛
 name_en: Furano & Biei
 name_es: Furano y Biei
+yomi: ふらの・びえい
 region: hokkaido
 order: 9
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 吹割の滝（沼田市）
 name_en: Fukiware Falls (Numata)
 name_es: Cascada Fukiware (Numata)
+yomi: ふきわれのたき
 region: gunma
 order: 6
 kids: 

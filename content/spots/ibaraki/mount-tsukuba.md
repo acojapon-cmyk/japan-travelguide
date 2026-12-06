@@ -2,6 +2,7 @@
 name_ja: 筑波山
 name_en: Mount Tsukuba
 name_es: Monte Tsukuba
+yomi: つくばさん
 region: ibaraki
 order: 5
 kids: 家族

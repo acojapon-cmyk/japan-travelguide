@@ -2,6 +2,7 @@
 name_ja: 上野・アメ横
 name_en: Ueno & Ameyoko
 name_es: Ueno y Ameyoko
+yomi: うえの・あめよこ
 region: tokyo
 order: 11
 kids: 

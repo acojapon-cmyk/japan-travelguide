@@ -2,6 +2,7 @@
 name_ja: 五所川原立佞武多（たちねぷた）
 name_en: Goshogawara Tachineputa
 name_es: Tachineputa de Goshogawara
+yomi: ごしょがわらたちねぷた
 region: aomori
 order: 5
 kids: 

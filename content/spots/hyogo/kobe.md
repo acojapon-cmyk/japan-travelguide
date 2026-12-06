@@ -2,6 +2,7 @@
 name_ja: 神戸（北野異人館・南京町・メリケンパーク）
 name_en: Kobe (Kitano foreign residences, Nankinmachi, Meriken Park)
 name_es: Kobe (casas extranjeras de Kitano, Nankinmachi, Meriken Park)
+yomi: こうべ
 region: hyogo
 order: 2
 kids: 

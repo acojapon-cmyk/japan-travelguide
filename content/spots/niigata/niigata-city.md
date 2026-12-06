@@ -2,6 +2,7 @@
 name_ja: 新潟市（萬代橋・古町）
 name_en: Niigata City (Bandai Bridge, Furumachi)
 name_es: Ciudad de Niigata (puente Bandai, Furumachi)
+yomi: にいがたし
 region: niigata
 order: 2
 kids: 

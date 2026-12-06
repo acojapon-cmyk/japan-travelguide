@@ -2,6 +2,7 @@
 name_ja: 琵琶湖
 name_en: Lake Biwa
 name_es: Lago Biwa
+yomi: びわこ
 region: shiga
 order: 1
 kids: 家族

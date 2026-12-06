@@ -2,6 +2,7 @@
 name_ja: 九十九島（佐世保市）
 name_en: Kujūku Islands (Sasebo)
 name_es: Islas Kujūku (Sasebo)
+yomi: くじゅうくしま
 region: nagasaki
 order: 8
 kids: 家族

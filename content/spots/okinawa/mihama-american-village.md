@@ -2,6 +2,7 @@
 name_ja: 美浜アメリカンビレッジ（北谷町）
 name_en: Mihama American Village (Chatan)
 name_es: Mihama American Village (Chatan)
+yomi: みはまあめりかんびれっじ
 region: okinawa
 order: 15
 kids: 若者

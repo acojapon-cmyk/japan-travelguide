@@ -2,6 +2,7 @@
 name_ja: 彌彦神社
 name_en: Yahiko Shrine
 name_es: Santuario de Yahiko
+yomi: やひこじんじゃ
 region: niigata
 order: 3
 kids: 

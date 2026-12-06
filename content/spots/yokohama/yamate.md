@@ -2,6 +2,7 @@
 name_ja: 山手（港の見える丘公園・洋館）
 name_en: Yamate (Harbor View Park & Western-style houses)
 name_es: Yamate (Parque Harbor View y casas de estilo occidental)
+yomi: やまて
 region: yokohama
 order: 5
 kids: 

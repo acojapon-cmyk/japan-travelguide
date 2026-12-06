@@ -2,6 +2,7 @@
 name_ja: 布引高原（郡山市）
 name_en: Nunobiki Plateau (Kōriyama)
 name_es: Meseta de Nunobiki (Kōriyama)
+yomi: ぬのびきこうげん
 region: fukushima
 order: 8
 kids: 家族

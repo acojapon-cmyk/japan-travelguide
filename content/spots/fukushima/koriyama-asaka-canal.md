@@ -2,6 +2,7 @@
 name_ja: 郡山（安積疏水・開成山公園）
 name_en: Kōriyama (Asaka Canal, Kaiseizan Park)
 name_es: Kōriyama (canal Asaka, parque Kaiseizan)
+yomi: こうりやま
 region: fukushima
 order: 7
 kids: 

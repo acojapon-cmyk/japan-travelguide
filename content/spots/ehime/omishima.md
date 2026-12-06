@@ -2,6 +2,7 @@
 name_ja: 大三島（今治市）
 name_en: Ōmishima Island (Imabari)
 name_es: Isla Ōmishima (Imabari)
+yomi: おおみしま
 region: ehime
 order: 5
 kids: 家族

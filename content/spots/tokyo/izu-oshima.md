@@ -2,6 +2,7 @@
 name_ja: 伊豆大島（東京都）
 name_en: Izu Ōshima Island (Tokyo)
 name_es: Isla Izu Ōshima (Tokio)
+yomi: いずおおしま
 region: tokyo
 order: 31
 kids: 若者・家族

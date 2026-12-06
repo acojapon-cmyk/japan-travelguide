@@ -2,6 +2,7 @@
 name_ja: 新島・式根島（東京都）
 name_en: Niijima & Shikinejima (Tokyo)
 name_es: Niijima y Shikinejima (Tokio)
+yomi: にいじま・しきねじま
 region: tokyo
 order: 32
 kids: 若者

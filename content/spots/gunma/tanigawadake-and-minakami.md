@@ -2,6 +2,7 @@
 name_ja: 谷川岳・水上（ラフティング）
 name_en: Mount Tanigawa & Minakami (rafting)
 name_es: Monte Tanigawa y Minakami (rafting)
+yomi: たにがわだけ・みなかみ
 region: gunma
 order: 5
 kids: 若者

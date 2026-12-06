@@ -2,6 +2,7 @@
 name_ja: 鵜戸神宮
 name_en: Udo Jingū
 name_es: Udo Jingū
+yomi: うどじんぐう
 region: miyazaki
 order: 3
 kids: 

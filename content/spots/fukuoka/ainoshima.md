@@ -2,6 +2,7 @@
 name_ja: 相島（猫の島・新宮町）
 name_en: Ainoshima, Cat Island (Shingū)
 name_es: Ainoshima, la isla de los gatos (Shingū)
+yomi: あいのしま
 region: fukuoka
 order: 14
 kids: 子ども・家族

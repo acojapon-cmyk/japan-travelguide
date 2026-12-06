@@ -2,6 +2,7 @@
 name_ja: 成田山新勝寺
 name_en: Naritasan Shinshōji Temple
 name_es: Templo Naritasan Shinshōji
+yomi: なりたさんしんしょうじ
 region: chiba
 order: 1
 kids: 

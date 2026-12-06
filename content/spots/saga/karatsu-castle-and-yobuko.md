@@ -2,6 +2,7 @@
 name_ja: 唐津城と呼子のイカ
 name_en: Karatsu Castle & Yobuko squid
 name_es: Castillo de Karatsu y calamar de Yobuko
+yomi: からつじょうとよぶこのいか
 region: saga
 order: 3
 kids: 

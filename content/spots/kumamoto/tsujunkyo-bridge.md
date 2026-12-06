@@ -2,6 +2,7 @@
 name_ja: 通潤橋（山都町）
 name_en: Tsūjun-kyō Bridge (Yamato)
 name_es: Puente Tsūjun-kyō (Yamato)
+yomi: つうじゅんきょう
 region: kumamoto
 order: 8
 kids: 家族

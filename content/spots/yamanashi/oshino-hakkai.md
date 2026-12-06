@@ -2,6 +2,7 @@
 name_ja: 忍野八海
 name_en: Oshino Hakkai
 name_es: Oshino Hakkai
+yomi: おしのはっかい
 region: yamanashi
 order: 3
 kids: 

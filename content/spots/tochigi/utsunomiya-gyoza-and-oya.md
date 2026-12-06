@@ -2,6 +2,7 @@
 name_ja: 宇都宮（餃子・大谷資料館）
 name_en: Utsunomiya (gyōza, Ōya History Museum)
 name_es: Utsunomiya (gyōza, Museo de Historia de Ōya)
+yomi: うつのみや
 region: tochigi
 order: 8
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 尾瀬（福島・群馬・新潟・栃木）
 name_en: Oze (Fukushima, Gunma, Niigata, Tochigi)
 name_es: Oze (Fukushima, Gunma, Niigata, Tochigi)
+yomi: おぜ
 region: fukushima
 order: 15
 kids: 

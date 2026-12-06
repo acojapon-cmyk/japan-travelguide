@@ -2,6 +2,7 @@
 name_ja: 旭川（大雪山・旭岳）
 name_en: Asahikawa (Daisetsuzan & Mt. Asahi)
 name_es: Asahikawa (Daisetsuzan y monte Asahi)
+yomi: あさひかわ
 region: hokkaido
 order: 8
 kids: 

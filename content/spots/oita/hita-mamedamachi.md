@@ -2,6 +2,7 @@
 name_ja: 日田（豆田町）
 name_en: Hita (Mamedamachi)
 name_es: Hita (Mamedamachi)
+yomi: ひた
 region: oita
 order: 9
 kids: 

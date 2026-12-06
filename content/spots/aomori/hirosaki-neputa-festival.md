@@ -2,6 +2,7 @@
 name_ja: 弘前ねぷたまつり
 name_en: Hirosaki Neputa Festival
 name_es: Festival Neputa de Hirosaki
+yomi: ひろさきねぷたまつり
 region: aomori
 order: 4
 kids: 

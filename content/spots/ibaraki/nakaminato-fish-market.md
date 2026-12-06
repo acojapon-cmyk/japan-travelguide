@@ -2,6 +2,7 @@
 name_ja: 那珂湊おさかな市場（ひたちなか市）
 name_en: Nakaminato Fish Market (Hitachinaka)
 name_es: Mercado de pescado de Nakaminato (Hitachinaka)
+yomi: なかみなとおさかないちば
 region: ibaraki
 order: 10
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 佐渡島（佐渡金山）
 name_en: Sado Island (Sado Gold Mine)
 name_es: Isla de Sado (mina de oro de Sado)
+yomi: さどがしま
 region: niigata
 order: 1
 kids: 

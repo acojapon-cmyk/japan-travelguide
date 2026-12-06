@@ -2,6 +2,7 @@
 name_ja: カップヌードルミュージアム
 name_en: Cupnoodles Museum
 name_es: Museo Cupnoodles
+yomi: かっぷぬーどるみゅーじあむ
 region: yokohama
 order: 8
 kids: 子ども・若者

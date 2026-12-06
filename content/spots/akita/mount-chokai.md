@@ -2,6 +2,7 @@
 name_ja: 鳥海山（秋田・山形）
 name_en: Mount Chōkai (Akita & Yamagata)
 name_es: Monte Chōkai (Akita y Yamagata)
+yomi: ちょうかいさん
 region: akita
 order: 11
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 白河小峰城（白河市）
 name_en: Shirakawa Komine Castle (Shirakawa)
 name_es: Castillo Komine de Shirakawa (Shirakawa)
+yomi: しらかわこみねじょう
 region: fukushima
 order: 16
 kids: 

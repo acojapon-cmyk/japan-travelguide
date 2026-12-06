@@ -2,6 +2,7 @@
 name_ja: 壱岐
 name_en: Iki Island
 name_es: Isla de Iki
+yomi: いき
 region: nagasaki
 order: 10
 kids: 

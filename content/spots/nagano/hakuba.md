@@ -2,6 +2,7 @@
 name_ja: 白馬（スキー）
 name_en: Hakuba (skiing)
 name_es: Hakuba (esquí)
+yomi: はくば
 region: nagano
 order: 5
 kids: 若者

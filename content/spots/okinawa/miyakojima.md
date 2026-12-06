@@ -2,6 +2,7 @@
 name_ja: 宮古島
 name_en: Miyakojima Island
 name_es: Isla Miyakojima
+yomi: みやこじま
 region: okinawa
 order: 10
 kids: 家族

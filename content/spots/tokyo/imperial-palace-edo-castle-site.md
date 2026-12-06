@@ -2,6 +2,7 @@
 name_ja: 皇居・江戸城跡
 name_en: Imperial Palace / Edo Castle site
 name_es: Palacio Imperial / sitio del Castillo de Edo
+yomi: こうきょ・えどじょうあと
 region: tokyo
 order: 3
 kids: 

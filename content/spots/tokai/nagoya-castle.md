@@ -2,6 +2,7 @@
 name_ja: 名古屋城（愛知）
 name_en: Nagoya Castle (Aichi)
 name_es: Castillo de Nagoya (Aichi)
+yomi: なごやじょう
 region: tokai
 order: 1
 kids: 

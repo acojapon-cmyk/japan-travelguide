@@ -2,6 +2,7 @@
 name_ja: 二条城
 name_en: Nijō Castle
 name_es: Castillo de Nijō
+yomi: にじょうじょう
 region: kyoto
 order: 5
 kids: 

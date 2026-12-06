@@ -2,6 +2,7 @@
 name_ja: 横浜港と開港の歴史
 name_en: Yokohama Port & the History of Its Opening
 name_es: El puerto de Yokohama y la historia de su apertura
+yomi: よこはまこうとかいこうのれきし
 region: yokohama
 order: 1
 kids: 

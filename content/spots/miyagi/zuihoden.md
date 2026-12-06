@@ -2,6 +2,7 @@
 name_ja: 瑞鳳殿（伊達政宗の霊廟・仙台市）
 name_en: Zuihōden (Date Masamune's mausoleum, Sendai)
 name_es: Zuihōden (mausoleo de Date Masamune, Sendai)
+yomi: ずいほうでん
 region: miyagi
 order: 1.2
 kids: 

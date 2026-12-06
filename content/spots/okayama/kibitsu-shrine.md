@@ -2,6 +2,7 @@
 name_ja: 吉備津神社と吉備路（岡山市・総社市）
 name_en: Kibitsu Shrine & the Kibiji Route (Okayama/Sōja)
 name_es: Santuario Kibitsu y la ruta Kibiji (Okayama/Sōja)
+yomi: きびつじんじゃときびじ
 region: okayama
 order: 3
 kids: 家族

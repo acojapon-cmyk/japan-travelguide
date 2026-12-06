@@ -2,6 +2,7 @@
 name_ja: 白鬚神社
 name_en: Shirahige Shrine
 name_es: Santuario Shirahige
+yomi: しらひげじんじゃ
 region: shiga
 order: 6
 kids: 

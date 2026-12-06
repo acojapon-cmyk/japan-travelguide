@@ -2,6 +2,7 @@
 name_ja: 広島城（広島市）
 name_en: Hiroshima Castle (Hiroshima City)
 name_es: Castillo de Hiroshima (ciudad de Hiroshima)
+yomi: ひろしまじょう
 region: hiroshima
 order: 2
 kids: 家族

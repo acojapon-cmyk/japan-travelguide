@@ -2,6 +2,7 @@
 name_ja: 御船山楽園（武雄市）
 name_en: Mifuneyama Rakuen (Takeo)
 name_es: Mifuneyama Rakuen (Takeo)
+yomi: みふねやまらくえん
 region: saga
 order: 9
 kids: 

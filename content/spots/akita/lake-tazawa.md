@@ -2,6 +2,7 @@
 name_ja: 田沢湖
 name_en: Lake Tazawa
 name_es: Lago Tazawa
+yomi: たざわこ
 region: akita
 order: 10
 kids: 家族

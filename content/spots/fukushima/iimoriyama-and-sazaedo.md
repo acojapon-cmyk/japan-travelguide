@@ -2,6 +2,7 @@
 name_ja: 飯盛山（白虎隊・さざえ堂・会津若松市）
 name_en: Mount Iimori (Byakkotai, Sazae-dō, Aizu-Wakamatsu)
 name_es: Monte Iimori (Byakkotai, Sazae-dō, Aizu-Wakamatsu)
+yomi: いいもりやま
 region: fukushima
 order: 4
 kids: 

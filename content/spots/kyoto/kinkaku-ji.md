@@ -2,6 +2,7 @@
 name_ja: 金閣寺（鹿苑寺）
 name_en: Kinkaku-ji (Rokuon-ji)
 name_es: Kinkaku-ji (Rokuon-ji)
+yomi: きんかくじ
 region: kyoto
 order: 3
 kids: 

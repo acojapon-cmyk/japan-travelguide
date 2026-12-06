@@ -2,6 +2,7 @@
 name_ja: 福岡城跡・大濠公園
 name_en: Fukuoka Castle ruins & Ōhori Park
 name_es: Ruinas del castillo de Fukuoka y parque Ōhori
+yomi: ふくおかじょうあと・おおほりこうえん
 region: fukuoka
 order: 5
 kids: 

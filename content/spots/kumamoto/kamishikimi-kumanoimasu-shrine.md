@@ -2,6 +2,7 @@
 name_ja: 上色見熊野座神社（高森町）
 name_en: Kamishikimi Kumanoimasu Shrine (Takamori)
 name_es: Santuario Kamishikimi Kumanoimasu (Takamori)
+yomi: かみしきみくまのいますじんじゃ
 region: kumamoto
 order: 10
 kids: 

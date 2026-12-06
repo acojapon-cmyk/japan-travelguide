@@ -2,6 +2,7 @@
 name_ja: 坂の上の雲ミュージアム・萬翠荘（松山市）
 name_en: Saka no Ue no Kumo Museum & Bansuisō (Matsuyama City)
 name_es: Museo Saka no Ue no Kumo y Bansuisō (ciudad de Matsuyama)
+yomi: さかのうえのくもみゅーじあむ・まんすいそう
 region: ehime
 order: 4
 kids: 

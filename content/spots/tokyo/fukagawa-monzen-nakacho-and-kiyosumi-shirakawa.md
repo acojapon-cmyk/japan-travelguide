@@ -2,6 +2,7 @@
 name_ja: 深川・門前仲町・清澄白河（江東区）
 name_en: Fukagawa, Monzen-Nakachō & Kiyosumi-Shirakawa (Kōtō)
 name_es: Fukagawa, Monzen-Nakachō y Kiyosumi-Shirakawa (Kōtō)
+yomi: ふかがわ・もんぜんなかまち・きよすみしらかわ
 region: tokyo
 order: 23
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 佐原（小江戸の町並み）
 name_en: Sawara (Little Edo canal town)
 name_es: Sawara («Pequeño Edo» de canales)
+yomi: さわら
 region: chiba
 order: 2
 kids: 

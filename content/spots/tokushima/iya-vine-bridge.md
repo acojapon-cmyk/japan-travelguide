@@ -2,6 +2,7 @@
 name_ja: 祖谷かずら橋（徳島）
 name_en: Iya Vine Bridge (Tokushima)
 name_es: Puente de lianas de Iya (Tokushima)
+yomi: いやかずらはし
 region: tokushima
 order: 4
 kids: 

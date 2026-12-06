@@ -2,6 +2,7 @@
 name_ja: 秋保温泉（仙台市）
 name_en: Akiu Onsen (Sendai)
 name_es: Onsen de Akiu (Sendai)
+yomi: あきうおんせん
 region: miyagi
 order: 1.5
 kids: 

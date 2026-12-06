@@ -2,6 +2,7 @@
 name_ja: 初島（熱海市）
 name_en: Hatsushima Island (Atami)
 name_es: Isla Hatsushima (Atami)
+yomi: はつしま
 region: hakone-izu
 order: 12
 kids: 子ども・家族

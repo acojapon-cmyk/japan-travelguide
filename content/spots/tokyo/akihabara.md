@@ -2,6 +2,7 @@
 name_ja: 秋葉原
 name_en: Akihabara
 name_es: Akihabara
+yomi: あきはばら
 region: tokyo
 order: 6
 kids: 

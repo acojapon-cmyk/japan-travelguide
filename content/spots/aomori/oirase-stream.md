@@ -2,6 +2,7 @@
 name_ja: 奥入瀬渓流
 name_en: Oirase Stream
 name_es: Arroyo Oirase
+yomi: おいらせけいりゅう
 region: aomori
 order: 7
 kids: 

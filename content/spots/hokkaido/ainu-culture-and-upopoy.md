@@ -2,6 +2,7 @@
 name_ja: アイヌ文化・ウポポイ（白老）
 name_en: Ainu Culture & Upopoy (Shiraoi)
 name_es: Cultura ainu y Upopoy (Shiraoi)
+yomi: あいぬぶんか・うぽぽい
 region: hokkaido
 order: 1
 kids: 

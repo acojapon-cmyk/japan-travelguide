@@ -2,6 +2,7 @@
 name_ja: 円通院（松島町）
 name_en: Entsūin Temple (Matsushima)
 name_es: Templo Entsūin (Matsushima)
+yomi: えんつういん
 region: miyagi
 order: 2.3
 kids: 

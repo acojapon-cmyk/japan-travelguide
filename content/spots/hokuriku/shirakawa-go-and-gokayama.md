@@ -2,6 +2,7 @@
 name_ja: 白川郷・五箇山（岐阜・富山）
 name_en: Shirakawa-gō & Gokayama (Gifu / Toyama)
 name_es: Shirakawa-gō y Gokayama (Gifu / Toyama)
+yomi: しらかわごう・ごかやま
 region: hokuriku
 order: 2
 kids: 

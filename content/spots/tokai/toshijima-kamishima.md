@@ -2,6 +2,7 @@
 name_ja: 答志島・神島（三重県鳥羽市）
 name_en: Tōshijima & Kamishima (Toba, Mie)
 name_es: Tōshijima y Kamishima (Toba, Mie)
+yomi: とうしじま・かみしま
 region: tokai
 order: 19
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 四天王寺
 name_en: Shitennō-ji
 name_es: Shitennō-ji
+yomi: してんのうじ
 region: osaka
 order: 3
 kids: 

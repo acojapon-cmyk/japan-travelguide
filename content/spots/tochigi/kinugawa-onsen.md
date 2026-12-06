@@ -2,6 +2,7 @@
 name_ja: 鬼怒川温泉
 name_en: Kinugawa Onsen
 name_es: Onsen de Kinugawa
+yomi: きぬがわおんせん
 region: tochigi
 order: 5
 kids: 家族

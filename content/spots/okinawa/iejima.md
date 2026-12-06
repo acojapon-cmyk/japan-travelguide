@@ -2,6 +2,7 @@
 name_ja: 伊江島
 name_en: Iejima Island
 name_es: Isla Iejima
+yomi: いえじま
 region: okinawa
 order: 18
 kids: 家族

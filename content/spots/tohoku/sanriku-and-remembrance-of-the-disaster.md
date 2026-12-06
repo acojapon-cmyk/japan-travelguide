@@ -2,6 +2,7 @@
 name_ja: 三陸・震災の伝承（岩手・宮城・福島）
 name_en: Sanriku and remembrance of the disaster (Iwate, Miyagi, Fukushima)
 name_es: Sanriku y la memoria del desastre (Iwate, Miyagi, Fukushima)
+yomi: さんりく・しんさいのでんしょう
 region: tohoku
 order: 8
 kids: 

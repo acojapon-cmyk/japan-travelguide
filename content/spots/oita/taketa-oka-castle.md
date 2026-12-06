@@ -2,6 +2,7 @@
 name_ja: 竹田（岡城跡）
 name_en: Taketa (Oka Castle ruins)
 name_es: Taketa (ruinas del castillo de Oka)
+yomi: たけだ
 region: oita
 order: 8
 kids: 

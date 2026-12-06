@@ -2,6 +2,7 @@
 name_ja: 大崎八幡宮（仙台市）
 name_en: Ōsaki Hachimangū Shrine (Sendai)
 name_es: Santuario Ōsaki Hachimangū (Sendai)
+yomi: おおさきはちまんぐう
 region: miyagi
 order: 1.3
 kids: 

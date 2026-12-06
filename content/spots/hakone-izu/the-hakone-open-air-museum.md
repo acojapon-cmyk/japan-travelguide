@@ -2,6 +2,7 @@
 name_ja: 箱根彫刻の森美術館
 name_en: The Hakone Open-Air Museum
 name_es: Museo al Aire Libre de Hakone
+yomi: はこねちょうこくのもりびじゅつかん
 region: hakone-izu
 order: 6
 kids: 子ども・若者

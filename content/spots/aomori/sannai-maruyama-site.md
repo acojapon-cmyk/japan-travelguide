@@ -2,6 +2,7 @@
 name_ja: 三内丸山遺跡（青森）
 name_en: Sannai-Maruyama site (Aomori)
 name_es: Sitio de Sannai-Maruyama (Aomori)
+yomi: さんないまるやまいせき
 region: aomori
 order: 1
 kids: 

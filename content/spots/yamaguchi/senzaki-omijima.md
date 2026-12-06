@@ -2,6 +2,7 @@
 name_ja: 仙崎・青海島（長門市）
 name_en: Senzaki & Ōmijima Island (Nagato City)
 name_es: Senzaki e isla Ōmijima (Nagato)
+yomi: せんざき・おおみじま
 region: yamaguchi
 order: 11
 kids: 家族

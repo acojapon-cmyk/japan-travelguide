@@ -2,6 +2,7 @@
 name_ja: 最上川舟下り
 name_en: Mogami River boat ride
 name_es: Paseo en barca por el río Mogami
+yomi: もがみがわふなくだり
 region: yamagata
 order: 5
 kids: 

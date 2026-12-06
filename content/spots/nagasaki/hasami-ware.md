@@ -2,6 +2,7 @@
 name_ja: 波佐見焼（波佐見町）
 name_en: Hasami ware (Hasami)
 name_es: Cerámica de Hasami (Hasami)
+yomi: はさみやき
 region: nagasaki
 order: 12
 kids: 

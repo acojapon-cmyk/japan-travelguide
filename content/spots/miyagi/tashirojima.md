@@ -2,6 +2,7 @@
 name_ja: 田代島（猫の島・石巻市）
 name_en: Tashirojima, Cat Island (Ishinomaki)
 name_es: Tashirojima, la isla de los gatos (Ishinomaki)
+yomi: たしろじま
 region: miyagi
 order: 14
 kids: 子ども・家族

@@ -2,6 +2,7 @@
 name_ja: 松山城（松山市）
 name_en: Matsuyama Castle (Matsuyama City)
 name_es: Castillo de Matsuyama (ciudad de Matsuyama)
+yomi: まつやまじょう
 region: ehime
 order: 2
 kids: 

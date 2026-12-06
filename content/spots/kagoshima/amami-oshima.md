@@ -2,6 +2,7 @@
 name_ja: 奄美大島
 name_en: Amami Ōshima
 name_es: Amami Ōshima
+yomi: あまみおおしま
 region: kagoshima
 order: 7
 kids: 家族

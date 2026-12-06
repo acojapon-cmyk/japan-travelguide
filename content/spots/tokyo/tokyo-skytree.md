@@ -2,6 +2,7 @@
 name_ja: 東京スカイツリー
 name_en: Tokyo Skytree
 name_es: Tokyo Skytree
+yomi: とうきょうすかいつりー
 region: tokyo
 order: 28
 kids: 子ども・若者

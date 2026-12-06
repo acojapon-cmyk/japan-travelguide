@@ -2,6 +2,7 @@
 name_ja: 三朝温泉（鳥取・三朝町）
 name_en: Misasa Onsen (Misasa Town)
 name_es: Onsen de Misasa (Misasa)
+yomi: みささおんせん
 region: tottori
 order: 8
 kids: 家族

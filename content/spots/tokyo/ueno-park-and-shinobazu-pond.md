@@ -2,6 +2,7 @@
 name_ja: 上野公園・不忍池（台東区）
 name_en: Ueno Park & Shinobazu Pond (Taitō)
 name_es: Parque de Ueno y estanque Shinobazu (Taitō)
+yomi: うえのこうえん・しのばずのいけ
 region: tokyo
 order: 19
 kids: 

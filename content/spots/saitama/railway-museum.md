@@ -2,6 +2,7 @@
 name_ja: 鉄道博物館（大宮）
 name_en: The Railway Museum (Ōmiya)
 name_es: Museo del Ferrocarril (Ōmiya)
+yomi: てつどうはくぶつかん
 region: saitama
 order: 4
 kids: 子ども

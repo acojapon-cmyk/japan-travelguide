@@ -2,6 +2,7 @@
 name_ja: 鈴鹿サーキット（三重）
 name_en: Suzuka Circuit (Mie)
 name_es: Circuito de Suzuka (Mie)
+yomi: すずかさーきっと
 region: tokai
 order: 17
 kids: 若者

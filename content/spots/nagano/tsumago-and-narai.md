@@ -2,6 +2,7 @@
 name_ja: 妻籠宿・奈良井宿（中山道の宿場町）
 name_en: Tsumago & Narai (Nakasendō post towns)
 name_es: Tsumago y Narai (postas del Nakasendō)
+yomi: つまごじゅく・ならいじゅく
 region: nagano
 order: 6
 kids: 

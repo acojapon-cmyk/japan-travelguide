@@ -2,6 +2,7 @@
 name_ja: 三溪園
 name_en: Sankei-en Garden
 name_es: Jardín Sankei-en
+yomi: さんけいえん
 region: yokohama
 order: 7
 kids: 

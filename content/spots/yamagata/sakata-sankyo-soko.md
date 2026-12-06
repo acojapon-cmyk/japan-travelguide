@@ -2,6 +2,7 @@
 name_ja: 酒田（山居倉庫）
 name_en: Sakata (Sankyo Rice Warehouses)
 name_es: Sakata (almacenes de arroz Sankyo)
+yomi: さかた
 region: yamagata
 order: 8
 kids: 

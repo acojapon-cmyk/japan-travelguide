@@ -2,6 +2,7 @@
 name_ja: 五能線「リゾートしらかみ」（青森・秋田）
 name_en: Gonō Line "Resort Shirakami" (Aomori & Akita)
 name_es: Línea Gonō «Resort Shirakami» (Aomori y Akita)
+yomi: ごのうせんりぞーとしらかみ
 region: aomori
 order: 14
 kids: 家族

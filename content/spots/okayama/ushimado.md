@@ -2,6 +2,7 @@
 name_ja: 牛窓（瀬戸内市）
 name_en: Ushimado (Setouchi City)
 name_es: Ushimado (Setouchi)
+yomi: うしまど
 region: okayama
 order: 6
 kids: 若者・家族

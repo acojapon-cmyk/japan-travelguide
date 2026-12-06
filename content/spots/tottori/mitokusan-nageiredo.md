@@ -2,6 +2,7 @@
 name_ja: 三徳山三佛寺 投入堂（三朝町）
 name_en: Mitokusan Sanbutsuji Temple & Nageire-dō (Misasa)
 name_es: Templo Sanbutsuji del monte Mitoku y Nageire-dō (Misasa)
+yomi: みとくさんさんぶつじ なげいれどう
 region: tottori
 order: 7
 kids: 若者

@@ -2,6 +2,7 @@
 name_ja: 大館曲げわっぱ
 name_en: Odate Magewappa
 name_es: Magewappa de Odate
+yomi: おおだてまげわっぱ
 region: akita
 order: 6
 kids: 

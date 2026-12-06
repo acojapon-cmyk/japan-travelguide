@@ -2,6 +2,7 @@
 name_ja: 竜神大吊橋（常陸太田市）
 name_en: Ryūjin Suspension Bridge (Hitachiōta)
 name_es: Puente colgante Ryūjin (Hitachiōta)
+yomi: りゅうじんおおつりはし
 region: ibaraki
 order: 8
 kids: 若者

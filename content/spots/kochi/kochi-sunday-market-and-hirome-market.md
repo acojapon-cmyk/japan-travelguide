@@ -2,6 +2,7 @@
 name_ja: 日曜市・ひろめ市場（高知市）
 name_en: Sunday Market & Hirome Market (Kōchi City)
 name_es: Mercado del domingo y mercado Hirome (ciudad de Kōchi)
+yomi: にちよういち・ひろめいちば
 region: kochi
 order: 2
 kids: 若者・家族

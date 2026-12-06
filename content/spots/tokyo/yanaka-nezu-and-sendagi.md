@@ -2,6 +2,7 @@
 name_ja: 谷中・根津・千駄木（谷根千・台東区／文京区）
 name_en: Yanaka, Nezu & Sendagi (Yanesen; Taitō / Bunkyō)
 name_es: Yanaka, Nezu y Sendagi (Yanesen; Taitō / Bunkyō)
+yomi: やなか・ねづ・せんだぎ
 region: tokyo
 order: 18
 kids: 

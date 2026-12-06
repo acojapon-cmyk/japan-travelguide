@@ -2,6 +2,7 @@
 name_ja: 新宿（都庁・新宿御苑・歌舞伎町）
 name_en: Shinjuku (Metropolitan Govt. Building, Shinjuku Gyoen, Kabukichō)
 name_es: Shinjuku (Gobierno Metropolitano, Shinjuku Gyoen, Kabukichō)
+yomi: しんじゅく
 region: tokyo
 order: 10
 kids: 

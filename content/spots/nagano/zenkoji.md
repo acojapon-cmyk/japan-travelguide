@@ -2,6 +2,7 @@
 name_ja: 善光寺
 name_en: Zenkōji Temple
 name_es: Templo Zenkōji
+yomi: ぜんこうじ
 region: nagano
 order: 1
 kids: 

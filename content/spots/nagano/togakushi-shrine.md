@@ -2,6 +2,7 @@
 name_ja: 戸隠神社
 name_en: Togakushi Shrine
 name_es: Santuario de Togakushi
+yomi: とがくしじんじゃ
 region: nagano
 order: 7
 kids: 

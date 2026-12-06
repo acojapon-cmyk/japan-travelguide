@@ -2,6 +2,7 @@
 name_ja: 足立美術館（島根県安来市）
 name_en: Adachi Museum of Art (Yasugi, Shimane)
 name_es: Museo de Arte Adachi (Yasugi, Shimane)
+yomi: あだちびじゅつかん
 region: shimane
 order: 5
 kids: 

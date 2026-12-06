@@ -2,6 +2,7 @@
 name_ja: 道頓堀・ミナミ
 name_en: Dōtonbori & Minami
 name_es: Dōtonbori y Minami
+yomi: どうとんぼり・みなみ
 region: osaka
 order: 2
 kids: 

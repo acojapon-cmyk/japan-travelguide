@@ -2,6 +2,7 @@
 name_ja: 益子（益子焼）
 name_en: Mashiko (Mashiko ware)
 name_es: Mashiko (cerámica de Mashiko)
+yomi: ましこ
 region: tochigi
 order: 10
 kids: 

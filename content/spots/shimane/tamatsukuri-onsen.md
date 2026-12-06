@@ -2,6 +2,7 @@
 name_ja: 玉造温泉（島根）
 name_en: Tamatsukuri Onsen (Shimane)
 name_es: Onsen de Tamatsukuri (Shimane)
+yomi: たまつくりおんせん
 region: shimane
 order: 4
 kids: 家族

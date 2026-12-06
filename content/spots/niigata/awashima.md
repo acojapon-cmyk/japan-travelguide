@@ -2,6 +2,7 @@
 name_ja: 粟島（粟島浦村）
 name_en: Awashima Island (Awashimaura)
 name_es: Isla Awashima (Awashimaura)
+yomi: あわしま
 region: niigata
 order: 7
 kids: 家族

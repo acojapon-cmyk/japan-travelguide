@@ -2,6 +2,7 @@
 name_ja: 燕三条（金属加工の町・工場見学）
 name_en: Tsubame-Sanjō (metalworking towns, factory tours)
 name_es: Tsubame-Sanjō (ciudades del metal, visitas a fábricas)
+yomi: つばめさんじょう
 region: niigata
 order: 6
 kids: 

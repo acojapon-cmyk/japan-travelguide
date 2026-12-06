@@ -2,6 +2,7 @@
 name_ja: 昇仙峡
 name_en: Shōsenkyō Gorge
 name_es: Garganta de Shōsenkyō
+yomi: しょうせんきょう
 region: yamanashi
 order: 5
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 渋谷スカイ・渋谷スクランブルスクエア
 name_en: Shibuya Sky & Shibuya Scramble Square
 name_es: Shibuya Sky y Shibuya Scramble Square
+yomi: しぶやすかい・しぶやすくらんぶるすくえあ
 region: tokyo
 order: 15
 kids: 

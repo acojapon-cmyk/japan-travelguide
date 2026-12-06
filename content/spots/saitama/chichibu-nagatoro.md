@@ -2,6 +2,7 @@
 name_ja: 秩父・長瀞（秩父神社・ライン下り）
 name_en: Chichibu & Nagatoro (Chichibu Shrine, river boats)
 name_es: Chichibu y Nagatoro (santuario de Chichibu, paseo en barca)
+yomi: ちちぶ・ながとろ
 region: saitama
 order: 2
 kids: 

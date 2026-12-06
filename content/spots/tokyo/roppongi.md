@@ -2,6 +2,7 @@
 name_ja: 六本木
 name_en: Roppongi
 name_es: Roppongi
+yomi: ろっぽんぎ
 region: tokyo
 order: 17
 kids: 

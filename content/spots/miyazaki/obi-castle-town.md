@@ -2,6 +2,7 @@
 name_ja: 飫肥の城下町
 name_en: Obi castle town
 name_es: Ciudad castillo de Obi
+yomi: おびのじょうかまち
 region: miyazaki
 order: 4
 kids: 

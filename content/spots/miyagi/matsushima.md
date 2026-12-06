@@ -2,6 +2,7 @@
 name_ja: 松島（日本三景・概要）
 name_en: Matsushima (Miyagi)
 name_es: Matsushima (Miyagi)
+yomi: まつしま
 region: miyagi
 order: 2
 kids: 

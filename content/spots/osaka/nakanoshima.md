@@ -2,6 +2,7 @@
 name_ja: 中之島
 name_en: Nakanoshima
 name_es: Nakanoshima
+yomi: なかのしま
 region: osaka
 order: 12
 kids: 

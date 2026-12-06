@@ -2,6 +2,7 @@
 name_ja: 石ノ森萬画館（石巻市）
 name_en: Ishinomori Manga Museum (Ishinomaki)
 name_es: Museo del Manga Ishinomori (Ishinomaki)
+yomi: いしのもりまんがかん
 region: miyagi
 order: 13
 kids: 子ども・家族

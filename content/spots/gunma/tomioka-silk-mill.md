@@ -2,6 +2,7 @@
 name_ja: 富岡製糸場（群馬）
 name_en: Tomioka Silk Mill (Gunma)
 name_es: Fábrica de seda de Tomioka (Gunma)
+yomi: とみおかせいしじょう
 region: gunma
 order: 1
 kids: 

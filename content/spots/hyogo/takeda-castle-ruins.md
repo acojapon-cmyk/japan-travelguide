@@ -2,6 +2,7 @@
 name_ja: 竹田城跡
 name_en: Takeda Castle Ruins
 name_es: Ruinas del castillo de Takeda
+yomi: たけだじょうあと
 region: hyogo
 order: 5
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 阿蘇
 name_en: Aso
 name_es: Aso
+yomi: あそ
 region: kumamoto
 order: 4
 kids: 

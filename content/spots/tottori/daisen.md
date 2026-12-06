@@ -2,6 +2,7 @@
 name_ja: 大山（だいせん）
 name_en: Mount Daisen
 name_es: Monte Daisen
+yomi: だいせん
 region: tottori
 order: 5
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: お台場・豊洲
 name_en: Odaiba & Toyosu
 name_es: Odaiba y Toyosu
+yomi: おだいば・とよす
 region: tokyo
 order: 16
 kids: 

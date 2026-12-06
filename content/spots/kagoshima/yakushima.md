@@ -2,6 +2,7 @@
 name_ja: 屋久島
 name_en: Yakushima
 name_es: Yakushima
+yomi: やくしま
 region: kagoshima
 order: 4
 kids: 

@@ -2,6 +2,7 @@
 name_ja: アクアマリンふくしまと小名浜（いわき市）
 name_en: Aquamarine Fukushima & Onahama (Iwaki)
 name_es: Aquamarine Fukushima y Onahama (Iwaki)
+yomi: あくあまりんふくしまとおなはま
 region: fukushima
 order: 12
 kids: 子ども・家族

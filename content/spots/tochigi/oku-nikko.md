@@ -2,6 +2,7 @@
 name_ja: 奥日光（中禅寺湖・華厳の滝・戦場ヶ原）
 name_en: Oku-Nikkō (Lake Chūzenji, Kegon Falls, Senjōgahara)
 name_es: Oku-Nikkō (lago Chūzenji, cascada Kegon, Senjōgahara)
+yomi: おくにっこう
 region: tochigi
 order: 4
 kids: 

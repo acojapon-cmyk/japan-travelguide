@@ -2,6 +2,7 @@
 name_ja: 海遊館
 name_en: Kaiyukan Aquarium
 name_es: Acuario Kaiyukan
+yomi: かいゆうかん
 region: osaka
 order: 15
 kids: 子ども・若者

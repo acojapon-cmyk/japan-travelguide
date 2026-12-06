@@ -2,6 +2,7 @@
 name_ja: 裏磐梯・五色沼
 name_en: Ura-Bandai & Goshiki-numa Ponds
 name_es: Ura-Bandai y estanques Goshiki-numa
+yomi: うらばんだい・ごしきぬま
 region: fukushima
 order: 11
 kids: 家族

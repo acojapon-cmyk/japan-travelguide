@@ -2,6 +2,7 @@
 name_ja: 出羽三山（羽黒山の五重塔）
 name_en: Dewa Sanzan (Mount Haguro Five-Story Pagoda)
 name_es: Dewa Sanzan (pagoda de cinco pisos del monte Haguro)
+yomi: でわさんざん
 region: yamagata
 order: 4
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 小岩井農場
 name_en: Koiwai Farm
 name_es: Granja Koiwai
+yomi: こいわいのうじょう
 region: iwate
 order: 5
 kids: 子ども・家族

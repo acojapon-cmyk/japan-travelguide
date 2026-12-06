@@ -2,6 +2,7 @@
 name_ja: 姫路城
 name_en: Himeji Castle
 name_es: Castillo de Himeji
+yomi: ひめじじょう
 region: hyogo
 order: 1
 kids: 

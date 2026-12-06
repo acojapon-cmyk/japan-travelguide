@@ -2,6 +2,7 @@
 name_ja: 両国（相撲）
 name_en: Ryōgoku (sumo)
 name_es: Ryōgoku (sumo)
+yomi: りょうごく
 region: tokyo
 order: 14
 kids: 

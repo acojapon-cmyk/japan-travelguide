@@ -131,7 +131,10 @@ for (const dir of fs.readdirSync(spotsDir)) {
       name: { ja: meta.name_ja, en: meta.name_en, es: meta.name_es }, ...classify(sections) });
   }
 }
-for (const r of regions) r.spots.sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug));
+// 観光スポットは「yomi:」（読み仮名）の五十音順に並べる。yomi が無いときは日本語名で並べる
+const jaCollator = new Intl.Collator('ja');
+const yomiKey = s => (s.meta.yomi || s.meta.name_ja || '').replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[・\s「」“”"'：:、（）()]/g, '');
+for (const r of regions) r.spots.sort((a, b) => jaCollator.compare(yomiKey(a), yomiKey(b)) || a.slug.localeCompare(b.slug));
 
 // ---------- 温泉・名物料理 ----------
 function prefIds(file, str) {

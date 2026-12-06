@@ -2,6 +2,7 @@
 name_ja: 東映太秦映画村
 name_en: Toei Kyoto Studio Park
 name_es: Toei Kyoto Studio Park
+yomi: とうえいうずまさえいがむら
 region: kyoto
 order: 19
 kids: 子ども・若者

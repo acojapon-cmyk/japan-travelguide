@@ -2,6 +2,7 @@
 name_ja: 秋月の城下町（朝倉）
 name_en: Akizuki castle town (Asakura)
 name_es: Ciudad castillo de Akizuki (Asakura)
+yomi: あきづきのじょうかまち
 region: fukuoka
 order: 10
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 青島と鬼の洗濯板
 name_en: Aoshima & the 'Devil's Washboard'
 name_es: Aoshima y la 'tabla de lavar del demonio'
+yomi: あおしまとおにのせんたくいた
 region: miyazaki
 order: 2
 kids: 

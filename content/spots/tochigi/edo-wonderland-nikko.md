@@ -2,6 +2,7 @@
 name_ja: 江戸ワンダーランド日光江戸村
 name_en: Edo Wonderland Nikkō Edomura
 name_es: Edo Wonderland Nikkō Edomura
+yomi: えどわんだーらんどにっこうえどむら
 region: tochigi
 order: 6
 kids: 家族

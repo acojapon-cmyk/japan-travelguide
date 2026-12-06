@@ -2,6 +2,7 @@
 name_ja: 鋸山・日本寺
 name_en: Mount Nokogiri & Nihonji Temple
 name_es: Monte Nokogiri y templo Nihonji
+yomi: のこぎりやま・にほんじ
 region: chiba
 order: 4
 kids: 

@@ -2,6 +2,7 @@
 name_ja: ユニバーサル・スタジオ・ジャパン
 name_en: Universal Studios Japan
 name_es: Universal Studios Japan
+yomi: ゆにばーさる・すたじお・じゃぱん
 region: osaka
 order: 14
 kids: 子ども・若者

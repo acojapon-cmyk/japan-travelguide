@@ -2,6 +2,7 @@
 name_ja: 鳥取砂丘
 name_en: Tottori Sand Dunes
 name_es: Dunas de Tottori
+yomi: とっとりさきゅう
 region: tottori
 order: 1
 kids: 子ども・若者

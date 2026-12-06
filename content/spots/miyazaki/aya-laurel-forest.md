@@ -2,6 +2,7 @@
 name_ja: 綾の照葉樹林（綾町）
 name_en: Aya laurel forest (Aya)
 name_es: Bosque de laurisilva de Aya (Aya)
+yomi: あやのしょうようじゅりん
 region: miyazaki
 order: 7
 kids: 

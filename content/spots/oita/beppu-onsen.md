@@ -2,6 +2,7 @@
 name_ja: 別府温泉（大分）
 name_en: Beppu Onsen (Ōita)
 name_es: Onsen de Beppu (Ōita)
+yomi: べっぷおんせん
 region: oita
 order: 5
 kids: 

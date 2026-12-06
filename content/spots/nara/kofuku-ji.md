@@ -2,6 +2,7 @@
 name_ja: 興福寺
 name_en: Kōfuku-ji
 name_es: Kōfuku-ji
+yomi: こうふくじ
 region: nara
 order: 3
 kids: 

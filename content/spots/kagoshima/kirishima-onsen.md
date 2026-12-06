@@ -2,6 +2,7 @@
 name_ja: 霧島温泉郷
 name_en: Kirishima Onsen area
 name_es: Zona termal de Kirishima
+yomi: きりしまおんせんきょう
 region: kagoshima
 order: 9
 kids: 

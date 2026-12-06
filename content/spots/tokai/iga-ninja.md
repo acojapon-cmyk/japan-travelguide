@@ -2,6 +2,7 @@
 name_ja: 伊賀の忍者（三重）
 name_en: Iga Ninja (Mie)
 name_es: Los ninja de Iga (Mie)
+yomi: いがのにんじゃ
 region: tokai
 order: 16
 kids: 子ども・若者

@@ -2,6 +2,7 @@
 name_ja: 千秋公園（久保田城跡・秋田市）
 name_en: Senshū Park (Kubota Castle ruins, Akita City)
 name_es: Parque Senshū (ruinas del castillo Kubota, Akita)
+yomi: せんしゅうこうえん
 region: akita
 order: 8
 kids: 

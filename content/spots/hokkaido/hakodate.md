@@ -2,6 +2,7 @@
 name_ja: 函館
 name_en: Hakodate
 name_es: Hakodate
+yomi: はこだて
 region: hokkaido
 order: 4
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 鴨川シーワールド
 name_en: Kamogawa Sea World
 name_es: Kamogawa Sea World
+yomi: かもがわしーわーるど
 region: chiba
 order: 5
 kids: 子ども・家族

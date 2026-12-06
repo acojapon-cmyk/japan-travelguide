@@ -2,6 +2,7 @@
 name_ja: 十二湖（青池）
 name_en: Jūniko Lakes (Aoike)
 name_es: Lagos Jūniko (Aoike)
+yomi: じゅうにこ
 region: aomori
 order: 11
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 十和田湖
 name_en: Lake Towada
 name_es: Lago Towada
+yomi: とわだこ
 region: aomori
 order: 8
 kids: 家族

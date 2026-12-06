@@ -2,6 +2,7 @@
 name_ja: 大阪天満宮・天神祭
 name_en: Osaka Tenmangū & Tenjin Matsuri
 name_es: Osaka Tenmangū y Tenjin Matsuri
+yomi: おおさかてんまんぐう・てんじんまつり
 region: osaka
 order: 11
 kids: 

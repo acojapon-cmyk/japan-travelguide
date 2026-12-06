@@ -2,6 +2,7 @@
 name_ja: 銀閣寺（慈照寺）
 name_en: Ginkaku-ji (Jishō-ji)
 name_es: Ginkaku-ji (Jishō-ji)
+yomi: ぎんかくじ
 region: kyoto
 order: 4
 kids: 

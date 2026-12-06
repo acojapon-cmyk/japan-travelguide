@@ -2,6 +2,7 @@
 name_ja: 蔵王（山形・宮城）：樹氷とお釜
 name_en: Zaō (Yamagata, Miyagi): snow monsters & Okama
 name_es: Zaō (Yamagata, Miyagi): árboles de hielo y Okama
+yomi: ざおう：じゅひょうとおかま
 region: yamagata
 order: 2
 kids: 

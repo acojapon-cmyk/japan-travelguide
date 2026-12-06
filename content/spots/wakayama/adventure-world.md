@@ -2,6 +2,7 @@
 name_ja: アドベンチャーワールド
 name_en: Adventure World
 name_es: Adventure World
+yomi: あどべんちゃーわーるど
 region: wakayama
 order: 5
 kids: 子ども・家族

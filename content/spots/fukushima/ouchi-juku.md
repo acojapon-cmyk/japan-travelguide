@@ -2,6 +2,7 @@
 name_ja: 大内宿（福島）
 name_en: Ōuchi-juku (Fukushima)
 name_es: Ōuchi-juku (Fukushima)
+yomi: おおうちじゅく
 region: fukushima
 order: 2
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 銀座
 name_en: Ginza
 name_es: Ginza
+yomi: ぎんざ
 region: tokyo
 order: 12
 kids: 

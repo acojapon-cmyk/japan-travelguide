@@ -2,6 +2,7 @@
 name_ja: 五島列島の教会群
 name_en: Churches of the Gotō Islands
 name_es: Iglesias de las islas Gotō
+yomi: ごとうれっとうのきょうかいぐん
 region: nagasaki
 order: 5
 kids: 

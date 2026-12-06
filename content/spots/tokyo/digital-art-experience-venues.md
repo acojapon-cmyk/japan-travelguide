@@ -2,6 +2,7 @@
 name_ja: デジタルアート体験施設（チームラボなど）
 name_en: Digital art experience venues (teamLab, etc.)
 name_es: Espacios de arte digital (teamLab, etc.)
+yomi: でじたるあーとたいけんしせつ
 region: tokyo
 order: 30
 kids: 子ども・若者

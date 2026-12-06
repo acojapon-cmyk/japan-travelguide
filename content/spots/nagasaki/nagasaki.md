@@ -2,6 +2,7 @@
 name_ja: 長崎
 name_en: Nagasaki
 name_es: Nagasaki
+yomi: ながさき
 region: nagasaki
 order: 2
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 西都原古墳群（西都市）
 name_en: Saitobaru Burial Mounds (Saito)
 name_es: Túmulos de Saitobaru (Saito)
+yomi: さいとはらこふんぐん
 region: miyazaki
 order: 10
 kids: 家族

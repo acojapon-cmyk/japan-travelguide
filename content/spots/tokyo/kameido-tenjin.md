@@ -2,6 +2,7 @@
 name_ja: 亀戸天神（江東区）
 name_en: Kameido Tenjin (Kōtō)
 name_es: Kameido Tenjin (Kōtō)
+yomi: かめいどてんじん
 region: tokyo
 order: 22
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 比叡山延暦寺
 name_en: Mount Hiei Enryakuji Temple
 name_es: Templo Enryakuji del monte Hiei
+yomi: ひえいざんえんりゃくじ
 region: shiga
 order: 3
 kids: 

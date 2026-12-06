@@ -2,6 +2,7 @@
 name_ja: 倉吉 白壁土蔵群（倉吉市）
 name_en: Kurayoshi White-Walled Storehouses (Kurayoshi)
 name_es: Almacenes de muros blancos de Kurayoshi
+yomi: くらよし しらかべどぞうぐん
 region: tottori
 order: 6
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 名護屋城跡（唐津市）
 name_en: Nagoya Castle Ruins (Hizen Nagoya, Karatsu)
 name_es: Ruinas del castillo de Nagoya (Hizen Nagoya, Karatsu)
+yomi: なごやじょうあと
 region: saga
 order: 8
 kids: 

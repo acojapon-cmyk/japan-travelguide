@@ -2,6 +2,7 @@
 name_ja: 近郊：鎌倉（日帰り）
 name_en: Day trip: Kamakura
 name_es: Excursión de un día: Kamakura
+yomi: きんこう：かまくら
 region: tokyo
 order: 7
 kids: 

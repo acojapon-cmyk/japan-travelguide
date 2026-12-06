@@ -2,6 +2,7 @@
 name_ja: 鳥羽・ミキモト真珠島（三重）
 name_en: Toba & Mikimoto Pearl Island (Mie)
 name_es: Toba e isla Mikimoto de las Perlas (Mie)
+yomi: とば・みきもとしんじゅしま
 region: tokai
 order: 14
 kids: 

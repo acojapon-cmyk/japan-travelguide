@@ -2,6 +2,7 @@
 name_ja: 喜多方（蔵のまちとラーメン）
 name_en: Kitakata (storehouse town and ramen)
 name_es: Kitakata (ciudad de almacenes y ramen)
+yomi: きたかた
 region: fukushima
 order: 6
 kids: 

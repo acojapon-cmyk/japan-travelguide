@@ -2,6 +2,7 @@
 name_ja: 香取神宮
 name_en: Katori Jingū Shrine
 name_es: Santuario Katori Jingū
+yomi: かとりじんぐう
 region: chiba
 order: 3
 kids: 

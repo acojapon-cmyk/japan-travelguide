@@ -2,6 +2,7 @@
 name_ja: 天岩戸神社（高千穂町）
 name_en: Amanoiwato Shrine (Takachiho)
 name_es: Santuario Amanoiwato (Takachiho)
+yomi: あまのいわとじんじゃ
 region: miyazaki
 order: 8
 kids: 

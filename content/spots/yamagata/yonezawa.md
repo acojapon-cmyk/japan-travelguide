@@ -2,6 +2,7 @@
 name_ja: 米沢（上杉家の城下町）
 name_en: Yonezawa (Uesugi castle town)
 name_es: Yonezawa (ciudad castillo de los Uesugi)
+yomi: よねざわ
 region: yamagata
 order: 6
 kids: 

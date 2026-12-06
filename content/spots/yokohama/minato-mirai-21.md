@@ -2,6 +2,7 @@
 name_ja: みなとみらい21
 name_en: Minato Mirai 21
 name_es: Minato Mirai 21
+yomi: みなとみらいにじゅういち
 region: yokohama
 order: 6
 kids: 

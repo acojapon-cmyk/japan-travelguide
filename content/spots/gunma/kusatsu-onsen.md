@@ -2,6 +2,7 @@
 name_ja: 草津温泉
 name_en: Kusatsu Onsen
 name_es: Onsen de Kusatsu
+yomi: くさつおんせん
 region: gunma
 order: 3
 kids: 家族

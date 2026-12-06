@@ -2,6 +2,7 @@
 name_ja: 波照間島
 name_en: Hateruma Island
 name_es: Isla Hateruma
+yomi: はてるまじま
 region: okinawa
 order: 20
 kids: 若者・家族

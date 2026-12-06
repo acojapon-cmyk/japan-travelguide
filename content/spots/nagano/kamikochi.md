@@ -2,6 +2,7 @@
 name_ja: 上高地
 name_en: Kamikōchi
 name_es: Kamikōchi
+yomi: かみこうち
 region: nagano
 order: 3
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 四万温泉
 name_en: Shima Onsen
 name_es: Onsen de Shima
+yomi: しまおんせん
 region: gunma
 order: 4
 kids: 

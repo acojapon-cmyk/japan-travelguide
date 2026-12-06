@@ -2,6 +2,7 @@
 name_ja: 東京タワー
 name_en: Tokyo Tower
 name_es: Torre de Tokio
+yomi: とうきょうたわー
 region: tokyo
 order: 8
 kids: 

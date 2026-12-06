@@ -2,6 +2,7 @@
 name_ja: 高山（飛騨・岐阜）
 name_en: Takayama (Hida, Gifu)
 name_es: Takayama (Hida, Gifu)
+yomi: たかやま
 region: tokai
 order: 8
 kids: 

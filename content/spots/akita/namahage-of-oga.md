@@ -2,6 +2,7 @@
 name_ja: 男鹿のなまはげ（秋田）
 name_en: Namahage of Oga (Akita)
 name_es: Namahage de Oga (Akita)
+yomi: おがのなまはげ
 region: akita
 order: 2
 kids: 

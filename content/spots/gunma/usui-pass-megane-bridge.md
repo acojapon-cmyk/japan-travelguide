@@ -2,6 +2,7 @@
 name_ja: 碓氷峠めがね橋（安中市）
 name_en: Usui Pass Megane Bridge (Annaka)
 name_es: Puente Megane del paso Usui (Annaka)
+yomi: うすいとうげめがねはし
 region: gunma
 order: 7
 kids: 家族

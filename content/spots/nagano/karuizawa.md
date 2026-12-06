@@ -2,6 +2,7 @@
 name_ja: 軽井沢
 name_en: Karuizawa
 name_es: Karuizawa
+yomi: かるいざわ
 region: nagano
 order: 4
 kids: 家族

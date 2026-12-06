@@ -2,6 +2,7 @@
 name_ja: 袋田の滝
 name_en: Fukuroda Falls
 name_es: Cascada de Fukuroda
+yomi: ふくろだのたき
 region: ibaraki
 order: 4
 kids: 

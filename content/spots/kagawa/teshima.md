@@ -2,6 +2,7 @@
 name_ja: 豊島（土庄町）
 name_en: Teshima Island (Tonoshō)
 name_es: Isla Teshima (Tonoshō)
+yomi: てしま
 region: kagawa
 order: 8
 kids: 若者

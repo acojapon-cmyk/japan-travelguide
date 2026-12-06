@@ -2,6 +2,7 @@
 name_ja: 宗像大社・沖ノ島
 name_en: Munakata Taisha & Okinoshima
 name_es: Munakata Taisha y Okinoshima
+yomi: むなかたたいしゃ・おきのしま
 region: fukuoka
 order: 7
 kids: 

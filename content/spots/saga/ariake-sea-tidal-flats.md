@@ -2,6 +2,7 @@
 name_ja: 有明海の干潟（鹿島市）
 name_en: Ariake Sea tidal flats (Kashima)
 name_es: Llanuras de marea del mar de Ariake (Kashima)
+yomi: ありあけかいのひがた
 region: saga
 order: 10
 kids: 子ども・家族

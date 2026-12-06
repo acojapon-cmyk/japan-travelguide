@@ -2,6 +2,7 @@
 name_ja: 野口英世記念館（猪苗代町）
 name_en: Hideyo Noguchi Memorial Museum (Inawashiro)
 name_es: Museo Memorial Hideyo Noguchi (Inawashiro)
+yomi: のぐちひでよきねんかん
 region: fukushima
 order: 10
 kids: 子ども・家族

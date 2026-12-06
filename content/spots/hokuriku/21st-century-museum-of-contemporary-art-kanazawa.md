@@ -2,6 +2,7 @@
 name_ja: 金沢21世紀美術館
 name_en: 21st Century Museum of Contemporary Art, Kanazawa
 name_es: Museo de Arte Contemporáneo del Siglo XXI de Kanazawa
+yomi: かなざわにじゅういっせいきびじゅつかん
 region: hokuriku
 order: 7
 kids: 若者

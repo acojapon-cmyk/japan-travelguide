@@ -2,6 +2,7 @@
 name_ja: 能登（輪島・珠洲）
 name_en: Noto (Wajima & Suzu)
 name_es: Noto (Wajima y Suzu)
+yomi: のと
 region: hokuriku
 order: 5
 kids: 

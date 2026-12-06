@@ -2,6 +2,7 @@
 name_ja: 竹生島（長浜市）
 name_en: Chikubushima Island (Nagahama)
 name_es: Isla Chikubushima (Nagahama)
+yomi: ちくぶしま
 region: shiga
 order: 7
 kids: 家族

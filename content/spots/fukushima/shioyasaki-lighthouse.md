@@ -2,6 +2,7 @@
 name_ja: 塩屋埼灯台（いわき市）
 name_en: Shioyasaki Lighthouse (Iwaki)
 name_es: Faro de Shioyasaki (Iwaki)
+yomi: しおやさきとうだい
 region: fukushima
 order: 14
 kids: 

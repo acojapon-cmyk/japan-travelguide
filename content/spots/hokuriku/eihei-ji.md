@@ -2,6 +2,7 @@
 name_ja: 永平寺（福井）
 name_en: Eihei-ji (Fukui)
 name_es: Eihei-ji (Fukui)
+yomi: えいへいじ
 region: hokuriku
 order: 3
 kids: 

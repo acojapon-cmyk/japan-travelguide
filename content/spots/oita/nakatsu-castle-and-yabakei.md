@@ -2,6 +2,7 @@
 name_ja: 中津城と耶馬溪
 name_en: Nakatsu Castle & Yabakei Gorge
 name_es: Castillo de Nakatsu y garganta Yabakei
+yomi: なかつじょうとやばけい
 region: oita
 order: 6
 kids: 

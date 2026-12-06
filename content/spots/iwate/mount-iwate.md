@@ -2,6 +2,7 @@
 name_ja: 岩手山
 name_en: Mount Iwate
 name_es: Monte Iwate
+yomi: いわてやま
 region: iwate
 order: 12
 kids: 

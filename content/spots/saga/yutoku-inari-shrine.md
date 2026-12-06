@@ -2,6 +2,7 @@
 name_ja: 祐徳稲荷神社（鹿島市）
 name_en: Yūtoku Inari Shrine (Kashima)
 name_es: Santuario Yūtoku Inari (Kashima)
+yomi: ゆうとくいなりじんじゃ
 region: saga
 order: 5
 kids: 

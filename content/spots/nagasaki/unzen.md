@@ -2,6 +2,7 @@
 name_ja: 雲仙（温泉・地獄）
 name_en: Unzen (hot springs & 'hells')
 name_es: Unzen (aguas termales e 'infiernos')
+yomi: うんぜん
 region: nagasaki
 order: 4
 kids: 

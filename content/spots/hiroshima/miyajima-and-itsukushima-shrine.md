@@ -2,6 +2,7 @@
 name_ja: 宮島・厳島神社
 name_en: Miyajima & Itsukushima Shrine
 name_es: Miyajima y santuario Itsukushima
+yomi: みやじま・いつくしまじんじゃ
 region: hiroshima
 order: 4
 kids: 

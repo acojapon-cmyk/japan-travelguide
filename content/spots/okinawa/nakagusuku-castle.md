@@ -2,6 +2,7 @@
 name_ja: 中城城跡（中城村）
 name_en: Nakagusuku Castle Ruins (Nakagusuku)
 name_es: Ruinas del castillo de Nakagusuku (Nakagusuku)
+yomi: なかぐすくじょうあと
 region: okinawa
 order: 14
 kids: 

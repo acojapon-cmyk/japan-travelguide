@@ -2,6 +2,7 @@
 name_ja: 屋島（高松市）
 name_en: Yashima (Takamatsu)
 name_es: Yashima (Takamatsu)
+yomi: やしま
 region: kagawa
 order: 7
 kids: 

@@ -2,6 +2,7 @@
 name_ja: ニセコ（スキー・スノーボード）
 name_en: Niseko (skiing & snowboarding)
 name_es: Niseko (esquí y snowboard)
+yomi: にせこ
 region: hokkaido
 order: 7
 kids: 若者

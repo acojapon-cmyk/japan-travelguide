@@ -2,6 +2,7 @@
 name_ja: 着物・浴衣体験（東山・嵐山）
 name_en: Kimono / yukata experience (Higashiyama, Arashiyama)
 name_es: Experiencia de kimono / yukata (Higashiyama, Arashiyama)
+yomi: きもの・ゆかたたいけん
 region: kyoto
 order: 18
 kids: 若者・家族

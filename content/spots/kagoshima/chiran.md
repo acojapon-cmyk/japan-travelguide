@@ -2,6 +2,7 @@
 name_ja: 知覧（武家屋敷・特攻平和会館）
 name_en: Chiran (samurai gardens & Peace Museum)
 name_es: Chiran (jardines samuráis y Museo de la Paz)
+yomi: ちらん
 region: kagoshima
 order: 5
 kids: 

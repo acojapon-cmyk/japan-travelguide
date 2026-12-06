@@ -2,6 +2,7 @@
 name_ja: 岩木山（津軽富士）
 name_en: Mount Iwaki (Tsugaru Fuji)
 name_es: Monte Iwaki (Fuji de Tsugaru)
+yomi: いわきさん
 region: aomori
 order: 12
 kids: 

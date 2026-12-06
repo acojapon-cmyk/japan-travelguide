@@ -2,6 +2,7 @@
 name_ja: 富士五湖・河口湖
 name_en: Fuji Five Lakes & Lake Kawaguchi
 name_es: Cinco Lagos del Fuji y lago Kawaguchi
+yomi: ふじごこ・かわぐちこ
 region: yamanashi
 order: 1
 kids: 

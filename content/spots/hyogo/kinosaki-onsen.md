@@ -2,6 +2,7 @@
 name_ja: 城崎温泉
 name_en: Kinosaki Onsen
 name_es: Kinosaki Onsen
+yomi: きのさきおんせん
 region: hyogo
 order: 4
 kids: 

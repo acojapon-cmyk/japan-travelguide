@@ -2,6 +2,7 @@
 name_ja: 長門湯本温泉（長門市）
 name_en: Nagato-Yumoto Onsen (Nagato City)
 name_es: Onsen de Nagato-Yumoto (Nagato)
+yomi: ながとゆもとおんせん
 region: yamaguchi
 order: 12
 kids: 若者・家族

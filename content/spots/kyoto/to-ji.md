@@ -2,6 +2,7 @@
 name_ja: 東寺
 name_en: Tō-ji
 name_es: Tō-ji
+yomi: とうじ
 region: kyoto
 order: 13
 kids: 

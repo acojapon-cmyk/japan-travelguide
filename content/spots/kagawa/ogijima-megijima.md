@@ -2,6 +2,7 @@
 name_ja: 男木島・女木島（高松市）
 name_en: Ogijima & Megijima (Takamatsu)
 name_es: Ogijima y Megijima (Takamatsu)
+yomi: おぎじま・めぎじま
 region: kagawa
 order: 9
 kids: 子ども・家族

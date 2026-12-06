@@ -2,6 +2,7 @@
 name_ja: 瑞巌寺（松島町）
 name_en: Zuiganji Temple (Matsushima)
 name_es: Templo Zuiganji (Matsushima)
+yomi: ずいがんじ
 region: miyagi
 order: 2.1
 kids: 

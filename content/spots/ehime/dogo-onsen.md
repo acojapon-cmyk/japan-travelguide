@@ -2,6 +2,7 @@
 name_ja: 道後温泉（松山）
 name_en: Dōgo Onsen (Matsuyama)
 name_es: Onsen de Dōgo (Matsuyama)
+yomi: どうごおんせん
 region: ehime
 order: 1
 kids: 

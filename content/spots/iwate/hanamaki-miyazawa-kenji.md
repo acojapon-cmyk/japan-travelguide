@@ -2,6 +2,7 @@
 name_ja: 花巻（宮沢賢治記念館・花巻温泉）
 name_en: Hanamaki (Miyazawa Kenji Museum, Hanamaki Onsen)
 name_es: Hanamaki (Museo Miyazawa Kenji, Hanamaki Onsen)
+yomi: はなまき
 region: iwate
 order: 4
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 軍艦島（端島）
 name_en: Gunkanjima (Hashima Island)
 name_es: Gunkanjima (isla de Hashima)
+yomi: ぐんかんしま
 region: nagasaki
 order: 3
 kids: 

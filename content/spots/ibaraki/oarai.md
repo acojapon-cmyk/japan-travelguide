@@ -2,6 +2,7 @@
 name_ja: 大洗（大洗磯前神社・アクアワールド大洗）
 name_en: Ōarai (Ōarai Isosaki Shrine, Aqua World)
 name_es: Ōarai (santuario Ōarai Isosaki, Aqua World)
+yomi: おおあらい
 region: ibaraki
 order: 6
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 川越（小江戸の蔵造りの町並み）
 name_en: Kawagoe (Little Edo warehouse district)
 name_es: Kawagoe (barrio de almacenes «Pequeño Edo»)
+yomi: かわごえ
 region: saitama
 order: 1
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 八甲田山
 name_en: Mount Hakkōda
 name_es: Monte Hakkōda
+yomi: はっこうださん
 region: aomori
 order: 9
 kids: 

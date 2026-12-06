@@ -2,6 +2,7 @@
 name_ja: 猊鼻渓（舟下り）
 name_en: Geibikei Gorge (boat ride)
 name_es: Garganta de Geibikei (paseo en barca)
+yomi: げいびけい
 region: iwate
 order: 6
 kids: 

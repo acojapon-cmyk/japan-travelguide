@@ -2,6 +2,7 @@
 name_ja: 蔵王キツネ村（宮城県白石市）
 name_en: Zaō Fox Village (Shiroishi, Miyagi)
 name_es: Aldea de los Zorros de Zaō (Shiroishi, Miyagi)
+yomi: ざおうきつねむら
 region: miyagi
 order: 4
 kids: 家族

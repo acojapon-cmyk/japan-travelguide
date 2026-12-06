@@ -2,6 +2,7 @@
 name_ja: 知床
 name_en: Shiretoko
 name_es: Shiretoko
+yomi: しれとこ
 region: hokkaido
 order: 5
 kids: 

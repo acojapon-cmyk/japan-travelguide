@@ -2,6 +2,7 @@
 name_ja: 日光東照宮・日光の社寺（栃木）
 name_en: Nikkō Tōshōgū & the Shrines and Temples of Nikkō (Tochigi)
 name_es: Nikkō Tōshōgū y los santuarios y templos de Nikkō (Tochigi)
+yomi: にっこうとうしょうぐう・にっこうのしゃじ
 region: tochigi
 order: 1
 kids: 

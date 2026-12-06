@@ -2,6 +2,7 @@
 name_ja: 下田（静岡）
 name_en: Shimoda (Shizuoka)
 name_es: Shimoda (Shizuoka)
+yomi: しもだ
 region: hakone-izu
 order: 10
 kids: 

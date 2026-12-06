@@ -2,6 +2,7 @@
 name_ja: 首里城
 name_en: Shuri Castle
 name_es: Castillo de Shuri
+yomi: しゅりじょう
 region: okinawa
 order: 1
 kids: 

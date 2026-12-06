@@ -2,6 +2,7 @@
 name_ja: 栗林公園（高松市）
 name_en: Ritsurin Garden (Takamatsu)
 name_es: Jardín Ritsurin (Takamatsu)
+yomi: りつりんこうえん
 region: kagawa
 order: 3
 kids: 

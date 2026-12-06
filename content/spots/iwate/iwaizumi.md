@@ -2,6 +2,7 @@
 name_ja: 岩泉町（龍泉洞・安家洞）
 name_en: Iwaizumi (Ryūsendō & Akkadō caves)
 name_es: Iwaizumi (cuevas Ryūsendō y Akkadō)
+yomi: いわいずみちょう
 region: iwate
 order: 7
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 浄土ヶ浜（宮古市）
 name_en: Jōdogahama Beach (Miyako)
 name_es: Playa de Jōdogahama (Miyako)
+yomi: じょうどがはま
 region: iwate
 order: 8
 kids: 家族

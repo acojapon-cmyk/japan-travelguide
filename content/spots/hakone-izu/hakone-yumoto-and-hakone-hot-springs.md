@@ -2,6 +2,7 @@
 name_ja: 箱根湯本・箱根の温泉
 name_en: Hakone-Yumoto & Hakone Hot Springs
 name_es: Hakone-Yumoto y los baños termales de Hakone
+yomi: はこねゆもと・はこねのおんせん
 region: hakone-izu
 order: 1
 kids: 

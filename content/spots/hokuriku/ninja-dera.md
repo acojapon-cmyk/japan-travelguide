@@ -2,6 +2,7 @@
 name_ja: 忍者寺（妙立寺・金沢）
 name_en: Ninja-dera (Myōryū-ji, Kanazawa)
 name_es: Ninja-dera (Myōryū-ji, Kanazawa)
+yomi: にんじゃでら
 region: hokuriku
 order: 8
 kids: 子ども・若者

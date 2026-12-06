@@ -2,6 +2,7 @@
 name_ja: なんば・グランド花月
 name_en: Namba Grand Kagetsu
 name_es: Namba Grand Kagetsu
+yomi: なんば・ぐらんどかげつ
 region: osaka
 order: 13
 kids: 

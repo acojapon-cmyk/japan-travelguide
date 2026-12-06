@@ -2,6 +2,7 @@
 name_ja: 心斎橋・アメリカ村・日本橋（でんでんタウン）
 name_en: Shinsaibashi, Amerika-mura & Nipponbashi (Den Den Town)
 name_es: Shinsaibashi, Amerika-mura y Nipponbashi (Den Den Town)
+yomi: しんさいばし・あめりかむら・にほんばし
 region: osaka
 order: 10
 kids: 

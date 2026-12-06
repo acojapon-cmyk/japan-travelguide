@@ -2,6 +2,7 @@
 name_ja: 平城宮跡
 name_en: Heijō Palace site
 name_es: Sitio del Palacio de Heijō
+yomi: へいじょうきゅうせき
 region: nara
 order: 5
 kids: 

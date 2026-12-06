@@ -2,6 +2,7 @@
 name_ja: 京都国際マンガミュージアム
 name_en: Kyoto International Manga Museum
 name_es: Museo Internacional del Manga de Kioto
+yomi: きょうとこくさいまんがみゅーじあむ
 region: kyoto
 order: 21
 kids: 若者・家族

@@ -2,6 +2,7 @@
 name_ja: ねぶたの家 ワ・ラッセ（青森市）
 name_en: Nebuta Museum Wa Rasse (Aomori City)
 name_es: Museo Nebuta Wa Rasse (ciudad de Aomori)
+yomi: ねぶたのいえ わ・らっせ
 region: aomori
 order: 6
 kids: 子ども・家族

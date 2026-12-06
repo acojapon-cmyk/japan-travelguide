@@ -2,6 +2,7 @@
 name_ja: 唐津くんち（唐津市）
 name_en: Karatsu Kunchi Festival (Karatsu)
 name_es: Festival Karatsu Kunchi (Karatsu)
+yomi: からつくんち
 region: saga
 order: 7
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 四万十川（高知）
 name_en: Shimanto River (Kōchi)
 name_es: Río Shimanto (Kōchi)
+yomi: しまんとがわ
 region: kochi
 order: 5
 kids: 子ども・若者

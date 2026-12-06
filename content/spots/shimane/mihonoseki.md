@@ -2,6 +2,7 @@
 name_ja: 美保関（松江市）
 name_en: Mihonoseki (Matsue City)
 name_es: Mihonoseki (ciudad de Matsue)
+yomi: みほのせき
 region: shimane
 order: 6
 kids: 家族

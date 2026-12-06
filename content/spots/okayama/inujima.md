@@ -2,6 +2,7 @@
 name_ja: 犬島（岡山市）
 name_en: Inujima Island (Okayama City)
 name_es: Isla Inujima (ciudad de Okayama)
+yomi: いぬじま
 region: okayama
 order: 8
 kids: 若者

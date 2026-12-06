@@ -2,6 +2,7 @@
 name_ja: 八坂神社・祇園祭
 name_en: Yasaka Shrine & Gion Festival
 name_es: Santuario Yasaka y Gion Matsuri
+yomi: やさかじんじゃ・ぎおんまつり
 region: kyoto
 order: 9
 kids: 

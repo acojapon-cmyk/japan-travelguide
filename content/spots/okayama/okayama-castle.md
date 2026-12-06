@@ -2,6 +2,7 @@
 name_ja: 岡山城（岡山市）
 name_en: Okayama Castle (Okayama City)
 name_es: Castillo de Okayama (ciudad de Okayama)
+yomi: おかやまじょう
 region: okayama
 order: 2
 kids: 家族

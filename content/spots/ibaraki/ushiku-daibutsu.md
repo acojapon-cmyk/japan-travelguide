@@ -2,6 +2,7 @@
 name_ja: 牛久大仏
 name_en: Ushiku Daibutsu
 name_es: Ushiku Daibutsu
+yomi: うしくだいぶつ
 region: ibaraki
 order: 7
 kids: 家族

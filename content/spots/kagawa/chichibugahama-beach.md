@@ -2,6 +2,7 @@
 name_ja: 父母ヶ浜（天空の鏡・三豊市）
 name_en: Chichibugahama Beach ("mirror of the sky," Mitoyo)
 name_es: Playa de Chichibugahama («espejo del cielo», Mitoyo)
+yomi: ちちぶがはま
 region: kagawa
 order: 6
 kids: 若者

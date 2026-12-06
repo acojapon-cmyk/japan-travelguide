@@ -2,6 +2,7 @@
 name_ja: 大宮氷川神社
 name_en: Ōmiya Hikawa Shrine
 name_es: Santuario Hikawa de Ōmiya
+yomi: おおみやひかわじんじゃ
 region: saitama
 order: 3
 kids: 

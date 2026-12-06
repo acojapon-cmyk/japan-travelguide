@@ -2,6 +2,7 @@
 name_ja: 斎場御嶽
 name_en: Sēfa-utaki
 name_es: Sēfa-utaki
+yomi: せーふぁうたき
 region: okinawa
 order: 4
 kids: 

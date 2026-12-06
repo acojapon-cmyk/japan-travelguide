@@ -2,6 +2,7 @@
 name_ja: 京都御所
 name_en: Kyoto Imperial Palace
 name_es: Palacio Imperial de Kioto
+yomi: きょうとごしょ
 region: kyoto
 order: 6
 kids: 

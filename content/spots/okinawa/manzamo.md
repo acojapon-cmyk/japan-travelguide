@@ -2,6 +2,7 @@
 name_ja: 万座毛（恩納村）
 name_en: Cape Manzamo (Onna)
 name_es: Cabo Manzamo (Onna)
+yomi: まんざもう
 region: okinawa
 order: 16
 kids: 

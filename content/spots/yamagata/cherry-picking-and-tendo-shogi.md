@@ -2,6 +2,7 @@
 name_ja: さくらんぼ狩りと天童の将棋駒
 name_en: Cherry picking & Tendō shogi pieces
 name_es: Recogida de cerezas y piezas de shogi de Tendō
+yomi: さくらんぼかりとてんどうのしょうぎこま
 region: yamagata
 order: 9
 kids: 家族

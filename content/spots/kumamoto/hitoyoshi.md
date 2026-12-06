@@ -2,6 +2,7 @@
 name_ja: 人吉（球磨川・青井阿蘇神社）
 name_en: Hitoyoshi (Kuma River, Aoi Aso Shrine)
 name_es: Hitoyoshi (río Kuma, santuario Aoi Aso)
+yomi: ひとよし
 region: kumamoto
 order: 7
 kids: 

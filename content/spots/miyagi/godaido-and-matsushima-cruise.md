@@ -2,6 +2,7 @@
 name_ja: 五大堂と松島湾の遊覧船
 name_en: Godaidō & Matsushima Bay cruise
 name_es: Godaidō y crucero por la bahía de Matsushima
+yomi: ごだいどうとまつしまわんのゆうらんせん
 region: miyagi
 order: 2.2
 kids: 家族

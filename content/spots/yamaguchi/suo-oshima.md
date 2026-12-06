@@ -2,6 +2,7 @@
 name_ja: 周防大島
 name_en: Suō-Ōshima Island
 name_es: Isla Suō-Ōshima
+yomi: すおうおおしま
 region: yamaguchi
 order: 13
 kids: 家族

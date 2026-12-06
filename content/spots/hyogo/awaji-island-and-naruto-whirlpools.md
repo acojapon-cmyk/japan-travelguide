@@ -2,6 +2,7 @@
 name_ja: 淡路島と鳴門の渦潮
 name_en: Awaji Island & Naruto whirlpools
 name_es: Isla de Awaji y remolinos de Naruto
+yomi: あわじしまとなるとのうずしお
 region: hyogo
 order: 6
 kids: 家族

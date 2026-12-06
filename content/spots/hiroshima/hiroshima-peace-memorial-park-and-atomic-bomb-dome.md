@@ -2,6 +2,7 @@
 name_ja: 広島 平和記念公園・原爆ドーム
 name_en: Hiroshima Peace Memorial Park & Atomic Bomb Dome
 name_es: Parque Memorial de la Paz de Hiroshima y Cúpula de la Bomba Atómica
+yomi: ひろしま へいわきねんこうえん・げんばくどーむ
 region: hiroshima
 order: 1
 kids: 

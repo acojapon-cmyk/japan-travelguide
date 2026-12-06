@@ -2,6 +2,7 @@
 name_ja: 東大寺
 name_en: Tōdai-ji
 name_es: Tōdai-ji
+yomi: とうだいじ
 region: nara
 order: 1
 kids: 

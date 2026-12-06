@@ -2,6 +2,7 @@
 name_ja: 由布院温泉
 name_en: Yufuin Onsen
 name_es: Onsen de Yufuin
+yomi: ゆふいんおんせん
 region: oita
 order: 2
 kids: 

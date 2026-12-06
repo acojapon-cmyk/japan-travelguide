@@ -2,6 +2,7 @@
 name_ja: えびの高原
 name_en: Ebino Plateau
 name_es: Meseta de Ebino
+yomi: えびのこうげん
 region: miyazaki
 order: 6
 kids: 

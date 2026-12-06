@@ -2,6 +2,7 @@
 name_ja: 白兎神社（鳥取市）
 name_en: Hakuto Shrine (Tottori City)
 name_es: Santuario Hakuto (ciudad de Tottori)
+yomi: はくとじんじゃ
 region: tottori
 order: 3
 kids: 子ども・家族

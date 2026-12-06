@@ -2,6 +2,7 @@
 name_ja: 熊本城
 name_en: Kumamoto Castle
 name_es: Castillo de Kumamoto
+yomi: くまもとじょう
 region: kumamoto
 order: 3
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 旭山動物園（旭川）
 name_en: Asahiyama Zoo (Asahikawa)
 name_es: Zoo de Asahiyama (Asahikawa)
+yomi: あさひやまどうぶつえん
 region: hokkaido
 order: 6
 kids: 子ども・若者

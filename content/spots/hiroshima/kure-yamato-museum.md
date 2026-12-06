@@ -2,6 +2,7 @@
 name_ja: 呉 大和ミュージアム（呉市）
 name_en: Yamato Museum, Kure (Kure City)
 name_es: Museo Yamato de Kure (Kure)
+yomi: くれ やまとみゅーじあむ
 region: hiroshima
 order: 5
 kids: 子ども・家族

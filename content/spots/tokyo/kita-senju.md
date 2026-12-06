@@ -2,6 +2,7 @@
 name_ja: 北千住（足立区）
 name_en: Kita-Senju (Adachi)
 name_es: Kita-Senju (Adachi)
+yomi: きたせんじゅ
 region: tokyo
 order: 25
 kids: 

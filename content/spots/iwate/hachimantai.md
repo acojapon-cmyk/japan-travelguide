@@ -2,6 +2,7 @@
 name_ja: 八幡平（十和田八幡平国立公園）
 name_en: Hachimantai (Towada-Hachimantai National Park)
 name_es: Hachimantai (Parque Nacional Towada-Hachimantai)
+yomi: はちまんたい
 region: iwate
 order: 11
 kids: 

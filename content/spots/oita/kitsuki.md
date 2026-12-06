@@ -2,6 +2,7 @@
 name_ja: 杵築の城下町
 name_en: Kitsuki castle town
 name_es: Ciudad castillo de Kitsuki
+yomi: きつきのじょうかまち
 region: oita
 order: 10
 kids: 

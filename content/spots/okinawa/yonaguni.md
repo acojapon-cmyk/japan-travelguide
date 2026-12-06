@@ -2,6 +2,7 @@
 name_ja: 与那国島
 name_en: Yonaguni Island
 name_es: Isla Yonaguni
+yomi: よなぐにじま
 region: okinawa
 order: 19
 kids: 若者

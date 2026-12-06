@@ -2,6 +2,7 @@
 name_ja: 国東半島（両子寺・富貴寺）
 name_en: Kunisaki Peninsula (Futagoji, Fukiji)
 name_es: Península de Kunisaki (Futagoji, Fukiji)
+yomi: くにさきはんとう
 region: oita
 order: 5
 kids: 

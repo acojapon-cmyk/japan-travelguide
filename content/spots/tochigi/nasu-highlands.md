@@ -2,6 +2,7 @@
 name_ja: 那須高原
 name_en: Nasu Highlands
 name_es: Altiplano de Nasu
+yomi: なすこうげん
 region: tochigi
 order: 7
 kids: 子ども・家族

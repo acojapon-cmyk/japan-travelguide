@@ -2,6 +2,7 @@
 name_ja: 水前寺成趣園
 name_en: Suizenji Jōjuen Garden
 name_es: Jardín Suizenji Jōjuen
+yomi: すいぜんじじょうじゅえん
 region: kumamoto
 order: 5
 kids: 

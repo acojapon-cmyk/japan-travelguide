@@ -2,6 +2,7 @@
 name_ja: 九重“夢”大吊橋（九重町）
 name_en: Kokonoe "Yume" Suspension Bridge (Kokonoe)
 name_es: Puente colgante «Yume» de Kokonoe (Kokonoe)
+yomi: ここのえゆめおおつりはし
 region: oita
 order: 7
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 臼杵石仏
 name_en: Usuki Stone Buddhas
 name_es: Budas de piedra de Usuki
+yomi: うすきせきぶつ
 region: oita
 order: 4
 kids: 

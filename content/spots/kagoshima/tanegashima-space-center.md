@@ -2,6 +2,7 @@
 name_ja: 種子島宇宙センター（鹿児島）
 name_en: Tanegashima Space Center (Kagoshima)
 name_es: Centro Espacial de Tanegashima (Kagoshima)
+yomi: たねがしまうちゅうせんたー
 region: kagoshima
 order: 7
 kids: 子ども・若者

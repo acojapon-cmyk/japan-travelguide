@@ -2,6 +2,7 @@
 name_ja: 水戸・偕楽園（茨城）
 name_en: Mito & Kairaku-en (Ibaraki)
 name_es: Mito y Kairaku-en (Ibaraki)
+yomi: みと・かいらくえん
 region: ibaraki
 order: 1
 kids: 

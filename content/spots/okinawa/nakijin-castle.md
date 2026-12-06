@@ -2,6 +2,7 @@
 name_ja: 今帰仁城跡（今帰仁村）
 name_en: Nakijin Castle Ruins (Nakijin)
 name_es: Ruinas del castillo de Nakijin (Nakijin)
+yomi: なきじんじょうあと
 region: okinawa
 order: 13
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 柏島（大月町）
 name_en: Kashiwajima Island (Ōtsuki)
 name_es: Isla Kashiwajima (Ōtsuki)
+yomi: かしわじま
 region: kochi
 order: 7
 kids: 若者・家族

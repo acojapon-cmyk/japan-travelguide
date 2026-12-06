@@ -2,6 +2,7 @@
 name_ja: 博多の屋台・櫛田神社
 name_en: Hakata yatai food stalls & Kushida Shrine
 name_es: Puestos yatai de Hakata y santuario Kushida
+yomi: はかたのやたい・くしたじんじゃ
 region: fukuoka
 order: 2
 kids: 

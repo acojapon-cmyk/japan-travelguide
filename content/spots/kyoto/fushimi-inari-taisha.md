@@ -2,6 +2,7 @@
 name_ja: 伏見稲荷大社
 name_en: Fushimi Inari Taisha
 name_es: Fushimi Inari Taisha
+yomi: ふしみいなりたいしゃ
 region: kyoto
 order: 2
 kids: 

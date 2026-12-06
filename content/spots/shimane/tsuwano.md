@@ -2,6 +2,7 @@
 name_ja: 津和野（津和野町）
 name_en: Tsuwano
 name_es: Tsuwano
+yomi: つわの
 region: shimane
 order: 8
 kids: 家族

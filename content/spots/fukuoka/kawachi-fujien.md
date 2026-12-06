@@ -2,6 +2,7 @@
 name_ja: 河内藤園（北九州市）
 name_en: Kawachi Fujien Wisteria Garden (Kitakyūshū)
 name_es: Jardín de glicinias Kawachi Fujien (Kitakyūshū)
+yomi: かわちふじえん
 region: fukuoka
 order: 12
 kids: 

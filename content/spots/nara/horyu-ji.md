@@ -2,6 +2,7 @@
 name_ja: 法隆寺
 name_en: Hōryū-ji
 name_es: Hōryū-ji
+yomi: ほうりゅうじ
 region: nara
 order: 4
 kids: 

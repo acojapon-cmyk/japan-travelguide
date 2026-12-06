@@ -2,6 +2,7 @@
 name_ja: 霧島神宮
 name_en: Kirishima Jingū
 name_es: Kirishima Jingū
+yomi: きりしまじんぐう
 region: kagoshima
 order: 6
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 小倉城・皿倉山（北九州）
 name_en: Kokura Castle & Mt. Sarakura (Kitakyushu)
 name_es: Castillo de Kokura y monte Sarakura (Kitakyushu)
+yomi: こくらじょう・さらくらやま
 region: fukuoka
 order: 9
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 三陸海岸（北山崎・碁石海岸・奇跡の一本松）
 name_en: Sanriku Coast (Kitayamazaki, Goishi Coast, Miracle Pine)
 name_es: Costa de Sanriku (Kitayamazaki, costa Goishi, Pino Milagroso)
+yomi: さんりくかいがん
 region: iwate
 order: 10
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 菊池渓谷（菊池市）
 name_en: Kikuchi Gorge (Kikuchi)
 name_es: Garganta de Kikuchi (Kikuchi)
+yomi: きくちけいこく
 region: kumamoto
 order: 9
 kids: 家族

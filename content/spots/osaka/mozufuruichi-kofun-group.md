@@ -2,6 +2,7 @@
 name_ja: 百舌鳥・古市古墳群
 name_en: Mozu–Furuichi Kofun Group
 name_es: Conjunto de túmulos Mozu–Furuichi
+yomi: もず・ふるいちこふんぐん
 region: osaka
 order: 5
 kids: 

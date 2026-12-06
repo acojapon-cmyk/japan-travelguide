@@ -2,6 +2,7 @@
 name_ja: 蒜山高原（真庭市）
 name_en: Hiruzen Highlands (Maniwa City)
 name_es: Altiplano de Hiruzen (Maniwa)
+yomi: ひるぜんこうげん
 region: okayama
 order: 7
 kids: 子ども・家族

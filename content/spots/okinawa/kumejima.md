@@ -2,6 +2,7 @@
 name_ja: 久米島
 name_en: Kumejima Island
 name_es: Isla Kumejima
+yomi: くめじま
 region: okinawa
 order: 17
 kids: 若者・家族

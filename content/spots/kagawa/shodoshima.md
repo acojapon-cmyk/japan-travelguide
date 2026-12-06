@@ -2,6 +2,7 @@
 name_ja: 小豆島（オリーブ・寒霞渓）
 name_en: Shōdoshima (olives, Kankakei Gorge)
 name_es: Shōdoshima (olivos, garganta Kankakei)
+yomi: しょうどしま
 region: kagawa
 order: 5
 kids: 家族

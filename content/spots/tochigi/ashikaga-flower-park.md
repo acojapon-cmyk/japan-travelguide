@@ -2,6 +2,7 @@
 name_ja: あしかがフラワーパーク
 name_en: Ashikaga Flower Park
 name_es: Ashikaga Flower Park
+yomi: あしかがふらわーぱーく
 region: tochigi
 order: 9
 kids: 家族

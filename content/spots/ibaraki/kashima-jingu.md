@@ -2,6 +2,7 @@
 name_ja: 鹿島神宮（茨城）
 name_en: Kashima Jingū (Ibaraki)
 name_es: Kashima Jingū (Ibaraki)
+yomi: かしまじんぐう
 region: ibaraki
 order: 3
 kids: 

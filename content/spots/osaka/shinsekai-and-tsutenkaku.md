@@ -2,6 +2,7 @@
 name_ja: 新世界・通天閣
 name_en: Shinsekai & Tsūtenkaku
 name_es: Shinsekai y Tsūtenkaku
+yomi: しんせかい・つうてんかく
 region: osaka
 order: 16
 kids: 若者・家族

@@ -2,6 +2,7 @@
 name_ja: 会津の伝統工芸と地酒（赤べこ・会津塗・酒蔵）
 name_en: Aizu crafts and sake (akabeko, Aizu lacquer, breweries)
 name_es: Artesanía y sake de Aizu (akabeko, laca de Aizu, bodegas)
+yomi: あいづのでんとうこうげいとじざけ
 region: fukushima
 order: 5
 kids: 家族

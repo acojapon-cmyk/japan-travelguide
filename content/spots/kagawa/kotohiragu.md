@@ -2,6 +2,7 @@
 name_ja: 金刀比羅宮（こんぴらさん）
 name_en: Kotohiragū Shrine (Konpira-san)
 name_es: Santuario Kotohiragū (Konpira-san)
+yomi: ことひらぐう
 region: kagawa
 order: 2
 kids: 

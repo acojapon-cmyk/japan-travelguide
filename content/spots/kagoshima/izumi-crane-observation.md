@@ -2,6 +2,7 @@
 name_ja: 出水のツル（出水市）
 name_en: Izumi crane migration (Izumi)
 name_es: Grullas de Izumi (Izumi)
+yomi: いずみのつる
 region: kagoshima
 order: 8
 kids: 家族

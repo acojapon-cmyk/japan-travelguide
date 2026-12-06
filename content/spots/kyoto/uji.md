@@ -2,6 +2,7 @@
 name_ja: 宇治（平等院・抹茶）
 name_en: Uji (Byōdō-in & matcha)
 name_es: Uji (Byōdō-in y matcha)
+yomi: うじ
 region: kyoto
 order: 16
 kids: 

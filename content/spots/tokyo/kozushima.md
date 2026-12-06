@@ -2,6 +2,7 @@
 name_ja: 神津島（東京都）
 name_en: Kōzushima Island (Tokyo)
 name_es: Isla Kōzushima (Tokio)
+yomi: こうづしま
 region: tokyo
 order: 33
 kids: 若者・家族

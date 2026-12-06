@@ -2,6 +2,7 @@
 name_ja: 下北半島（恐山・大間・仏ヶ浦）
 name_en: Shimokita Peninsula (Osorezan, Ōma, Hotokegaura)
 name_es: Península de Shimokita (Osorezan, Ōma, Hotokegaura)
+yomi: しもきたはんとう
 region: aomori
 order: 13
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 白水阿弥陀堂（いわき市）
 name_en: Shiramizu Amida-dō (Iwaki)
 name_es: Shiramizu Amida-dō (Iwaki)
+yomi: しらみずあみだどう
 region: fukushima
 order: 13
 kids: 

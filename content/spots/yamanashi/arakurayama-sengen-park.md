@@ -2,6 +2,7 @@
 name_ja: 新倉山浅間公園（五重塔と富士山）
 name_en: Arakurayama Sengen Park (pagoda and Mount Fuji)
 name_es: Parque Arakurayama Sengen (pagoda y monte Fuji)
+yomi: あらくらやませんげんこうえん
 region: yamanashi
 order: 2
 kids: 

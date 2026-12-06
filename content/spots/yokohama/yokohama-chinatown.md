@@ -2,6 +2,7 @@
 name_ja: 横浜中華街
 name_en: Yokohama Chinatown
 name_es: Barrio chino de Yokohama
+yomi: よこはまちゅうかがい
 region: yokohama
 order: 4
 kids: 

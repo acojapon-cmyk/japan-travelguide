@@ -2,6 +2,7 @@
 name_ja: 有馬温泉
 name_en: Arima Onsen
 name_es: Arima Onsen
+yomi: ありまおんせん
 region: hyogo
 order: 3
 kids: 

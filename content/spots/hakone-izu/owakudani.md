@@ -2,6 +2,7 @@
 name_ja: 大涌谷
 name_en: Ōwakudani
 name_es: Ōwakudani
+yomi: おおわくだに
 region: hakone-izu
 order: 2
 kids: 

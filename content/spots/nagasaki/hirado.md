@@ -2,6 +2,7 @@
 name_ja: 平戸
 name_en: Hirado
 name_es: Hirado
+yomi: ひらど
 region: nagasaki
 order: 7
 kids: 

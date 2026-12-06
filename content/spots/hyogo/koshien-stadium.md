@@ -2,6 +2,7 @@
 name_ja: 阪神甲子園球場
 name_en: Hanshin Kōshien Stadium
 name_es: Estadio Hanshin Kōshien
+yomi: はんしんこうしえんきゅうじょう
 region: hyogo
 order: 8
 kids: 若者

@@ -2,6 +2,7 @@
 name_ja: 貴船・鞍馬
 name_en: Kibune & Kurama
 name_es: Kibune y Kurama
+yomi: きふね・くらま
 region: kyoto
 order: 17
 kids: 

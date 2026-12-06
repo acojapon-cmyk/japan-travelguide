@@ -2,6 +2,7 @@
 name_ja: 大阪城
 name_en: Osaka Castle
 name_es: Castillo de Osaka
+yomi: おおさかじょう
 region: osaka
 order: 1
 kids: 

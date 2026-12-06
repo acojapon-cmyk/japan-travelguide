@@ -2,6 +2,7 @@
 name_ja: 向島・隅田川（墨田区）
 name_en: Mukōjima & Sumida River (Sumida)
 name_es: Mukōjima y el río Sumida (Sumida)
+yomi: むこうじま・すみだがわ
 region: tokyo
 order: 21
 kids: 

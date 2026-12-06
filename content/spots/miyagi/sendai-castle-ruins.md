@@ -2,6 +2,7 @@
 name_ja: 仙台城跡（青葉城址・仙台市）
 name_en: Sendai Castle Ruins (Aoba Castle, Sendai)
 name_es: Ruinas del castillo de Sendai (castillo Aoba, Sendai)
+yomi: せんだいじょうあと
 region: miyagi
 order: 1.1
 kids: 

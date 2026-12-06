@@ -2,6 +2,7 @@
 name_ja: ムーミンバレーパーク（飯能）
 name_en: Moomin Valley Park (Hannō)
 name_es: Moomin Valley Park (Hannō)
+yomi: むーみんばれーぱーく
 region: saitama
 order: 6
 kids: 子ども・家族

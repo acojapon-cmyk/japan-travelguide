@@ -2,6 +2,7 @@
 name_ja: 角島大橋（下関市）
 name_en: Tsunoshima Bridge (Shimonoseki City)
 name_es: Puente de Tsunoshima (Shimonoseki)
+yomi: つのしまおおはし
 region: yamaguchi
 order: 9
 kids: 若者・家族

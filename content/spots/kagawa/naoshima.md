@@ -2,6 +2,7 @@
 name_ja: 直島（香川）
 name_en: Naoshima (Kagawa)
 name_es: Naoshima (Kagawa)
+yomi: なおしま
 region: kagawa
 order: 5
 kids: 

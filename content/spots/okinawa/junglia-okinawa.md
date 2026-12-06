@@ -2,6 +2,7 @@
 name_ja: ジャングリア沖縄（JUNGLIA OKINAWA）
 name_en: JUNGLIA OKINAWA
 name_es: JUNGLIA OKINAWA
+yomi: じゃんぐりあおきなわ
 region: okinawa
 order: 8
 kids: 家族

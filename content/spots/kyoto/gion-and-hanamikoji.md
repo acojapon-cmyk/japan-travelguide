@@ -2,6 +2,7 @@
 name_ja: 祇園・花見小路
 name_en: Gion & Hanamikōji
 name_es: Gion y Hanamikōji
+yomi: ぎおん・はなみこうじ
 region: kyoto
 order: 8
 kids: 

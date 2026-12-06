@@ -2,6 +2,7 @@
 name_ja: 三十三間堂
 name_en: Sanjūsangen-dō
 name_es: Sanjūsangen-dō
+yomi: さんじゅうさんげんどう
 region: kyoto
 order: 11
 kids: 

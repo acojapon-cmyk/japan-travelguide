@@ -2,6 +2,7 @@
 name_ja: 有田・伊万里（焼き物）
 name_en: Arita & Imari (porcelain)
 name_es: Arita e Imari (porcelana)
+yomi: ありた・いまり
 region: saga
 order: 2
 kids: 

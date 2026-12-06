@@ -2,6 +2,7 @@
 name_ja: 都井岬（串間市）
 name_en: Cape Toi (Kushima)
 name_es: Cabo Toi (Kushima)
+yomi: といみさき
 region: miyazaki
 order: 9
 kids: 家族

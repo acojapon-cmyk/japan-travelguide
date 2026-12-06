@@ -2,6 +2,7 @@
 name_ja: 長浜（黒壁スクエア）
 name_en: Nagahama (Kurokabe Square)
 name_es: Nagahama (Kurokabe Square)
+yomi: ながはま
 region: shiga
 order: 5
 kids: 

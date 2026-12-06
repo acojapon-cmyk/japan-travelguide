@@ -2,6 +2,7 @@
 name_ja: 錦帯橋と岩国城（岩国市）
 name_en: Kintaikyō Bridge & Iwakuni Castle (Iwakuni City)
 name_es: Puente Kintaikyō y castillo de Iwakuni (Iwakuni)
+yomi: きんたいきょうといわくにじょう
 region: yamaguchi
 order: 1
 kids: 家族

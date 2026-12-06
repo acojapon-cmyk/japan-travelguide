@@ -2,6 +2,7 @@
 name_ja: 松本城
 name_en: Matsumoto Castle
 name_es: Castillo de Matsumoto
+yomi: まつもとじょう
 region: nagano
 order: 2
 kids: 

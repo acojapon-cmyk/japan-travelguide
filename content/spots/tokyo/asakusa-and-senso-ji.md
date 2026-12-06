@@ -2,6 +2,7 @@
 name_ja: 浅草・浅草寺
 name_en: Asakusa & Sensō-ji
 name_es: Asakusa y Sensō-ji
+yomi: あさくさ・せんそうじ
 region: tokyo
 order: 1
 kids: 

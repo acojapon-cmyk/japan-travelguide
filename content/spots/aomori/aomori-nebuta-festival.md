@@ -2,6 +2,7 @@
 name_ja: 青森ねぶた祭
 name_en: Aomori Nebuta Festival
 name_es: Festival Nebuta de Aomori
+yomi: あおもりねぶたまつり
 region: aomori
 order: 3
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 慶良間諸島（座間味島・渡嘉敷島）
 name_en: Kerama Islands (Zamami, Tokashiki)
 name_es: Islas Kerama (Zamami, Tokashiki)
+yomi: けらましょとう
 region: okinawa
 order: 12
 kids: 家族

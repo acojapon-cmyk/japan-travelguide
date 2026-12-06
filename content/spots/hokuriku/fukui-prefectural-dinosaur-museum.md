@@ -2,6 +2,7 @@
 name_ja: 福井県立恐竜博物館（勝山）
 name_en: Fukui Prefectural Dinosaur Museum (Katsuyama)
 name_es: Museo de Dinosaurios de la Prefectura de Fukui (Katsuyama)
+yomi: ふくいけんりつきょうりゅうはくぶつかん
 region: hokuriku
 order: 6
 kids: 子ども・若者

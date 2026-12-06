@@ -2,6 +2,7 @@
 name_ja: 猪苗代湖と磐梯山
 name_en: Lake Inawashiro & Mount Bandai
 name_es: Lago Inawashiro y monte Bandai
+yomi: いなわしろことばんだいやま
 region: fukushima
 order: 9
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 竹原の町並み（竹原市）
 name_en: Takehara Historic District (Takehara City)
 name_es: Barrio histórico de Takehara (Takehara)
+yomi: たけはらのまちなみ
 region: hiroshima
 order: 6
 kids: 家族

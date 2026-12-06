@@ -2,6 +2,7 @@
 name_ja: 柳川の川下り
 name_en: Yanagawa river cruise
 name_es: Paseo en barca por Yanagawa
+yomi: やながわのかわくだり
 region: fukuoka
 order: 3
 kids: 

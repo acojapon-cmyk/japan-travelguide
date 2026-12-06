@@ -2,6 +2,7 @@
 name_ja: 柴又（葛飾区）
 name_en: Shibamata (Katsushika)
 name_es: Shibamata (Katsushika)
+yomi: しばまた
 region: tokyo
 order: 24
 kids: 

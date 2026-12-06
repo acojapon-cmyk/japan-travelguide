@@ -2,6 +2,7 @@
 name_ja: 門司港レトロ（北九州）
 name_en: Mojikō Retro (Kitakyushu)
 name_es: Mojikō Retro (Kitakyushu)
+yomi: もじこうれとろ
 region: fukuoka
 order: 4
 kids: 

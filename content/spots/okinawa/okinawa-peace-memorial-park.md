@@ -2,6 +2,7 @@
 name_ja: 平和祈念公園
 name_en: Okinawa Peace Memorial Park
 name_es: Parque Memorial de la Paz de Okinawa
+yomi: へいわきねんこうえん
 region: okinawa
 order: 5
 kids: 

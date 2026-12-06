@@ -2,6 +2,7 @@
 name_ja: 河津（河津桜・温泉）
 name_en: Kawazu (Kawazu cherry blossoms & hot springs)
 name_es: Kawazu (cerezos de Kawazu y aguas termales)
+yomi: かわづ
 region: hakone-izu
 order: 11
 kids: 

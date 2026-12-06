@@ -2,6 +2,7 @@
 name_ja: 秋田県立美術館（秋田市）
 name_en: Akita Museum of Art (Akita City)
 name_es: Museo de Arte de Akita (ciudad de Akita)
+yomi: あきたけんりつびじゅつかん
 region: akita
 order: 9
 kids: 

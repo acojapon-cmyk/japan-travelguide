@@ -2,6 +2,7 @@
 name_ja: 勝沼のワイナリーと甲府・武田神社
 name_en: Katsunuma wineries, Kōfu & Takeda Shrine
 name_es: Bodegas de Katsunuma, Kōfu y santuario Takeda
+yomi: かつぬまのわいなりーとこうふ・たけだじんじゃ
 region: yamanashi
 order: 6
 kids: 

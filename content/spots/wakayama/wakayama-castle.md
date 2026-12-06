@@ -2,6 +2,7 @@
 name_ja: 和歌山城
 name_en: Wakayama Castle
 name_es: Castillo de Wakayama
+yomi: わかやまじょう
 region: wakayama
 order: 3
 kids: 

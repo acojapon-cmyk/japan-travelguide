@@ -2,6 +2,7 @@
 name_ja: 開聞岳と長崎鼻（指宿市）
 name_en: Mount Kaimon & Cape Nagasakibana (Ibusuki)
 name_es: Monte Kaimon y cabo Nagasakibana (Ibusuki)
+yomi: かいもんだけとながさきばな
 region: kagoshima
 order: 10
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 芦ノ湖・箱根神社
 name_en: Lake Ashi & Hakone Shrine
 name_es: Lago Ashi y santuario de Hakone
+yomi: あしのこ・はこねじんじゃ
 region: hakone-izu
 order: 3
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 明石海峡大橋
 name_en: Akashi Kaikyō Bridge
 name_es: Puente Akashi Kaikyō
+yomi: あかしかいきょうおおはし
 region: hyogo
 order: 7
 kids: 子ども・家族

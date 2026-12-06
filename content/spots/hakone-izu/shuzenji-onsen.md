@@ -2,6 +2,7 @@
 name_ja: 修善寺温泉（静岡）
 name_en: Shuzenji Onsen (Shizuoka)
 name_es: Onsen de Shuzenji (Shizuoka)
+yomi: しゅぜんじおんせん
 region: hakone-izu
 order: 9
 kids: 

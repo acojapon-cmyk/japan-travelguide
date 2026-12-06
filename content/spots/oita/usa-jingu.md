@@ -2,6 +2,7 @@
 name_ja: 宇佐神宮
 name_en: Usa Jingū
 name_es: Usa Jingū
+yomi: うさじんぐう
 region: oita
 order: 3
 kids: 

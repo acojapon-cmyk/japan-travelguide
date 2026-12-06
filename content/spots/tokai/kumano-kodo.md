@@ -2,6 +2,7 @@
 name_ja: 熊野古道（三重・奈良・和歌山）
 name_en: Kumano Kodō (Mie, Nara, Wakayama)
 name_es: Kumano Kodō (Mie, Nara, Wakayama)
+yomi: くまのこどう
 region: tokai
 order: 15
 kids: 

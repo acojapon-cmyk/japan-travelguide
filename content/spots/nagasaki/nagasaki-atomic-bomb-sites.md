@@ -2,6 +2,7 @@
 name_ja: 長崎原爆資料館・平和公園・爆心地
 name_en: Nagasaki Atomic Bomb Museum, Peace Park & Hypocenter
 name_es: Museo de la Bomba Atómica, Parque de la Paz e Hipocentro de Nagasaki
+yomi: ながさきげんばくしりょうかん・へいわこうえん・ばくしんち
 region: nagasaki
 order: 2.5
 kids: 

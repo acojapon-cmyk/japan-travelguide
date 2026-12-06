@@ -2,6 +2,7 @@
 name_ja: 万博記念公園・太陽の塔
 name_en: Expo Commemoration Park & Tower of the Sun
 name_es: Parque Conmemorativo de la Expo y Torre del Sol
+yomi: ばんぱくきねんこうえん・たいようのとう
 region: osaka
 order: 9
 kids: 

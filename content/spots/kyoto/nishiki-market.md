@@ -2,6 +2,7 @@
 name_ja: 錦市場
 name_en: Nishiki Market
 name_es: Mercado Nishiki
+yomi: にしきいちば
 region: kyoto
 order: 15
 kids: 

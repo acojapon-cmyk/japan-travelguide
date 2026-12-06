@@ -2,6 +2,7 @@
 name_ja: 隠岐諸島（隠岐の島町・西ノ島町など）
 name_en: Oki Islands
 name_es: Islas Oki
+yomi: おきしょとう
 region: shimane
 order: 9
 kids: 若者・家族

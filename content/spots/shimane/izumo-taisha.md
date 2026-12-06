@@ -2,6 +2,7 @@
 name_ja: 出雲大社（島根）
 name_en: Izumo Taisha (Shimane)
 name_es: Izumo Taisha (Shimane)
+yomi: いずもたいしゃ
 region: shimane
 order: 1
 kids: 

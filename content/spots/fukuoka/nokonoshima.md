@@ -2,6 +2,7 @@
 name_ja: 能古島（福岡市）
 name_en: Nokonoshima Island (Fukuoka City)
 name_es: Isla Nokonoshima (ciudad de Fukuoka)
+yomi: のこのしま
 region: fukuoka
 order: 11
 kids: 家族

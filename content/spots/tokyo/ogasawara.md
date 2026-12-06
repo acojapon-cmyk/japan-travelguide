@@ -2,6 +2,7 @@
 name_ja: 小笠原諸島（父島・母島）
 name_en: Ogasawara Islands (Chichijima & Hahajima)
 name_es: Islas Ogasawara (Chichijima y Hahajima)
+yomi: おがさわらしょとう
 region: tokyo
 order: 36
 kids: 若者・家族

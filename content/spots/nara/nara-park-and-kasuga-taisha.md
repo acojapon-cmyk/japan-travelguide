@@ -2,6 +2,7 @@
 name_ja: 奈良公園・春日大社
 name_en: Nara Park & Kasuga Taisha
 name_es: Parque de Nara y Kasuga Taisha
+yomi: ならこうえん・かすがたいしゃ
 region: nara
 order: 2
 kids: 

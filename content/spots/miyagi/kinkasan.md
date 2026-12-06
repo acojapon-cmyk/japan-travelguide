@@ -2,6 +2,7 @@
 name_ja: 金華山（石巻市）
 name_en: Kinkasan Island (Ishinomaki)
 name_es: Isla Kinkasan (Ishinomaki)
+yomi: きんかさん
 region: miyagi
 order: 15
 kids: 家族

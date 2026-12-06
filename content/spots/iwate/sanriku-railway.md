@@ -2,6 +2,7 @@
 name_ja: 三陸鉄道（リアス線・北リアス）
 name_en: Sanriku Railway (Rias Line)
 name_es: Ferrocarril Sanriku (línea Rias)
+yomi: さんりくてつどう
 region: iwate
 order: 9
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 島原（城と武家屋敷・湧き水）
 name_en: Shimabara (castle, samurai houses, spring water)
 name_es: Shimabara (castillo, casas samurái, agua de manantial)
+yomi: しまばら
 region: nagasaki
 order: 9
 kids: 

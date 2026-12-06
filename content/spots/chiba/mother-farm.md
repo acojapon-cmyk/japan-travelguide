@@ -2,6 +2,7 @@
 name_ja: マザー牧場
 name_en: Mother Farm
 name_es: Mother Farm
+yomi: まざーぼくじょう
 region: chiba
 order: 6
 kids: 子ども

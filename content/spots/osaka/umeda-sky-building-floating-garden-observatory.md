@@ -2,6 +2,7 @@
 name_ja: 梅田スカイビル 空中庭園展望台
 name_en: Umeda Sky Building Floating Garden Observatory
 name_es: Mirador del Jardín Flotante del Umeda Sky Building
+yomi: うめだすかいびる くうちゅうていえんてんぼうだい
 region: osaka
 order: 6
 kids: 

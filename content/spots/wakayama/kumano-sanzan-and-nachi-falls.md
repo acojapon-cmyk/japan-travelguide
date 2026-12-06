@@ -2,6 +2,7 @@
 name_ja: 熊野三山・那智の滝
 name_en: Kumano Sanzan & Nachi Falls
 name_es: Kumano Sanzan y cascada de Nachi
+yomi: くまのさんざん・なちのたき
 region: wakayama
 order: 2
 kids: 

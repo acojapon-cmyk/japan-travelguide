@@ -2,6 +2,7 @@
 name_ja: 越後湯沢・苗場（スキー）
 name_en: Echigo-Yuzawa & Naeba (skiing)
 name_es: Echigo-Yuzawa y Naeba (esquí)
+yomi: えちごゆざわ・なえば
 region: niigata
 order: 4
 kids: 若者

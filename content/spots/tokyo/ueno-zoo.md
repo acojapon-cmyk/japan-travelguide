@@ -2,6 +2,7 @@
 name_ja: 上野動物園
 name_en: Ueno Zoo
 name_es: Zoo de Ueno
+yomi: うえのどうぶつえん
 region: tokyo
 order: 27
 kids: 子ども・若者

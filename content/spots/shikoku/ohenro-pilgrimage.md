@@ -2,6 +2,7 @@
 name_ja: お遍路（四国八十八か所）
 name_en: Ohenro Pilgrimage (88 Temples of Shikoku)
 name_es: Peregrinación Ohenro (88 templos de Shikoku)
+yomi: おへんろ
 region: shikoku
 order: 1
 kids: 

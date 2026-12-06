@@ -2,6 +2,7 @@
 name_ja: 本場大館きりたんぽまつり（秋田県大館市）
 name_en: Honba Odate Kiritanpo Festival (Odate, Akita)
 name_es: Festival Honba Odate Kiritanpo (Odate, Akita)
+yomi: ほんばおおだてきりたんぽまつり
 region: akita
 order: 4
 kids: 

@@ -2,6 +2,7 @@
 name_ja: 虹の松原（唐津市）
 name_en: Niji no Matsubara pine forest (Karatsu)
 name_es: Pinar Niji no Matsubara (Karatsu)
+yomi: にじのまつばら
 region: saga
 order: 6
 kids: 

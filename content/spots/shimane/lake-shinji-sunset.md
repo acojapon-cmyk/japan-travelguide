@@ -2,6 +2,7 @@
 name_ja: 宍道湖の夕日（松江市）
 name_en: Lake Shinji Sunset (Matsue City)
 name_es: Atardecer en el lago Shinji (Matsue)
+yomi: しんじこのゆうひ
 region: shimane
 order: 3
 kids: 若者・家族

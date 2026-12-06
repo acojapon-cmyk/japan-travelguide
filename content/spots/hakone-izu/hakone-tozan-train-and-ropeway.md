@@ -2,6 +2,7 @@
 name_ja: 箱根登山電車・ロープウェイ
 name_en: Hakone Tozan Train & Ropeway
 name_es: Tren de montaña de Hakone y teleférico
+yomi: はこねとざんでんしゃ・ろーぷうぇい
 region: hakone-izu
 order: 5
 kids: 

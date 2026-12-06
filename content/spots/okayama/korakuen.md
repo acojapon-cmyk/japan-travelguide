@@ -2,6 +2,7 @@
 name_ja: 岡山後楽園（岡山市）
 name_en: Okayama Kōrakuen Garden (Okayama City)
 name_es: Jardín Kōrakuen de Okayama (ciudad de Okayama)
+yomi: おかやまこうらくえん
 region: okayama
 order: 1
 kids: 家族

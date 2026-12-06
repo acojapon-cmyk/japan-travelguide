@@ -2,6 +2,7 @@
 name_ja: 大久野島（うさぎの島・竹原市）
 name_en: Ōkunoshima, Rabbit Island (Takehara City)
 name_es: Ōkunoshima, la isla de los conejos (Takehara)
+yomi: おおくのしま
 region: hiroshima
 order: 7
 kids: 子ども・家族

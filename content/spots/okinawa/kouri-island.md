@@ -2,6 +2,7 @@
 name_ja: 古宇利島
 name_en: Kōri Island
 name_es: Isla Kōri
+yomi: こうりじま
 region: okinawa
 order: 7
 kids: 

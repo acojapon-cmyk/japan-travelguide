@@ -2,6 +2,7 @@
 name_ja: 松江城（松江市）
 name_en: Matsue Castle (Matsue City)
 name_es: Castillo de Matsue (ciudad de Matsue)
+yomi: まつえじょう
 region: shimane
 order: 2
 kids: 家族

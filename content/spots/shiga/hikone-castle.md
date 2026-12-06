@@ -2,6 +2,7 @@
 name_ja: 彦根城（ひこにゃん）
 name_en: Hikone Castle (Hikonyan)
 name_es: Castillo de Hikone (Hikonyan)
+yomi: ひこねじょう
 region: shiga
 order: 2
 kids: 家族

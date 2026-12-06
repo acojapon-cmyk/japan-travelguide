@@ -2,6 +2,7 @@
 name_ja: 与論島
 name_en: Yoron Island
 name_es: Isla Yoron
+yomi: よろんとう
 region: kagoshima
 order: 13
 kids: 若者・家族

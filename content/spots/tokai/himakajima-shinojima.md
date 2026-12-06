@@ -2,6 +2,7 @@
 name_ja: 日間賀島・篠島（愛知県南知多町）
 name_en: Himakajima & Shinojima (Aichi)
 name_es: Himakajima y Shinojima (Aichi)
+yomi: ひまかじま・しのじま
 region: tokai
 order: 18
 kids: 家族

@@ -2,6 +2,7 @@
 name_ja: 吉野ヶ里遺跡
 name_en: Yoshinogari Historical Park
 name_es: Parque Histórico de Yoshinogari
+yomi: よしのがりいせき
 region: saga
 order: 1
 kids: 

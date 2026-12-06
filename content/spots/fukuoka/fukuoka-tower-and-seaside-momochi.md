@@ -2,6 +2,7 @@
 name_ja: 福岡タワー・シーサイドももち
 name_en: Fukuoka Tower & Seaside Momochi
 name_es: Torre de Fukuoka y Seaside Momochi
+yomi: ふくおかたわー・しーさいどももち
 region: fukuoka
 order: 6
 kids: 

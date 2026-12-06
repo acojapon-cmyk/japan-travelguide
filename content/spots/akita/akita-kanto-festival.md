@@ -2,6 +2,7 @@
 name_ja: 秋田竿燈まつり（秋田市）
 name_en: Akita Kantō Festival (Akita City)
 name_es: Festival Kantō de Akita (ciudad de Akita)
+yomi: あきたかんとうまつり
 region: akita
 order: 7
 kids: 家族

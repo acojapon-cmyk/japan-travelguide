@@ -2,6 +2,7 @@
 name_ja: 指宿の砂むし温泉（鹿児島）
 name_en: Ibusuki Sand Baths (Kagoshima)
 name_es: Baños de arena de Ibusuki (Kagoshima)
+yomi: いぶすきのすなむしおんせん
 region: kagoshima
 order: 9
 kids: 子ども・若者
