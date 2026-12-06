@@ -11,6 +11,8 @@ const LANG_LABEL = { ja: '日本語', en: 'English', es: 'Español' };
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/site.json'), 'utf8'));
 const map = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/japan-map.json'), 'utf8'));
 const errors = [];
+// CSS・JS を変えたときにブラウザの古いキャッシュを使わないよう、内容から作った番号を付ける
+const assetVer = f => { const b = fs.readFileSync(path.join(ROOT, 'site/assets', f)); let h = 0; for (const x of b) h = (h * 31 + x) >>> 0; return h.toString(36); };
 
 // ---------- 読み込み ----------
 function readMd(file) {
@@ -284,7 +286,7 @@ function layout({ depth, title, body, desc = '' }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="stylesheet" href="${up}assets/style.css">
+<link rel="stylesheet" href="${up}assets/style.css?v=${assetVer('style.css')}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2240%22 fill=%22%23d23c2f%22/></svg>">
 </head>
 <body>
@@ -374,7 +376,7 @@ ${areaHtml}
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 </ul></section>
 </div>
-<script src="assets/search.js" defer></script>`;
+<script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
   write('index.html', layout({ depth: 0, title: `${site.title.ja} | ${site.title.en} | ${site.title.es}`, body, desc: site.title.en }));
   const index = allSpots.map(s => ({
     u: `spots/${s.region.key}/${s.slug}/`, n: s.name, k: s.kids ? 1 : 0, r: s.region.name,
