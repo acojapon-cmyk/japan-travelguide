@@ -147,3 +147,10 @@ ol.tl .mvn span { display: inline; }
 ol.tl .mvn .l-en::before, ol.tl .mvn .l-es::before { content: " / "; }
 ol.tl .mvt span { display: block; }
 .ev.day, .course { scroll-margin-top: 90px; }
+.rdl dd.yen { color: #c62828; font-weight: bold; letter-spacing: .05em; }
+ul.regions.pair { grid-template-columns: 1fr 1fr; }
+@media (max-width: 559px) {
+  ul.regions.pair li a { flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 10px; position: relative; }
+  ul.regions.pair img { width: 40px; height: 40px; }
+  ul.regions.pair .cnt { position: absolute; top: 8px; right: 8px; }
+}

@@ -307,6 +307,42 @@ function readCourses(dir) {
 const courses = readCourses(path.join(ROOT, 'content/courses'));
 const courseBy = Object.fromEntries(courses.map(c => [c.key, c]));
 
+// ---------- おすすめレストラン ----------
+// content/restaurants/<地域>.md を読み込む（書き方はファイル先頭の説明を参照）
+function readRestaurants(dir) {
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter(f => f.endsWith('.md')).sort().map(f => {
+    const file = path.join(dir, f);
+    const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+    const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+    const meta = {};
+    (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+    const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+    const genres = []; let g = null, it = null;
+    const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+    const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+    body.split('\n').forEach((line, n) => {
+      let x;
+      if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { g = { name: tri(x[1]), desc: {}, items: [] }; genres.push(g); it = null; }
+      else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
+        if (!g) { errors.push(`${rel(file)} ${n + 1}行目: 「## ジャンル」より前に「###」があります。`); return; }
+        it = { name: tri(x[1]), desc: {}, links: [] }; g.items.push(it);
+      } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && g) {
+        const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+        if (lk) (it || g).desc[lk] = v;
+        else if (it && k === 'エリア') it.area = tri(v);
+        else if (it && k === '予算') it.budget = v;
+        else if (it && k === '予約') it.booking = tri(v);
+        else if (it && /^(リンク|Link|Enlace)$/i.test(k)) it.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+        else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（エリア/予算/予約/日本語/English/Español/リンク）。`);
+      }
+    });
+    return { key: meta.region || f.replace(/\.md$/, ''), title: { ja: meta.title_ja || 'おすすめレストラン', en: meta.title_en || 'Where to eat', es: meta.title_es || 'Dónde comer' }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, genres };
+  });
+}
+const restaurants = readRestaurants(path.join(ROOT, 'content/restaurants'));
+const restBy = Object.fromEntries(restaurants.map(c => [c.key, c]));
+
 // ---------- 地図 ----------
 const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
 function prefBox(ids) {
@@ -511,7 +547,7 @@ for (const r of regions) {
 <div class="head"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120">
 <h1>${t3(r.name)}</h1></div>
 ${topicSection(T.theme, r.topics.theme)}
-${courseBy[r.key] ? `<section><ul class="regions themes"><li><a href="${up}courses/${r.key}/"><img src="${up}assets/maps/course.svg" alt="" width="64" height="64"><span class="nm">${t3(courseBy[r.key].title)}</span><span class="cnt">${courseBy[r.key].sections.reduce((n, s) => n + s.days.length, 0)}</span></a></li></ul></section>` : ''}
+${courseBy[r.key] || restBy[r.key] ? `<section><ul class="regions themes pair">${courseBy[r.key] ? `<li><a href="${up}courses/${r.key}/"><img src="${up}assets/maps/course.svg" alt="" width="64" height="64"><span class="nm">${t3(courseBy[r.key].title)}</span><span class="cnt">${courseBy[r.key].sections.reduce((n, s) => n + s.days.length, 0)}</span></a></li>` : ''}${restBy[r.key] ? `<li><a href="${up}restaurants/${r.key}/"><img src="${up}assets/maps/restaurant.svg" alt="" width="64" height="64"><span class="nm">${t3(restBy[r.key].title)}</span><span class="cnt">${restBy[r.key].genres.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}</ul></section>` : ''}
 ${subs.length ? `<section><ul class="regions">${subs.map(c => `<li><a href="${up}regions/${c.key}/"><img src="${up}assets/maps/${c.key}.svg" alt="" width="64" height="64"><span class="nm">${t3(c.name)}</span><span class="cnt">${c.spots.length}</span></a></li>`).join('')}</ul></section>` : ''}
 ${r.spots.some(s => !isIsland(s)) ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2><ul class="spots">${r.spots.filter(s => !isIsland(s)).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
 ${r.spots.some(isIsland) ? `<section><h2>${t3(ISLAND_T)}</h2><ul class="spots">${r.spots.filter(isIsland).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
@@ -694,6 +730,32 @@ ${s.days.map((d, j) => `<article class="ev day" id="c${i + 1}-${j + 1}"><h3>${t3
     write(`courses/${c.key}/index.html`, layout({ depth: 2, title: `${c.title.ja} | ${c.title.en} | ${c.title.es}`, desc: c.title.en, body: `<nav class="crumbs"><a href="../../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a> › <a href="../../regions/${r.key}/">${esc(r.name.ja)}</a></nav>
 <h1>${t3(c.title)}</h1>
 <p class="small legend">${Object.values(MV).map(m => `${m[0]} ${esc(m[1].ja)}`).join('　')}</p>
+<nav class="eranav">${nav}</nav>
+${secs}` }));
+  }
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+}
+
+// おすすめレストランのページ
+if (restaurants.length) {
+  write('assets/maps/restaurant.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M10 34 h44 a22 22 0 0 1 -44 0z" fill="#d23c2f"/><rect x="8" y="31" width="48" height="4" rx="2" fill="#7b5e3b"/><path d="M40 8 L50 30" stroke="#7b5e3b" stroke-width="3" stroke-linecap="round"/><path d="M46 8 L54 30" stroke="#7b5e3b" stroke-width="3" stroke-linecap="round"/><path d="M22 22 q4 -6 0 -12 M30 22 q4 -6 0 -12" fill="none" stroke="#bbb" stroke-width="2.5" stroke-linecap="round"/></svg>');
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const GC = ['#d23c2f', '#558b2f', '#8d6e63', '#ef6c00', '#1e88e5', '#00897b', '#6d4c41', '#8e24aa'];
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
+  const L = { area: { ja: 'エリア', en: 'Area', es: 'Zona' }, budget: { ja: '予算', en: 'Budget', es: 'Presupuesto' }, booking: { ja: '予約', en: 'Booking', es: 'Reserva' } };
+  for (const c of restaurants) {
+    const r = regionByKey[c.key];
+    if (!r) { errors.push(`content/restaurants/${c.key}.md: 地域「${c.key}」が見つかりません。`); continue; }
+    const nav = c.genres.map((g, i) => `<a href="#r${i + 1}" style="--c:${GC[i % GC.length]}">${esc(g.name.ja)}</a>`).join('');
+    const secs = c.genres.map((g, i) => `<section class="era month relg" id="r${i + 1}" style="--c:${GC[i % GC.length]}"><div class="erahead"><h2>${t3(g.name)}</h2></div><div class="evd">${para(g.desc)}</div>
+<div class="events">${g.items.map(it => {
+      const links = it.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/restaurants/${c.key}.md（${it.name.ja}）: スポット「${k}」が見つかりません。`); return ''; } return `<a href="../../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
+      const dl = [it.area ? `<dt>${t3(L.area)}</dt><dd>${t3(it.area)}</dd>` : '', it.budget ? `<dt>${t3(L.budget)}</dt><dd class="yen">${esc(it.budget)}</dd>` : '', it.booking ? `<dt>${t3(L.booking)}</dt><dd>${t3(it.booking)}</dd>` : ''].join('');
+      return `<article class="ev rel"><h3>${t3(it.name)}</h3><dl class="rdl">${dl}</dl><div class="evd">${para(it.desc)}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+    }).join('')}</div></section>`).join('');
+    write(`restaurants/${c.key}/index.html`, layout({ depth: 2, title: `${c.title.ja} | ${c.title.en} | ${c.title.es}`, desc: c.title.en, body: `<nav class="crumbs"><a href="../../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a> › <a href="../../regions/${r.key}/">${esc(r.name.ja)}</a></nav>
+<h1>${t3(c.title)}</h1>
+${c.note.ja ? `<div class="small legend">${para(c.note)}</div>` : ''}
 <nav class="eranav">${nav}</nav>
 ${secs}` }));
   }

@@ -1,0 +1,222 @@
+---
+region: kyoto
+title_ja: 京都のおすすめレストラン（ジャンル別）
+title_en: Where to eat in Kyoto (by genre)
+title_es: Dónde comer en Kioto (por género)
+note_ja: 長く続く有名店を中心に選んでいます。営業時間・定休日・料金・予約方法は変わることがあり、臨時休業もあります。出かける前に必ずお店の公式サイトや地図アプリで最新情報を確認してください。予算の目安（1人）：¥＝2,000円未満、¥¥＝2,000〜5,000円、¥¥¥＝5,000〜15,000円、¥¥¥¥＝15,000円以上。
+note_en: We mainly chose long-established, well-known places. Opening hours, closing days, prices and booking methods can change, and shops sometimes close unexpectedly, so always check the official website or a map app before you go. Budget per person: ¥ = under ¥2,000; ¥¥ = ¥2,000–5,000; ¥¥¥ = ¥5,000–15,000; ¥¥¥¥ = over ¥15,000.
+note_es: Elegimos sobre todo locales famosos y con larga historia. Los horarios, días de cierre, precios y formas de reserva pueden cambiar, y a veces cierran sin aviso, así que consulte siempre la web oficial o una app de mapas antes de ir. Presupuesto por persona: ¥ = menos de 2.000 yenes; ¥¥ = 2.000–5.000; ¥¥¥ = 5.000–15.000; ¥¥¥¥ = más de 15.000.
+---
+
+<!--
+書き方:
+・「## ジャンル / 英語 / スペイン語」の下に、ジャンルの説明を「- 日本語:」「- English:」「- Español:」で書きます（省略可）。
+・「### 店名 / 英語 / スペイン語」で1店。その下に:
+  - エリア: 日本語 / 英語 / スペイン語
+  - 予算: ¥ 〜 ¥¥¥¥ （1人の目安）
+  - 予約: 日本語 / 英語 / スペイン語 （省略可）
+  - 日本語: 説明
+  - English: 説明
+  - Español: 説明
+  - リンク: 近くの観光スポット（例 kyoto/kiyomizu-dera）。複数はカンマ区切り。
+・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
+-->
+
+## 京料理・懐石 / Kyoto kaiseki cuisine / Cocina kaiseki de Kioto
+- 日本語: 季節の素材と器、盛り付け、部屋のしつらえまで含めて味わう、京都の料理の最高峰です。値段は高めですが、昼のコースは夜より手頃なことが多いです。
+- English: The pinnacle of Kyoto cooking, enjoyed through seasonal ingredients, tableware, presentation and the room itself. It is expensive, but lunch courses are often more affordable than dinner.
+- Español: La cumbre de la cocina de Kioto, que se disfruta a través de ingredientes de temporada, vajilla, presentación y el propio salón. Es cara, pero los menús de mediodía suelen ser más asequibles que la cena.
+
+### 菊乃井 本店 / Kikunoi Honten / Kikunoi Honten
+- エリア: 東山（高台寺の近く） / Higashiyama (near Kōdai-ji) / Higashiyama (cerca de Kōdai-ji)
+- 予算: ¥¥¥¥
+- 予約: 必要 / Required / Necesaria
+- 日本語: 1912年創業の京料理の名店。東山のふもとの静かな料亭で、季節ごとに変わる懐石を味わえます。和食の魅力を海外に伝える活動でも知られます。
+- English: A renowned Kyoto restaurant founded in 1912. In a quiet ryōtei at the foot of the Higashiyama hills, it serves kaiseki that changes with the seasons, and it is known for promoting Japanese cuisine abroad.
+- Español: Un famoso restaurante de Kioto fundado en 1912. En un tranquilo ryōtei al pie de las colinas de Higashiyama sirve kaiseki que cambia con las estaciones, y es conocido por difundir la cocina japonesa en el extranjero.
+- リンク: kyoto/kodaiji
+
+### 瓢亭 / Hyōtei / Hyōtei
+- エリア: 南禅寺の近く / Near Nanzen-ji / Cerca de Nanzen-ji
+- 予算: ¥¥¥¥
+- 予約: 必要 / Required / Necesaria
+- 日本語: 南禅寺の参拝者の茶屋として始まったといわれる、約400年の歴史を持つ料亭。名物の「瓢亭玉子」と、季節限定の朝がゆ（夏は朝がゆ、冬はうずらがゆ）が有名です。
+- English: A ryōtei with some 400 years of history, said to have begun as a teahouse for pilgrims to Nanzen-ji. Famous for its "Hyōtei egg" and its seasonal breakfast rice porridge (asagayu in summer, quail porridge in winter).
+- Español: Un ryōtei con unos 400 años de historia, que habría empezado como casa de té para los peregrinos de Nanzen-ji. Famoso por su "huevo Hyōtei" y su gachas de arroz de temporada para el desayuno (asagayu en verano, gachas de codorniz en invierno).
+- リンク: kyoto/nanzen-ji-and-philosopher-s-path
+
+### 下鴨茶寮 / Shimogamo Saryō / Shimogamo Saryō
+- エリア: 下鴨神社の近く / Near Shimogamo Shrine / Cerca del santuario Shimogamo
+- 予算: ¥¥¥〜¥¥¥¥
+- 予約: おすすめ / Recommended / Recomendada
+- 日本語: 1856年に下鴨神社の御用達の料理屋として始まった料亭。鴨川や東山を望む座敷で京料理をいただけます。お昼のコースや弁当もあります。
+- English: A ryōtei that began in 1856 as a caterer to Shimogamo Shrine. Enjoy Kyoto cuisine in a tatami room overlooking the Kamo River and the Higashiyama hills; lunch courses and bento are also offered.
+- Español: Un ryōtei que comenzó en 1856 como proveedor del santuario Shimogamo. Se disfruta la cocina de Kioto en un salón de tatami con vistas al río Kamo y las colinas de Higashiyama; también hay menús de mediodía y bentō.
+- リンク: kyoto/shimogamo-tadasu-no-mori
+
+## 湯豆腐・精進料理 / Yudōfu & temple vegetarian food / Yudōfu y comida vegetariana de templo
+- 日本語: 良い水に恵まれた京都は豆腐の名所。湯豆腐は南禅寺・嵯峨野・清水が三大エリアです。肉や魚を使わない精進料理は、禅寺の食事から生まれました。ベジタリアンの方にもおすすめです（だしに魚を使う店もあるので確認を）。
+- English: Blessed with good water, Kyoto is famous for tofu; the three classic yudōfu (simmered tofu) areas are Nanzen-ji, Sagano and Kiyomizu. Shōjin ryōri, made without meat or fish, grew out of Zen temple meals and suits vegetarians (some places use fish stock, so ask).
+- Español: Gracias a su buena agua, Kioto es famosa por el tofu; las tres zonas clásicas del yudōfu (tofu hervido) son Nanzen-ji, Sagano y Kiyomizu. El shōjin ryōri, sin carne ni pescado, nació de las comidas de los templos zen y es ideal para vegetarianos (algunos locales usan caldo de pescado, pregunte).
+
+### 総本家ゆどうふ 奥丹 清水 / Okutan Kiyomizu / Okutan Kiyomizu
+- エリア: 清水寺の参道近く / Near the approach to Kiyomizu-dera / Cerca de la subida a Kiyomizu-dera
+- 予算: ¥¥
+- 日本語: 江戸時代から続く湯豆腐の老舗。庭を眺めながら、湯豆腐・ごま豆腐・田楽などのコースをいただけます。清水寺の観光と合わせて。
+- English: A yudōfu restaurant dating back to the Edo period. Enjoy a set of simmered tofu, sesame tofu and dengaku while looking out on the garden; easy to combine with Kiyomizu-dera.
+- Español: Un restaurante de yudōfu que se remonta a la era Edo. Se disfruta un menú de tofu hervido, tofu de sésamo y dengaku mirando al jardín; fácil de combinar con Kiyomizu-dera.
+- リンク: kyoto/kiyomizu-dera
+
+### 南禅寺 順正 / Nanzenji Junsei / Nanzenji Junsei
+- エリア: 南禅寺の近く / Near Nanzen-ji / Cerca de Nanzen-ji
+- 予算: ¥¥〜¥¥¥
+- 日本語: 江戸時代の医学塾の跡にある広い庭園の中で、湯豆腐や湯葉料理を味わえる人気店。南禅寺・哲学の道の散策の途中に。
+- English: A popular restaurant serving yudōfu and yuba dishes in a large garden on the site of an Edo-period medical school. A good stop while walking around Nanzen-ji and the Philosopher's Path.
+- Español: Un restaurante popular que sirve yudōfu y platos de yuba en un amplio jardín, en el lugar de una antigua escuela de medicina de la era Edo. Buena parada en el paseo por Nanzen-ji y el Camino del Filósofo.
+- リンク: kyoto/nanzen-ji-and-philosopher-s-path
+
+### 天龍寺 篩月 / Shigetsu (Tenryū-ji) / Shigetsu (Tenryū-ji)
+- エリア: 嵐山・天龍寺の境内 / Inside Tenryū-ji, Arashiyama / Dentro de Tenryū-ji, Arashiyama
+- 予算: ¥¥〜¥¥¥
+- 予約: おすすめ / Recommended / Recomendada
+- 日本語: 天龍寺が直営する精進料理の店。禅寺の伝統の料理を、お寺の中でいただけます。食事とは別に庭園の拝観料がかかります。
+- English: A shōjin ryōri restaurant run by Tenryū-ji itself, where you eat traditional Zen temple cuisine inside the temple. Garden admission is charged separately from the meal.
+- Español: Un restaurante de shōjin ryōri gestionado por el propio Tenryū-ji, donde se come la cocina tradicional zen dentro del templo. La entrada al jardín se paga aparte de la comida.
+- リンク: kyoto/arashiyama
+
+## そば・うどん / Soba & udon / Soba y udon
+- 日本語: 京都のそば・うどんは、昆布とかつおのやさしいだしが特徴です。身欠きにしんの甘露煮をのせた「にしんそば」は京都の名物です。
+- English: Kyoto's soba and udon are known for their gentle kelp-and-bonito broth. Nishin soba, topped with sweet simmered herring, is a Kyoto speciality.
+- Español: El soba y el udon de Kioto destacan por su suave caldo de alga kombu y bonito. El nishin soba, con arenque dulce estofado encima, es una especialidad de Kioto.
+
+### 本家尾張屋 本店 / Honke Owariya / Honke Owariya
+- エリア: 烏丸御池（二条城・御所の近く） / Karasuma-Oike (near Nijō Castle and the Imperial Palace) / Karasuma-Oike (cerca del castillo Nijō y el Palacio Imperial)
+- 予算: ¥
+- 日本語: 1465年に菓子屋として創業し、江戸時代からそばを出す京都最古級のそば屋。5段の器で出てくる「宝来そば」が名物で、そば餅などのお菓子もあります。
+- English: One of Kyoto's oldest soba shops, founded as a confectioner in 1465 and serving soba since the Edo period. Its signature is "Hōrai soba", served in a stack of five lacquer bowls; it also sells soba sweets.
+- Español: Una de las tiendas de soba más antiguas de Kioto, fundada como confitería en 1465 y que sirve soba desde la era Edo. Su plato estrella es el "Hōrai soba", servido en cinco cuencos lacados apilados; también vende dulces de soba.
+- リンク: kyoto/nijo-castle, kyoto/kyoto-imperial-palace
+
+### 総本家にしんそば 松葉 本店 / Matsuba (nishin soba) / Matsuba (nishin soba)
+- エリア: 祇園四条（南座の隣） / Gion-Shijō (next to the Minamiza theatre) / Gion-Shijō (junto al teatro Minamiza)
+- 予算: ¥
+- 日本語: 1861年創業。にしんそばを考え出した店として知られ、鴨川のそばで味わえます。祇園観光の合間に。
+- English: Founded in 1861 and known as the shop that created nishin soba, right by the Kamo River. Handy during a visit to Gion.
+- Español: Fundada en 1861 y conocida como la tienda que creó el nishin soba, junto al río Kamo. Práctica durante una visita a Gion.
+- リンク: kyoto/gion-and-hanamikoji
+
+### 山元麺蔵 / Yamamoto Menzō / Yamamoto Menzō
+- エリア: 岡崎（平安神宮の近く） / Okazaki (near Heian Jingū) / Okazaki (cerca de Heian Jingū)
+- 予算: ¥
+- 日本語: コシのある手打ちうどんと、細長いごぼう天が名物の人気店。行列ができることが多いので、時間に余裕を持って。
+- English: A popular shop for firm hand-made udon, famous for its long burdock tempura. There is often a queue, so allow extra time.
+- Español: Un local popular de udon artesanal firme, famoso por su tempura de bardana alargada. Suele haber cola, así que vaya con tiempo.
+- リンク: kyoto/heian-jingu-and-okazaki-area
+
+## ラーメン / Ramen / Ramen
+- 日本語: 京都は実はラーメンの激戦区。しょうゆ味の老舗から、どろっとした「こってり」スープまで、個性豊かです。若い人にも人気。
+- English: Kyoto is actually a fiercely competitive ramen city, from long-standing soy-sauce shops to the thick "kotteri" style. Popular with young people.
+- Español: Kioto es en realidad una ciudad muy competida en ramen, desde los clásicos de soja hasta el espeso estilo "kotteri". Popular entre los jóvenes.
+
+### 新福菜館 本店・本家 第一旭 たかばし本店 / Shinpuku Saikan & Daiichi Asahi / Shinpuku Saikan y Daiichi Asahi
+- エリア: 京都駅の東（たかばし） / East of Kyoto Station (Takabashi) / Al este de la estación de Kioto (Takabashi)
+- 予算: ¥
+- 日本語: 京都駅から歩いて約5分、隣り合う2軒の老舗ラーメン店。新福菜館は真っ黒なしょうゆスープと焼きめし、第一旭は九条ねぎをたっぷりのせたしょうゆとんこつ。朝早くから開いていて、行列は絶えません。
+- English: Two long-established ramen shops side by side, about 5 minutes' walk from Kyoto Station. Shinpuku Saikan is known for its jet-black soy broth and fried rice; Daiichi Asahi for soy-pork broth piled with Kujō green onions. Both open early and usually have queues.
+- Español: Dos ramen clásicos uno junto al otro, a unos 5 minutos a pie de la estación de Kioto. Shinpuku Saikan es famoso por su caldo de soja negro y su arroz frito; Daiichi Asahi por su caldo de soja y cerdo con mucha cebolleta Kujō. Ambos abren temprano y suelen tener cola.
+- リンク: kyoto/kyoto-railway-museum
+
+### 天下一品 総本店 / Tenkaippin (main shop) / Tenkaippin (local principal)
+- エリア: 北白川（銀閣寺の西） / Kitashirakawa (west of Ginkaku-ji) / Kitashirakawa (al oeste de Ginkaku-ji)
+- 予算: ¥
+- 日本語: 京都の屋台から始まり、全国に広がった「こってりラーメン」の総本店。箸が立つといわれるほどの濃厚な鶏がらスープ。銀閣寺・哲学の道の帰りに。
+- English: The main shop of the "kotteri ramen" chain that started as a Kyoto street stall and spread across Japan. Its chicken broth is said to be thick enough to stand chopsticks in. Good after Ginkaku-ji and the Philosopher's Path.
+- Español: El local principal de la cadena de "ramen kotteri", que empezó como un puesto callejero en Kioto y se extendió por Japón. Se dice que su caldo de pollo es tan espeso que los palillos se quedan de pie. Buena opción tras Ginkaku-ji y el Camino del Filósofo.
+- リンク: kyoto/ginkaku-ji
+
+## 寿司（鯖寿司） / Sushi (mackerel sushi) / Sushi (sushi de caballa)
+- 日本語: 海から遠い京都では、若狭から「鯖街道」を通って運ばれた塩鯖を使った鯖寿司が、お祭りやお祝いのごちそうでした。持ち帰りもできるので、新幹線のお供にも。
+- English: Far from the sea, Kyoto feasted on saba-zushi made with salted mackerel carried from Wakasa along the "Mackerel Road", especially at festivals and celebrations. Takeaway is available, so it also makes a good meal on the shinkansen.
+- Español: Lejos del mar, Kioto celebraba fiestas y ocasiones especiales con saba-zushi, hecho con caballa salada traída de Wakasa por el "Camino de la Caballa". Se puede llevar, así que también es buena comida para el shinkansen.
+
+### いづう / Izuu / Izuu
+- エリア: 祇園 / Gion / Gion
+- 予算: ¥¥
+- 日本語: 1781年創業の京寿司の老舗。肉厚の鯖を昆布で包んだ「鯖姿寿司」が名物です。町家の店内で食べることも、持ち帰ることもできます。
+- English: A Kyoto-style sushi shop founded in 1781, famous for its "saba sugata-zushi", thick mackerel wrapped in kelp. Eat in the machiya shop or take it away.
+- Español: Una casa de sushi al estilo de Kioto fundada en 1781, famosa por su "saba sugata-zushi", caballa gruesa envuelta en alga kombu. Se puede comer en la tienda machiya o llevar.
+- リンク: kyoto/gion-and-hanamikoji
+
+### 祇園 いづ重 / Gion Izujū / Gion Izujū
+- エリア: 八坂神社の西楼門前 / Opposite the west gate of Yasaka Shrine / Frente a la puerta oeste del santuario Yasaka
+- 予算: ¥¥
+- 日本語: 鯖寿司やいなり寿司、箱寿司などの京寿司の店。八坂神社の参拝のついでに立ち寄れます。
+- English: A Kyoto-style sushi shop for mackerel sushi, inari sushi and pressed box sushi, handy when visiting Yasaka Shrine.
+- Español: Una casa de sushi al estilo de Kioto con sushi de caballa, inari sushi y sushi prensado en caja, práctica al visitar el santuario Yasaka.
+- リンク: kyoto/yasaka-shrine-and-gion-festival
+
+## 甘味・抹茶スイーツ / Japanese sweets & matcha desserts / Dulces japoneses y postres de matcha
+- 日本語: 宇治茶の産地に近い京都は、抹茶パフェなど抹茶スイーツの本場。あんみつ、わらび餅、みたらし団子などの甘味処も町のあちこちにあります。
+- English: Close to the Uji tea fields, Kyoto is the home of matcha sweets such as matcha parfaits. Traditional sweet shops serving anmitsu, warabi-mochi and mitarashi dango are all over town.
+- Español: Cerca de las plantaciones de té de Uji, Kioto es la cuna de los dulces de matcha, como el parfait de matcha. Por toda la ciudad hay casas de dulces tradicionales con anmitsu, warabi-mochi y mitarashi dango.
+
+### 中村藤吉本店 / Nakamura Tōkichi Honten / Nakamura Tōkichi Honten
+- エリア: 宇治（JR宇治駅の近く） / Uji (near JR Uji Station) / Uji (cerca de la estación JR Uji)
+- 予算: ¥〜¥¥
+- 日本語: 1859年創業の宇治茶の老舗。茶問屋の建物を生かしたカフェで、竹筒に入った「生茶ゼリイ」や抹茶パフェが人気です。平等院の観光と合わせて。
+- English: A Uji tea merchant founded in 1859. Its café in the old tea-wholesaler building is popular for the "nama-cha jelly" served in bamboo and matcha parfaits. Combine with Byōdō-in.
+- Español: Un comerciante de té de Uji fundado en 1859. Su café, en el antiguo edificio del mayorista de té, es famoso por la "gelatina nama-cha" servida en bambú y los parfaits de matcha. Combínelo con Byōdō-in.
+- リンク: kyoto/uji
+
+### 茶寮都路里 祇園本店 / Saryō Tsujiri, Gion / Saryō Tsujiri, Gion
+- エリア: 祇園（四条通） / Gion (Shijō-dōri) / Gion (Shijō-dōri)
+- 予算: ¥
+- 日本語: 1860年創業の宇治茶の店「祇園辻利」の甘味処。抹茶アイスや白玉、カステラがたっぷり入った抹茶パフェが有名で、行列ができることもあります。
+- English: The sweets café of Gion Tsujiri, a Uji tea shop founded in 1860. Famous for its matcha parfait loaded with matcha ice cream, shiratama dumplings and sponge cake; there can be a queue.
+- Español: El café de dulces de Gion Tsujiri, una tienda de té de Uji fundada en 1860. Famoso por su parfait de matcha con helado de matcha, bolitas shiratama y bizcocho; puede haber cola.
+- リンク: kyoto/gion-and-hanamikoji
+
+### ぎをん小森 / Gion Komori / Gion Komori
+- エリア: 祇園白川 / Gion Shirakawa / Gion Shirakawa
+- 予算: ¥
+- 日本語: 白川沿いの元お茶屋の建物を使った甘味処。座敷から白川を眺めながら、わらび餅やあんみつ、抹茶パフェをいただけます。
+- English: A sweets house in a former teahouse building along the Shirakawa canal. Enjoy warabi-mochi, anmitsu or a matcha parfait from a tatami room overlooking the stream.
+- Español: Una casa de dulces en un antiguo edificio de casa de té junto al canal Shirakawa. Disfrute de warabi-mochi, anmitsu o parfait de matcha desde un salón de tatami con vistas al arroyo.
+- リンク: kyoto/gion-and-hanamikoji
+
+### 梅園 河原町店 / Umezono, Kawaramachi / Umezono, Kawaramachi
+- エリア: 四条河原町（錦市場の近く） / Shijō-Kawaramachi (near Nishiki Market) / Shijō-Kawaramachi (cerca del mercado Nishiki)
+- 予算: ¥
+- 日本語: 1927年創業の甘味処。四角いみたらし団子や、あんみつ、ぜんざいなど昔ながらの甘味が手頃に楽しめます。
+- English: A sweets house founded in 1927, offering classic treats such as its square mitarashi dango, anmitsu and zenzai at reasonable prices.
+- Español: Una casa de dulces fundada en 1927, con clásicos como sus mitarashi dango cuadrados, anmitsu y zenzai a precios razonables.
+- リンク: kyoto/nishiki-market
+
+## 喫茶店・カフェ / Coffee houses & cafés / Cafeterías y cafés
+- 日本語: 京都はパンとコーヒーが大好きな町。昭和から続く老舗の喫茶店と、若い人に人気の新しいカフェの両方が楽しめます。
+- English: Kyoto loves bread and coffee. You can enjoy both kissaten coffee houses dating from the Shōwa era and new cafés popular with young people.
+- Español: Kioto adora el pan y el café. Se pueden disfrutar tanto las cafeterías kissaten de la era Shōwa como los cafés nuevos populares entre los jóvenes.
+
+### イノダコーヒ 本店 / Inoda Coffee (main shop) / Inoda Coffee (local principal)
+- エリア: 堺町三条（錦市場の北） / Sakaimachi-Sanjō (north of Nishiki Market) / Sakaimachi-Sanjō (al norte del mercado Nishiki)
+- 予算: ¥
+- 日本語: 1940年創業の京都を代表する喫茶店。最初からミルクと砂糖を入れて出す「アラビアの真珠」と、朝の「京の朝食」が名物です。
+- English: Kyoto's iconic coffee house, founded in 1940. Famous for "Pearl of Arabia", served with milk and sugar already added, and its "Kyoto breakfast" set.
+- Español: La cafetería emblemática de Kioto, fundada en 1940. Famosa por la "Perla de Arabia", servida ya con leche y azúcar, y su desayuno "Kioto".
+- リンク: kyoto/nishiki-market
+
+### フランソア喫茶室 / Café François / Café François
+- エリア: 四条河原町（高瀬川沿い） / Shijō-Kawaramachi (along the Takase River) / Shijō-Kawaramachi (junto al río Takase)
+- 予算: ¥
+- 日本語: 1934年創業。豪華客船をイメージした店内は、喫茶店として初めて国の登録有形文化財になりました。レトロな雰囲気でコーヒーとケーキを。
+- English: Founded in 1934, with an interior modelled on a luxury liner; it was the first coffee house registered as a national Tangible Cultural Property. Enjoy coffee and cake in a retro setting.
+- Español: Fundada en 1934, con un interior inspirado en un transatlántico de lujo; fue la primera cafetería registrada como Bien Cultural Tangible nacional. Café y pastel en un ambiente retro.
+- リンク: kyoto/nishiki-market
+
+### % ARABICA 京都 東山 / % Arabica Kyoto Higashiyama / % Arabica Kyoto Higashiyama
+- エリア: 東山（八坂の塔の近く） / Higashiyama (near the Yasaka Pagoda) / Higashiyama (cerca de la pagoda Yasaka)
+- 予算: ¥
+- 日本語: 京都から世界に広がったスペシャルティコーヒーの店。白を基調にしたおしゃれな店で、若い人や外国人旅行者に大人気です。嵐山にも店があります。
+- English: A specialty coffee brand that grew from Kyoto to the world. Its stylish white shop is hugely popular with young people and foreign travellers; there is also a branch in Arashiyama.
+- Español: Una marca de café de especialidad que creció de Kioto al mundo. Su elegante local blanco es muy popular entre jóvenes y viajeros extranjeros; también tiene una tienda en Arashiyama.
+- リンク: kyoto/hokanji-yasaka-pagoda, kyoto/arashiyama
