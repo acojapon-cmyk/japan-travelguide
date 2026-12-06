@@ -344,6 +344,39 @@ function readRestaurants(dir) {
 const restaurants = readRestaurants(path.join(ROOT, 'content/restaurants'));
 const restBy = Object.fromEntries(restaurants.map(c => [c.key, c]));
 
+// ---------- 日本のアニメ史 ----------
+// content/anime/history.md を読み込む（書き方はファイル先頭の説明を参照）
+function readAnime(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+  const eras = []; let era = null, w = null;
+  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+  body.split('\n').forEach((line, n) => {
+    let x;
+    if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { era = { name: tri(x[1]), desc: {}, works: [] }; eras.push(era); w = null; }
+    else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
+      if (!era) { errors.push(`${rel(file)} ${n + 1}行目: 「## 年代」より前に「###」があります。`); return; }
+      w = { name: tri(x[1]), desc: {}, links: [] }; era.works.push(w);
+    } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && era) {
+      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+      if (lk) (w || era).desc[lk] = v;
+      else if (w && k === '年') w.year = v;
+      else if (w && k === '種類') w.type = v;
+      else if (w && k === '対象') w.target = v;
+      else if (w && k === '制作') w.studio = tri(v);
+      else if (w && /^(リンク|Link|Enlace)$/i.test(k)) w.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（年/種類/対象/制作/日本語/English/Español/リンク）。`);
+    }
+  });
+  return { title: { ja: meta.title_ja || '日本のアニメ史', en: meta.title_en || 'History of Japanese Anime', es: meta.title_es || 'Historia del anime japonés' }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, eras };
+}
+const anime = readAnime(path.join(ROOT, 'content/anime/history.md'));
+
 // ---------- 地図 ----------
 const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
 function prefBox(ids) {
@@ -521,6 +554,7 @@ ${areaHtml}
 ${calendar ? `<li><a href="calendar/"><img src="assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 ${religion ? `<li><a href="religion/"><img src="assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
+${anime ? `<li><a href="anime/"><img src="assets/maps/anime.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(anime.title)}</span><span class="cnt">${anime.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 </ul></section>
 </div>
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
@@ -761,6 +795,34 @@ ${c.note.ja ? `<div class="small legend">${para(c.note)}</div>` : ''}
 ${secs}` }));
   }
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+}
+
+// 日本のアニメ史ページ
+if (anime) {
+  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  write('assets/maps/anime.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="8" y="16" width="48" height="34" rx="5" fill="#1e88e5"/><rect x="12" y="20" width="40" height="26" rx="3" fill="#e3f2fd"/><path d="M27 26 L40 33 L27 40 Z" fill="#d23c2f"/><path d="M24 16 L18 8 M40 16 L46 8" stroke="#555" stroke-width="3" stroke-linecap="round"/><rect x="20" y="50" width="24" height="4" rx="2" fill="#555"/></svg>');
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const TY = { 'テレビ': { k: 'tv', ja: 'テレビ', en: 'TV', es: 'TV' }, '映画': { k: 'film', ja: '映画', en: 'Film', es: 'Cine' }, 'その他': { k: 'other', ja: 'その他', en: 'Other', es: 'Otro' } };
+  const TG = { '男子': { k: 'boys', ja: '男子向け', en: 'For boys', es: 'Para chicos' }, '女子': { k: 'girls', ja: '女子向け', en: 'For girls', es: 'Para chicas' }, '両方': { k: 'all', ja: '男女とも', en: 'For all', es: 'Para todos' } };
+  const ACOL = ['#6d4c41', '#d23c2f', '#ef6c00', '#f9a825', '#43a047', '#1e88e5', '#5c6bc0', '#8e24aa'];
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
+  const tag = (o, cls) => `<em class="tag ${cls}" title="${esc(o.en + ' / ' + o.es)}">${esc(o.ja)}</em>`;
+  const nav = anime.eras.map((e, i) => `<a href="#a${i + 1}" style="--c:${ACOL[i % ACOL.length]}">${esc(e.name.ja.replace(/\s.*$/, '').replace(/　.*$/, ''))}</a>`).join('');
+  const eras = anime.eras.map((e, i) => `<section class="era month anime" id="a${i + 1}" style="--c:${ACOL[i % ACOL.length]}"><div class="erahead"><h2>${t3(e.name)}</h2></div><div class="evd">${para(e.desc)}</div>
+<div class="events">${e.works.map(w => {
+    const ty = TY[w.type], tg = TG[w.target];
+    if (w.type && !ty) errors.push(`content/anime/history.md（${w.name.ja}）: 種類「${w.type}」は使えません（テレビ・映画・その他）。`);
+    if (w.target && !tg) errors.push(`content/anime/history.md（${w.name.ja}）: 対象「${w.target}」は使えません（男子・女子・両方）。`);
+    const links = w.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/anime/history.md（${w.name.ja}）: スポット「${k}」が見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
+    return `<article class="ev aw"><h3>${w.year ? `<span class="yr">${esc(w.year)}</span>` : ''}${t3(w.name.es === w.name.en ? { ja: w.name.ja, en: w.name.en } : w.name)}</h3><p class="tags">${ty ? tag(ty, 't-' + ty.k) : ''}${tg ? tag(tg, 't-' + tg.k) : ''}</p>${w.studio ? `<p class="studio">${esc(w.studio.ja)}${w.studio.en && w.studio.en !== w.studio.ja ? ` <span lang="en">/ ${esc(w.studio.en)}</span>` : ''}</p>` : ''}<div class="evd">${para(w.desc)}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+  }).join('')}</div></section>`).join('');
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+  write('anime/index.html', layout({ depth: 1, title: `${anime.title.ja} | ${anime.title.en} | ${anime.title.es}`, desc: anime.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<h1>${t3(anime.title)}</h1>
+${anime.note.ja ? `<div class="small legend">${para(anime.note)}</div>` : ''}
+<p class="small legend tags">${tag(TY['テレビ'], 't-tv')}${tag(TY['映画'], 't-film')}　${tag(TG['男子'], 't-boys')}${tag(TG['女子'], 't-girls')}${tag(TG['両方'], 't-all')}</p>
+<nav class="eranav">${nav}</nav>
+${eras}` }));
 }
 
 // 使い方ページ

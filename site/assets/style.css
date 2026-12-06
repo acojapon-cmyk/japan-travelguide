@@ -159,3 +159,17 @@ ul.regions.pair { grid-template-columns: 1fr 1fr; }
 .offsite a span { display: inline; color: #fff; }
 .offsite a .l-en::before, .offsite a .l-es::before { content: " / "; }
 .offsite small { opacity: .85; }
+
+/* 日本のアニメ史 */
+.ev.aw h3 .yr { display: inline-block; background: var(--c); color: #fff; border-radius: 6px; padding: 0 .45em; margin-right: .45em; font-size: .85em; }
+.ev.aw h3 > span[lang] { display: block; }
+.ev.aw h3 > .l-en, .ev.aw h3 > .l-es { font-size: .8em; font-weight: 500; color: var(--sub); }
+p.tags { margin: .3em 0; display: flex; flex-wrap: wrap; gap: .35em; }
+p.tags .tag { margin: 0; }
+.tag.t-tv { background: #5c6bc0; color: #fff; }
+.tag.t-film { background: #6d4c41; color: #fff; }
+.tag.t-boys { background: #1e88e5; color: #fff; }
+.tag.t-girls { background: #e91e63; color: #fff; }
+.tag.t-all { background: #43a047; color: #fff; }
+.ev.aw, .anime { scroll-margin-top: 90px; }
+.ev.aw .studio { font-size: .85em; color: var(--sub); margin: .2em 0 .4em; }
