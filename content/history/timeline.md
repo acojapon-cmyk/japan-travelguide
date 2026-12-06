@@ -678,9 +678,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 日経平均株価が34年ぶりにバブル期の最高値を超える。新しい紙幣（渋沢栄一の1万円札など）が発行される。
 - Japan: The Nikkei finally beats its 1989 bubble-era peak after 34 years; new banknotes (such as the ¥10,000 note with Shibusawa Eiichi) are issued.
 - Japón: El Nikkei supera por fin su máximo de la burbuja de 1989, 34 años después; se emiten nuevos billetes (como el de 10.000 yenes con Shibusawa Eiichi).
-- 世界: 2023年10月　ハマスがイスラエルを攻撃し、イスラエルがガザ地区へ侵攻。多くの市民が犠牲になる。2024年　パリオリンピック・パラリンピック。
-- World: Oct 2023: Hamas attacks Israel, and Israel invades the Gaza Strip; many civilians are killed. 2024: the Paris Olympics and Paralympics.
-- Mundo: Octubre de 2023: Hamás ataca Israel e Israel invade la Franja de Gaza; mueren muchos civiles. 2024: Juegos Olímpicos y Paralímpicos de París.
+- 世界: 2023年10月　ハマスがイスラエルを攻撃し、イスラエルがガザ地区へ侵攻。多くの市民が犠牲になる。2024年　パリオリンピック・パラリンピック。11月　アメリカ大統領選挙でトランプ氏が勝利（2025年1月に2期目の大統領に就任）。
+- World: Oct 2023: Hamas attacks Israel, and Israel invades the Gaza Strip; many civilians are killed. 2024: the Paris Olympics and Paralympics; in November Donald Trump wins the US presidential election (sworn in for a second term in January 2025).
+- Mundo: Octubre de 2023: Hamás ataca Israel e Israel invade la Franja de Gaza; mueren muchos civiles. 2024: Juegos Olímpicos y Paralímpicos de París; en noviembre Donald Trump gana las elecciones presidenciales de EE. UU. (asume su segundo mandato en enero de 2025).
 
 ### 2025
 - 日本: 大阪・関西万博が開かれる。
@@ -703,6 +703,6 @@ title_es: Cronología de la historia de Japón
 - 日本: 7月28日、令和8年熊本地震（マグニチュード7.1、宇城市・氷川町で震度7）。
 - Japan: 28 July: the Reiwa 8 Kumamoto Earthquake (magnitude 7.1, maximum intensity 7 in Uki and Hikawa).
 - Japón: 28 de julio: terremoto de Kumamoto de Reiwa 8 (magnitud 7,1, intensidad máxima 7 en Uki e Hikawa).
-- 世界: 6〜7月　アメリカ・メキシコ・カナダで48チームのサッカーW杯。スペインがアルゼンチンを破り優勝。
-- World: June–July: the first 48-team FIFA World Cup in the US, Mexico and Canada; Spain beats Argentina in the final.
-- Mundo: Junio–julio: el primer Mundial de 48 equipos en EE. UU., México y Canadá; España vence a Argentina en la final.
+- 世界: 6〜7月　アメリカ・メキシコ・カナダで48チームのサッカーW杯。スペインがアルゼンチンを破り優勝。11月　アメリカ中間選挙で野党・民主党が上院・下院とも過半数を獲得。
+- World: June–July: the first 48-team FIFA World Cup in the US, Mexico and Canada; Spain beats Argentina in the final. November: in the US midterm elections the opposition Democrats win majorities in both the Senate and the House.
+- Mundo: Junio–julio: el primer Mundial de 48 equipos en EE. UU., México y Canadá; España vence a Argentina en la final. Noviembre: en las elecciones de mitad de mandato de EE. UU., el opositor Partido Demócrata obtiene la mayoría en el Senado y en la Cámara de Representantes.
