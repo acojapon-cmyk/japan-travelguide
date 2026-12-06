@@ -2,9 +2,9 @@
 title_ja: 日本のアニメ史
 title_en: History of Japanese Anime
 title_es: Historia del anime japonés
-note_ja: 「男子向け・女子向け・男女とも」は、もともと主にどちらに向けて作られたかの目安です。今ではどの作品も男女問わず楽しまれています。日本の歴史に残る代表的なアニメを、年代ごとに古い順に並べました。年は最初のテレビ放送・映画公開の年です。興行収入などの数字は記事を書いた時点のものです。
-note_en: "For boys / For girls / For all" shows who each work was originally aimed at; today all of them are enjoyed by everyone. Landmark Japanese anime, listed by decade in chronological order. Years are the first TV broadcast or film release. Box-office figures are as of writing.
-note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida originalmente cada obra; hoy todas las disfruta todo el mundo. Animes japoneses emblemáticos, ordenados por décadas de forma cronológica. El año es el de la primera emisión en TV o el estreno en cine. Las cifras de taquilla son las del momento de redactar.
+note_ja: 「男子向け・女子向け・男女とも」は、もともと主にどちらに向けて作られたかの目安です。今ではどの作品も男女問わず楽しまれています。「海外で人気」の印がある作品には、特に人気の国・地域を書きました。日本の歴史に残る代表的なアニメを、年代ごとに古い順に並べました。年は最初のテレビ放送・映画公開の年です。興行収入などの数字は記事を書いた時点のものです。
+note_en: "For boys / For girls / For all" shows who each work was originally aimed at; today all of them are enjoyed by everyone. Works marked "Popular abroad" list the countries and regions where they are especially loved. Landmark Japanese anime, listed by decade in chronological order. Years are the first TV broadcast or film release. Box-office figures are as of writing.
+note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida originalmente cada obra; hoy todas las disfruta todo el mundo. Las obras marcadas como "Popular en el extranjero" indican los países y regiones donde son especialmente queridas. Animes japoneses emblemáticos, ordenados por décadas de forma cronológica. El año es el de la primera emisión en TV o el estreno en cine. Las cifras de taquilla son las del momento de redactar.
 ---
 
 <!--
@@ -15,6 +15,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
   - 種類: テレビ または 映画 または その他
   - 対象: 男子 または 女子 または 両方（もともと主にどちら向けに作られたか）
   - 制作: 日本語 / 英語 / スペイン語 （省略可）
+  - 海外: 海外で人気の国・地域 日本語 / 英語 / スペイン語 （省略可。書くと「海外で人気」の印が付きます）
   - 日本語: 説明
   - English: 説明
   - Español: 説明
@@ -64,6 +65,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 男子
 - 制作: 虫プロダクション（手塚治虫） / Mushi Production (Tezuka Osamu) / Mushi Production (Tezuka Osamu)
+- 海外: アメリカ / USA / Estados Unidos
 - 日本語: 日本初の連続テレビアニメ（毎週30分）。心を持つ少年ロボット・アトムの物語で、アメリカでも放送され、日本のアニメが世界に出ていく第一歩となりました。
 - English: Japan's first weekly 30-minute TV anime series, about Atom, a boy robot with a heart. It was also broadcast in the United States, the first step of Japanese anime into the world.
 - Español: La primera serie de anime semanal de 30 minutos de Japón, sobre Atom, un niño robot con corazón. Se emitió también en Estados Unidos, el primer paso del anime japonés en el mundo.
@@ -73,6 +75,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 両方
 - 制作: 虫プロダクション / Mushi Production / Mushi Production
+- 海外: アメリカ / USA / Estados Unidos
 - 日本語: 日本初のカラー連続テレビアニメ。アフリカのジャングルで育つ白いライオン・レオの成長を描きました。
 - English: Japan's first colour TV anime series, following the white lion Leo as he grows up in the African jungle.
 - Español: La primera serie de anime en color de Japón, que sigue al león blanco Leo mientras crece en la selva africana.
@@ -96,6 +99,16 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - English: The everyday life of cheerful housewife Sazae and her family, still broadcast on Sunday evenings. It holds the Guinness World Record as the longest-running animated TV series.
 - Español: La vida diaria de la alegre ama de casa Sazae y su familia, que aún se emite los domingos por la tarde. Tiene el Récord Guinness como la serie de animación televisiva más longeva.
 
+### タイガーマスク / Tiger Mask / Tiger Mask (L'Uomo Tigre)
+- 年: 1969
+- 種類: テレビ
+- 対象: 男子
+- 制作: 東映動画（原作 梶原一騎・辻なおき） / Toei Dōga (original by Kajiwara Ikki and Tsuji Naoki) / Toei Dōga (obra original de Kajiwara Ikki y Tsuji Naoki)
+- 海外: イタリア・中南米 / Italy, Latin America / Italia, Latinoamérica
+- 日本語: 孤児院出身の覆面レスラーが、悪のレスラー組織と戦いながら子どもたちを助ける物語。イタリアでは『L'Uomo Tigre』として親しまれ、日本では主人公の名「伊達直人」を名乗る匿名の寄付が今も話題になります。
+- English: A masked wrestler who grew up in an orphanage fights an evil wrestling organisation while helping children. Loved in Italy as "L'Uomo Tigre"; in Japan, anonymous donations signed with the hero's name "Date Naoto" still make the news.
+- Español: Un luchador enmascarado criado en un orfanato se enfrenta a una malvada organización de lucha mientras ayuda a los niños. Muy querido en Italia como "L'Uomo Tigre"; en Japón aún son noticia las donaciones anónimas firmadas con el nombre del héroe, "Date Naoto".
+
 ## 1970年代　ロボット・名作・宇宙 / 1970s: Robots, classics and space / Años 1970: Robots, clásicos y el espacio
 - 日本語: 巨大ロボットもの、世界の名作を原作にした家族向けアニメ、本格的なSFが生まれ、中高生や大人のファンも増えました。
 - English: Giant-robot shows, family anime based on world classics and serious science fiction appeared, and anime gained teenage and adult fans.
@@ -106,6 +119,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 男子
 - 制作: 東映動画（原作 永井豪） / Toei Dōga (original by Nagai Gō) / Toei Dōga (obra original de Nagai Gō)
+- 海外: スペイン・イタリア・中南米 / Spain, Italy, Latin America / España, Italia, Latinoamérica
 - 日本語: 人が乗り込んで操縦する巨大ロボットアニメの原点。スペインや中南米でも大人気となりました。
 - English: The origin of anime with giant robots piloted from inside. It became hugely popular in Spain and Latin America too.
 - Español: El origen del anime de robots gigantes pilotados desde dentro. Fue muy popular también en España y Latinoamérica.
@@ -115,6 +129,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 両方
 - 制作: ズイヨー映像（高畑勲・宮崎駿ら） / Zuiyō Eizō (Takahata Isao, Miyazaki Hayao and others) / Zuiyō Eizō (Takahata Isao, Miyazaki Hayao y otros)
+- 海外: ドイツ・スペイン・イタリアなどヨーロッパ、中南米 / Germany, Spain, Italy and the rest of Europe, Latin America / Alemania, España, Italia y el resto de Europa, Latinoamérica
 - 日本語: スイスの名作を、現地取材をもとに丁寧に描いた作品。ヨーロッパや中南米でも放送され、多くの国で愛されています。のちのスタジオジブリの中心となる二人が作りました。
 - English: A Swiss classic carefully adapted after location research in Switzerland. Broadcast across Europe and Latin America, it is loved in many countries, and was made by the two men who later led Studio Ghibli.
 - Español: Un clásico suizo adaptado con cuidado tras documentarse en Suiza. Emitido en Europa y Latinoamérica, es querido en muchos países, y lo hicieron los dos creadores que luego dirigirían Studio Ghibli.
@@ -129,11 +144,52 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - Español: La historia de un acorazado que viaja por el espacio para salvar la Tierra. La película de 1977 fue un gran éxito y desató el primer "boom del anime".
 - リンク: hiroshima/kure-yamato-museum
 
+### UFOロボ グレンダイザー / UFO Robot Grendizer (Goldorak) / UFO Robot Grendizer (Goldorak)
+- 年: 1975
+- 種類: テレビ
+- 対象: 男子
+- 制作: 東映動画（原作 永井豪） / Toei Dōga (original by Nagai Gō) / Toei Dōga (obra original de Nagai Gō)
+- 海外: フランス・イタリア・アラブ諸国 / France, Italy, the Arab world / Francia, Italia, el mundo árabe
+- 日本語: マジンガーZの続編にあたる巨大ロボットアニメ。フランスでは『Goldorak』、イタリアでは『Goldrake』として大ヒットし、ヨーロッパに日本アニメが広がるきっかけになりました。アラブ諸国でも世代を超えた人気で、2024年にはサウジアラビアと共同で新作『グレンダイザーU』が作られました。
+- English: A giant-robot series that follows Mazinger Z. As "Goldorak" in France and "Goldrake" in Italy it was a huge hit that opened Europe to Japanese anime. It is also beloved across generations in the Arab world, and in 2024 a new series, Grendizer U, was co-produced with Saudi Arabia.
+- Español: Serie de robots gigantes que continúa Mazinger Z. Como "Goldorak" en Francia y "Goldrake" en Italia fue un enorme éxito que abrió Europa al anime japonés. También es querido por varias generaciones en el mundo árabe, y en 2024 se coprodujo con Arabia Saudí la nueva serie Grendizer U.
+
+### 母をたずねて三千里 / 3000 Leagues in Search of Mother (Marco) / Marco, de los Apeninos a los Andes
+- 年: 1976
+- 種類: テレビ
+- 対象: 両方
+- 制作: 日本アニメーション（演出 高畑勲） / Nippon Animation (directed by Takahata Isao) / Nippon Animation (dirigida por Takahata Isao)
+- 海外: イタリア・アルゼンチン・スペイン・中南米 / Italy, Argentina, Spain, Latin America / Italia, Argentina, España, Latinoamérica
+- 日本語: イタリアのジェノバから、アルゼンチンへ出稼ぎに行った母を探して旅する少年マルコの物語。「世界名作劇場」の代表作で、舞台となったイタリアやアルゼンチン、スペイン語圏で『Marco』として今も語り継がれています。
+- English: The boy Marco travels from Genoa, Italy, to Argentina in search of his mother, who went there to work. A highlight of the "World Masterpiece Theater" series, still remembered as "Marco" in Italy, Argentina and the Spanish-speaking world where it is set.
+- Español: El niño Marco viaja desde Génova (Italia) hasta Argentina en busca de su madre, que emigró a trabajar. Obra destacada del "Teatro Mundial de Obras Maestras", aún recordada como "Marco" en Italia, Argentina y el mundo hispanohablante.
+
+### キャンディ・キャンディ / Candy Candy / Candy Candy
+- 年: 1976
+- 種類: テレビ
+- 対象: 女子
+- 制作: 東映動画（原作 水木杏子・いがらしゆみこ） / Toei Dōga (original by Mizuki Kyōko and Igarashi Yumiko) / Toei Dōga (obra original de Mizuki Kyōko e Igarashi Yumiko)
+- 海外: 中南米（メキシコなど）・スペイン・イタリア・フランス / Latin America (Mexico etc.), Spain, Italy, France / Latinoamérica (México, etc.), España, Italia, Francia
+- 日本語: 孤児院で育った明るい少女キャンディが、アメリカとイギリスを舞台に、つらいことにも負けずに成長していく少女向けアニメ。中南米やヨーロッパで大人気となり、日本の少女アニメが海外に広まる先がけになりました。
+- English: A shōjo anime about Candy, a cheerful girl raised in an orphanage, who grows up overcoming hardships in America and Britain. Hugely popular in Latin America and Europe, it pioneered the spread of girls' anime abroad.
+- Español: Anime para chicas sobre Candy, una niña alegre criada en un orfanato, que crece superando dificultades en Estados Unidos e Inglaterra. Muy popular en Latinoamérica y Europa, abrió camino al anime para chicas en el extranjero.
+
+### 未来少年コナン / Future Boy Conan / Conan, el niño del futuro
+- 年: 1978
+- 種類: テレビ
+- 対象: 両方
+- 制作: 日本アニメーション（監督 宮崎駿） / Nippon Animation (directed by Miyazaki Hayao) / Nippon Animation (dirigida por Miyazaki Hayao)
+- 海外: スペイン・イタリア・中南米 / Spain, Italy, Latin America / España, Italia, Latinoamérica
+- 日本語: 文明が崩壊した後の世界で、少年コナンが少女ラナを救うために冒険する物語。宮崎駿が初めて監督したテレビシリーズで、のちのジブリ作品につながる要素が詰まっています。スペインでは『Conan, el niño del futuro』として人気でした。
+- English: After civilisation has collapsed, the boy Conan sets off on an adventure to save the girl Lana. Miyazaki Hayao's first TV series as director, full of elements later seen in Ghibli films. It was popular in Spain as "Conan, el niño del futuro".
+- Español: Tras el colapso de la civilización, el niño Conan emprende una aventura para salvar a la niña Lana. Primera serie de TV dirigida por Miyazaki Hayao, llena de elementos que luego veremos en Ghibli. Fue popular en España como "Conan, el niño del futuro".
+
 ### ドラえもん / Doraemon / Doraemon
 - 年: 1979
 - 種類: テレビ
 - 対象: 両方
 - 制作: シンエイ動画（原作 藤子・F・不二雄） / Shin-Ei Animation (original by Fujiko F. Fujio) / Shin-Ei Animation (obra original de Fujiko F. Fujio)
+- 海外: 中国・東南アジアなどアジア、スペイン / China, Southeast Asia and the rest of Asia, Spain / China, el Sudeste Asiático y el resto de Asia, España
 - 日本語: 未来から来たネコ型ロボットと、のび太の毎日を描く国民的アニメ。1979年からテレビ朝日で放送が続き、毎年春の映画も恒例です。アジアをはじめ世界中で親しまれています。
 - English: Japan's beloved anime about a robot cat from the future and the boy Nobita. On TV Asahi since 1979, with a new film every spring, it is loved across Asia and around the world.
 - Español: El querido anime de un gato robot del futuro y el niño Nobita. En TV Asahi desde 1979, con una película nueva cada primavera, es querido en Asia y en todo el mundo.
@@ -158,10 +214,30 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - English: Miyazaki Hayao's first feature as director: a caper in which master thief Lupin III adventures in a small European country, still loved as a classic.
 - Español: El primer largometraje dirigido por Miyazaki Hayao: una aventura en la que el ladrón Lupin III actúa en un pequeño país europeo, aún querida como un clásico.
 
+### ベルサイユのばら / The Rose of Versailles (Lady Oscar) / La rosa de Versalles (Lady Oscar)
+- 年: 1979
+- 種類: テレビ
+- 対象: 女子
+- 制作: 東京ムービー新社（原作 池田理代子） / Tokyo Movie Shinsha (original by Ikeda Riyoko) / Tokyo Movie Shinsha (obra original de Ikeda Riyoko)
+- 海外: フランス・イタリア・スペイン・中南米 / France, Italy, Spain, Latin America / Francia, Italia, España, Latinoamérica
+- 日本語: フランス革命の時代、男として育てられた近衛隊長オスカルと王妃マリー・アントワネットを描く歴史ドラマ。舞台のフランスやイタリアでは『Lady Oscar』として人気を集めました。宝塚歌劇の舞台でも有名で、2025年には新しい劇場版も公開されました。
+- English: A historical drama set in the French Revolution about Oscar, a guard commander raised as a man, and Queen Marie Antoinette. Popular as "Lady Oscar" in France, where it is set, and in Italy. Also famous as a Takarazuka Revue musical; a new film was released in 2025.
+- Español: Drama histórico en la Revolución francesa sobre Oscar, comandante de la guardia criada como un hombre, y la reina María Antonieta. Popular como "Lady Oscar" en Francia, donde transcurre, y en Italia. También es famosa como musical de Takarazuka; en 2025 se estrenó una nueva película.
+
 ## 1980年代　ジブリとジャンプの時代 / 1980s: The age of Ghibli and Jump / Años 1980: La era de Ghibli y Jump
 - 日本語: 1985年にスタジオジブリが生まれ、少年ジャンプの人気漫画のアニメ化が世界的なヒットになりました。家庭用ビデオの普及でOVA（ビデオ用アニメ）も登場します。
 - English: Studio Ghibli was founded in 1985, and adaptations of popular Shōnen Jump manga became global hits. With home video, OVAs (original video animation) appeared.
 - Español: Studio Ghibli nació en 1985, y las adaptaciones de los mangas populares de Shōnen Jump se convirtieron en éxitos mundiales. Con el vídeo doméstico aparecieron los OVA (animación original para vídeo).
+
+### キャプテン翼 / Captain Tsubasa / Oliver y Benji (Supercampeones)
+- 年: 1983
+- 種類: テレビ
+- 対象: 男子
+- 制作: 土田プロダクション（原作 高橋陽一） / Tsuchida Production (original by Takahashi Yōichi) / Tsuchida Production (obra original de Takahashi Yōichi)
+- 海外: スペイン・イタリア・フランス・中南米・アラブ諸国 / Spain, Italy, France, Latin America, the Arab world / España, Italia, Francia, Latinoamérica, el mundo árabe
+- 日本語: サッカーが大好きな少年・大空翼が、仲間やライバルとともに世界一をめざす物語。スペインでは『Oliver y Benji』、中南米では『Supercampeones』、イタリアでは『Holly e Benji』の名で大人気になり、フェルナンド・トーレスやイニエスタなど、この作品を見てサッカーを始めたと語る世界的な選手もいます。作者の地元・東京都葛飾区（四つ木周辺）にはキャラクターの銅像が並んでいます。
+- English: Tsubasa Ōzora, a boy who loves football, aims to become the world's best with his friends and rivals. Hugely popular as "Oliver y Benji" in Spain, "Supercampeones" in Latin America and "Holly e Benji" in Italy; world-class players such as Fernando Torres and Andrés Iniesta have said it inspired them. Statues of the characters stand around Yotsugi in Katsushika, Tokyo, the author's hometown.
+- Español: Tsubasa Ōzora (Oliver Atom), un niño apasionado del fútbol, sueña con ser el mejor del mundo junto a sus amigos y rivales. Muy popular como "Oliver y Benji" en España, "Supercampeones" en Latinoamérica y "Holly e Benji" en Italia; futbolistas como Fernando Torres o Andrés Iniesta han contado que les inspiró. En Yotsugi (Katsushika, Tokio), barrio natal del autor, hay estatuas de los personajes.
 
 ### 風の谷のナウシカ / Nausicaä of the Valley of the Wind / Nausicaä del Valle del Viento
 - 年: 1984
@@ -173,14 +249,45 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - Español: Una joven busca la convivencia entre la naturaleza y los humanos en un mundo contaminado. Su éxito llevó a fundar Studio Ghibli al año siguiente, en 1985.
 - リンク: aichi/ghibli-park
 
+### 北斗の拳 / Fist of the North Star / El puño de la Estrella del Norte
+- 年: 1984
+- 種類: テレビ
+- 対象: 男子
+- 制作: 東映動画（原作 武論尊・原哲夫） / Toei Dōga (original by Buronson and Hara Tetsuo) / Toei Dōga (obra original de Buronson y Hara Tetsuo)
+- 海外: フランス・イタリア・スペイン / France, Italy, Spain / Francia, Italia, España
+- 日本語: 核戦争後の荒れた世界で、秘伝の拳法「北斗神拳」を使うケンシロウが悪と戦う物語。「お前はもう死んでいる」の名ゼリフは海外でも有名で、フランスでは『Ken le Survivant』、イタリアでは『Ken il guerriero』として知られます。
+- English: In a wasteland after nuclear war, Kenshiro fights evil with the secret martial art Hokuto Shinken. His line "You are already dead" is famous abroad too; it is known as "Ken le Survivant" in France and "Ken il guerriero" in Italy.
+- Español: En un mundo devastado tras una guerra nuclear, Kenshiro combate el mal con el arte marcial secreto Hokuto Shinken. Su frase "Ya estás muerto" es famosa también fuera de Japón; en Francia se conoce como "Ken le Survivant" y en Italia como "Ken il guerriero".
+
 ### ドラゴンボール / Dragon Ball / Dragon Ball
 - 年: 1986
 - 種類: テレビ
 - 対象: 男子
 - 制作: 東映動画（原作 鳥山明） / Toei Dōga (original by Toriyama Akira) / Toei Dōga (obra original de Toriyama Akira)
+- 海外: 中南米・スペイン・フランスなど世界中 / Worldwide, especially Latin America, Spain and France / En todo el mundo, sobre todo Latinoamérica, España y Francia
 - 日本語: 7つ集めると願いがかなうドラゴンボールをめぐる悟空の冒険とバトル。続編『ドラゴンボールZ』とともに中南米・スペイン・フランスなど世界中で社会現象になりました。
 - English: Goku's adventures and battles over the Dragon Balls, which grant a wish when all seven are gathered. With its sequel Dragon Ball Z it became a phenomenon worldwide, especially in Latin America, Spain and France.
 - Español: Las aventuras y combates de Goku en torno a las Bolas de Dragón, que conceden un deseo al reunir las siete. Con su secuela Dragon Ball Z fue un fenómeno mundial, sobre todo en Latinoamérica, España y Francia.
+
+### 聖闘士星矢 / Saint Seiya (Knights of the Zodiac) / Los Caballeros del Zodiaco
+- 年: 1986
+- 種類: テレビ
+- 対象: 男子
+- 制作: 東映動画（原作 車田正美） / Toei Dōga (original by Kurumada Masami) / Toei Dōga (obra original de Kurumada Masami)
+- 海外: フランス・スペイン・中南米（メキシコ・ブラジルなど） / France, Spain, Latin America (Mexico, Brazil etc.) / Francia, España, Latinoamérica (México, Brasil, etc.)
+- 日本語: 女神アテナを守る少年たちが、星座の聖衣（クロス）をまとって戦う物語。ギリシャ神話を取り入れた世界観がヨーロッパや中南米で大人気になり、スペイン語圏では『Los Caballeros del Zodiaco』として今も多くのファンがいます。
+- English: Young warriors who protect the goddess Athena fight wearing armour based on the constellations. Its Greek-myth world became hugely popular in Europe and Latin America, and as "Los Caballeros del Zodiaco" it still has many fans in the Spanish-speaking world.
+- Español: Jóvenes guerreros que protegen a la diosa Atenea luchan con armaduras inspiradas en las constelaciones. Su mundo basado en la mitología griega arrasó en Europa y Latinoamérica, y como "Los Caballeros del Zodiaco" sigue teniendo muchísimos fans en el mundo hispanohablante.
+
+### シティーハンター / City Hunter (Nicky Larson) / City Hunter (Nicky Larson)
+- 年: 1987
+- 種類: テレビ
+- 対象: 男子
+- 制作: サンライズ（原作 北条司） / Sunrise (original by Hōjō Tsukasa) / Sunrise (obra original de Hōjō Tsukasa)
+- 海外: フランス・香港などアジア / France, Hong Kong and Asia / Francia, Hong Kong y Asia
+- 日本語: 東京・新宿を舞台に、腕利きのスイーパー（始末屋）冴羽獠が依頼を解決するアクションコメディ。フランスでは『Nicky Larson』として大人気で、2019年にはフランスで実写映画も作られました。新宿駅の「XYZ」の伝言板でも知られます。
+- English: An action comedy set in Shinjuku, Tokyo, in which the skilled "sweeper" Ryo Saeba takes on cases. Hugely popular in France as "Nicky Larson", where a live-action film was made in 2019. Also known for the "XYZ" message board at Shinjuku Station.
+- Español: Comedia de acción ambientada en Shinjuku (Tokio), donde el hábil "barrendero" Ryo Saeba resuelve encargos. Muy popular en Francia como "Nicky Larson", donde se rodó una película de imagen real en 2019. También es conocida por el tablón de mensajes "XYZ" de la estación de Shinjuku.
 
 ### となりのトトロ / My Neighbor Totoro / Mi vecino Totoro
 - 年: 1988
@@ -221,6 +328,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 女子
 - 制作: 東映動画（原作 武内直子） / Toei Dōga (original by Takeuchi Naoko) / Toei Dōga (obra original de Takeuchi Naoko)
+- 海外: イタリア・フランス・スペイン・中南米・アメリカ / Italy, France, Spain, Latin America, USA / Italia, Francia, España, Latinoamérica, Estados Unidos
 - 日本語: 普通の女の子たちが変身して戦う「戦う変身ヒロイン」の代表作。世界中で放送され、女の子のファンを大きく広げました。
 - English: The classic "magical girl warrior" series in which ordinary girls transform and fight. Broadcast worldwide, it greatly expanded anime's female fan base.
 - Español: La serie clásica de "chicas mágicas guerreras", en la que chicas normales se transforman y luchan. Emitida en todo el mundo, amplió mucho el público femenino del anime.
@@ -230,6 +338,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 男子
 - 制作: 東映動画（原作 井上雄彦） / Toei Dōga (original by Inoue Takehiko) / Toei Dōga (obra original de Inoue Takehiko)
+- 海外: 中国・韓国・台湾などアジア / China, South Korea, Taiwan and the rest of Asia / China, Corea del Sur, Taiwán y el resto de Asia
 - 日本語: 不良少年・桜木花道がバスケットボールに打ち込む青春スポーツ作品。日本とアジアでバスケブームを起こしました。オープニングに似た湘南の踏切は世界中のファンが訪れる場所です。
 - English: Delinquent Sakuragi Hanamichi throws himself into basketball in this youth sports story, which sparked a basketball boom in Japan and Asia. A Shōnan railway crossing resembling its opening attracts fans from around the world.
 - Español: El rebelde Sakuragi Hanamichi se entrega al baloncesto en esta historia juvenil, que desató una fiebre del baloncesto en Japón y Asia. Un paso a nivel de Shōnan parecido a su cabecera atrae a fans de todo el mundo.
@@ -267,6 +376,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 両方
 - 制作: OLM / OLM / OLM
+- 海外: 世界中 / Worldwide / En todo el mundo
 - 日本語: ゲームから生まれた、ポケモンと人間の冒険を描くアニメ。世界中で放送され、ピカチュウは日本を代表するキャラクターになりました。
 - English: Born from the video games, it follows the adventures of Pokémon and people. Broadcast around the world, it made Pikachu one of Japan's most famous characters.
 - Español: Nacida de los videojuegos, sigue las aventuras de Pokémon y personas. Emitida en todo el mundo, convirtió a Pikachu en uno de los personajes más famosos de Japón.
@@ -281,14 +391,35 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - Español: Una epopeya sobre el conflicto entre los dioses del bosque y los humanos que batió el récord de taquilla de Japón de entonces. Se dice que los bosques de Yakushima la inspiraron.
 - リンク: aichi/ghibli-park
 
+### カードキャプターさくら / Cardcaptor Sakura / Sakura, cazadora de cartas
+- 年: 1998
+- 種類: テレビ
+- 対象: 女子
+- 制作: マッドハウス（原作 CLAMP） / Madhouse (original by CLAMP) / Madhouse (obra original de CLAMP)
+- 海外: 中南米・スペイン・イタリア・アジア / Latin America, Spain, Italy, Asia / Latinoamérica, España, Italia, Asia
+- 日本語: 小学生の木之本桜が、封印から飛び出した魔法のカード「クロウカード」を集める魔法少女アニメ。かわいい衣装と友情の物語で世界中に広まり、中南米やスペインでは『Sakura, cazadora de cartas』として親しまれました。
+- English: A magical-girl anime in which schoolgirl Sakura Kinomoto gathers the magic "Clow Cards" that escaped from their seal. Its cute costumes and stories of friendship spread worldwide; in Latin America and Spain it is loved as "Sakura, cazadora de cartas".
+- Español: Anime de chica mágica en el que la colegiala Sakura Kinomoto reúne las mágicas "cartas Clow" que escaparon de su sello. Sus trajes adorables y su historia de amistad se difundieron por todo el mundo; en Latinoamérica y España se conoce como "Sakura, cazadora de cartas".
+
 ### ONE PIECE / One Piece / One Piece
 - 年: 1999
 - 種類: テレビ
 - 対象: 男子
 - 制作: 東映アニメーション（原作 尾田栄一郎） / Toei Animation (original by Oda Eiichirō) / Toei Animation (obra original de Oda Eiichirō)
+- 海外: フランスなど世界中 / Worldwide, especially France / En todo el mundo, sobre todo Francia
 - 日本語: 海賊王を目指すルフィと仲間の大冒険。今もテレビ放送が続く長寿作品で、原作漫画は世界で最も多く発行された単一作者のコミックシリーズとしてギネス世界記録に認定されています。
 - English: Luffy and his crew's grand adventure to become King of the Pirates, still on TV today. The original manga holds a Guinness World Record as the most copies published for the same comic book series by a single author.
 - Español: La gran aventura de Luffy y su tripulación para ser el Rey de los Piratas, aún en antena. El manga original tiene el Récord Guinness de más ejemplares publicados de una serie de cómic de un solo autor.
+
+### HUNTER×HUNTER / Hunter × Hunter / Hunter × Hunter
+- 年: 1999
+- 種類: テレビ
+- 対象: 男子
+- 制作: 日本アニメーション（2011年版はマッドハウス、原作 冨樫義博） / Nippon Animation (2011 version by Madhouse; original by Togashi Yoshihiro) / Nippon Animation (versión de 2011 de Madhouse; obra original de Togashi Yoshihiro)
+- 海外: 中南米・スペイン・アメリカ / Latin America, Spain, the USA / Latinoamérica, España, Estados Unidos
+- 日本語: 父を探してハンター（特別な資格を持つ冒険家）をめざす少年ゴンと、親友キルアの冒険。2011年のリメイク版が配信で世界中に広まり、海外のアニメファンの間で最高傑作のひとつに数えられています。
+- English: Gon, a boy searching for his father, sets out to become a Hunter, a licensed adventurer, with his best friend Killua. The 2011 remake spread worldwide via streaming and is counted among the greatest anime by fans abroad.
+- Español: Gon, un niño que busca a su padre, quiere convertirse en Cazador (un aventurero con licencia) junto a su mejor amigo Killua. La nueva versión de 2011 se difundió por streaming en todo el mundo y muchos fans la consideran una de las mejores obras del anime.
 
 ## 2000年代　世界で評価される日本アニメ / 2000s: Global acclaim / Años 2000: Reconocimiento mundial
 - 日本語: 『千と千尋の神隠し』がアカデミー賞を受賞し、日本のアニメ映画が世界の映画賞で評価されるようになりました。インターネットで海外ファンが同時に作品を楽しむ時代が始まります。
@@ -300,6 +431,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: 映画
 - 対象: 両方
 - 制作: スタジオジブリ（監督 宮崎駿） / Studio Ghibli (dir. Miyazaki Hayao) / Studio Ghibli (dir. Miyazaki Hayao)
+- 海外: 世界中（アカデミー賞受賞） / Worldwide (Academy Award winner) / En todo el mundo (ganadora del Óscar)
 - 日本語: 神々の湯屋に迷い込んだ少女・千尋の成長物語。ベルリン国際映画祭の金熊賞と、アカデミー賞長編アニメーション賞を受賞しました。2020年に抜かれるまで、日本の歴代興行収入1位でした。
 - English: The coming-of-age story of Chihiro, a girl lost in a bathhouse for the gods. It won the Golden Bear at Berlin and the Academy Award for Best Animated Feature, and was Japan's highest-grossing film until 2020.
 - Español: La historia de crecimiento de Chihiro, una niña perdida en una casa de baños para dioses. Ganó el Oso de Oro de Berlín y el Óscar a la mejor película de animación, y fue la película más taquillera de Japón hasta 2020.
@@ -310,9 +442,20 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 男子
 - 制作: ぴえろ（原作 岸本斉史） / Pierrot (original by Kishimoto Masashi) / Pierrot (obra original de Kishimoto Masashi)
+- 海外: フランス・アメリカ・中南米 / France, USA, Latin America / Francia, Estados Unidos, Latinoamérica
 - 日本語: 落ちこぼれ忍者ナルトが仲間との絆で成長していく物語。世界中で「ニンジャ」の人気を高めました。
 - English: The underdog ninja Naruto grows through the bonds he forms with his friends; it boosted the global popularity of "ninja".
 - Español: El ninja marginado Naruto crece gracias a los lazos con sus amigos; aumentó la popularidad mundial de los "ninja".
+
+### BLEACH / Bleach / Bleach
+- 年: 2004
+- 種類: テレビ
+- 対象: 男子
+- 制作: ぴえろ（原作 久保帯人） / Studio Pierrot (original by Kubo Tite) / Studio Pierrot (obra original de Kubo Tite)
+- 海外: アメリカ・フランス・中南米 / USA, France, Latin America / Estados Unidos, Francia, Latinoamérica
+- 日本語: 幽霊が見える高校生・黒崎一護が死神の力を得て、悪霊「虚（ホロウ）」と戦う物語。ONE PIECE、NARUTOとならぶ「ジャンプの三大作品」として海外でも人気で、2022年からは完結編『千年血戦篇』が放送されています。
+- English: High-schooler Ichigo Kurosaki, who can see ghosts, gains the powers of a Soul Reaper and fights evil spirits called Hollows. Called one of Jump's "Big Three" with One Piece and Naruto, it is popular abroad too; the final arc, Thousand-Year Blood War, has aired since 2022.
+- Español: Ichigo Kurosaki, un estudiante que puede ver fantasmas, obtiene los poderes de un Shinigami y lucha contra espíritus malignos llamados Hollows. Considerado uno de los "Tres Grandes" de Jump junto a One Piece y Naruto, también es popular fuera de Japón; el arco final, La guerra sangrienta de los mil años, se emite desde 2022.
 
 ### 時をかける少女 / The Girl Who Leapt Through Time / La chica que saltaba a través del tiempo
 - 年: 2006
@@ -333,6 +476,16 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - Español: Una de las obras emblemáticas de Kyoto Animation, con sede en Uji (Kioto). Su baile final se hizo viral en todo el mundo, símbolo de la popularidad del anime en la era de internet.
 - リンク: kyoto/uji
 
+### DEATH NOTE / Death Note / Death Note
+- 年: 2006
+- 種類: テレビ
+- 対象: 両方
+- 制作: マッドハウス（原作 大場つぐみ・小畑健） / Madhouse (original by Ōba Tsugumi and Obata Takeshi) / Madhouse (obra original de Ōba Tsugumi y Obata Takeshi)
+- 海外: アメリカ・中南米・ヨーロッパなど世界中 / Worldwide, including the USA, Latin America and Europe / En todo el mundo, incluidos Estados Unidos, Latinoamérica y Europa
+- 日本語: 名前を書いた人が死ぬノートを拾った天才高校生・夜神月と、名探偵Lの頭脳戦を描くサスペンス。バトルではなく心理戦の面白さで、アニメを見ない人にも広まり、2017年にはアメリカで実写映画も作られました。
+- English: A suspense thriller about the battle of wits between Light Yagami, a genius student who finds a notebook that kills anyone whose name is written in it, and the detective L. Its psychological duel, rather than fighting, won over people who do not usually watch anime; a US live-action film followed in 2017.
+- Español: Thriller de suspense sobre el duelo de ingenio entre Light Yagami, un estudiante genial que encuentra un cuaderno que mata a quien se escriba en él, y el detective L. Su batalla psicológica, en vez de combates, conquistó incluso a quien no ve anime; en 2017 se hizo una película de imagen real en EE. UU.
+
 ## 2010年代　深夜アニメと配信の時代 / 2010s: Late-night anime and streaming / Años 2010: Anime nocturno y streaming
 - 日本語: 漫画や小説を原作にした深夜アニメが増え、動画配信サービスで世界同時に見られるようになりました。アニメの舞台を訪ねる「聖地巡礼」も観光として広まります。
 - English: Late-night anime adapted from manga and novels multiplied, and streaming made simultaneous worldwide viewing normal. "Anime pilgrimages" to real-life settings became a form of tourism.
@@ -352,9 +505,20 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 種類: テレビ
 - 対象: 男子
 - 制作: WIT STUDIO、MAPPA（原作 諫山創） / Wit Studio, MAPPA (original by Isayama Hajime) / Wit Studio, MAPPA (obra original de Isayama Hajime)
+- 海外: アメリカ・中南米・ヨーロッパなど世界中 / Worldwide, including the USA, Latin America and Europe / En todo el mundo, incluidos Estados Unidos, Latinoamérica y Europa
 - 日本語: 巨大な壁の中で暮らす人類と、人を食べる巨人との戦い。2023年まで続き、世界中で大ヒットしました。原作者のふるさと大分県日田市には銅像があります。
 - English: Humanity, living behind huge walls, fights man-eating Titans. It ran until 2023 and was a worldwide hit; statues stand in the author's hometown of Hita, Ōita.
 - Español: La humanidad, que vive tras enormes murallas, lucha contra titanes devoradores de personas. Duró hasta 2023 y fue un éxito mundial; hay estatuas en Hita (Ōita), ciudad natal del autor.
+
+### ドラゴンボール超 / Dragon Ball Super / Dragon Ball Super
+- 年: 2015
+- 種類: テレビ
+- 対象: 男子
+- 制作: 東映アニメーション（原作 鳥山明） / Toei Animation (original by Toriyama Akira) / Toei Animation (obra original de Toriyama Akira)
+- 海外: 中南米（メキシコなど）・スペイン・フランス / Latin America (Mexico etc.), Spain, France / Latinoamérica (México, etc.), España, Francia
+- 日本語: ドラゴンボールZの続きを描く新シリーズ。2018年、悟空と強敵ジレンが戦う回では、メキシコなど中南米の各地の広場やスタジアムに大勢のファンが集まって一緒に見るほどの熱狂ぶりでした。
+- English: A new series continuing from Dragon Ball Z. In 2018, for the episode in which Goku fights the powerful Jiren, huge crowds gathered in squares and stadiums across Latin America, including Mexico, to watch it together.
+- Español: Nueva serie que continúa Dragon Ball Z. En 2018, para el episodio en que Goku se enfrenta al poderoso Jiren, multitudes se reunieron en plazas y estadios de Latinoamérica, como en México, para verlo juntos.
 
 ### 君の名は。 / Your Name. / Your Name.
 - 年: 2016
@@ -376,11 +540,22 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - Español: Un retrato minucioso de la vida diaria de Suzu, una joven que se casa en Kure (Hiroshima) durante la guerra. Financiada en parte por micromecenazgo, estuvo mucho tiempo en cartelera.
 - リンク: hiroshima/kure-yamato-museum
 
+### 僕のヒーローアカデミア / My Hero Academia / My Hero Academia
+- 年: 2016
+- 種類: テレビ
+- 対象: 男子
+- 制作: ボンズ（原作 堀越耕平） / Bones (original by Horikoshi Kōhei) / Bones (obra original de Horikoshi Kōhei)
+- 海外: アメリカ・中南米・ヨーロッパ / USA, Latin America, Europe / Estados Unidos, Latinoamérica, Europa
+- 日本語: 人口の約8割が「個性」と呼ばれる超能力を持つ社会で、能力のない少年デクがヒーローをめざす物語。アメリカンコミックの影響を受けた世界観で、特にアメリカや中南米で人気があります。
+- English: In a society where about 80% of people have superpowers called "Quirks", Deku, a boy born without one, strives to become a hero. Its American-comic-influenced world is especially popular in the USA and Latin America.
+- Español: En una sociedad donde cerca del 80 % de la gente tiene superpoderes llamados "dones", Deku, un chico que nació sin ninguno, lucha por ser un héroe. Su mundo, influido por el cómic estadounidense, es muy popular en Estados Unidos y Latinoamérica.
+
 ### 鬼滅の刃 / Demon Slayer: Kimetsu no Yaiba / Guardianes de la noche (Kimetsu no Yaiba)
 - 年: 2019
 - 種類: テレビ
 - 対象: 両方
 - 制作: ufotable（原作 吾峠呼世晴） / ufotable (original by Gotōge Koyoharu) / ufotable (obra original de Gotōge Koyoharu)
+- 海外: アメリカ・中南米・アジアなど世界中 / Worldwide, including the USA, Latin America and Asia / En todo el mundo, incluidos Estados Unidos, Latinoamérica y Asia
 - 日本語: 大正時代、鬼にされた妹を人間に戻すため戦う炭治郎の物語。美しい映像で社会現象となり、劇場版が日本の映画興行記録を次々に塗り替えました。
 - English: In the Taishō era, Tanjirō fights to turn his sister, who was turned into a demon, back into a human. Its beautiful visuals made it a social phenomenon, and its films broke Japan's box-office records one after another.
 - Español: En la era Taishō, Tanjirō lucha para que su hermana, convertida en demonio, vuelva a ser humana. Su bella animación lo convirtió en fenómeno social, y sus películas batieron uno tras otro los récords de taquilla de Japón.

@@ -173,3 +173,6 @@ p.tags .tag { margin: 0; }
 .tag.t-all { background: #43a047; color: #fff; }
 .ev.aw, .anime { scroll-margin-top: 90px; }
 .ev.aw .studio { font-size: .85em; color: var(--sub); margin: .2em 0 .4em; }
+.tag.t-abroad { background: #2e7d32; color: #fff; }
+.ev.aw .abroad { background: #f1f8e9; border-left: 4px solid #7cb342; border-radius: 6px; padding: .35em .6em; margin: .3em 0 .5em; font-size: .9em; }
+.ev.aw .abroad p { margin: .1em 0; }
