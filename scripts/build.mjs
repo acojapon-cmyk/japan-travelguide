@@ -206,6 +206,37 @@ function readTimeline(file) {
 }
 const timeline = readTimeline(path.join(ROOT, 'content/history/timeline.md'));
 
+// ---------- 年中行事とお祭りカレンダー ----------
+// content/calendar/events.md を読み込む（書き方はファイル先頭の説明を参照）
+function readCalendar(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const months = []; let mon = null, ev = null;
+  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+  body.split('\n').forEach((line, n) => {
+    let x;
+    if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { mon = { name: tri(x[1]), events: [] }; months.push(mon); ev = null; }
+    else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
+      if (!mon) { errors.push(`${rel(file)} ${n + 1}行目: 「## 月」より前に「###」があります。`); return; }
+      ev = { name: tri(x[1]), desc: {}, links: [] }; mon.events.push(ev);
+    } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && ev) {
+      const k = x[1].trim(), v = x[2].trim();
+      if (/^(日付|Date|Fecha)$/i.test(k)) ev.date = tri(v);
+      else if (/^(場所|Place|Lugar)$/i.test(k)) ev.place = tri(v);
+      else if (/^(種類|Type|Tipo)$/i.test(k)) ev.type = v;
+      else if (k === '日本語') ev.desc.ja = v; else if (/^English$/i.test(k)) ev.desc.en = v; else if (/^Español$/i.test(k)) ev.desc.es = v;
+      else if (/^(リンク|Link|Enlace)$/i.test(k)) ev.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」は使えません（日付/種類/場所/日本語/English/Español/リンク）。`);
+    }
+  });
+  return { title: { ja: meta.title_ja || '年中行事とお祭りカレンダー', en: meta.title_en || 'Calendar of Annual Events & Festivals', es: meta.title_es || 'Calendario de costumbres anuales y festivales' }, months };
+}
+const calendar = readCalendar(path.join(ROOT, 'content/calendar/events.md'));
+
 // ---------- 地図 ----------
 const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
 function prefBox(ids) {
@@ -380,6 +411,7 @@ ${areaHtml}
 <li><a href="onsen/"><img src="assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
 <li><a href="food/"><img src="assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '地域の名物料理', en: 'Regional specialty foods', es: 'Gastronomía regional' })}</span><span class="cnt">${foodAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
 <li><a href="islands/"><img src="assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
+${calendar ? `<li><a href="calendar/"><img src="assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 </ul></section>
 </div>
@@ -508,6 +540,30 @@ if (timeline) {
 <h1>${t3(timeline.title)}</h1>
 <nav class="eranav">${nav}</nav>
 ${eras}` }));
+}
+
+// 年中行事とお祭りカレンダーページ
+if (calendar) {
+  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  write('assets/maps/calendar.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="10" y="14" width="44" height="40" rx="5" fill="#fff" stroke="#d23c2f" stroke-width="3"/><rect x="10" y="14" width="44" height="11" rx="4" fill="#d23c2f"/><rect x="19" y="9" width="4" height="10" rx="2" fill="#555"/><rect x="41" y="9" width="4" height="10" rx="2" fill="#555"/>' +
+    [0, 1, 2, 3, 4, 5].map(i => `<circle cx="${20 + (i % 3) * 12}" cy="${34 + Math.floor(i / 3) * 11}" r="3.5" fill="${i === 4 ? '#f9a825' : '#bbb'}"/>`).join('') + '</svg>');
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const TYPE = { '行事': { key: 'gyoji', ja: '行事', en: 'Custom', es: 'Costumbre' }, '祭り': { key: 'matsuri', ja: '祭り', en: 'Festival', es: 'Festival' } };
+  const MCOL = ['#d23c2f', '#c2185b', '#ec407a', '#e91e63', '#43a047', '#5c6bc0', '#1e88e5', '#00897b', '#f9a825', '#ef6c00', '#8d6e63', '#3949ab'];
+  const nav = calendar.months.map((mo, i) => `<a href="#m${i + 1}" style="--c:${MCOL[i % 12]}">${esc(mo.name.ja)}</a>`).join('');
+  const nameWithPlace = e => LANGS.map(l => `<span class="l-${l}" lang="${l}">${esc(e.name[l])}${e.place ? `<small class="place">（${esc(e.place[l])}）</small>` : ''}</span>`).join('');
+  const months = calendar.months.map((mo, i) => `<section class="era month" id="m${i + 1}" style="--c:${MCOL[i % 12]}"><div class="erahead"><h2>${t3(mo.name)}</h2></div>
+<div class="events">${mo.events.map(e => {
+    const ty = TYPE[e.type];
+    const links = e.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/calendar/events.md: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
+    return `<article class="ev${ty ? ' t-' + ty.key : ''}"><h3>${nameWithPlace(e)}${ty ? `<em class="tag" title="${esc(ty.en + ' / ' + ty.es)}">${esc(ty.ja)}</em>` : ''}</h3>${e.date ? `<p class="date">${t3(e.date)}</p>` : ''}<div class="evd">${LANGS.filter(l => e.desc[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(e.desc[l])}</p>`).join('')}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+  }).join('')}</div></section>`).join('');
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+  write('calendar/index.html', layout({ depth: 1, title: `${calendar.title.ja} | ${calendar.title.en} | ${calendar.title.es}`, desc: calendar.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<h1>${t3(calendar.title)}</h1>
+<p class="small legend"><em class="tag t-gyoji">${esc(TYPE['行事'].ja)}</em> ${t3({ ja: '全国の年中行事・祝日', en: 'Nationwide customs & holidays', es: 'Costumbres y festivos nacionales' })}　<em class="tag t-matsuri">${esc(TYPE['祭り'].ja)}</em> ${t3({ ja: '各地のお祭り・花火大会', en: 'Local festivals & fireworks', es: 'Festivales locales y fuegos artificiales' })}</p>
+<nav class="eranav">${nav}</nav>
+${months}` }));
 }
 
 // 使い方ページ

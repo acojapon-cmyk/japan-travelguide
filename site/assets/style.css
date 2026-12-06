@@ -93,3 +93,22 @@ table.tl .tag span{display:inline;border:0!important;padding:0!important;color:#
 table.tl .tag span+span::before{content:" / "}
 table.tl tr.cat-econ .tag{background:#b8860b}table.tl tr.cat-soc .tag{background:#7b5ea7}
 table.tl tr.cat-econ td:not(.w){background:#fffaeb!important}table.tl tr.cat-soc td:not(.w){background:#f6f1fb!important}
+/* 年中行事カレンダー */
+.month .events{border:2px solid var(--c);border-top:0;border-radius:0 0 10px 10px;background:#fff;padding:4px 10px}
+.ev{padding:12px 0;border-bottom:1px dashed #d9d4cc}.ev:last-child{border-bottom:0}
+.ev h3{margin:0 0 4px;font-size:1.02rem;line-height:1.4}
+.ev h3 span{display:block}.ev h3 .l-en,.ev h3 .l-es{font-size:.82rem;font-weight:400;color:#555}
+.ev h3 .place{font-size:.8em;font-weight:400;color:#7a5c00;margin-left:.2em}
+.ev h3 .tag{float:right;margin-left:8px}
+.ev .date{margin:0 0 6px;font-size:.82rem;color:#333;background:color-mix(in srgb,var(--c) 10%,#fff);border-left:4px solid var(--c);padding:3px 8px;border-radius:4px}
+.ev .date span{margin-right:.8em}
+.ev .evlinks{margin:6px 0 0;font-size:.85rem}
+.tag.t-gyoji,.ev.t-gyoji .tag{background:#2f5d8a;color:#fff}
+.tag.t-matsuri,.ev.t-matsuri .tag{background:#d23c2f;color:#fff}
+.tag.t-gyoji span,.tag.t-matsuri span{color:#fff;display:inline}
+.legend .tag span+span{margin-left:.3em}
+.ev .tag,.legend .tag{display:inline-block;font-style:normal;font-size:.7rem;font-weight:700;border-radius:4px;padding:2px 6px;color:#fff;line-height:1.3}
+.ev h3 .tag{float:right;margin:2px 0 0 8px}
+.evd p{margin:0 0 6px;line-height:1.6;font-size:.92rem}
+.evd .l-en,.evd .l-es{font-size:.84rem;color:#555;border-left:3px solid #e6e1d8;padding-left:8px}
+.evd .l-en{border-color:#9db7d6}.evd .l-es{border-color:#f0c08a}
