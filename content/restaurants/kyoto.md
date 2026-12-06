@@ -23,6 +23,52 @@ note_es: Elegimos sobre todo locales famosos y con larga historia. Los horarios,
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
 -->
 
+## 食事どころが集まるエリア / Where restaurants cluster / Zonas con muchos restaurantes
+- 日本語: 店を決めずに出かけても、次のエリアなら選択肢がたくさんあります。人気の店は予約がおすすめです。
+- English: Even without a booking, these areas offer plenty of choice. Popular places are best booked ahead.
+- Español: Aunque no haya reservado, en estas zonas hay muchas opciones. Conviene reservar en los locales populares.
+
+### 先斗町 / Pontochō / Pontochō
+- 日本語: 鴨川と木屋町通の間にある、石畳の細い路地に料亭・小料理屋・居酒屋がずらりと並ぶ花街。5月〜9月は鴨川沿いの店が川床（納涼床）を出し、川風の中で食事ができます。夜の雰囲気が特に良く、価格は手頃な店から高級店までさまざま。
+- English: A geisha district where a narrow stone-paved lane between the Kamo River and Kiyamachi-dōri is lined with ryōtei, small Japanese restaurants and izakaya. From May to September, riverside places set up "yuka" terraces over the Kamo River. Best in the evening, with prices from reasonable to very expensive.
+- Español: Un barrio de geishas donde un estrecho callejón empedrado entre el río Kamo y Kiyamachi-dōri está lleno de ryōtei, pequeños restaurantes e izakaya. De mayo a septiembre, los locales junto al río montan terrazas "yuka" sobre el Kamo. Ideal de noche, con precios desde razonables hasta muy caros.
+- リンク: kyoto/gion-and-hanamikoji
+
+### 木屋町・高瀬川沿い / Kiyamachi and the Takase River / Kiyamachi y el río Takase
+- 日本語: 先斗町の西隣、高瀬川に沿った通り。居酒屋、焼肉、バー、ラーメン、カフェなど、若い人向けの手頃な店が多く、夜遅くまでにぎやかです。春は川沿いの桜もきれいです。
+- English: Just west of Pontochō along the Takase canal, this street is full of affordable izakaya, yakiniku, bars, ramen shops and cafés popular with young people, lively until late. Lovely with cherry blossoms in spring.
+- Español: Justo al oeste de Pontochō, junto al canal Takase, esta calle está llena de izakaya, yakiniku, bares, ramen y cafés asequibles, populares entre los jóvenes y animados hasta tarde. Preciosa con los cerezos en primavera.
+
+### 祇園（花見小路・白川周辺） / Gion (Hanamikōji and Shirakawa) / Gion (Hanamikōji y Shirakawa)
+- 日本語: 町家を使った京料理・割烹の店が多い、京都らしい雰囲気のエリア。予約制や一見さんお断りの店もあるので、事前に確認を。四条通沿いには甘味処や気軽な店もあります。
+- English: The most Kyoto-like dining area, with many kaiseki and kappō restaurants in machiya townhouses. Some take reservations only or do not accept first-time guests without an introduction, so check beforehand. Shijō-dōri also has sweets cafés and casual places.
+- Español: La zona más típica de Kioto para comer, con muchos restaurantes kaiseki y kappō en casas machiya. Algunos solo aceptan reservas o no admiten clientes nuevos sin presentación, así que compruébelo antes. En Shijō-dōri hay también cafés de dulces y locales informales.
+- リンク: kyoto/gion-and-hanamikoji
+
+### 錦市場・四条河原町 / Nishiki Market and Shijō-Kawaramachi / Mercado Nishiki y Shijō-Kawaramachi
+- 日本語: 京都いちばんの繁華街。錦市場の食べ歩きから、デパートのレストラン街、アーケード商店街の定食屋・カフェまで、昼も夜も何でもそろいます。雨の日でもアーケードの下で移動できます。
+- English: Kyoto's main downtown. From street food in Nishiki Market to department-store restaurant floors and set-meal shops and cafés in the covered shopping arcades, you will find everything day and night, and you can stay dry under the arcades on rainy days.
+- Español: El centro comercial principal de Kioto. Desde la comida callejera del mercado Nishiki hasta las plantas de restaurantes de los grandes almacenes y los locales de menús y cafés de las galerías cubiertas, hay de todo de día y de noche, y se puede ir a cubierto los días de lluvia.
+- リンク: kyoto/nishiki-market
+
+### 京都駅周辺 / Around Kyoto Station / Alrededor de la estación de Kioto
+- 日本語: 駅ビル上階のレストラン街、地下街ポルタ、駅前の大型店などに、京料理から洋食・ラーメン・お好み焼きまで集まっています。駅ビル10階には全国の有名ラーメン店が並ぶ「京都拉麺小路」もあります。到着直後や帰りの新幹線の前に便利です。
+- English: The station building's upper-floor restaurant arcade, the Porta underground mall and the big stores nearby gather everything from Kyoto cuisine to yōshoku, ramen and okonomiyaki; the station building also has "Kyoto Ramen Kōji" with ramen shops from around Japan. Handy on arrival or before your shinkansen home.
+- Español: La galería de restaurantes de las plantas superiores del edificio de la estación, el centro subterráneo Porta y los grandes almacenes cercanos reúnen desde cocina de Kioto hasta yōshoku, ramen y okonomiyaki; el edificio tiene además "Kyoto Ramen Kōji", con locales de ramen de todo Japón. Práctico al llegar o antes del shinkansen de vuelta.
+- リンク: kyoto/kyoto-railway-museum
+
+### 嵐山（渡月橋・嵯峨野） / Arashiyama (Togetsukyō and Sagano) / Arashiyama (Togetsukyō y Sagano)
+- 日本語: 天龍寺の門前の大通りに、湯豆腐・精進料理・そば・抹茶スイーツの店や食べ歩きの店が並びます。夕方には閉まる店が多いので、食事はお昼がおすすめです。
+- English: The main street in front of Tenryū-ji is lined with yudōfu, temple vegetarian, soba and matcha-sweets shops plus street-food stands. Many close in the early evening, so lunch is the best time to eat here.
+- Español: La calle principal frente a Tenryū-ji está llena de locales de yudōfu, comida vegetariana de templo, soba, dulces de matcha y puestos callejeros. Muchos cierran al atardecer, así que lo mejor es comer aquí a mediodía.
+- リンク: kyoto/arashiyama
+
+### 清水・東山（産寧坂・二年坂） / Kiyomizu and Higashiyama (Sannenzaka and Ninenzaka) / Kiyomizu y Higashiyama (Sannenzaka y Ninenzaka)
+- 日本語: 清水寺へ向かう坂道沿いに、湯豆腐、甘味処、カフェ、食べ歩きの店が集まります。観光客がとても多いので、昼どきは少し時間をずらすと入りやすいです。夜は早く閉まる店がほとんどです。
+- English: Along the slopes up to Kiyomizu-dera you will find yudōfu restaurants, traditional sweets houses, cafés and snack stands. It is very crowded, so eating slightly before or after the lunch rush helps. Most places close early in the evening.
+- Español: En las cuestas que suben a Kiyomizu-dera hay restaurantes de yudōfu, casas de dulces, cafés y puestos de tentempiés. Hay mucha gente, así que conviene comer un poco antes o después de la hora punta. La mayoría cierra temprano por la tarde.
+- リンク: kyoto/kiyomizu-dera, kyoto/hokanji-yasaka-pagoda
+
 ## 京料理・懐石 / Kyoto kaiseki cuisine / Cocina kaiseki de Kioto
 - 日本語: 季節の素材と器、盛り付け、部屋のしつらえまで含めて味わう、京都の料理の最高峰です。値段は高めですが、昼のコースは夜より手頃なことが多いです。
 - English: The pinnacle of Kyoto cooking, enjoyed through seasonal ingredients, tableware, presentation and the room itself. It is expensive, but lunch courses are often more affordable than dinner.
