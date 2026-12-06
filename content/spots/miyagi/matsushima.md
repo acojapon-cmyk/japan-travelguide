@@ -1,5 +1,5 @@
 ---
-name_ja: 松島（宮城）
+name_ja: 松島（日本三景・概要）
 name_en: Matsushima (Miyagi)
 name_es: Matsushima (Miyagi)
 region: miyagi
