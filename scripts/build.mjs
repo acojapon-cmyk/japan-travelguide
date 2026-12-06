@@ -237,6 +237,38 @@ function readCalendar(file) {
 }
 const calendar = readCalendar(path.join(ROOT, 'content/calendar/events.md'));
 
+// ---------- 日本の宗教 ----------
+// content/religion/religions.md を読み込む（書き方はファイル先頭の説明を参照）
+function readReligion(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const GF = { '歴史': 'history', '特徴': 'feature', '信者': 'followers', '地域': 'area', '現状': 'today' };
+  const EF = { '系統': 'kind', '開祖': 'founder', '本山': 'head', '寺院数': 'count' };
+  const groups = []; let g = null, it = null;
+  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+  body.split('\n').forEach((line, n) => {
+    let x;
+    if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { g = { name: tri(x[1]), f: {}, links: [], items: [] }; groups.push(g); it = null; }
+    else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
+      if (!g) { errors.push(`${rel(file)} ${n + 1}行目: 「## グループ」より前に「###」があります。`); return; }
+      it = { name: tri(x[1]), f: {}, desc: {}, links: [] }; g.items.push(it);
+    } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && g) {
+      const k = x[1].trim(), v = x[2].trim(), o = it || g;
+      if (/^(リンク|Link|Enlace)$/i.test(k)) o.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      else if (!it && GF[k]) g.f[GF[k]] = tri(v);
+      else if (it && EF[k]) it.f[EF[k]] = tri(v);
+      else if (it && k === '日本語') it.desc.ja = v; else if (it && /^English$/i.test(k)) it.desc.en = v; else if (it && /^Español$/i.test(k)) it.desc.es = v;
+      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（グループ: 歴史/特徴/信者/地域/現状/リンク、項目: 系統/開祖/本山/寺院数/日本語/English/Español/リンク）。`);
+    }
+  });
+  return { title: { ja: meta.title_ja || '日本の宗教', en: meta.title_en || 'Religions in Japan', es: meta.title_es || 'Las religiones en Japón' }, source: { ja: meta.source_ja, en: meta.source_en, es: meta.source_es }, groups };
+}
+const religion = readReligion(path.join(ROOT, 'content/religion/religions.md'));
+
 // ---------- 地図 ----------
 const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
 function prefBox(ids) {
@@ -413,6 +445,7 @@ ${areaHtml}
 <li><a href="islands/"><img src="assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
 ${calendar ? `<li><a href="calendar/"><img src="assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
+${religion ? `<li><a href="religion/"><img src="assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
 </ul></section>
 </div>
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
@@ -564,6 +597,34 @@ if (calendar) {
 <p class="small legend"><em class="tag t-gyoji">${esc(TYPE['行事'].ja)}</em> ${t3({ ja: '全国の年中行事・祝日', en: 'Nationwide customs & holidays', es: 'Costumbres y festivos nacionales' })}　<em class="tag t-matsuri">${esc(TYPE['祭り'].ja)}</em> ${t3({ ja: '各地のお祭り・花火大会', en: 'Local festivals & fireworks', es: 'Festivales locales y fuegos artificiales' })}</p>
 <nav class="eranav">${nav}</nav>
 ${months}` }));
+}
+
+// 日本の宗教ページ
+if (religion) {
+  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  write('assets/maps/religion.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="12" y="16" width="40" height="5" rx="2" fill="#d23c2f"/><rect x="8" y="12" width="48" height="5" rx="2.5" fill="#d23c2f"/><rect x="17" y="21" width="5" height="33" fill="#d23c2f"/><rect x="42" y="21" width="5" height="33" fill="#d23c2f"/><rect x="15" y="28" width="34" height="4" fill="#d23c2f"/><circle cx="32" cy="44" r="7" fill="none" stroke="#7b5e3b" stroke-width="2.5"/><circle cx="32" cy="44" r="2" fill="#7b5e3b"/></svg>');
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const GCOL = ['#546e7a', '#d23c2f', '#7b5e3b', '#1e88e5', '#8e24aa', '#00897b'];
+  const GL = { history: { ja: '歴史', en: 'History', es: 'Historia' }, feature: { ja: '特徴', en: 'Features', es: 'Características' }, followers: { ja: '信者', en: 'Followers', es: 'Fieles' }, area: { ja: '地域', en: 'Where', es: 'Dónde' }, today: { ja: '現状', en: 'Today', es: 'Actualidad' } };
+  const EL = { founder: { ja: '開祖', en: 'Founder', es: 'Fundador' }, head: { ja: '本山・中心', en: 'Head temple / centre', es: 'Templo principal / sede' }, count: { ja: '寺院数', en: 'Temples', es: 'Templos' } };
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(o[l])}</p>`).join('');
+  const linkHtml = (arr, where) => { const ls = arr.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/religion/religions.md（${where}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean); return ls.length ? `<p class="evlinks">→ ${ls.join(' / ')}</p>` : ''; };
+  const nav = religion.groups.map((g, i) => `<a href="#g${i + 1}" style="--c:${GCOL[i % GCOL.length]}">${esc(g.name.ja)}</a>`).join('');
+  const groups = religion.groups.map((g, i) => {
+    const facts = Object.keys(GL).filter(k => g.f[k]).map(k => `<div class="rf"><h3>${t3(GL[k])}</h3><div class="evd">${para(g.f[k])}</div></div>`).join('');
+    const toc = g.items.length > 3 ? `<p class="rtoc">${g.items.map((it, j) => `<a href="#g${i + 1}-${j + 1}">${esc(it.name.ja.replace(/（.*?）/g, ''))}</a>`).join('')}</p>` : '';
+    const items = g.items.map((it, j) => {
+      const dl = Object.keys(EL).filter(k => it.f[k]).map(k => `<dt>${t3(EL[k])}</dt><dd>${t3(it.f[k])}</dd>`).join('');
+      return `<article class="ev rel" id="g${i + 1}-${j + 1}"><h3>${t3(it.name)}${it.f.kind ? `<em class="tag t-kind" title="${esc(it.f.kind.en + ' / ' + it.f.kind.es)}">${esc(it.f.kind.ja)}</em>` : ''}</h3>${dl ? `<dl class="rdl">${dl}</dl>` : ''}<div class="evd">${para(it.desc)}</div>${linkHtml(it.links, it.name.ja)}</article>`;
+    }).join('');
+    return `<section class="era month relg" id="g${i + 1}" style="--c:${GCOL[i % GCOL.length]}"><div class="erahead"><h2>${t3(g.name)}</h2></div>${facts}${linkHtml(g.links, g.name.ja)}${toc}${items ? `<div class="events">${items}</div>` : ''}</section>`;
+  }).join('');
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+  write('religion/index.html', layout({ depth: 1, title: `${religion.title.ja} | ${religion.title.en} | ${religion.title.es}`, desc: religion.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<h1>${t3(religion.title)}</h1>
+${religion.source.ja ? `<div class="small legend">${para(religion.source)}</div>` : ''}
+<nav class="eranav">${nav}</nav>
+${groups}` }));
 }
 
 // 使い方ページ

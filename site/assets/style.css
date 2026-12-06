@@ -112,3 +112,18 @@ table.tl tr.cat-econ td:not(.w){background:#fffaeb!important}table.tl tr.cat-soc
 .evd p{margin:0 0 6px;line-height:1.6;font-size:.92rem}
 .evd .l-en,.evd .l-es{font-size:.84rem;color:#555;border-left:3px solid #e6e1d8;padding-left:8px}
 .evd .l-en{border-color:#9db7d6}.evd .l-es{border-color:#f0c08a}
+
+/* 日本の宗教 */
+.relg .rf { margin: .6em 0; }
+.relg .rf h3 { font-size: .95em; margin: .2em 0; color: var(--c); }
+.rtoc { display: flex; flex-wrap: wrap; gap: .3em .5em; margin: .8em 0; font-size: .9em; }
+.rtoc a { border: 1px solid var(--c); border-radius: 1em; padding: .1em .7em; text-decoration: none; }
+.ev.rel .tag.t-kind { background: var(--c); color: #fff; }
+.rdl { display: block; font-size: .88em; margin: .4em 0; }
+.rdl dt { display: block; font-weight: bold; color: var(--c); margin-top: .35em; }
+.rdl dd { display: block; margin: 0; }
+.rdl dd span { display: block; }
+.rdl dd .l-en, .rdl dd .l-es { color: var(--sub); }
+.relg .rf h3 span, .rdl dt span { display: inline; font-size: 1em; color: inherit; font-weight: bold; }
+.relg .rf h3 .l-en::before, .relg .rf h3 .l-es::before, .rdl dt .l-en::before, .rdl dt .l-es::before { content: " / "; }
+.ev.rel, .relg { scroll-margin-top: 90px; }
