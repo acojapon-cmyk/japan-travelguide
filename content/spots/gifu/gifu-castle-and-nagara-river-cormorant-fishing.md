@@ -3,7 +3,7 @@ name_ja: 岐阜城・長良川鵜飼（岐阜）
 name_en: Gifu Castle & Nagara River Cormorant Fishing (Gifu)
 name_es: Castillo de Gifu y pesca con cormoranes en el río Nagara (Gifu)
 yomi: ぎふじょう・ながらがわうかい
-region: tokai
+region: gifu
 order: 10
 kids: 
 ---

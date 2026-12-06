@@ -3,7 +3,7 @@ name_ja: 熱田神宮（愛知）
 name_en: Atsuta Shrine (Aichi)
 name_es: Santuario Atsuta (Aichi)
 yomi: あつたじんぐう
-region: tokai
+region: aichi
 order: 2
 kids: 
 ---

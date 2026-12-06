@@ -3,7 +3,7 @@ name_ja: 犬山城と博物館明治村（愛知）
 name_en: Inuyama Castle & Meiji-mura Museum (Aichi)
 name_es: Castillo de Inuyama y Museo Meiji-mura (Aichi)
 yomi: いぬやまじょうとはくぶつかんめいじむら
-region: tokai
+region: aichi
 order: 4
 kids: 
 ---

@@ -3,7 +3,7 @@ name_ja: 二見浦・夫婦岩（三重）
 name_en: Futami-ga-ura & Wedding Rocks (Mie)
 name_es: Futami-ga-ura y las Rocas Matrimoniales (Mie)
 yomi: ふたみがうら・めおといわ
-region: tokai
+region: mie
 order: 13
 kids: 
 ---

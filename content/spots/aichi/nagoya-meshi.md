@@ -3,7 +3,7 @@ name_ja: 名古屋めし（愛知）
 name_en: Nagoya Meshi (Aichi)
 name_es: Nagoya Meshi (Aichi)
 yomi: なごやめし
-region: tokai
+region: aichi
 order: 5
 kids: 
 ---

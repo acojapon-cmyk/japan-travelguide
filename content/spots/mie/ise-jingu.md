@@ -3,7 +3,7 @@ name_ja: 伊勢神宮（三重）
 name_en: Ise Jingū (Mie)
 name_es: Ise Jingū (Mie)
 yomi: いせじんぐう
-region: tokai
+region: mie
 order: 12
 kids: 
 ---

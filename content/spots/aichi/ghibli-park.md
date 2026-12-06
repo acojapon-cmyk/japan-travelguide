@@ -3,7 +3,7 @@ name_ja: ジブリパーク（愛知・長久手）
 name_en: Ghibli Park (Nagakute, Aichi)
 name_es: Parque Ghibli (Nagakute, Aichi)
 yomi: じぶりぱーく
-region: tokai
+region: aichi
 order: 6
 kids: 子ども・若者
 ---

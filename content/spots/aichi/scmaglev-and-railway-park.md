@@ -3,7 +3,7 @@ name_ja: リニア・鉄道館（名古屋）
 name_en: SCMaglev and Railway Park (Nagoya)
 name_es: Parque del SCMaglev y del Ferrocarril (Nagoya)
 yomi: りにあ・てつどうかん
-region: tokai
+region: aichi
 order: 7
 kids: 子ども・若者
 ---

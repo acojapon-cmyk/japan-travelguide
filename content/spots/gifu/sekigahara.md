@@ -3,7 +3,7 @@ name_ja: 関ヶ原（岐阜）
 name_en: Sekigahara (Gifu)
 name_es: Sekigahara (Gifu)
 yomi: せきがはら
-region: tokai
+region: gifu
 order: 11
 kids: 
 ---
