@@ -2,8 +2,8 @@
 name_ja: 東武ワールドスクウェア（栃木県日光市）
 name_en: Tobu World Square (Nikkō, Tochigi)
 name_es: Tobu World Square (Nikkō, Tochigi)
-region: kita-kanto
-order: 8
+region: tochigi
+order: 2
 kids: 子ども・若者
 ---
 

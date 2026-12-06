@@ -2,8 +2,8 @@
 name_ja: 足利学校（栃木）
 name_en: Ashikaga School (Tochigi)
 name_es: Escuela de Ashikaga (Tochigi)
-region: kita-kanto
-order: 2
+region: tochigi
+order: 3
 kids: 
 ---
 

@@ -91,7 +91,9 @@ kids: 子ども・若者              ← 対象の印。「子ども・若者�
 | 高知 | `kochi` | 青森 | `aomori` |
 | 岩手 | `iwate` | 宮城 | `miyagi` |
 | 秋田 | `akita` | 山形 | `yamagata` |
-| 福島 | `fukushima` | 福岡 | `fukuoka` |
+| 福島 | `fukushima` | 茨城 | `ibaraki` |
+| 栃木 | `tochigi` | 群馬 | `gunma` |
+| 福岡 | `fukuoka` | | |
 | 佐賀 | `saga` | 長崎 | `nagasaki` |
 | 熊本 | `kumamoto` | 大分 | `oita` |
 | 宮崎 | `miyazaki` | 鹿児島 | `kagoshima` |

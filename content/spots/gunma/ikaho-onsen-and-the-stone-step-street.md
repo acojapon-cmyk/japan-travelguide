@@ -2,8 +2,8 @@
 name_ja: 伊香保温泉・石段街（群馬）
 name_en: Ikaho Onsen & the stone-step street (Gunma)
 name_es: Ikaho Onsen y la calle de los escalones de piedra (Gunma)
-region: kita-kanto
-order: 7
+region: gunma
+order: 2
 kids: 
 ---
 
