@@ -145,6 +145,23 @@ note_es: Elegimos sobre todo locales famosos y con larga historia. Los horarios,
 - 公式サイト: https://www.tenkaippin.co.jp/
 - リンク: kyoto/ginkaku-ji
 
+### らぁ〜めん京 祇園本店 / Rāmen Miyako, Gion / Rāmen Miyako, Gion
+- エリア: 祇園（八坂神社の近く） / Gion (near Yasaka Shrine) / Gion (cerca del santuario Yasaka)
+- 予算: ¥
+- 日本語: 鶏と野菜でとった白いスープ「京都祇園白湯」に、熟成させた細麺を合わせた、やさしい味のラーメン店。数量限定のとろける豚バラのチャーシュー麺も人気です。八坂神社や祇園の散策の途中に。
+- English: A ramen shop with a gentle "Kyoto Gion white soup" made from chicken and vegetables, served with aged thin noodles. Its limited-quantity chāshū ramen with melt-in-the-mouth pork belly is also popular. Handy while exploring Yasaka Shrine and Gion.
+- Español: Un local de ramen con un suave "caldo blanco de Gion", hecho con pollo y verduras, y fideos finos madurados. También es popular su ramen de chāshū con panceta que se deshace, en cantidad limitada. Práctico al recorrer el santuario Yasaka y Gion.
+- 公式サイト: http://ramen-miyako.com/
+- リンク: kyoto/yasaka-shrine-and-gion-festival, kyoto/gion-and-hanamikoji
+
+### 祇園白川ラーメン / Gion Shirakawa Ramen / Gion Shirakawa Ramen
+- エリア: 祇園白川の近く（地下鉄東山駅から徒歩約5分） / Near Gion Shirakawa (about 5 min on foot from Higashiyama subway station) / Cerca de Gion Shirakawa (a unos 5 min a pie de la estación de metro Higashiyama)
+- 予算: ¥
+- 日本語: 人気の味噌ラーメンと、しょうゆラーメンの店。英語メニューがあり、英語が話せるスタッフもいるので、外国人旅行者も入りやすいお店です。白川や知恩院の散策と合わせて。
+- English: A ramen shop known for its popular miso ramen, with soy-sauce ramen too. It has an English menu and English-speaking staff, so it is easy for foreign travellers. Combine with a walk along the Shirakawa canal or to Chion-in.
+- Español: Un local de ramen conocido por su popular ramen de miso, con ramen de soja también. Tiene carta en inglés y personal que habla inglés, así que es fácil para viajeros extranjeros. Combínelo con un paseo por el canal Shirakawa o hasta Chion-in.
+- リンク: kyoto/gion-and-hanamikoji, kyoto/chionin
+
 ## 寿司（鯖寿司） / Sushi (mackerel sushi) / Sushi (sushi de caballa)
 - 日本語: 海から遠い京都では、若狭から「鯖街道」を通って運ばれた塩鯖を使った鯖寿司が、お祭りやお祝いのごちそうでした。持ち帰りもできるので、新幹線のお供にも。
 - English: Far from the sea, Kyoto feasted on saba-zushi made with salted mackerel carried from Wakasa along the "Mackerel Road", especially at festivals and celebrations. Takeaway is available, so it also makes a good meal on the shinkansen.
