@@ -369,9 +369,9 @@ for (const r of regions) {
 <div class="head"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120">
 <h1>${t3(r.name)}</h1></div>
 ${topicSection(T.theme, r.topics.theme)}
-${topicSection(T.origins, r.topics.origins)}
 ${subs.length ? `<section><ul class="regions">${subs.map(c => `<li><a href="${up}regions/${c.key}/"><img src="${up}assets/maps/${c.key}.svg" alt="" width="64" height="64"><span class="nm">${t3(c.name)}</span><span class="cnt">${c.spots.length}</span></a></li>`).join('')}</ul></section>` : ''}
 ${r.spots.length ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2><ul class="spots">${r.spots.map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
+${topicSection(T.origins, r.topics.origins)}
 ${topicSection(T.notes, r.topics.notes)}
 ${extraSections(r.extra)}`;
   write(`regions/${r.key}/index.html`, layout({ depth: 2, title: `${r.name.ja} | ${r.name.en} | ${r.name.es}`, body, desc: plain(r.topics.theme?.en || '') }));
