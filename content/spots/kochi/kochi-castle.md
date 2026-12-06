@@ -2,8 +2,8 @@
 name_ja: 高知城（高知市）
 name_en: Kōchi Castle (Kōchi City)
 name_es: Castillo de Kōchi (ciudad de Kōchi)
-region: shikoku
-order: 7.1
+region: kochi
+order: 1
 kids: 
 ---
 

@@ -2,8 +2,8 @@
 name_ja: 松山城（松山市）
 name_en: Matsuyama Castle (Matsuyama City)
 name_es: Castillo de Matsuyama (ciudad de Matsuyama)
-region: shikoku
-order: 2.1
+region: ehime
+order: 2
 kids: 
 ---
 

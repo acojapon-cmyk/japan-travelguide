@@ -2,8 +2,8 @@
 name_ja: 五台山（竹林寺・牧野植物園・高知市）
 name_en: Mount Godai (Chikurinji Temple & Makino Botanical Garden, Kōchi City)
 name_es: Monte Godai (templo Chikurinji y Jardín Botánico Makino, Kōchi)
-region: shikoku
-order: 7.4
+region: kochi
+order: 4
 kids: 家族
 ---
 

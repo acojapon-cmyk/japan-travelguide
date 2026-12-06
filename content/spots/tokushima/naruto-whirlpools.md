@@ -2,7 +2,7 @@
 name_ja: 鳴門の渦潮（徳島）
 name_en: Naruto Whirlpools (Tokushima)
 name_es: Remolinos de Naruto (Tokushima)
-region: shikoku
+region: tokushima
 order: 6
 kids: 子ども・若者
 ---

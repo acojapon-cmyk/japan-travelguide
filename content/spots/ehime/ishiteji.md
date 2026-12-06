@@ -2,8 +2,8 @@
 name_ja: 石手寺（松山市）
 name_en: Ishiteji Temple (Matsuyama City)
 name_es: Templo Ishiteji (ciudad de Matsuyama)
-region: shikoku
-order: 2.2
+region: ehime
+order: 3
 kids: 
 ---
 

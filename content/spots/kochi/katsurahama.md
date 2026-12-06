@@ -2,8 +2,8 @@
 name_ja: 桂浜（坂本龍馬像・高知市）
 name_en: Katsurahama Beach (Sakamoto Ryōma statue, Kōchi City)
 name_es: Playa de Katsurahama (estatua de Sakamoto Ryōma, Kōchi)
-region: shikoku
-order: 7.3
+region: kochi
+order: 3
 kids: 
 ---
 

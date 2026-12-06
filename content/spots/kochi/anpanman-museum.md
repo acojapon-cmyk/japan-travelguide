@@ -2,8 +2,8 @@
 name_ja: アンパンマンミュージアム（高知・香美市）
 name_en: Anpanman Museum (Kami, Kōchi)
 name_es: Museo Anpanman (Kami, Kōchi)
-region: shikoku
-order: 8
+region: kochi
+order: 6
 kids: 子ども
 ---
 
