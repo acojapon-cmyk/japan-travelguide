@@ -239,3 +239,71 @@ note_es: Elegimos sobre todo locales famosos y con larga historia. Los horarios,
 - Español: Una marca de café de especialidad que creció de Kioto al mundo. Su elegante local blanco es muy popular entre jóvenes y viajeros extranjeros; también tiene una tienda en Arashiyama.
 - 公式サイト: https://arabica.coffee/
 - リンク: kyoto/hokanji-yasaka-pagoda, kyoto/arashiyama
+
+## 中華（京中華） / Chinese (Kyoto-style) / Cocina china (estilo Kioto)
+- 日本語: 京都の中華料理は、にんにくや油をひかえめにした、だしの効いたやさしい味が特徴で「京中華」と呼ばれます。お座敷に上がる舞妓さんや芸妓さんが、においを気にせず食べられるように工夫されたともいわれます。
+- English: Kyoto's Chinese food, known as "Kyō-chūka", uses little garlic and oil and has a gentle, broth-rich flavour. It is said to have been adapted so that maiko and geiko could eat it without worrying about smells before entertaining guests.
+- Español: La comida china de Kioto, llamada "Kyō-chūka", usa poco ajo y aceite y tiene un sabor suave a caldo. Se dice que se adaptó para que las maiko y geiko pudieran comerla sin preocuparse por el olor antes de atender a sus clientes.
+
+### 東華菜館 本店 / Tōka Saikan / Tōka Saikan
+- エリア: 四条大橋のたもと（鴨川沿い） / By Shijō Bridge on the Kamo River / Junto al puente Shijō, en el río Kamo
+- 予算: ¥¥〜¥¥¥
+- 日本語: 1945年末に開いた北京料理の老舗。建物はヴォーリズの設計で1926年に洋食レストランとして建てられたもので、アメリカ製の現役で日本最古の手動式エレベーターが動いています。夏は鴨川の川床でも食事ができます。
+- English: A long-established Beijing-cuisine restaurant opened at the end of 1945. The building, designed by William Merrell Vories, was built in 1926 as a Western-style restaurant, and its American-made manual elevator is the oldest still in use in Japan. In summer you can also eat on the riverside terrace over the Kamo River.
+- Español: Un veterano restaurante de cocina de Pekín abierto a finales de 1945. El edificio, diseñado por William Merrell Vories, se construyó en 1926 como restaurante occidental, y su ascensor manual estadounidense es el más antiguo de Japón aún en uso. En verano se puede comer también en la terraza sobre el río Kamo.
+- 公式サイト: http://www.tohkasaikan.com/
+- リンク: kyoto/gion-and-hanamikoji
+
+### 白碗竹快樓 祇園店 / Baiwan Zhukuailou, Gion / Baiwan Zhukuailou, Gion
+- エリア: 祇園（京阪祇園四条駅から徒歩約5分） / Gion (about 5 min on foot from Keihan Gion-Shijō) / Gion (a unos 5 min a pie de Keihan Gion-Shijō)
+- 予算: ¥¥〜¥¥¥
+- 日本語: 京町家の一軒家で、旬の京都の食材を使った和と中華を合わせた料理を楽しめる店。ふかひれの土鍋煮が名物で、カウンター席や個室もあります。
+- English: In a Kyoto machiya townhouse, this restaurant blends Japanese and Chinese cooking with seasonal Kyoto ingredients. Its signature is shark fin simmered in a clay pot, and it has counter seats and private rooms.
+- Español: En una casa machiya de Kioto, este restaurante combina la cocina japonesa y la china con ingredientes de temporada de Kioto. Su plato estrella es la aleta de tiburón guisada en olla de barro, y tiene barra y salas privadas.
+- リンク: kyoto/gion-and-hanamikoji
+
+## 洋食 / Yōshoku (Japanese-style Western food) / Yōshoku (cocina occidental a la japonesa)
+- 日本語: 明治時代から日本人の好みに合わせて育った西洋料理が「洋食」。ハンバーグ、オムライス、エビフライ、ハヤシライスなど、子どもから大人まで楽しめます。京都には100年を超える洋食店もあります。
+- English: "Yōshoku" is Western food adapted to Japanese tastes since the Meiji era: hamburger steak, omurice, fried prawns, hayashi rice and more, loved by children and adults alike. Some of Kyoto's yōshoku restaurants are over 100 years old.
+- Español: El "yōshoku" es la comida occidental adaptada al gusto japonés desde la era Meiji: filete de hamburguesa, omurice, gambas fritas, hayashi rice y más, que gusta a niños y adultos. Algunos restaurantes de yōshoku de Kioto tienen más de 100 años.
+
+### グリル キャピタル 東洋亭 / Grill Capital Tōyōtei / Grill Capital Tōyōtei
+- エリア: 本店は北山。京都駅前の地下街ポルタなどにも店があります / Main shop in Kitayama; branches include the Porta underground mall at Kyoto Station / Local principal en Kitayama; también en el centro comercial subterráneo Porta, en la estación de Kioto
+- 予算: ¥¥
+- 日本語: 1897年創業の洋食店。アルミホイルに包んで焼く「百年洋食ハンバーグ」と、丸ごと1個出てくるトマトのサラダが名物です。京都駅前の店なら、旅の始まりや終わりにも寄りやすいです。
+- English: A yōshoku restaurant founded in 1897, famous for its "century-old hamburger steak" baked in foil and a salad of one whole tomato. The branch in front of Kyoto Station is handy at the start or end of a trip.
+- Español: Un restaurante de yōshoku fundado en 1897, famoso por su "hamburguesa centenaria" asada en papel de aluminio y una ensalada de un tomate entero. La sucursal frente a la estación de Kioto es práctica al empezar o terminar el viaje.
+- 公式サイト: http://www.touyoutei.co.jp/
+- リンク: kyoto/kyoto-railway-museum
+
+### グリル小宝 / Grill Kodakara / Grill Kodakara
+- エリア: 岡崎（平安神宮の近く） / Okazaki (near Heian Jingū) / Okazaki (cerca de Heian Jingū)
+- 予算: ¥〜¥¥
+- 日本語: 「京都のオムライスといえば」と名前が挙がる、昔ながらの洋食店。薄焼き卵で包んだオムライスに、じっくり煮込んだドミグラスソースをたっぷりかけた一皿が名物です。ハヤシライスやエビフライも人気。
+- English: An old-style yōshoku restaurant often named first for omurice in Kyoto. Its signature is omurice wrapped in a thin omelette and covered with slow-cooked demi-glace sauce; hayashi rice and fried prawns are also popular.
+- Español: Un restaurante clásico de yōshoku, a menudo el primero que se menciona para el omurice en Kioto. Su plato estrella es el omurice envuelto en una fina tortilla y cubierto de salsa demi-glace cocinada a fuego lento; también son populares el hayashi rice y las gambas fritas.
+- 公式サイト: http://www.grillkodakara.com/
+- リンク: kyoto/heian-jingu-and-okazaki-area
+
+## お好み焼き / Okonomiyaki / Okonomiyaki
+- 日本語: 鉄板で焼く粉もの料理は、京都でも気軽な人気メニュー。九条ねぎをたっぷり使う「ねぎ焼き」や、生地にキャベツやねぎをのせて薄く焼く「べた焼き」など、京都らしい焼き方もあります。
+- English: Griddle-cooked batter dishes are a casual favourite in Kyoto too. Look for local styles such as negi-yaki, packed with Kujō green onions, and "beta-yaki", a thin batter topped with cabbage and onions.
+- Español: Los platos de masa a la plancha son también un favorito informal en Kioto. Busque estilos locales como el negi-yaki, lleno de cebolleta Kujō, y el "beta-yaki", una masa fina cubierta de col y cebolleta.
+
+### 壹銭洋食 / Issen Yōshoku / Issen Yōshoku
+- エリア: 祇園（四条通、八坂神社へ向かう途中） / Gion (on Shijō-dōri, on the way to Yasaka Shrine) / Gion (en Shijō-dōri, camino del santuario Yasaka)
+- 予算: ¥
+- 日本語: お好み焼きのルーツといわれる「一銭洋食」を出す店。薄い生地にねぎ、こんにゃく、牛すじなどをのせて焼き、二つ折りにした一品だけのシンプルなメニューです。マネキンや昔の飾りでにぎやかな店内も名物で、祇園散策の途中に気軽に寄れます。
+- English: Serves "issen yōshoku", said to be the ancestor of okonomiyaki: a thin batter topped with green onion, konjac and beef tendon, grilled and folded in half, and the only item on the menu. Its quirky interior full of mannequins and old decorations is part of the fun, and it is easy to drop in while walking around Gion.
+- Español: Sirve "issen yōshoku", considerado el antepasado del okonomiyaki: una masa fina con cebolleta, konjac y tendón de ternera, asada y doblada por la mitad, y es lo único de la carta. Su curioso interior lleno de maniquíes y adornos antiguos es parte de la diversión, y es fácil entrar durante un paseo por Gion.
+- 公式サイト: http://www.issen-yosyoku.co.jp/
+- リンク: kyoto/gion-and-hanamikoji, kyoto/yasaka-shrine-and-gion-festival
+
+### 錦わらい 錦本店 / Nishiki Warai (main shop) / Nishiki Warai (local principal)
+- エリア: 錦市場の近く（四条烏丸と河原町の間） / Near Nishiki Market (between Shijō-Karasuma and Kawaramachi) / Cerca del mercado Nishiki (entre Shijō-Karasuma y Kawaramachi)
+- 予算: ¥〜¥¥
+- 日本語: 京都の町家風の店内で食べる、お好み焼き・鉄板焼きの人気店。生地を薄く焼いた名物の「わらい焼き」や、九条ねぎを使ったメニューがあります。錦市場の食べ歩きと合わせて。予約はウェブから。
+- English: A popular okonomiyaki and teppanyaki restaurant with a Kyoto townhouse-style interior. Try its signature thin "warai-yaki" and dishes with Kujō green onions; combine with a stroll through Nishiki Market. Book online.
+- Español: Un popular restaurante de okonomiyaki y teppanyaki con interior de estilo machiya. Pruebe su especialidad, el fino "warai-yaki", y los platos con cebolleta Kujō; combínelo con un paseo por el mercado Nishiki. Reserva por internet.
+- 公式サイト: https://www.nishikiwarai.com/shop/shop_nishikihonten.html
+- リンク: kyoto/nishiki-market
