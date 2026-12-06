@@ -3,7 +3,7 @@ name_ja: 金沢（兼六園・金沢城・ひがし茶屋街）
 name_en: Kanazawa (Kenroku-en, Kanazawa Castle, Higashi Chaya District)
 name_es: Kanazawa (Kenroku-en, castillo de Kanazawa, barrio de Higashi Chaya)
 yomi: かなざわ
-region: hokuriku
+region: ishikawa
 order: 1
 kids: 
 ---

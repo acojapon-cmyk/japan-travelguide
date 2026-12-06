@@ -3,7 +3,7 @@ name_ja: 立山黒部アルペンルート（富山）
 name_en: Tateyama Kurobe Alpine Route (Toyama)
 name_es: Ruta alpina Tateyama Kurobe (Toyama)
 yomi: たてやまくろべあるぺんるーと
-region: hokuriku
+region: toyama
 order: 4
 kids: 
 ---
