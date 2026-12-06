@@ -1,8 +1,8 @@
 ---
-name_ja: 勝沼のワイナリーと甲府・武田神社
-name_en: Katsunuma wineries, Kōfu & Takeda Shrine
-name_es: Bodegas de Katsunuma, Kōfu y santuario Takeda
-yomi: かつぬまのわいなりーとこうふ・たけだじんじゃ
+name_ja: 勝沼のワイナリー・ぶどう狩り
+name_en: Katsunuma wineries & grape picking
+name_es: Bodegas de Katsunuma y recogida de uvas
+yomi: かつぬまのわいなりー
 region: yamanashi
 order: 6
 kids: 
@@ -12,21 +12,18 @@ kids:
 
 - 勝沼のワイナリー：日本固有のブドウ「甲州」のワインを試飲。
 - ぶどう狩り：夏から秋にかけて果樹園で収穫体験。
-- 武田神社：戦国武将・武田信玄の館の跡に建つ神社。
 - 信玄餅：きな粉と黒蜜をかけた名物菓子。
 
 ## Highlights
 
 - Katsunuma wineries: taste wine made from Kōshū, a grape native to Japan.
 - Grape picking: harvest in orchards from summer to autumn.
-- Takeda Shrine: built on the site of warlord Takeda Shingen's residence.
 - Shingen-mochi: a famous sweet topped with kinako and brown-sugar syrup.
 
 ## Lugares destacados
 
 - Bodegas de Katsunuma: probar vino de Kōshū, una uva propia de Japón.
 - Recogida de uvas: cosechar en los huertos de verano a otoño.
-- Santuario Takeda: construido donde estaba la residencia del señor de la guerra Takeda Shingen.
 - Shingen-mochi: dulce famoso con kinako y almíbar de azúcar moreno.
 
 ## 歴史・背景
