@@ -686,3 +686,20 @@ title_es: Cronología de la historia de Japón
 - 世界: 2022年　ロシアがウクライナに侵攻。
 - World: 2022: Russia invades Ukraine.
 - Mundo: 2022: Rusia invade Ucrania.
+
+### 2026年2月 / Feb 2026 / feb. 2026
+- 日本: 衆議院選挙で自民党が316議席を得て、1党だけで3分の2を超える。ミラノ・コルティナ冬季五輪で日本は冬季最多のメダル24個（フィギュアのペア「りくりゅう」が日本初の金）。
+- Japan: In the general election the LDP wins 316 seats, a two-thirds majority on its own. At the Milan Cortina Winter Olympics Japan wins a record 24 medals, including its first-ever pairs figure-skating gold (Miura and Kihara).
+- Japón: En las elecciones generales el PLD obtiene 316 escaños, dos tercios por sí solo. En los Juegos de Invierno de Milán-Cortina, Japón logra un récord de 24 medallas, incluido su primer oro en patinaje por parejas (Miura y Kihara).
+- 世界: 2026年1月　アメリカ軍がベネズエラのマドゥロ大統領を拘束。4月　アルテミス2号が半世紀ぶりの有人月周回飛行。
+- World: Jan 2026: US forces capture Venezuelan President Maduro; April: Artemis II makes the first crewed lunar flyby in over 50 years.
+- Mundo: Enero de 2026: fuerzas de EE. UU. capturan al presidente venezolano Maduro; abril: Artemis II realiza el primer sobrevuelo tripulado de la Luna en más de 50 años.
+
+### 2026年7月 / Jul 2026 / jul. 2026
+- 分類: 社会
+- 日本: 7月28日、令和8年熊本地震（マグニチュード7.1、宇城市・氷川町で震度7）。
+- Japan: 28 July: the Reiwa 8 Kumamoto Earthquake (magnitude 7.1, maximum intensity 7 in Uki and Hikawa).
+- Japón: 28 de julio: terremoto de Kumamoto de Reiwa 8 (magnitud 7,1, intensidad máxima 7 en Uki e Hikawa).
+- 世界: 6〜7月　アメリカ・メキシコ・カナダで48チームのサッカーW杯。スペインがアルゼンチンを破り優勝。
+- World: June–July: the first 48-team FIFA World Cup in the US, Mexico and Canada; Spain beats Argentina in the final.
+- Mundo: Junio–julio: el primer Mundial de 48 equipos en EE. UU., México y Canadá; España vence a Argentina en la final.
