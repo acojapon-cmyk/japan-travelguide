@@ -2,8 +2,8 @@
 name_ja: 仙台うみの杜水族館（宮城）
 name_en: Sendai Umino-Mori Aquarium (Miyagi)
 name_es: Acuario Umino-Mori de Sendai (Miyagi)
-region: tohoku
-order: 20
+region: miyagi
+order: 3
 kids: 子ども・若者
 ---
 

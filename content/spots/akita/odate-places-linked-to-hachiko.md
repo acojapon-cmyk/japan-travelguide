@@ -2,8 +2,8 @@
 name_ja: 大館・ハチ公ゆかりの地（秋田犬会館・秋田犬の里）（秋田）
 name_en: Odate: places linked to Hachikō (Akita Dog Hall & Akita Dog Visitor Center) (Akita)
 name_es: Odate: lugares vinculados a Hachikō (Sala del Perro Akita y Akita Inu no Sato) (Akita)
-region: tohoku
-order: 11
+region: akita
+order: 3
 kids: 
 ---
 

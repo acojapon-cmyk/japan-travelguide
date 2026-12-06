@@ -2,8 +2,8 @@
 name_ja: 遠野（岩手）
 name_en: Tōno (Iwate)
 name_es: Tōno (Iwate)
-region: tohoku
-order: 5
+region: iwate
+order: 2
 kids: 
 ---
 

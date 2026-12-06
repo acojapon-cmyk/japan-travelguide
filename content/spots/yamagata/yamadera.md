@@ -2,8 +2,8 @@
 name_ja: 山寺・立石寺（山形）
 name_en: Yamadera (Risshaku-ji) (Yamagata)
 name_es: Yamadera (Risshaku-ji) (Yamagata)
-region: tohoku
-order: 15
+region: yamagata
+order: 1
 kids: 
 ---
 

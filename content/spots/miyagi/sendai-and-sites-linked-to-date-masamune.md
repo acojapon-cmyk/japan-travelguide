@@ -2,8 +2,8 @@
 name_ja: 仙台・伊達政宗ゆかりの地（宮城）
 name_en: Sendai & sites linked to Date Masamune (Miyagi)
 name_es: Sendai y lugares vinculados a Date Masamune (Miyagi)
-region: tohoku
-order: 7
+region: miyagi
+order: 1
 kids: 
 ---
 

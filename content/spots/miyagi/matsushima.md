@@ -2,8 +2,8 @@
 name_ja: 松島（宮城）
 name_en: Matsushima (Miyagi)
 name_es: Matsushima (Miyagi)
-region: tohoku
-order: 6
+region: miyagi
+order: 2
 kids: 
 ---
 

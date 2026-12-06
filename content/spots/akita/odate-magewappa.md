@@ -2,8 +2,8 @@
 name_ja: 大館曲げわっぱ
 name_en: Odate Magewappa
 name_es: Magewappa de Odate
-region: tohoku
-order: 14
+region: akita
+order: 6
 kids: 
 ---
 

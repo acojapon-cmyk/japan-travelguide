@@ -2,8 +2,8 @@
 name_ja: 角館（秋田）
 name_en: Kakunodate (Akita)
 name_es: Kakunodate (Akita)
-region: tohoku
-order: 9
+region: akita
+order: 1
 kids: 
 ---
 

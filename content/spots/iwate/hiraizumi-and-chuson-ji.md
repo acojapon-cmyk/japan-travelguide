@@ -2,8 +2,8 @@
 name_ja: 平泉・中尊寺（岩手）
 name_en: Hiraizumi & Chūson-ji (Iwate)
 name_es: Hiraizumi y Chūson-ji (Iwate)
-region: tohoku
-order: 4
+region: iwate
+order: 1
 kids: 
 ---
 

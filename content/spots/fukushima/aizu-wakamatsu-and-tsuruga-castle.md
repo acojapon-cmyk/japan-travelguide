@@ -2,8 +2,8 @@
 name_ja: 会津若松・鶴ヶ城（福島）
 name_en: Aizu-Wakamatsu & Tsuruga Castle (Fukushima)
 name_es: Aizu-Wakamatsu y castillo de Tsuruga (Fukushima)
-region: tohoku
-order: 17
+region: fukushima
+order: 1
 kids: 
 ---
 

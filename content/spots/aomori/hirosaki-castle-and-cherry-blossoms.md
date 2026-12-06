@@ -2,7 +2,7 @@
 name_ja: 弘前城と桜（青森）
 name_en: Hirosaki Castle & cherry blossoms (Aomori)
 name_es: Castillo de Hirosaki y cerezos (Aomori)
-region: tohoku
+region: aomori
 order: 2
 kids: 
 ---

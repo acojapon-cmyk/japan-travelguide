@@ -88,7 +88,10 @@ kids: 子ども・若者              ← 対象の印。「子ども・若者�
 | 長野 | `nagano` | 滋賀 | `shiga` |
 | 兵庫 | `hyogo` | 徳島 | `tokushima` |
 | 香川 | `kagawa` | 愛媛 | `ehime` |
-| 高知 | `kochi` | 福岡 | `fukuoka` |
+| 高知 | `kochi` | 青森 | `aomori` |
+| 岩手 | `iwate` | 宮城 | `miyagi` |
+| 秋田 | `akita` | 山形 | `yamagata` |
+| 福島 | `fukushima` | 福岡 | `fukuoka` |
 | 佐賀 | `saga` | 長崎 | `nagasaki` |
 | 熊本 | `kumamoto` | 大分 | `oita` |
 | 宮崎 | `miyazaki` | 鹿児島 | `kagoshima` |

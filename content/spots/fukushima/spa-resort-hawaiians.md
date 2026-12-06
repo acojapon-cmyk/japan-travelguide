@@ -2,8 +2,8 @@
 name_ja: スパリゾートハワイアンズ（福島県いわき市）
 name_en: Spa Resort Hawaiians (Iwaki, Fukushima)
 name_es: Spa Resort Hawaiians (Iwaki, Fukushima)
-region: tohoku
-order: 19
+region: fukushima
+order: 3
 kids: 子ども・若者
 ---
 

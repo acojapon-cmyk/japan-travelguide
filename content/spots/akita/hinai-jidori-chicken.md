@@ -2,8 +2,8 @@
 name_ja: 比内地鶏（大館）
 name_en: Hinai-jidori chicken (Odate)
 name_es: Pollo Hinai-jidori (Odate)
-region: tohoku
-order: 13
+region: akita
+order: 5
 kids: 
 ---
 
