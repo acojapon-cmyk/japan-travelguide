@@ -269,6 +269,44 @@ function readReligion(file) {
 }
 const religion = readReligion(path.join(ROOT, 'content/religion/religions.md'));
 
+// ---------- おすすめモデルコース ----------
+// content/courses/<地域>.md を読み込む（書き方はファイル先頭の説明を参照）
+function readCourses(dir) {
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter(f => f.endsWith('.md')).sort().map(f => {
+    const file = path.join(dir, f);
+    const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+    const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+    const meta = {};
+    (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+    const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+    const sections = []; let sec = null, day = null;
+    const newBlock = name => ({ name, desc: { ja: [], en: [], es: [] }, steps: [] });
+    const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+    body.split('\n').forEach((line, n) => {
+      let x;
+      if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { sec = { ...newBlock(tri(x[1])), days: [] }; sections.push(sec); day = null; }
+      else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
+        if (!sec) { errors.push(`${rel(file)} ${n + 1}行目: 「##」より前に「###」があります。`); return; }
+        day = newBlock(tri(x[1])); sec.days.push(day);
+      } else if (/^-\s/.test(line) && sec) {
+        const o = day || sec;
+        if ((x = line.match(/^-\s*(日本語|English|Español)\s*[:：]\s*(.+)$/i))) { o.desc[{ '日本語': 'ja', english: 'en', 'español': 'es' }[x[1].toLowerCase()] || 'ja'].push(x[2].trim()); return; }
+        const parts = line.replace(/^-\s*/, '').split(/\s*\|\s*/);
+        if (parts.length < 2) { errors.push(`${rel(file)} ${n + 1}行目: 書き方がちがいます（「- 時刻 | 場所 | 一言」か「- 移動 | 手段 | 説明」）。`); return; }
+        if (parts[0] === '移動') o.steps.push({ move: parts[1], text: parts[2] ? tri(parts[2]) : null });
+        else {
+          const p = parts[1];
+          o.steps.push({ time: parts[0] === '・' ? '' : parts[0], spot: /^[a-z0-9-]+\/[a-z0-9-]+$/.test(p) ? p : null, name: /^[a-z0-9-]+\/[a-z0-9-]+$/.test(p) ? null : tri(p), note: parts[2] ? tri(parts[2]) : null });
+        }
+      }
+    });
+    return { key: meta.region || f.replace(/\.md$/, ''), title: { ja: meta.title_ja || 'おすすめモデルコース', en: meta.title_en || 'Recommended itineraries', es: meta.title_es || 'Itinerarios recomendados' }, sections };
+  });
+}
+const courses = readCourses(path.join(ROOT, 'content/courses'));
+const courseBy = Object.fromEntries(courses.map(c => [c.key, c]));
+
 // ---------- 地図 ----------
 const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
 function prefBox(ids) {
@@ -473,6 +511,7 @@ for (const r of regions) {
 <div class="head"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120">
 <h1>${t3(r.name)}</h1></div>
 ${topicSection(T.theme, r.topics.theme)}
+${courseBy[r.key] ? `<section><ul class="regions themes"><li><a href="${up}courses/${r.key}/"><img src="${up}assets/maps/course.svg" alt="" width="64" height="64"><span class="nm">${t3(courseBy[r.key].title)}</span><span class="cnt">${courseBy[r.key].sections.reduce((n, s) => n + s.days.length, 0)}</span></a></li></ul></section>` : ''}
 ${subs.length ? `<section><ul class="regions">${subs.map(c => `<li><a href="${up}regions/${c.key}/"><img src="${up}assets/maps/${c.key}.svg" alt="" width="64" height="64"><span class="nm">${t3(c.name)}</span><span class="cnt">${c.spots.length}</span></a></li>`).join('')}</ul></section>` : ''}
 ${r.spots.some(s => !isIsland(s)) ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2><ul class="spots">${r.spots.filter(s => !isIsland(s)).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
 ${r.spots.some(isIsland) ? `<section><h2>${t3(ISLAND_T)}</h2><ul class="spots">${r.spots.filter(isIsland).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
@@ -625,6 +664,40 @@ if (religion) {
 ${religion.source.ja ? `<div class="small legend">${para(religion.source)}</div>` : ''}
 <nav class="eranav">${nav}</nav>
 ${groups}` }));
+}
+
+// おすすめモデルコースのページ
+if (courses.length) {
+  write('assets/maps/course.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M14 50 C 22 38, 18 30, 30 28 S 44 18, 50 12" fill="none" stroke="#bbb" stroke-width="3" stroke-dasharray="5 4"/><circle cx="14" cy="50" r="6" fill="#d23c2f"/><circle cx="30" cy="28" r="5" fill="#f9a825"/><path d="M50 4 a8 8 0 0 1 8 8 c0 6 -8 14 -8 14 s-8 -8 -8 -14 a8 8 0 0 1 8 -8z" fill="#1e88e5"/><circle cx="50" cy="12" r="3" fill="#fff"/></svg>');
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const MV = { '徒歩': ['🚶', { ja: '徒歩', en: 'Walk', es: 'A pie' }], '電車': ['🚃', { ja: '電車', en: 'Train', es: 'Tren' }], '地下鉄': ['🚇', { ja: '地下鉄', en: 'Subway', es: 'Metro' }], 'バス': ['🚌', { ja: 'バス', en: 'Bus', es: 'Autobús' }], 'タクシー': ['🚕', { ja: 'タクシー', en: 'Taxi', es: 'Taxi' }] };
+  const SCOL = ['#546e7a', '#d23c2f', '#1e88e5', '#00897b', '#8e24aa'];
+  const para = o => LANGS.flatMap(l => (o[l] || []).map(x => `<p class="l-${l}" lang="${l}">${inline(x)}</p>`)).join('');
+  const one = o => o ? LANGS.filter(l => o[l]).map(l => `<span class="l-${l}" lang="${l}">${esc(o[l])}</span>`).join('') : '';
+  for (const c of courses) {
+    const r = regionByKey[c.key];
+    if (!r) { errors.push(`content/courses/${c.key}.md: 地域「${c.key}」が見つかりません（ファイル名か region: を確認）。`); continue; }
+    const steps = (arr, where) => arr.length ? `<ol class="tl">${arr.map(st => {
+      if (st.move !== undefined) {
+        const mv = MV[st.move]; if (!mv) errors.push(`content/courses/${c.key}.md（${where}）: 移動の手段「${st.move}」は使えません（徒歩・電車・地下鉄・バス・タクシー）。`);
+        return `<li class="mv"><span class="ic">${mv ? mv[0] : '→'}</span><div><b class="mvn">${mv ? t3(mv[1]) : esc(st.move)}</b> <span class="mvt">${one(st.text)}</span></div></li>`;
+      }
+      let nm;
+      if (st.spot) { const s = spotBy[st.spot]; if (!s) { errors.push(`content/courses/${c.key}.md（${where}）: スポット「${st.spot}」が見つかりません。`); nm = esc(st.spot); } else nm = `<a href="../../spots/${st.spot}/">${t3(s.name)}</a>`; }
+      else nm = `<span class="free">${t3(st.name)}</span>`;
+      return `<li class="stop${st.spot ? '' : ' plain'}">${st.time ? `<span class="tm">${esc(st.time)}</span>` : '<span class="tm">・</span>'}<div><div class="nm">${nm}</div>${st.note ? `<div class="note">${one(st.note)}</div>` : ''}</div></li>`;
+    }).join('')}</ol>` : '';
+    const nav = c.sections.map((s, i) => `<a href="#c${i + 1}" style="--c:${SCOL[i % SCOL.length]}">${esc(s.name.ja)}</a>`).join('');
+    const secs = c.sections.map((s, i) => `<section class="era month course" id="c${i + 1}" style="--c:${SCOL[i % SCOL.length]}"><div class="erahead"><h2>${t3(s.name)}</h2></div>
+<div class="evd">${para(s.desc)}</div>${steps(s.steps, s.name.ja)}
+${s.days.map((d, j) => `<article class="ev day" id="c${i + 1}-${j + 1}"><h3>${t3(d.name)}</h3>${d.desc.ja.length ? `<div class="evd">${para(d.desc)}</div>` : ''}${steps(d.steps, d.name.ja)}</article>`).join('')}</section>`).join('');
+    write(`courses/${c.key}/index.html`, layout({ depth: 2, title: `${c.title.ja} | ${c.title.en} | ${c.title.es}`, desc: c.title.en, body: `<nav class="crumbs"><a href="../../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a> › <a href="../../regions/${r.key}/">${esc(r.name.ja)}</a></nav>
+<h1>${t3(c.title)}</h1>
+<p class="small legend">${Object.values(MV).map(m => `${m[0]} ${esc(m[1].ja)}`).join('　')}</p>
+<nav class="eranav">${nav}</nav>
+${secs}` }));
+  }
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
 // 使い方ページ

@@ -127,3 +127,23 @@ table.tl tr.cat-econ td:not(.w){background:#fffaeb!important}table.tl tr.cat-soc
 .relg .rf h3 span, .rdl dt span { display: inline; font-size: 1em; color: inherit; font-weight: bold; }
 .relg .rf h3 .l-en::before, .relg .rf h3 .l-es::before, .rdl dt .l-en::before, .rdl dt .l-es::before { content: " / "; }
 .ev.rel, .relg { scroll-margin-top: 90px; }
+
+/* おすすめモデルコース */
+.course .evd p { margin: .3em 0; }
+.ev.day h3 span { display: block; }
+.ev.day h3 .l-en, .ev.day h3 .l-es { font-size: .8em; font-weight: 500; color: var(--sub); }
+ol.tl { list-style: none; margin: .6em 0; padding: 0 0 0 .2em; }
+ol.tl li { display: flex; gap: .6em; align-items: flex-start; position: relative; }
+ol.tl li.stop { padding: .45em 0; }
+ol.tl li.mv { padding: .2em 0 .2em 1.6em; font-size: .85em; color: var(--sub); border-left: 3px dotted #ccc; margin-left: 1.3em; }
+ol.tl .ic { font-size: 1.1em; }
+ol.tl .tm { flex: 0 0 3.2em; font-weight: bold; color: var(--c); font-variant-numeric: tabular-nums; }
+ol.tl .nm span { display: block; }
+ol.tl .nm a .l-ja, ol.tl .nm .free .l-ja { font-weight: bold; }
+ol.tl .nm .l-en, ol.tl .nm .l-es { font-size: .8em; color: var(--sub); }
+ol.tl .note span { display: block; font-size: .88em; }
+ol.tl .note .l-en, ol.tl .note .l-es { color: var(--sub); font-size: .82em; }
+ol.tl .mvn span { display: inline; }
+ol.tl .mvn .l-en::before, ol.tl .mvn .l-es::before { content: " / "; }
+ol.tl .mvt span { display: block; }
+.ev.day, .course { scroll-margin-top: 90px; }
