@@ -20,6 +20,18 @@ The capital for about 1,000 years from 794. Court and aristocratic culture, Zen 
 
 La capital durante unos 1.000 años desde 794. La cultura de la corte y la aristocracia, el zen y el té, y las fiestas populares se superponen en una "sala de exposición" de la cultura japonesa.
 
+## 歴史・成り立ち
+
+旧国名は山城国と、丹波国の東部・丹後国です。794年に桓武天皇が平安京を開き、1869年に東京へ移るまで約1000年間、天皇の住む都でした。応仁の乱（1467年〜）で町は大きく荒れましたが、豊臣秀吉や江戸時代の町衆によって復興しました。1868年に京都府ができ、1876年に今の府域になりました。
+
+## History & origins
+
+It covers the old Yamashiro Province plus eastern Tanba and Tango. In 794 Emperor Kanmu founded Heian-kyō, and for about 1,000 years, until the move to Tokyo in 1869, it was the emperor's capital. The city was badly damaged in the Ōnin War (from 1467) but was rebuilt by Toyotomi Hideyoshi and Edo-period townspeople. Kyoto Prefecture was created in 1868 and reached its current borders in 1876.
+
+## Historia y orígenes
+
+Abarca la antigua provincia de Yamashiro más el este de Tanba y Tango. En 794 el emperador Kanmu fundó Heian-kyō, y durante unos 1.000 años, hasta el traslado a Tokio en 1869, fue la capital imperial. La ciudad quedó muy dañada en la guerra de Ōnin (desde 1467), pero la reconstruyeron Toyotomi Hideyoshi y los habitantes de la época Edo. La prefectura de Kioto se creó en 1868 y alcanzó sus fronteras actuales en 1876.
+
 ## 補足
 
 - 京都の四大行事：5月の葵祭、7月の祇園祭、8月の五山送り火、10月の時代祭は、季節を代表する行事。訪問時期に合わせて案内できる。

@@ -18,3 +18,15 @@ A port town born of Japan's opening, Western-style houses and cultural exchange,
 ## Tema
 
 Ciudad portuaria nacida de la apertura de Japón, casas de estilo occidental e intercambio cultural, y una ciudad del futuro. A unos 30 minutos de Tokio en tren.
+
+## 歴史・成り立ち
+
+神奈川県は、旧国名の相模国（さがみのくに）と武蔵国の南部からなります。鎌倉時代には相模の鎌倉に武家政権の幕府が置かれました。1859年、小さな漁村だった横浜が開港し、外国人居留地ができて西洋文化の窓口となり、鉄道・ガス灯・新聞など多くの「日本初」が生まれました。1868年に神奈川府（のち県）ができ、1876年に今の県域になりました。
+
+## History & origins
+
+Kanagawa Prefecture consists of the old Sagami Province and the southern part of Musashi. In the Kamakura period the first warrior government had its shogunate at Kamakura in Sagami. In 1859 Yokohama, then a small fishing village, opened as a treaty port; its foreign settlement became Japan's window on the West, and many Japanese 'firsts' such as railways, gas lamps and daily newspapers began here. Kanagawa was created in 1868 and reached its current borders in 1876.
+
+## Historia y orígenes
+
+La prefectura de Kanagawa está formada por la antigua provincia de Sagami y el sur de Musashi. En la época Kamakura, el primer gobierno guerrero tuvo su shogunato en Kamakura, en Sagami. En 1859 Yokohama, entonces un pequeño pueblo pesquero, se abrió como puerto de tratado; su asentamiento extranjero fue la ventana de Japón a Occidente, y aquí nacieron muchos «primeros» japoneses como el ferrocarril, las farolas de gas y los diarios. Kanagawa se creó en 1868 y alcanzó sus fronteras actuales en 1876.

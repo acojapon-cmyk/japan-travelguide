@@ -19,6 +19,18 @@ Volcanoes and hot springs, Edo-period highways and checkpoints, and the stage of
 
 Volcanes y aguas termales, caminos y controles del periodo Edo y escenario de la apertura de Japón. Zonas termales populares a las que se puede ir desde Tokio con una noche o en el día (Hakone está en Kanagawa e Izu en Shizuoka).
 
+## 歴史・成り立ち
+
+箱根は相模国（神奈川県）、伊豆は伊豆国（今の静岡県東部と伊豆諸島）にあたります。伊豆は平安時代末に源頼朝が流された地で、ここから鎌倉幕府の旗揚げが始まりました。江戸時代、箱根には東海道の関所が置かれ「入り鉄砲に出女」を厳しく取り締まりました。明治時代に伊豆は足柄県を経て1876年に静岡県となり、箱根と伊豆は鉄道の開通とともに東京近郊の温泉保養地として発展しました。
+
+## History & origins
+
+Hakone belongs to the old Sagami Province (Kanagawa), and Izu to Izu Province (eastern Shizuoka and the Izu Islands). Izu is where Minamoto no Yoritomo was exiled in the late Heian period, and where he raised the army that led to the Kamakura shogunate. In the Edo period Hakone had a checkpoint on the Tōkaidō that strictly controlled guns coming in and women leaving Edo. In the Meiji era Izu passed through Ashigara Prefecture to become part of Shizuoka in 1876, and with the railways Hakone and Izu grew into hot-spring resorts near Tokyo.
+
+## Historia y orígenes
+
+Hakone pertenece a la antigua provincia de Sagami (Kanagawa), e Izu a la provincia de Izu (este de Shizuoka e islas de Izu). Izu es donde fue desterrado Minamoto no Yoritomo a finales de Heian y donde levantó el ejército que llevó al shogunato de Kamakura. En la época Edo, Hakone tenía un puesto de control en el Tōkaidō que vigilaba la entrada de armas y la salida de mujeres de Edo. En la era Meiji, Izu pasó por la prefectura de Ashigara y en 1876 se integró en Shizuoka, y con el ferrocarril Hakone e Izu se convirtieron en balnearios termales cerca de Tokio.
+
 ## 補足
 
 - 温泉は日本文化の体験として人気ですが、マナーの説明が重要です。入浴前に体を洗う、タオルを湯に入れない、湯船で泳がない、など基本を事前に伝えましょう。

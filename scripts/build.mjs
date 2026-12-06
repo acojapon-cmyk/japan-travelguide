@@ -41,6 +41,8 @@ const rel = f => path.relative(ROOT, f);
 
 // 見出しの言葉から「どの項目の、どの言語か」を判断する
 const TOPICS = [
+  { key: 'origins', ja: '歴史・成り立ち', en: 'History & origins', es: 'Historia y orígenes',
+    match: { ja: /^歴史・成り立ち/, en: /^history (&|and) origins/i, es: /^historia y or[ií]genes/i } },
   { key: 'hist', ja: '歴史・背景', en: 'History & background', es: 'Historia y contexto',
     match: { ja: /^歴史/, en: /^history/i, es: /^historia/i } },
   { key: 'pts', ja: '外国人向けの説明ポイント', en: 'Points to explain to foreign visitors', es: 'Puntos de explicación para visitantes extranjeros',
@@ -366,10 +368,11 @@ for (const r of regions) {
   const body = `${crumbs}
 <div class="head"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120">
 <h1>${t3(r.name)}</h1></div>
-${topicSection(TOPICS[2], r.topics.theme)}
+${topicSection(T.theme, r.topics.theme)}
+${topicSection(T.origins, r.topics.origins)}
 ${subs.length ? `<section><ul class="regions">${subs.map(c => `<li><a href="${up}regions/${c.key}/"><img src="${up}assets/maps/${c.key}.svg" alt="" width="64" height="64"><span class="nm">${t3(c.name)}</span><span class="cnt">${c.spots.length}</span></a></li>`).join('')}</ul></section>` : ''}
 ${r.spots.length ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2><ul class="spots">${r.spots.map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
-${topicSection(TOPICS[3], r.topics.notes)}
+${topicSection(T.notes, r.topics.notes)}
 ${extraSections(r.extra)}`;
   write(`regions/${r.key}/index.html`, layout({ depth: 2, title: `${r.name.ja} | ${r.name.en} | ${r.name.es}`, body, desc: plain(r.topics.theme?.en || '') }));
 }
@@ -384,9 +387,9 @@ for (const r of regions) {
 <div class="head"><a href="${up}regions/${r.key}/"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120"></a>
 <h1>${t3(s.name)}</h1>
 <p class="region">${t3(r.name)}</p>${kidsBadge(s.kids)}</div>
-${topicSection(TOPICS[4], s.topics.sights)}
-${topicSection(TOPICS[0], s.topics.hist)}
-${topicSection(TOPICS[1], s.topics.pts)}
+${topicSection(T.sights, s.topics.sights)}
+${topicSection(T.hist, s.topics.hist)}
+${topicSection(T.pts, s.topics.pts)}
 ${extraSections(s.extra)}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>`;
     write(`spots/${r.key}/${s.slug}/index.html`, layout({ depth: 3, title: `${s.name.ja} | ${s.name.en} | ${s.name.es}`, body, desc: plain(s.topics.hist?.en || '').slice(0, 150) }));

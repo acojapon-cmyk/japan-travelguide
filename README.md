@@ -102,7 +102,7 @@ kids: 子ども・若者              ← 対象の印。「子ども・若者�
 | 岡山 | `okayama` | 広島 | `hiroshima` |
 | 山口 | `yamaguchi` | | |
 
-地域のテーマや補足は `content/regions/` の中のファイルで直せます。書き方はスポットと同じです。
+地域のテーマ・歴史・補足は `content/regions/` の中のファイルで直せます。書き方はスポットと同じです（歴史の見出しは「## 歴史・成り立ち」「## History & origins」「## Historia y orígenes」）。
 地図で色を付ける都道府県は、`prefectures:` の行に「東京都, 神奈川県」のように書きます。
 
 ---
@@ -123,7 +123,7 @@ kids: 子ども・若者              ← 対象の印。「子ども・若者�
 | `content/spots/` | 観光スポット（地域ごとのフォルダに1スポット1ファイル） |
 | `content/onsen/` | 全国の温泉地（1か所1ファイル。`prefectures:` で地図の県を指定） |
 | `content/food/` | 名物料理（地域ごとのフォルダに1品1ファイル。地域の記号は `data/site.json` の foodAreas） |
-| `content/regions/` | 地域の名前・テーマ・補足・地図で色を付ける都道府県 |
+| `content/regions/` | 地域の名前・テーマ・歴史・補足・地図で色を付ける都道府県 |
 | `content/pages/` | 「この資料の使い方」ページの内容 |
 | `docs/` | 新規追加用のひな形 |
 | `data/` | サイト名、地方の分類と色、日本地図のデータ |

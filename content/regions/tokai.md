@@ -19,6 +19,18 @@ The homeland of Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu, Japanese m
 
 Tierra natal de Oda Nobunaga, Toyotomi Hideyoshi y Tokugawa Ieyasu, la manufactura japonesa, Ise Jingū y pueblos de valles de montaña.
 
+## 歴史・成り立ち
+
+東海3県は、旧国名で尾張・三河（愛知）、美濃・飛騨（岐阜）、伊勢・志摩・伊賀・紀伊の一部（三重）にあたります。戦国時代、織田信長（尾張）・豊臣秀吉（尾張）・徳川家康（三河）の「三英傑」がこの地から天下統一へ進みました。関ヶ原の戦い（1600年、美濃）もここです。江戸時代は尾張藩が名古屋城を拠点とし、伊勢神宮への「お伊勢参り」が大流行しました。
+
+## History & origins
+
+The three Tōkai prefectures correspond to Owari and Mikawa (Aichi), Mino and Hida (Gifu), and Ise, Shima, Iga and part of Kii (Mie). In the Warring States period the 'three great unifiers', Oda Nobunaga and Toyotomi Hideyoshi of Owari and Tokugawa Ieyasu of Mikawa, set out from here to unify Japan, and the Battle of Sekigahara (1600) was fought in Mino. In the Edo period the Owari domain ruled from Nagoya Castle, and pilgrimages to Ise Grand Shrine became a national craze.
+
+## Historia y orígenes
+
+Las tres prefecturas de Tōkai corresponden a Owari y Mikawa (Aichi), Mino e Hida (Gifu), e Ise, Shima, Iga y parte de Kii (Mie). En la época de los Estados en guerra, los «tres grandes unificadores», Oda Nobunaga y Toyotomi Hideyoshi de Owari y Tokugawa Ieyasu de Mikawa, partieron de aquí para unificar Japón, y la batalla de Sekigahara (1600) se libró en Mino. En la época Edo el dominio de Owari gobernaba desde el castillo de Nagoya, y las peregrinaciones al santuario de Ise se pusieron de moda en todo el país.
+
 ## 補足
 
 - 東海地方は、戦国の三英傑（信長・秀吉・家康）ゆかりの地が多いのが特徴。歴史の流れで語ると理解しやすい。
