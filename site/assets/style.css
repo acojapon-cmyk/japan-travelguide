@@ -154,3 +154,8 @@ ul.regions.pair { grid-template-columns: 1fr 1fr; }
   ul.regions.pair img { width: 40px; height: 40px; }
   ul.regions.pair .cnt { position: absolute; top: 8px; right: 8px; }
 }
+.offsite { display: flex; flex-wrap: wrap; gap: .4em; margin: .5em 0; }
+.offsite a { display: inline-block; background: var(--c); color: #fff; border-radius: 1em; padding: .2em .9em; text-decoration: none; font-size: .88em; }
+.offsite a span { display: inline; color: #fff; }
+.offsite a .l-en::before, .offsite a .l-es::before { content: " / "; }
+.offsite small { opacity: .85; }

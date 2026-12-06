@@ -334,7 +334,8 @@ function readRestaurants(dir) {
         else if (it && k === '予算') it.budget = v;
         else if (it && k === '予約') it.booking = tri(v);
         else if (it && /^(リンク|Link|Enlace)$/i.test(k)) it.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
-        else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（エリア/予算/予約/日本語/English/Español/リンク）。`);
+        else if (it && /^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(file)} ${n + 1}行目: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
+        else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（エリア/予算/予約/日本語/English/Español/公式サイト/リンク）。`);
       }
     });
     return { key: meta.region || f.replace(/\.md$/, ''), title: { ja: meta.title_ja || 'おすすめレストラン', en: meta.title_en || 'Where to eat', es: meta.title_es || 'Dónde comer' }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, genres };
@@ -751,7 +752,7 @@ if (restaurants.length) {
 <div class="events">${g.items.map(it => {
       const links = it.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/restaurants/${c.key}.md（${it.name.ja}）: スポット「${k}」が見つかりません。`); return ''; } return `<a href="../../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
       const dl = [it.area ? `<dt>${t3(L.area)}</dt><dd>${t3(it.area)}</dd>` : '', it.budget ? `<dt>${t3(L.budget)}</dt><dd class="yen">${esc(it.budget)}</dd>` : '', it.booking ? `<dt>${t3(L.booking)}</dt><dd>${t3(it.booking)}</dd>` : ''].join('');
-      return `<article class="ev rel"><h3>${t3(it.name)}</h3><dl class="rdl">${dl}</dl><div class="evd">${para(it.desc)}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+      return `<article class="ev rel"><h3>${t3(it.name)}</h3><dl class="rdl">${dl}</dl><div class="evd">${para(it.desc)}</div>${(it.urls || []).length ? `<p class="offsite">${it.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })}${it.urls.length > 1 ? ` <small>(${esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, ''))})</small>` : ''} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
     }).join('')}</div></section>`).join('');
     write(`restaurants/${c.key}/index.html`, layout({ depth: 2, title: `${c.title.ja} | ${c.title.en} | ${c.title.es}`, desc: c.title.en, body: `<nav class="crumbs"><a href="../../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a> › <a href="../../regions/${r.key}/">${esc(r.name.ja)}</a></nav>
 <h1>${t3(c.title)}</h1>
