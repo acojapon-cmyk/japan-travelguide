@@ -2,7 +2,7 @@
 name_ja: 山口サビエル記念聖堂（山口市）
 name_en: Yamaguchi Xavier Memorial Church (Yamaguchi City)
 name_es: Iglesia Memorial de Javier en Yamaguchi (Yamaguchi)
-region: chugoku
+region: yamaguchi
 order: 15
 kids: 
 ---

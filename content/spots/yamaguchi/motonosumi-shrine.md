@@ -2,7 +2,7 @@
 name_ja: 元乃隅神社（長門市）
 name_en: Motonosumi Shrine (Nagato City)
 name_es: Santuario Motonosumi (ciudad de Nagato)
-region: chugoku
+region: yamaguchi
 order: 12.5
 kids: 若者・家族
 ---

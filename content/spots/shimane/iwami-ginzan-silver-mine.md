@@ -2,7 +2,7 @@
 name_ja: 石見銀山（島根）
 name_en: Iwami Ginzan Silver Mine (Shimane)
 name_es: Mina de plata de Iwami Ginzan (Shimane)
-region: chugoku
+region: shimane
 order: 4
 kids: 
 ---

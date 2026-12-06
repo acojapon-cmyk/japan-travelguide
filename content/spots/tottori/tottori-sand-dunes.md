@@ -2,7 +2,7 @@
 name_ja: 鳥取砂丘
 name_en: Tottori Sand Dunes
 name_es: Dunas de Tottori
-region: chugoku
+region: tottori
 order: 8
 kids: 子ども・若者
 ---

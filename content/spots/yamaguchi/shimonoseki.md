@@ -2,7 +2,7 @@
 name_ja: 下関（唐戸市場・赤間神宮・関門海峡）
 name_en: Shimonoseki (Karato Market, Akama Shrine, Kanmon Strait)
 name_es: Shimonoseki (mercado Karato, santuario Akama, estrecho de Kanmon)
-region: chugoku
+region: yamaguchi
 order: 12
 kids: 
 ---

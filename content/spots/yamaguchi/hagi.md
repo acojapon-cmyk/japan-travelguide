@@ -2,7 +2,7 @@
 name_ja: 萩（山口）
 name_en: Hagi (Yamaguchi)
 name_es: Hagi (Yamaguchi)
-region: chugoku
+region: yamaguchi
 order: 5
 kids: 
 ---

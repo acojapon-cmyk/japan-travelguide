@@ -98,6 +98,9 @@ kids: 子ども・若者              ← 対象の印。「子ども・若者�
 | 熊本 | `kumamoto` | 大分 | `oita` |
 | 宮崎 | `miyazaki` | 鹿児島 | `kagoshima` |
 | 沖縄 | `okinawa` | | |
+| 鳥取 | `tottori` | 島根 | `shimane` |
+| 岡山 | `okayama` | 広島 | `hiroshima` |
+| 山口 | `yamaguchi` | | |
 
 地域のテーマや補足は `content/regions/` の中のファイルで直せます。書き方はスポットと同じです。
 地図で色を付ける都道府県は、`prefectures:` の行に「東京都, 神奈川県」のように書きます。

@@ -2,7 +2,7 @@
 name_ja: 秋吉台・秋芳洞（山口県美祢市）
 name_en: Akiyoshidai Plateau & Akiyoshidō Cave (Mine, Yamaguchi)
 name_es: Meseta de Akiyoshidai y cueva Akiyoshidō (Mine, Yamaguchi)
-region: chugoku
+region: yamaguchi
 order: 11
 kids: 家族
 ---
