@@ -3,7 +3,7 @@ name_ja: 萩（山口）
 name_en: Hagi (Yamaguchi)
 name_es: Hagi (Yamaguchi)
 region: yamaguchi
-order: 5
+order: 6
 kids: 
 ---
 

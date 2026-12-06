@@ -3,7 +3,7 @@ name_ja: 常栄寺雪舟庭（山口市）
 name_en: Jōeiji Temple Sesshū Garden (Yamaguchi City)
 name_es: Jardín de Sesshū del templo Jōeiji (Yamaguchi)
 region: yamaguchi
-order: 14
+order: 3
 kids: 
 ---
 

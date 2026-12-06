@@ -3,7 +3,7 @@ name_ja: 瑠璃光寺五重塔（山口市・香山公園）
 name_en: Rurikōji Five-Story Pagoda (Yamaguchi City, Kōzan Park)
 name_es: Pagoda de cinco pisos de Rurikōji (Yamaguchi, parque Kōzan)
 region: yamaguchi
-order: 13
+order: 2
 kids: 
 ---
 

@@ -3,7 +3,7 @@ name_ja: 水木しげるロード（鳥取・境港）
 name_en: Mizuki Shigeru Road (Sakaiminato, Tottori)
 name_es: Calle Mizuki Shigeru (Sakaiminato, Tottori)
 region: tottori
-order: 7
+order: 4
 kids: 子ども・若者
 ---
 

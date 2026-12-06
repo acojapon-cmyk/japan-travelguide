@@ -3,7 +3,7 @@ name_ja: 尾道・しまなみ海道
 name_en: Onomichi & the Shimanami Kaidō
 name_es: Onomichi y el Shimanami Kaidō
 region: hiroshima
-order: 9
+order: 8
 kids: 若者
 ---
 

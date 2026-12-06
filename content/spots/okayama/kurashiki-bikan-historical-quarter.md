@@ -3,7 +3,7 @@ name_ja: 倉敷美観地区（岡山）
 name_en: Kurashiki Bikan Historical Quarter (Okayama)
 name_es: Barrio histórico Bikan de Kurashiki (Okayama)
 region: okayama
-order: 6
+order: 4
 kids: 
 ---
 
