@@ -51,6 +51,12 @@ note_es: Elegimos sobre todo locales famosos y con larga historia. Los horarios,
 - Español: El centro comercial principal de Kioto. Desde la comida callejera del mercado Nishiki hasta las plantas de restaurantes de los grandes almacenes y los locales de menús y cafés de las galerías cubiertas, hay de todo de día y de noche, y se puede ir a cubierto los días de lluvia.
 - リンク: kyoto/nishiki-market
 
+### 新京極商店街 / Shinkyōgoku shopping street / Calle comercial Shinkyōgoku
+- 日本語: 四条通と三条通を結ぶアーケードの商店街で、明治時代の1872年に作られました。となりの寺町通の商店街と並び、修学旅行生や若い人に人気。定食・ラーメン・お好み焼き・甘味・食べ歩きなど手頃な店とおみやげ屋が多く、通りの中に誓願寺などのお寺もあります。南の端は錦市場のすぐそばです。
+- English: A covered shopping street linking Shijō-dōri and Sanjō-dōri, created in 1872 in the Meiji era. Running alongside the Teramachi arcade, it is popular with school-trip students and young people, full of affordable set-meal, ramen, okonomiyaki, sweets and street-food shops plus souvenir stores, with temples such as Seigan-ji along the way. Its south end is right next to Nishiki Market.
+- Español: Una calle comercial cubierta que une Shijō-dōri y Sanjō-dōri, creada en 1872, en la era Meiji. Paralela a la galería de Teramachi, es popular entre estudiantes en viaje escolar y jóvenes, con muchos locales asequibles de menús, ramen, okonomiyaki, dulces y comida callejera, además de tiendas de recuerdos y templos como Seigan-ji. Su extremo sur está junto al mercado Nishiki.
+- リンク: kyoto/nishiki-market
+
 ### 京都駅周辺 / Around Kyoto Station / Alrededor de la estación de Kioto
 - 日本語: 駅ビル上階のレストラン街、地下街ポルタ、駅前の大型店などに、京料理から洋食・ラーメン・お好み焼きまで集まっています。駅ビル10階には全国の有名ラーメン店が並ぶ「京都拉麺小路」もあります。到着直後や帰りの新幹線の前に便利です。
 - English: The station building's upper-floor restaurant arcade, the Porta underground mall and the big stores nearby gather everything from Kyoto cuisine to yōshoku, ramen and okonomiyaki; the station building also has "Kyoto Ramen Kōji" with ramen shops from around Japan. Handy on arrival or before your shinkansen home.
