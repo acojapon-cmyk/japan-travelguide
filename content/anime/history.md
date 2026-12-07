@@ -2,9 +2,9 @@
 title_ja: 日本のアニメ史
 title_en: History of Japanese Anime
 title_es: Historia del anime japonés
-note_ja: 「男子向け・女子向け・男女とも」は、もともと主にどちらに向けて作られたかの目安です。今ではどの作品も男女問わず楽しまれています。「海外で人気」の印がある作品には、特に人気の国・地域を書きました。日本の歴史に残る代表的なアニメを、年代ごとに古い順に並べました。年は最初のテレビ放送・映画公開の年です。興行収入などの数字は記事を書いた時点のものです。
-note_en: "For boys / For girls / For all" shows who each work was originally aimed at; today all of them are enjoyed by everyone. Works marked "Popular abroad" list the countries and regions where they are especially loved. Landmark Japanese anime, listed by decade in chronological order. Years are the first TV broadcast or film release. Box-office figures are as of writing.
-note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida originalmente cada obra; hoy todas las disfruta todo el mundo. Las obras marcadas como "Popular en el extranjero" indican los países y regiones donde son especialmente queridas. Animes japoneses emblemáticos, ordenados por décadas de forma cronológica. El año es el de la primera emisión en TV o el estreno en cine. Las cifras de taquilla son las del momento de redactar.
+note_ja: 「男子向け・女子向け・男女とも」は、もともと主にどちらに向けて作られたかの目安です。今ではどの作品も男女問わず楽しまれています。「海外で人気」の印がある作品には、特に人気の国・地域を書きました。日本の歴史に残る代表的なアニメを、新しい年代から古い順に並べました。年は最初のテレビ放送・映画公開の年です。興行収入などの数字は記事を書いた時点のものです。
+note_en: "For boys / For girls / For all" shows who each work was originally aimed at; today all of them are enjoyed by everyone. Works marked "Popular abroad" list the countries and regions where they are especially loved. Landmark Japanese anime, listed by decade from newest to oldest. Years are the first TV broadcast or film release. Box-office figures are as of writing.
+note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida originalmente cada obra; hoy todas las disfruta todo el mundo. Las obras marcadas como "Popular en el extranjero" indican los países y regiones donde son especialmente queridas. Animes japoneses emblemáticos, ordenados por décadas de la más reciente a la más antigua. El año es el de la primera emisión en TV o el estreno en cine. Las cifras de taquilla son las del momento de redactar.
 ---
 
 <!--

@@ -176,3 +176,9 @@ p.tags .tag { margin: 0; }
 .tag.t-abroad { background: #2e7d32; color: #fff; }
 .ev.aw .abroad { background: #f1f8e9; border-left: 4px solid #7cb342; border-radius: 6px; padding: .35em .6em; margin: .3em 0 .5em; font-size: .9em; }
 .ev.aw .abroad p { margin: .1em 0; }
+
+/* 宮崎駿ページへのボタン・別枠 */
+.animelinks { margin: .6em 0 .8em; }
+.animelinks a.btn { display: inline-block; background: #2e7d32; color: #fff; border-radius: 999px; padding: .45em 1em; font-weight: 700; text-decoration: none; }
+.animelinks a.btn .l-en, .animelinks a.btn .l-es { display: none; }
+.era.anime.extra { border: 2px dashed var(--c); border-radius: 12px; padding: .6em; background: #fafafa; }
