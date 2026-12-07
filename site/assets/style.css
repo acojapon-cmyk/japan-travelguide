@@ -206,3 +206,10 @@ p.tags .tag { margin: 0; }
 .erapn a{background:var(--c);color:#fff;border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:700;text-decoration:none}
 .erapn a span{color:#fff}.erapn a .l-en,.erapn a .l-es{display:none}
 .erasum{background:#fff;border:1px solid #e3ddd5;border-top:0;border-radius:0 0 10px 10px;padding:4px 12px 8px}
+.erakey{margin:14px 4px 6px;font-size:1rem;color:var(--c)}.erakey span{color:var(--c)}.erakey .l-en,.erakey .l-es{font-size:.8rem;font-weight:400}.erakey .l-en::before,.erakey .l-es::before{content:" / "}
+.erafull{margin:8px 4px 0}.erafull a{color:var(--c);font-weight:700}.erafull span{display:inline}.erafull .l-en::before,.erafull .l-es::before{content:" / ";font-weight:400}
+.keyev{list-style:none;margin:0 4px;padding:0}
+.keyev li{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid #eee7dc}
+.keyev li b{flex:0 0 3.6em;color:var(--c);font-size:.9rem}
+.keyev li>span{flex:1;font-size:.9rem;line-height:1.45}
+.keyev li>span span{display:block}.keyev .l-en,.keyev .l-es{font-size:.78rem;color:var(--sub)}
