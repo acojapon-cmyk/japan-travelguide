@@ -361,7 +361,7 @@ function readAnime(file, def) {
     if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { era = { name: tri(x[1]), desc: {}, works: [] }; eras.push(era); w = null; }
     else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
       if (!era) { errors.push(`${rel(file)} ${n + 1}行目: 「## 年代」より前に「###」があります。`); return; }
-      w = { name: tri(x[1]), desc: {}, links: [] }; era.works.push(w);
+      w = { name: tri(x[1]), desc: {}, links: [], awards: [] }; era.works.push(w);
     } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && era) {
       const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
       if (lk) (w || era).desc[lk] = v;
@@ -370,8 +370,10 @@ function readAnime(file, def) {
       else if (w && k === '対象') w.target = v;
       else if (w && k === '制作') w.studio = tri(v);
       else if (w && k === '海外') w.abroad = tri(v);
+      else if (w && k === '監督') w.director = tri(v);
+      else if (w && k === '受賞') w.awards.push(tri(v));
       else if (w && /^(リンク|Link|Enlace)$/i.test(k)) w.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
-      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（年/種類/対象/制作/海外/日本語/English/Español/リンク）。`);
+      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（年/種類/対象/制作/監督/受賞/海外/日本語/English/Español/リンク）。`);
     }
   });
   // 並び順: 新しい年代が上（ユーザー要望）。「別枠」で始まる見出しは常に最後。各年代の中も新しい順。
@@ -385,10 +387,13 @@ function readAnime(file, def) {
     if (!/^https?:\/\//.test(url || '')) errors.push(`${rel(file)}: ${k} のURLが正しくありません（名前 | https://… | 説明）。`);
     return { name: tri(nm), url, desc: d ? tri(d) : {} };
   });
-  return { officials, file: rel(file), title: { ja: meta.title_ja || def.ja, en: meta.title_en || def.en, es: meta.title_es || def.es }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, eras: sorted };
+  return { kind: meta.kind || 'anime', officials, file: rel(file), title: { ja: meta.title_ja || def.ja, en: meta.title_en || def.en, es: meta.title_es || def.es }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, eras: sorted };
 }
 const anime = readAnime(path.join(ROOT, 'content/anime/history.md'), { ja: '日本のアニメ史', en: 'History of Japanese Anime', es: 'Historia del anime japonés' });
 const miyazaki = readAnime(path.join(ROOT, 'content/anime/miyazaki.md'), { ja: '宮崎駿とジブリのアニメ', en: 'Miyazaki Hayao and Studio Ghibli', es: 'Miyazaki Hayao y Studio Ghibli' });
+// 日本の映画史（実写）: content/film/history.md（アニメ史と同じ書き方＋「- 監督:」「- 受賞:」）
+const film = readAnime(path.join(ROOT, 'content/film/history.md'), { ja: '日本の映画史', en: 'History of Japanese Cinema', es: 'Historia del cine japonés' });
+if (film) film.kind = 'film';
 
 // ---------- 地図 ----------
 const areaColor = Object.fromEntries(site.areas.map(a => [a.key, a.color]));
@@ -569,6 +574,7 @@ ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" w
 ${religion ? `<li><a href="religion/"><img src="assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
 ${anime ? `<li><a href="anime/"><img src="assets/maps/anime.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(anime.title)}</span><span class="cnt">${anime.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${miyazaki ? `<li><a href="anime/miyazaki/"><img src="assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
+${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(film.title)}</span><span class="cnt">${film.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 </ul></section>
 </div>
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
@@ -815,10 +821,12 @@ ${secs}` }));
 function animePage(anime, out, depth, crumbs, extraTop) {
   const up = '../'.repeat(depth);
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
-  if (depth === 1) write('assets/maps/anime.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="8" y="16" width="48" height="34" rx="5" fill="#1e88e5"/><rect x="12" y="20" width="40" height="26" rx="3" fill="#e3f2fd"/><path d="M27 26 L40 33 L27 40 Z" fill="#d23c2f"/><path d="M24 16 L18 8 M40 16 L46 8" stroke="#555" stroke-width="3" stroke-linecap="round"/><rect x="20" y="50" width="24" height="4" rx="2" fill="#555"/></svg>');
+  if (depth === 1 && anime.kind !== 'film') write('assets/maps/anime.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="8" y="16" width="48" height="34" rx="5" fill="#1e88e5"/><rect x="12" y="20" width="40" height="26" rx="3" fill="#e3f2fd"/><path d="M27 26 L40 33 L27 40 Z" fill="#d23c2f"/><path d="M24 16 L18 8 M40 16 L46 8" stroke="#555" stroke-width="3" stroke-linecap="round"/><rect x="20" y="50" width="24" height="4" rx="2" fill="#555"/></svg>');
   const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
-  const TY = { 'テレビ': { k: 'tv', ja: 'テレビ', en: 'TV', es: 'TV' }, '映画': { k: 'film', ja: '映画', en: 'Film', es: 'Cine' }, 'その他': { k: 'other', ja: 'その他', en: 'Other', es: 'Otro' } };
+  const isFilm = anime.kind === 'film';
+  const TY = isFilm ? { '時代劇': { k: 'jidai', ja: '時代劇', en: 'Period drama', es: 'Drama de época' }, '現代劇': { k: 'gendai', ja: '現代劇', en: 'Contemporary drama', es: 'Drama contemporáneo' }, '怪獣・特撮': { k: 'kaiju', ja: '怪獣・特撮', en: 'Kaiju & special effects', es: 'Kaiju y efectos especiales' }, 'ホラー': { k: 'horror', ja: 'ホラー', en: 'Horror', es: 'Terror' }, '記録映画': { k: 'docu', ja: '記録映画', en: 'Documentary', es: 'Documental' } } : { 'テレビ': { k: 'tv', ja: 'テレビ', en: 'TV', es: 'TV' }, '映画': { k: 'film', ja: '映画', en: 'Film', es: 'Cine' }, 'その他': { k: 'other', ja: 'その他', en: 'Other', es: 'Otro' } };
   const TG = { '男子': { k: 'boys', ja: '男子向け', en: 'For boys', es: 'Para chicos' }, '女子': { k: 'girls', ja: '女子向け', en: 'For girls', es: 'Para chicas' }, '両方': { k: 'all', ja: '男女とも', en: 'For all', es: 'Para todos' } };
+  const FEST = [{ k: 'oscar', re: /アカデミー賞/, ja: 'アカデミー賞', en: 'Academy Awards', es: 'Premios Óscar' }, { k: 'cannes', re: /カンヌ/, ja: 'カンヌ', en: 'Cannes', es: 'Cannes' }, { k: 'venice', re: /ヴェネツィア/, ja: 'ヴェネツィア', en: 'Venice', es: 'Venecia' }, { k: 'berlin', re: /ベルリン/, ja: 'ベルリン', en: 'Berlin', es: 'Berlín' }, { k: 'otherfest', re: /^(?!.*(アカデミー賞|カンヌ|ヴェネツィア|ベルリン)).*(映画祭|英国アカデミー|ゴールデングローブ)/, ja: 'その他の国際賞', en: 'Other international awards', es: 'Otros premios internacionales' }];
   const ACOL = ['#6d4c41', '#d23c2f', '#ef6c00', '#f9a825', '#43a047', '#1e88e5', '#5c6bc0', '#8e24aa'];
   const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
   const tag = (o, cls) => `<em class="tag ${cls}" title="${esc(o.en + ' / ' + o.es)}">${esc(o.ja)}</em>`;
@@ -826,10 +834,10 @@ function animePage(anime, out, depth, crumbs, extraTop) {
   const eras = anime.eras.map((e, i) => `<section class="era month anime${e.extra ? ' extra' : ''}" id="a${i + 1}" style="--c:${ACOL[e.ci % ACOL.length]}"><div class="erahead"><h2>${t3(e.name)}</h2></div><div class="evd">${para(e.desc)}</div>
 <div class="events">${e.works.map(w => {
     const ty = TY[w.type], tg = TG[w.target];
-    if (w.type && !ty) errors.push(`${anime.file}（${w.name.ja}）: 種類「${w.type}」は使えません（テレビ・映画・その他）。`);
+    if (w.type && !ty) errors.push(`${anime.file}（${w.name.ja}）: 種類「${w.type}」は使えません（${Object.keys(TY).join('・')}）。`);
     if (w.target && !tg) errors.push(`${anime.file}（${w.name.ja}）: 対象「${w.target}」は使えません（男子・女子・両方）。`);
     const links = w.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${anime.file}（${w.name.ja}）: スポット「${k}」が見つかりません。`); return ''; } return `<a href="${up}spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
-    return `<article class="ev aw"><h3>${w.year ? `<span class="yr">${esc(w.year)}</span>` : ''}${t3(w.name.es === w.name.en ? { ja: w.name.ja, en: w.name.en } : w.name)}</h3><p class="tags">${ty ? tag(ty, 't-' + ty.k) : ''}${tg ? tag(tg, 't-' + tg.k) : ''}${w.abroad ? tag({ ja: '海外で人気', en: 'Popular abroad', es: 'Popular en el extranjero' }, 't-abroad') : ''}</p>${w.studio ? `<p class="studio">${esc(w.studio.ja)}${w.studio.en && w.studio.en !== w.studio.ja ? ` <span lang="en">/ ${esc(w.studio.en)}</span>` : ''}</p>` : ''}${w.abroad ? `<div class="abroad">${para({ ja: '🌍 人気の国・地域：' + w.abroad.ja, en: '🌍 Popular in: ' + w.abroad.en, es: '🌍 Popular en: ' + w.abroad.es })}</div>` : ''}<div class="evd">${para(w.desc)}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+    return `<article class="ev aw"><h3>${w.year ? `<span class="yr">${esc(w.year)}</span>` : ''}${t3(w.name.es === w.name.en ? { ja: w.name.ja, en: w.name.en } : w.name)}</h3><p class="tags">${ty ? tag(ty, 't-' + ty.k) : ''}${tg ? tag(tg, 't-' + tg.k) : ''}${w.abroad ? tag({ ja: '海外で人気', en: 'Popular abroad', es: 'Popular en el extranjero' }, 't-abroad') : ''}${FEST.filter(f => w.awards.some(a => f.re.test(a.ja))).map(f => tag(f, 't-fest t-' + f.k)).join('')}</p>${w.director ? `<p class="studio">🎬 ${esc(w.director.ja)}${w.director.en && w.director.en !== w.director.ja ? ` <span lang="en">/ ${esc(w.director.en)}</span>` : ''}</p>` : ''}${w.studio ? `<p class="studio">${esc(w.studio.ja)}${w.studio.en && w.studio.en !== w.studio.ja ? ` <span lang="en">/ ${esc(w.studio.en)}</span>` : ''}</p>` : ''}${w.awards.length ? `<div class="awards">${w.awards.map(a => `<p>🏆 <span lang="ja">${inline(a.ja)}</span>${a.en !== a.ja ? `<br><span lang="en" class="sub">${inline(a.en)}</span>` : ''}${a.es !== a.en ? `<br><span lang="es" class="sub">${inline(a.es)}</span>` : ''}</p>`).join('')}</div>` : ''}${w.abroad ? `<div class="abroad">${para({ ja: '🌍 人気の国・地域：' + w.abroad.ja, en: '🌍 Popular in: ' + w.abroad.en, es: '🌍 Popular en: ' + w.abroad.es })}</div>` : ''}<div class="evd">${para(w.desc)}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
   }).join('')}</div></section>`).join('');
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
   write(out, layout({ depth, title: `${anime.title.ja} | ${anime.title.en} | ${anime.title.es}`, desc: anime.title.en, body: `<nav class="crumbs"><a href="${up}">${home}</a>${crumbs}</nav>
@@ -837,14 +845,19 @@ function animePage(anime, out, depth, crumbs, extraTop) {
 ${extraTop}
 ${anime.officials.length ? `<section class="officials"><h2>${t3({ ja: '公式サイト', en: 'Official websites', es: 'Sitios oficiales' })}</h2>${anime.officials.map(o => `<article class="ev aw"><h3>${t3(o.name)}</h3><div class="evd">${para(o.desc)}</div><p class="offsite" style="--c:#2e7d32"><a href="${esc(o.url)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a></p></article>`).join('')}</section>` : ''}
 ${anime.note.ja ? `<div class="small legend">${para(anime.note)}</div>` : ''}
-<p class="small legend tags">${tag(TY['テレビ'], 't-tv')}${tag(TY['映画'], 't-film')}　${tag(TG['男子'], 't-boys')}${tag(TG['女子'], 't-girls')}${tag(TG['両方'], 't-all')}</p>
+<p class="small legend tags">${isFilm ? Object.values(TY).map(t => tag(t, 't-' + t.k)).join('') + '　' + FEST.map(f => tag(f, 't-fest t-' + f.k)).join('') : `${tag(TY['テレビ'], 't-tv')}${tag(TY['映画'], 't-film')}　${tag(TG['男子'], 't-boys')}${tag(TG['女子'], 't-girls')}${tag(TG['両方'], 't-all')}`}</p>
 <nav class="eranav">${nav}</nav>
 ${eras}` }));
 }
-if (anime) animePage(anime, 'anime/index.html', 1, '', miyazaki ? `<p class="animelinks"><a class="btn" href="miyazaki/">${t3(miyazaki.title)} →</a></p>` : '');
+if (anime) animePage(anime, 'anime/index.html', 1, '', (miyazaki || film) ? `<p class="animelinks">${miyazaki ? `<a class="btn" href="miyazaki/">${t3(miyazaki.title)} →</a>` : ''}${film ? ` <a class="btn" href="../film/">${t3(film.title)} →</a>` : ''}</p>` : '');
 if (miyazaki) {
   write('assets/maps/ghibli.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M4 50 Q20 40 32 46 T60 44 L60 60 L4 60 Z" fill="#7cb342"/><circle cx="48" cy="14" r="6" fill="#f9a825"/><path d="M8 30 Q20 18 34 24 L44 21 L38 28 Q24 32 8 30 Z" fill="#1e88e5"/><path d="M22 26 L16 16 L28 23 Z" fill="#90caf9"/><ellipse cx="22" cy="44" rx="7" ry="9" fill="#78909c"/><ellipse cx="22" cy="47" rx="4.5" ry="5" fill="#eceff1"/><circle cx="19.5" cy="40" r="1.3" fill="#263238"/><circle cx="24.5" cy="40" r="1.3" fill="#263238"/><path d="M17 36 L16 31 M27 36 L28 31" stroke="#78909c" stroke-width="2.5" stroke-linecap="round"/></svg>');
   animePage(miyazaki, 'anime/miyazaki/index.html', 2, anime ? ` › <a href="../">${esc(anime.title.ja)}</a>` : '', '');
+}
+
+if (film) {
+  write('assets/maps/film.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="8" y="26" width="48" height="30" rx="3" fill="#37474f"/><path d="M8 18 L54 8 L56 16 L10 26 Z" fill="#37474f"/><path d="M15 16.5 L21 22 M25 14.3 L31 19.8 M35 12.1 L41 17.6 M45 9.9 L51 15.4" stroke="#fff" stroke-width="3.5"/><rect x="14" y="33" width="36" height="4" rx="2" fill="#f9a825"/><rect x="14" y="42" width="24" height="4" rx="2" fill="#eceff1"/><circle cx="46" cy="47" r="5" fill="#d23c2f"/></svg>');
+  animePage(film, 'film/index.html', 1, '', anime ? `<p class="animelinks"><a class="btn" href="../anime/">${t3(anime.title)} →</a>${miyazaki ? ` <a class="btn" href="../anime/miyazaki/">${t3(miyazaki.title)} →</a>` : ''}</p>` : '');
 }
 
 // 使い方ページ

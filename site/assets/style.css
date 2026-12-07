@@ -185,3 +185,15 @@ p.tags .tag { margin: 0; }
 .officials { margin: .8em 0 1em; }
 .officials h2 { font-size: 1.1em; margin: .3em 0; }
 .officials .ev.aw { border-left: 4px solid #2e7d32; }
+
+/* 日本の映画史 */
+.tag.t-jidai { background: #6d4c41; color: #fff; }
+.tag.t-gendai { background: #00897b; color: #fff; }
+.tag.t-kaiju { background: #455a64; color: #fff; }
+.tag.t-horror { background: #4a148c; color: #fff; }
+.tag.t-docu { background: #7cb342; color: #fff; }
+.tag.t-fest { background: #fff8e1; color: #6d4c00; border: 1px solid #f9a825; }
+.tag.t-oscar { background: #c49a00; color: #fff; border-color: #c49a00; }
+.ev.aw .awards { background: #fffde7; border-left: 4px solid #f9a825; border-radius: 6px; padding: .35em .6em; margin: .3em 0 .5em; font-size: .9em; }
+.ev.aw .awards p { margin: .15em 0; }
+.ev.aw .awards .sub { color: var(--sub); font-size: .92em; }
