@@ -731,9 +731,12 @@ if (timeline) {
   const head = `<tr><th>${t3({ ja: '年', en: 'Year', es: 'Año' })}</th><th>${t3({ ja: '日本の出来事', en: 'Japan', es: 'Japón' })}</th><th class="w">${t3({ ja: '世界の主な出来事', en: 'World', es: 'Mundo' })}</th></tr>`;
   const MORE = { ja: 'この時代をくわしく', en: 'More', es: 'Más' };
   const pageOf = e => eraPages.find(p => p.era === e.name.ja);
+  // 時代別ページがある時代は、年表ページでは年ごとの項目の代わりに、その時代のページの「概要」の最初の段落をサマリーとして出す（ユーザー要望 2026-12-07）。年ごとの項目は時代のページの「年表で見る」に出る。
+  const eraSummary = p => { const ov = p.sections.find(s => /^概要/.test(s.title.ja)) || p.sections[0]; if (!ov) return ''; const o = {}; for (const l of LANGS) if (ov.text[l]) o[l] = ov.text[l].split(/\n\s*\n/)[0]; return `<div class="erasum">${langBlocks(o)}</div>`; };
   const table = e => `<table class="tl"><thead>${head}</thead><tbody>${e.rows.map(r => `<tr${r.cat ? ` class="cat-${CAT[r.cat]?.key || 'other'}"` : ''}><th class="y">${cell(r.year)}${r.cat ? `<em class="tag" title="${esc(CAT[r.cat] ? CAT[r.cat].en + ' / ' + CAT[r.cat].es : r.cat)}">${esc(r.cat)}</em>` : ''}</th><td>${cell(r.jp)}</td><td class="w">${cell(r.w)}</td></tr>`).join('')}</tbody></table>`;
+  // 時代別ページがある時代は、年ごとの項目を年表ページに出さず、その時代のページの「年表で見る」にだけ出す（ユーザー要望 2026-12-07）
   const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}" style="--c:${col(i)}"><div class="erahead"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}${pageOf(e) ? `<p class="eramore"><a href="${pageOf(e).key}/">${t3(MORE)} →</a></p>` : ''}</div>
-${table(e)}</section>`).join('');
+${pageOf(e) ? eraSummary(pageOf(e)) : table(e)}</section>`).join('');
   // 時代別の詳しいページ
   const withPage = timeline.eras.map((e, i) => ({ e, i, p: pageOf(e) })).filter(x => x.p);
   const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
