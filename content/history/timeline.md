@@ -9,7 +9,8 @@ title_es: Cronología de la historia de Japón
 ・「## 時代名（日本語） / 英語 / スペイン語」で時代の見出し。
 ・その下の「期間: 日本語 / 英語 / スペイン語」が時代の年代。
 ・「### 年」で1行（年は日本語・英語・スペイン語に共通。「約3万8000年前」のような文字も可）。
-・「- 主要: はい」と書いた行は、時代別ページがある時代でも年表ページに「主な出来事」として出ます。
+・「- 要点: 短い一文 / English / Español」を書いた行は、時代別ページがある時代でも年表ページに
+  「主な出来事」として1行で出ます（年を変えたいときは「- 要点: 1221 | 一文 / … / …」）。
 ・「- 分類: 経済」「- 分類: 社会」と書くと、年の下に色付きの小さな札が付きます（省略可）。
 ・行の中に「- 日本:」「- Japan:」「- Japón:」で日本の出来事、
   「- 世界:」「- World:」「- Mundo:」で同じころの世界の主な出来事（なければ省略可）。
@@ -135,7 +136,7 @@ title_es: Cronología de la historia de Japón
 期間: 710〜794 / 710–794 / 710–794
 
 ### 710
-- 主要: はい
+- 要点: 平城京（奈良）に都を移す / The capital moves to Heijō-kyō (Nara) / La capital se traslada a Heijō-kyō (Nara)
 - 日本: 元明天皇が都を平城京（奈良）に移す。唐の都・長安をまねた碁盤の目の都で、約10万人が暮らしたとされる。712年に『古事記』、720年に『日本書紀』ができ、国の成り立ちが歴史書にまとめられる。
 - Japan: Empress Genmei moves the capital to Heijō-kyō (Nara), a grid city modeled on the Tang capital Chang'an, with perhaps 100,000 residents. The Kojiki (712) and Nihon Shoki (720) record the origins of the state.
 - Japón: La emperatriz Genmei traslada la capital a Heijō-kyō (Nara), una ciudad en cuadrícula inspirada en Chang'an, la capital Tang, con quizá 100.000 habitantes. El Kojiki (712) y el Nihon Shoki (720) narran los orígenes del Estado.
@@ -160,7 +161,6 @@ title_es: Cronología de la historia de Japón
 - Mundo: 726: el Imperio bizantino prohíbe las imágenes religiosas (iconoclasia).
 
 ### 740・741
-- 主要: はい
 - 日本: 九州で藤原広嗣の乱。疫病（天然痘）や反乱が続くなか、聖武天皇は恭仁京・難波京・紫香楽宮と都を転々とする。741年、仏教の力で国を守ろうと、全国に国分寺・国分尼寺を建てるよう命じる。
 - Japan: Fujiwara no Hirotsugu rebels in Kyushu. Amid smallpox epidemics and unrest, Emperor Shōmu moves the capital several times (Kuni, Naniwa, Shigaraki). In 741 he orders a state temple and nunnery (kokubunji) in every province to protect the nation through Buddhism.
 - Japón: Fujiwara no Hirotsugu se rebela en Kyushu. Entre epidemias de viruela y revueltas, el emperador Shōmu cambia varias veces de capital (Kuni, Naniwa, Shigaraki). En 741 ordena construir un templo y un convento estatal (kokubunji) en cada provincia para proteger el país con el budismo.
@@ -169,7 +169,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 750: los abasíes derrocan al califato omeya.
 
 ### 743
-- 主要: はい
+- 要点: 墾田永年私財法。荘園が広がるもとに / New land may be owned privately, the origin of private estates / Se permite poseer tierras nuevas, origen de los dominios privados
 - 分類: 経済
 - 日本: 墾田永年私財法。723年の三世一身法（3代までの私有）に続き、開いた土地をいつまでも私有できるようになる。公地公民の仕組みがくずれ、貴族や寺社の私有地＝荘園が広がるもとになる。同じ年、聖武天皇が大仏をつくる詔を出す。
 - Japan: Following the 723 law allowing new fields to be held for three generations, a law now lets cleared land be owned permanently. The state-owned land system weakens, and private estates (shōen) of nobles and temples spread. The same year, Emperor Shōmu decrees the making of a Great Buddha.
@@ -179,7 +179,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 756: se funda el Emirato omeya de Córdoba en la península ibérica.
 
 ### 752
-- 主要: はい
+- 要点: 東大寺の大仏が完成 / The Great Buddha of Tōdai-ji is consecrated / Se consagra el Gran Buda del Tōdai-ji
 - 日本: 東大寺の大仏（盧舎那仏）の開眼供養。インドの僧も招かれた国際的な式典だった。754年、5度の失敗と失明を乗りこえた唐の僧・鑑真が奈良に着き、正式な戒律を伝える。759年に唐招提寺を開く。
 - Japan: The Great Buddha (Vairocana) of Tōdai-ji is consecrated in an international ceremony led by an Indian monk. In 754 the Chinese monk Jianzhen (Ganjin), who reached Japan after five failed voyages and losing his sight, arrives in Nara to teach the monastic precepts; he founds Tōshōdai-ji in 759.
 - Japón: Se consagra el Gran Buda (Vairocana) del Tōdai-ji en una ceremonia internacional dirigida por un monje indio. En 754 el monje chino Jianzhen (Ganjin), que llegó a Japón tras cinco intentos fallidos y quedar ciego, llega a Nara para transmitir los preceptos monásticos; en 759 funda el Tōshōdai-ji.
@@ -196,6 +196,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 755: la rebelión de An Lushan debilita a la China Tang.
 
 ### 759ごろ / c. 759 / c. 759
+- 要点: 759 | 『万葉集』がまとまる / The Man'yōshū poetry anthology is compiled / Se compila la antología poética Man'yōshū
 - 日本: 日本最古の歌集『万葉集』がまとまる（最後の歌が759年）。天皇から防人（さきもり）・農民まで約4500首を収め、大伴家持が編集に深く関わったとされる。漢字の音で日本語を書く「万葉仮名」が使われた。
 - Japan: The Man'yōshū, Japan's oldest poetry anthology (its last poem dates from 759), is compiled, probably with Ōtomo no Yakamochi as a key editor. Its some 4,500 poems by emperors, frontier guards and farmers are written in man'yōgana, Chinese characters used for their sounds.
 - Japón: Se compila el Man'yōshū, la antología poética más antigua de Japón (su último poema es de 759), probablemente con Ōtomo no Yakamochi como editor principal. Sus unos 4.500 poemas de emperadores, guardias fronterizos y campesinos se escriben en man'yōgana, caracteres chinos usados por su sonido.
@@ -212,7 +213,6 @@ title_es: Cronología de la historia de Japón
 - Mundo: 768: Carlomagno se convierte en rey de los francos.
 
 ### 784
-- 主要: はい
 - 日本: 桓武天皇が奈良の大寺院から離れるため、都を長岡京（京都府）に移す。しかし造営責任者・藤原種継の暗殺や洪水・疫病が続き、10年で再び遷都することになる。
 - Japan: To distance the court from Nara's powerful temples, Emperor Kanmu moves the capital to Nagaoka-kyō (Kyoto Prefecture). But the murder of its builder Fujiwara no Tanetsugu, floods and epidemics lead to another move within ten years.
 - Japón: Para alejar la corte de los poderosos templos de Nara, el emperador Kanmu traslada la capital a Nagaoka-kyō (prefectura de Kioto). Pero el asesinato de su constructor, Fujiwara no Tanetsugu, las inundaciones y las epidemias obligan a otro traslado en menos de diez años.
@@ -224,7 +224,7 @@ title_es: Cronología de la historia de Japón
 期間: 794〜1185ごろ / 794 – c. 1185 / 794 – c. 1185
 
 ### 794
-- 主要: はい
+- 要点: 平安京（京都）に都を移す / The capital moves to Heian-kyō (Kyoto) / La capital se traslada a Heian-kyō (Kioto)
 - 日本: 桓武天皇が都を平安京（京都）に移す。以後、明治時代まで約1000年にわたり京都が都となる。奈良の寺院が新しい都に移ることは許されなかった。
 - Japan: Emperor Kanmu moves the capital to Heian-kyō (Kyoto), which remains the capital for about 1,000 years until the Meiji era. The Nara temples are not allowed to move to the new city.
 - Japón: El emperador Kanmu traslada la capital a Heian-kyō (Kioto), que seguirá siendo la capital unos 1.000 años, hasta la era Meiji. A los templos de Nara no se les permite trasladarse a la nueva ciudad.
@@ -241,7 +241,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 802: Jayavarman II funda el imperio de Angkor (jemer) en Camboya.
 
 ### 805・806
-- 主要: はい
+- 要点: 最澄が天台宗、空海が真言宗を開く / Saichō founds Tendai and Kūkai founds Shingon Buddhism / Saichō funda el Tendai y Kūkai el Shingon
 - 日本: 唐で学んだ最澄が比叡山で天台宗を、空海が真言宗を開く。空海は816年に高野山を開き、823年に京都の東寺を任される。山の中で修行する密教が貴族に広まり、神と仏をあわせて信じる神仏習合も進む。
 - Japan: After studying in Tang China, Saichō founds Tendai Buddhism on Mount Hiei and Kūkai founds Shingon. Kūkai opens Mount Kōya in 816 and is given Tō-ji in Kyoto in 823. Esoteric Buddhism with mountain training spreads among nobles, and Shinto gods and Buddhas are increasingly worshipped together.
 - Japón: Tras estudiar en la China Tang, Saichō funda el budismo Tendai en el monte Hiei y Kūkai funda el Shingon. Kūkai abre el monte Kōya en 816 y recibe el Tō-ji de Kioto en 823. El budismo esotérico, con prácticas en las montañas, se difunde entre los nobles, y los dioses sintoístas y los budas se veneran cada vez más juntos.
@@ -258,7 +258,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 843: el Tratado de Verdún divide el reino franco en tres, origen de Francia, Alemania e Italia.
 
 ### 894
-- 主要: はい
+- 要点: 遣唐使を停止。日本風の国風文化・かな文字へ / Missions to Tang China end; Japanese culture and kana script flourish / Terminan las misiones a China; florecen la cultura japonesa y el kana
 - 日本: 菅原道真の提案で遣唐使が停止される。唐の文化をもとに、日本の風土に合った「国風文化」が育つ。漢字をくずした「ひらがな」、一部をとった「カタカナ」が広まり、寝殿造の屋敷や十二単もこのころの文化。
 - Japan: On Sugawara no Michizane's advice, missions to Tang China end. Building on Chinese models, a distinctly Japanese "national culture" grows: hiragana and katakana scripts spread, along with shinden-style mansions and the layered jūnihitoe robes.
 - Japón: Por consejo de Sugawara no Michizane terminan las misiones a la China Tang. Sobre la base china crece una «cultura nacional» propiamente japonesa: se difunden los silabarios hiragana y katakana, las mansiones de estilo shinden y los kimonos de capas jūnihitoe.
@@ -292,7 +292,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 960: se funda la dinastía Song en China; 962: comienza el Sacro Imperio Romano Germánico.
 
 ### 1000年ごろ / c. 1000 / c. 1000
-- 主要: はい
+- 要点: 藤原道長の全盛。『源氏物語』『枕草子』 / Fujiwara no Michinaga at his height; The Tale of Genji / Apogeo de Fujiwara no Michinaga; La historia de Genji
 - 日本: 藤原道長が3人の娘を次々に天皇の后とし、摂関政治が全盛に（1018年「この世をば わが世とぞ思ふ 望月の…」の歌）。宮廷の女性たちがかなで文学を書き、紫式部『源氏物語』、清少納言『枕草子』が生まれる。
 - Japan: Fujiwara no Michinaga marries three daughters to successive emperors, and regency politics reach their height (his 1018 poem compares his power to the full moon). Court women write in kana: Murasaki Shikibu's The Tale of Genji and Sei Shōnagon's The Pillow Book.
 - Japón: Fujiwara no Michinaga casa a tres hijas con sucesivos emperadores y la política de regencia alcanza su apogeo (en un poema de 1018 compara su poder con la luna llena). Las damas de la corte escriben en kana: La historia de Genji de Murasaki Shikibu y El libro de la almohada de Sei Shōnagon.
@@ -317,7 +317,6 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1054: la Iglesia cristiana se divide en católica y ortodoxa.
 
 ### 1086
-- 主要: はい
 - 日本: 白河天皇が位をゆずって上皇となり、院（上皇の御所）で政治を行う「院政」を始める。藤原氏の摂関政治はおとろえ、上皇は北面の武士を置いて武士を重く用いる。延暦寺・興福寺などの僧兵の強訴にも悩まされる。
 - Japan: Emperor Shirakawa abdicates and rules as retired emperor from his palace (insei, "cloister rule"), weakening the Fujiwara regents. He relies on warriors as palace guards and struggles with armed monks of Enryaku-ji and Kōfuku-ji who march on the capital with demands.
 - Japón: El emperador Shirakawa abdica y gobierna como emperador retirado desde su palacio (insei, «gobierno enclaustrado»), lo que debilita a los regentes Fujiwara. Se apoya en guerreros como guardia y lidia con los monjes armados del Enryaku-ji y el Kōfuku-ji, que marchan sobre la capital con exigencias.
@@ -359,7 +358,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1171: Saladino funda la dinastía ayubí en Egipto.
 
 ### 1180〜1185
-- 主要: はい
+- 要点: 源平合戦。1185年、壇ノ浦で平氏が滅亡 / The Genpei War; the Taira fall at Dan-no-ura in 1185 / Guerra Genpei; los Taira caen en Dan-no-ura en 1185
 - 日本: 源平合戦（治承・寿永の乱）。以仁王の命令で源頼朝が伊豆で、源義仲が信濃で兵をあげる。1180年末に平氏が奈良を焼き討ちし東大寺大仏殿が焼ける。源義経が一ノ谷（1184年）、屋島（1185年）で勝ち、1185年に壇ノ浦（山口県）で平氏が滅亡する。
 - Japan: The Genpei War. Answering Prince Mochihito's call, Minamoto no Yoritomo rises in Izu and Minamoto no Yoshinaka in Shinano. At the end of 1180 the Taira burn Nara, destroying Tōdai-ji's Great Buddha Hall. Minamoto no Yoshitsune wins at Ichi-no-Tani (1184) and Yashima (1185), and the Taira are destroyed at Dan-no-ura (Yamaguchi) in 1185.
 - Japón: Guerra Genpei. Respondiendo al llamado del príncipe Mochihito, Minamoto no Yoritomo se alza en Izu y Minamoto no Yoshinaka en Shinano. A finales de 1180 los Taira incendian Nara y destruyen el salón del Gran Buda del Tōdai-ji. Minamoto no Yoshitsune vence en Ichi-no-Tani (1184) y Yashima (1185), y los Taira son aniquilados en Dan-no-ura (Yamaguchi) en 1185.
@@ -371,7 +370,7 @@ title_es: Cronología de la historia de Japón
 期間: 1185ごろ〜1333 / c. 1185–1333 / c. 1185–1333
 
 ### 1185・1189
-- 主要: はい
+- 要点: 1185 | 源頼朝が守護・地頭を置く / Minamoto no Yoritomo appoints military governors and stewards / Minamoto no Yoritomo nombra gobernadores militares y administradores
 - 日本: 源頼朝が朝廷に認めさせ、国ごとに守護、荘園などに地頭を置く。武士による全国支配の仕組みができ、ここを鎌倉幕府の始まりとする見方が今は一般的。1189年、頼朝と対立した弟・義経が平泉で討たれ、かくまった奥州藤原氏も頼朝にほろぼされる。
 - Japan: Minamoto no Yoritomo wins court approval to appoint military governors (shugo) in each province and stewards (jitō) on estates, creating a nationwide system of warrior rule; many historians now date the Kamakura shogunate from here. In 1189 his estranged brother Yoshitsune is killed in Hiraizumi, and Yoritomo destroys the Northern Fujiwara who sheltered him.
 - Japón: Minamoto no Yoritomo obtiene permiso de la corte para nombrar gobernadores militares (shugo) en cada provincia y administradores (jitō) en los dominios, creando un sistema nacional de gobierno guerrero; hoy muchos historiadores fechan aquí el inicio del shogunato de Kamakura. En 1189 su hermano Yoshitsune, enemistado con él, muere en Hiraizumi, y Yoritomo aniquila a los Fujiwara del Norte que lo protegían.
@@ -388,7 +387,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: Finales del siglo XII: Jayavarman VII construye Angkor Thom en Camboya.
 
 ### 1192
-- 主要: はい
+- 要点: 頼朝が征夷大将軍に。鎌倉幕府 / Yoritomo becomes shogun in Kamakura / Yoritomo se convierte en shogun en Kamakura
 - 日本: 源頼朝が征夷大将軍となる。鎌倉を本拠に、将軍と御家人（家来の武士）が「御恩と奉公」で結ばれる武士の政権（幕府）が本格的に整う。鶴岡八幡宮が武士の守り神として整えられる。
 - Japan: Minamoto no Yoritomo becomes shogun. Based in Kamakura, a warrior government (shogunate) takes full shape, binding the shogun and his vassals (gokenin) through "favor and service" (land rights in return for military duty). Tsurugaoka Hachimangū becomes the guardian shrine of the warriors.
 - Japón: Minamoto no Yoritomo se convierte en shogun. Con base en Kamakura toma forma un gobierno guerrero (shogunato) que une al shogun y sus vasallos (gokenin) mediante «favor y servicio» (derechos sobre tierras a cambio de deber militar). El Tsurugaoka Hachimangū se convierte en el santuario protector de los guerreros.
@@ -421,7 +420,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1215: Carta Magna en Inglaterra.
 
 ### 1219・1221
-- 主要: はい
+- 要点: 1221 | 承久の乱。幕府が朝廷に勝つ / Jōkyū War: the shogunate defeats the imperial court / Guerra Jōkyū: el shogunato vence a la corte
 - 日本: 3代将軍源実朝が鶴岡八幡宮でおいの公暁に暗殺され、源氏の将軍が絶える。1221年、後鳥羽上皇が幕府を倒そうと兵をあげる（承久の乱）。北条政子の演説で御家人がまとまり幕府が圧勝、上皇は隠岐へ流される。京都に六波羅探題を置き、幕府の力が西国にも及ぶ。
 - Japan: The third shogun, Minamoto no Sanetomo, is assassinated by his nephew at Tsurugaoka Hachimangū, ending the Minamoto line. In 1221 retired emperor Go-Toba raises an army against the shogunate (Jōkyū War). Rallied by Hōjō Masako's speech, the vassals win easily; Go-Toba is exiled to Oki, and the Rokuhara office in Kyoto extends shogunal power over western Japan.
 - Japón: El tercer shogun, Minamoto no Sanetomo, es asesinado por su sobrino en el Tsurugaoka Hachimangū, y se extingue la línea Minamoto. En 1221 el emperador retirado Go-Toba alza un ejército contra el shogunato (guerra Jōkyū). Animados por el discurso de Hōjō Masako, los vasallos vencen con facilidad; Go-Toba es desterrado a Oki y la oficina de Rokuhara en Kioto extiende el poder del shogunato al oeste.
@@ -438,7 +437,6 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1227: muere Gengis Kan.
 
 ### 1232
-- 主要: はい
 - 日本: 執権・北条泰時が、武士のための最初の法律「御成敗式目（貞永式目）」51か条を定める。頼朝以来の先例や武士社会の道理をもとに、土地争いなどを公平に裁く基準となり、のちの武家法の手本となる。
 - Japan: Regent Hōjō Yasutoki issues the Goseibai Shikimoku, a 51-article code and the first law made for warriors. Based on precedents since Yoritomo and samurai custom, it sets fair rules for judging land disputes and becomes the model for later warrior law.
 - Japón: El regente Hōjō Yasutoki promulga el Goseibai Shikimoku, un código de 51 artículos y la primera ley hecha para guerreros. Basado en los precedentes desde Yoritomo y las costumbres samuráis, fija reglas justas para juzgar disputas de tierras y sirve de modelo a la ley guerrera posterior.
@@ -455,7 +453,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1258: los mongoles saquean Bagdad y ponen fin al califato abasí.
 
 ### 1274・1281
-- 主要: はい
+- 要点: 元（モンゴル）軍が2度攻めてくる（元寇） / Two Mongol invasions are repelled / Se rechazan dos invasiones mongolas
 - 日本: 元（モンゴル）の皇帝フビライの服属要求を執権北条時宗が拒み、元と高麗の軍が2度九州北部に攻めてくる（文永の役・弘安の役＝元寇）。集団戦法や「てつはう」（火薬兵器）に苦しむが、博多湾の石塁（元寇防塁）と御家人の奮戦、暴風雨によって退ける。恩賞の土地が少なく、御家人の不満が高まる。
 - Japan: Regent Hōjō Tokimune rejects Kublai Khan's demand for submission, and Mongol (Yuan) and Korean forces invade northern Kyushu twice (1274 and 1281). The Japanese struggle against massed tactics and gunpowder bombs, but repel them with a stone wall on Hakata Bay, hard fighting and storms. Few lands are available as rewards, and vassals grow discontented.
 - Japón: El regente Hōjō Tokimune rechaza la exigencia de sumisión de Kublai Kan, y las fuerzas mongolas (Yuan) y coreanas invaden dos veces el norte de Kyushu (1274 y 1281). Los japoneses sufren ante las tácticas en masa y las bombas de pólvora, pero las rechazan con un muro de piedra en la bahía de Hakata, duros combates y tormentas. Hay pocas tierras para recompensar, y crece el descontento de los vasallos.
@@ -482,7 +480,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1299: fecha tradicional de la fundación del Imperio otomano.
 
 ### 1324〜1333
-- 主要: はい
+- 要点: 1333 | 鎌倉幕府がほろびる / The Kamakura shogunate falls / Cae el shogunato de Kamakura
 - 日本: 後醍醐天皇が2度幕府を倒そうとして失敗し（正中の変・元弘の変）、隠岐へ流される。楠木正成ら悪党とよばれた新興の武士が戦い続け、1333年、足利尊氏が京都の六波羅探題を、新田義貞が鎌倉を攻め落とし、北条氏が自害して鎌倉幕府がほろびる。
 - Japan: Emperor Go-Daigo twice plots to overthrow the shogunate, fails and is exiled to Oki. Upstart warriors such as Kusunoki Masashige keep fighting, and in 1333 Ashikaga Takauji takes the Rokuhara office in Kyoto while Nitta Yoshisada storms Kamakura; the Hōjō commit suicide and the Kamakura shogunate falls.
 - Japón: El emperador Go-Daigo conspira dos veces para derrocar al shogunato, fracasa y es desterrado a Oki. Guerreros emergentes como Kusunoki Masashige siguen luchando, y en 1333 Ashikaga Takauji toma la oficina de Rokuhara en Kioto mientras Nitta Yoshisada asalta Kamakura; los Hōjō se suicidan y cae el shogunato de Kamakura.
@@ -494,7 +492,7 @@ title_es: Cronología de la historia de Japón
 期間: 1336〜1573 / 1336–1573 / 1336–1573
 
 ### 1336
-- 主要: はい
+- 要点: 南北朝の対立。1338年に足利尊氏が室町幕府 / Two rival imperial courts; Ashikaga Takauji's shogunate (1338) / Dos cortes rivales; shogunato de Ashikaga Takauji (1338)
 - 日本: 朝廷が南朝（吉野）と北朝（京都）に分かれる。1338年、足利尊氏が室町幕府を開く。
 - Japan: The imperial court splits into Southern (Yoshino) and Northern (Kyoto) courts; in 1338 Ashikaga Takauji founds the Muromachi shogunate.
 - Japón: La corte se divide en la del Sur (Yoshino) y la del Norte (Kioto); en 1338 Ashikaga Takauji funda el shogunato Muromachi.
@@ -503,7 +501,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1339: comienza la guerra de los Cien Años entre Inglaterra y Francia; desde 1347: peste negra en Europa.
 
 ### 1397
-- 主要: はい
+- 要点: 足利義満が金閣を建てる / Ashikaga Yoshimitsu builds the Golden Pavilion / Ashikaga Yoshimitsu construye el Pabellón Dorado
 - 日本: 足利義満が金閣を建てる。1392年に南北朝が統一される。
 - Japan: Ashikaga Yoshimitsu builds the Golden Pavilion; the two courts were reunited in 1392.
 - Japón: Ashikaga Yoshimitsu construye el Pabellón Dorado; las dos cortes se reunificaron en 1392.
@@ -529,7 +527,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: desde 1405: el almirante Ming Zheng He navega con grandes flotas hasta África.
 
 ### 1467
-- 主要: はい
+- 要点: 応仁の乱。戦国時代へ / The Ōnin War begins the Warring States era / La guerra Ōnin abre la era de los Estados en guerra
 - 日本: 応仁の乱が始まり、戦国時代へ。1489年ごろ足利義政の銀閣。
 - Japan: The Ōnin War begins, leading into the Warring States period; Ashikaga Yoshimasa's Silver Pavilion follows around 1489.
 - Japón: Comienza la guerra de Ōnin, que da paso a la época de los Estados en guerra; hacia 1489, el Pabellón de Plata de Ashikaga Yoshimasa.
@@ -547,7 +545,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1479: se forma el Reino de España; 1488: el portugués Bartolomeu Dias llega al cabo de Buena Esperanza.
 
 ### 1543
-- 主要: はい
+- 要点: 種子島に鉄砲が伝わる / Firearms arrive at Tanegashima / Las armas de fuego llegan a Tanegashima
 - 日本: 種子島にポルトガル人が来て鉄砲が伝わる。
 - Japan: Portuguese arrive at Tanegashima, bringing firearms.
 - Japón: Los portugueses llegan a Tanegashima y traen las armas de fuego.
@@ -556,7 +554,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1492: Colón llega a América; 1517: la Reforma de Lutero.
 
 ### 1549
-- 主要: はい
+- 要点: ザビエルがキリスト教を伝える / Francis Xavier brings Christianity / Francisco Javier trae el cristianismo
 - 日本: フランシスコ・ザビエルが鹿児島に来てキリスト教を伝える。
 - Japan: Francis Xavier arrives in Kagoshima and introduces Christianity.
 - Japón: Francisco Javier llega a Kagoshima e introduce el cristianismo.
@@ -565,7 +563,6 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1521: España conquista el Imperio azteca; 1533: el Imperio inca.
 
 ### 1560
-- 主要: はい
 - 日本: 桶狭間の戦いで織田信長が今川義元を破る。1573年、室町幕府が滅ぶ。
 - Japan: Oda Nobunaga defeats Imagawa Yoshimoto at Okehazama; the Muromachi shogunate ends in 1573.
 - Japón: Oda Nobunaga derrota a Imagawa Yoshimoto en Okehazama; el shogunato Muromachi termina en 1573.
@@ -577,7 +574,7 @@ title_es: Cronología de la historia de Japón
 期間: 1573〜1603 / 1573–1603 / 1573–1603
 
 ### 1573
-- 主要: はい
+- 要点: 織田信長が室町幕府をほろぼす / Oda Nobunaga ends the Muromachi shogunate / Oda Nobunaga pone fin al shogunato Muromachi
 - 日本: 織田信長が将軍足利義昭を京都から追放し、室町幕府がほろびる。信長はそれまでに、敵対した比叡山延暦寺を焼き討ち（1571年）し、石山本願寺（大坂）を中心とする一向一揆とも戦っていた。
 - Japan: Oda Nobunaga drives Shogun Ashikaga Yoshiaki out of Kyoto, ending the Muromachi shogunate. Nobunaga had already burned the hostile Enryaku-ji on Mount Hiei (1571) and was fighting the Ikkō-ikki, armed True Pure Land believers centered on Ishiyama Hongan-ji in Osaka.
 - Japón: Oda Nobunaga expulsa de Kioto al shogun Ashikaga Yoshiaki y pone fin al shogunato Muromachi. Ya había incendiado el hostil Enryaku-ji del monte Hiei (1571) y combatía a los Ikkō-ikki, creyentes armados de la Verdadera Tierra Pura con base en el Ishiyama Hongan-ji de Osaka.
@@ -586,7 +583,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1571: España hace de Manila su base comercial en Asia; 1572: matanza de San Bartolomé contra los protestantes en Francia.
 
 ### 1575
-- 主要: はい
+- 要点: 長篠の戦い。鉄砲が戦いを変える / Battle of Nagashino: guns change warfare / Batalla de Nagashino: las armas de fuego cambian la guerra
 - 日本: 長篠の戦い（愛知県）。織田・徳川の連合軍が、馬防柵と大量の鉄砲で、強力な騎馬武者で知られた武田勝頼の軍を破る。1543年に伝わった鉄砲が、戦い方と城づくりを大きく変えていく。
 - Japan: At the Battle of Nagashino (Aichi), the Oda–Tokugawa army, using wooden barriers and massed muskets, defeats Takeda Katsuyori's famed cavalry. Firearms, introduced in 1543, transform warfare and castle building.
 - Japón: En la batalla de Nagashino (Aichi), el ejército Oda–Tokugawa, con empalizadas y arcabuces en masa, derrota a la famosa caballería de Takeda Katsuyori. Las armas de fuego, llegadas en 1543, transforman la guerra y la construcción de castillos.
@@ -612,7 +609,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1580: España anexiona Portugal; 1581: los Países Bajos declaran su independencia de España.
 
 ### 1582
-- 主要: はい
+- 要点: 本能寺の変で信長が倒れる / Nobunaga dies in the Honnō-ji Incident / Nobunaga muere en el incidente de Honnō-ji
 - 日本: 九州のキリシタン大名が4人の少年をヨーロッパへ送る（天正遣欧少年使節）。使節は1584年にスペイン国王フェリペ2世、1585年にローマ教皇に会う。同じ1582年、信長が家臣の明智光秀に京都の本能寺で討たれ（本能寺の変）、羽柴（豊臣）秀吉が山崎の戦いで光秀を破る。
 - Japan: Christian lords of Kyushu send four boys to Europe (the Tenshō embassy); they meet King Philip II of Spain in 1584 and the Pope in 1585. That same year Nobunaga is attacked by his general Akechi Mitsuhide at Honnō-ji in Kyoto and dies, and Hashiba (Toyotomi) Hideyoshi defeats Mitsuhide at Yamazaki.
 - Japón: Señores cristianos de Kyushu envían a cuatro muchachos a Europa (embajada Tenshō); en 1584 los recibe el rey Felipe II de España y en 1585 el papa. Ese mismo año, Nobunaga es atacado por su general Akechi Mitsuhide en el Honnō-ji de Kioto y muere, y Hashiba (Toyotomi) Hideyoshi derrota a Mitsuhide en Yamazaki.
@@ -621,7 +618,6 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1582: el papa Gregorio XIII introduce el calendario gregoriano, hoy usado en todo el mundo.
 
 ### 1582〜1591
-- 主要: はい
 - 分類: 経済
 - 日本: 秀吉が全国で検地（太閤検地）を行い、田畑の広さと収穫量を「石高」で表して、耕す農民を台帳に記す。1588年の刀狩で農民から武器を取り上げ、1591年には武士・町人・農民の身分の移動を禁じる。武士と農民がはっきり分かれ、江戸時代の社会のもとになる。
 - Japan: Hideyoshi surveys land nationwide (Taikō kenchi), measuring fields by their rice yield (kokudaka) and registering the farmers who till them. The 1588 "sword hunt" disarms farmers, and in 1591 changes between warrior, townsman and farmer status are banned. This sharp division of warriors and farmers becomes the base of Edo society.
@@ -647,7 +643,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1587: María Estuardo, reina de Escocia, es ejecutada en Inglaterra.
 
 ### 1590
-- 主要: はい
+- 要点: 豊臣秀吉が全国を統一 / Toyotomi Hideyoshi unifies Japan / Toyotomi Hideyoshi unifica Japón
 - 日本: 秀吉が小田原の北条氏をほろぼし、東北の大名も従えて全国を統一する（奥州仕置）。徳川家康は関東へ移され、江戸を本拠地とする。これがのちの東京の発展の始まりとなる。
 - Japan: Hideyoshi destroys the Hōjō of Odawara and brings the Tōhoku lords under control, completing the unification of Japan. Tokugawa Ieyasu is moved to the Kantō and makes Edo his base, the beginning of today's Tokyo.
 - Japón: Hideyoshi derrota a los Hōjō de Odawara y somete a los señores de Tōhoku, completando la unificación de Japón. Tokugawa Ieyasu es trasladado a Kantō y establece su base en Edo, origen del actual Tokio.
@@ -680,7 +676,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1598: muere el rey Felipe II de España.
 
 ### 1600
-- 主要: はい
+- 要点: 関ヶ原の戦いで徳川家康が勝利 / Tokugawa Ieyasu wins at Sekigahara / Tokugawa Ieyasu vence en Sekigahara
 - 日本: 秀吉の死後、徳川家康（東軍）と石田三成（西軍）の対立が深まり、関ヶ原の戦い（岐阜県）で家康が勝利する。家康が天下の実権をにぎり、1603年に江戸幕府を開く。同じ1600年、オランダ船リーフデ号が豊後（大分県）に着き、乗っていたイギリス人ウィリアム・アダムス（三浦按針）が家康に仕える。
 - Japan: After Hideyoshi's death, rivalry grows between Tokugawa Ieyasu (Eastern Army) and Ishida Mitsunari (Western Army), and Ieyasu wins the Battle of Sekigahara (Gifu). He takes control of the country and founds the Edo shogunate in 1603. Also in 1600, the Dutch ship Liefde reaches Bungo (Ōita), and the Englishman William Adams aboard later serves Ieyasu as an adviser.
 - Japón: Tras la muerte de Hideyoshi crece la rivalidad entre Tokugawa Ieyasu (Ejército del Este) e Ishida Mitsunari (Ejército del Oeste), e Ieyasu vence en la batalla de Sekigahara (Gifu). Toma el control del país y funda el shogunato Edo en 1603. También en 1600, el barco neerlandés Liefde llega a Bungo (Ōita), y el inglés William Adams, que iba a bordo, pasa a servir a Ieyasu como consejero.
