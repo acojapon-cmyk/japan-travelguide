@@ -18,6 +18,7 @@ title_es: Cronología de la historia de Japón
 ・content/history/eras/ に詳しいページがある時代（奈良〜安土桃山）は、ここに書いた年ごとの項目が
   年表ページには出ず（代わりにその時代のページの「概要」の最初の段落が出ます）、
   その時代のページの「年表で見る」に表示されます。
+  ただし、その時代のページの先頭に「timeline: そのまま」と書くと、年表ページでも項目をそのまま表示します（江戸時代）。
 -->
 
 ## 旧石器時代 / Paleolithic period / Período Paleolítico
