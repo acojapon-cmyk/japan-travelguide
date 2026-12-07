@@ -4,6 +4,7 @@ name_en: Arashiyama (Togetsukyō Bridge, Bamboo Grove, Tenryū-ji)
 name_es: Arashiyama (puente Togetsukyō, sendero de bambú, Tenryū-ji)
 yomi: あらしやま
 region: kyoto
+おすすめ: はい
 order: 7
 kids: 
 ---
