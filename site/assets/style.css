@@ -182,3 +182,6 @@ p.tags .tag { margin: 0; }
 .animelinks a.btn { display: inline-block; background: #2e7d32; color: #fff; border-radius: 999px; padding: .45em 1em; font-weight: 700; text-decoration: none; }
 .animelinks a.btn .l-en, .animelinks a.btn .l-es { display: none; }
 .era.anime.extra { border: 2px dashed var(--c); border-radius: 12px; padding: .6em; background: #fafafa; }
+.officials { margin: .8em 0 1em; }
+.officials h2 { font-size: 1.1em; margin: .3em 0; }
+.officials .ev.aw { border-left: 4px solid #2e7d32; }
