@@ -614,14 +614,15 @@ ${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" 
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
   write('index.html', layout({ depth: 0, title: `${site.title.ja} | ${site.title.en} | ${site.title.es}`, body, desc: site.title.en }));
   const index = allSpots.map(s => ({
-    u: `spots/${s.region.key}/${s.slug}/`, n: s.name, k: s.kids ? 1 : 0, r: s.region.name,
+    u: `spots/${s.region.key}/${s.slug}/`, n: s.name, k: s.kids ? 1 : 0, r: s.region.name, g: s.region.key,
+    c: areaColor[s.region.meta.area || regionByKey[s.region.parent]?.meta.area] || '',
     t: [s.name.ja, s.name.en, s.name.es, s.region.name.ja, s.region.name.en, s.meta.keywords || '',
       ...Object.values(s.topics).flatMap(o => Object.values(o))].map(plain).join(' '),
   }));
-  const TH = { onsen: { ja: '温泉', en: 'Hot springs' }, food: { ja: '名物料理', en: 'Food' } };
+  const TH = { onsen: { ja: '温泉', en: 'Hot springs', es: 'Aguas termales' }, food: { ja: '名物料理', en: 'Food', es: 'Gastronomía' } };
   for (const o of onsen) index.push({ u: `onsen/${o.slug}/`, n: o.name, k: 0, r: TH.onsen,
     t: [o.name.ja, o.name.en, o.name.es, '温泉 onsen hot spring', ...Object.values(o.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
-  for (const a of foodAreas) for (const f of a.items) index.push({ u: `food/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.food.ja}・${a.ja}`, en: `${TH.food.en} · ${a.en}` },
+  for (const a of foodAreas) for (const f of a.items) index.push({ u: `food/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.food.ja}・${a.ja}`, en: `${TH.food.en} · ${a.en}`, es: `${TH.food.es} · ${a.es || a.en}` },
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '料理 food comida', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   write('assets/search-index.json', JSON.stringify(index));
 }
