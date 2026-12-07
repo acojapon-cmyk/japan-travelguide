@@ -749,11 +749,11 @@ ${pageOf(e) && !pageOf(e).keepRows ? eraSummary(pageOf(e)) + (e.rows.some(r => r
     const pn = (x, arrow) => x ? `<a href="../${x.p.key}/" style="--c:${col(x.i)}">${arrow === '←' ? '← ' : ''}${t3(x.e.name)}${arrow === '→' ? ' →' : ''}</a>` : '<span></span>';
     write(`history/${p.key}/index.html`, layout({ depth: 2, title: `${p.title.ja || e.name.ja} | ${p.title.en || e.name.en} | ${p.title.es || e.name.es}`, desc: p.lead.en || e.name.en, body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../#era${i + 1}">${t3(timeline.title)}</a></nav>
 <section class="era erapage" style="--c:${col(i)}"><div class="erahead"><h2>${t3(p.title.ja ? p.title : e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}</div></section>
+<section class="era" id="chrono" style="--c:${col(i)}"><div class="erahead"><h2>${t3({ ja: '年表で見る', en: 'Timeline', es: 'Cronología' })}</h2></div>${table(e)}</section>
 ${p.lead.ja ? `<div class="eralead">${langBlocks(p.lead)}</div>` : ''}
-<nav class="eranav">${toc}${spots.length ? `<a href="#spots" style="--c:${col(i)}">ゆかりの観光地</a>` : ''}<a href="#chrono" style="--c:${col(i)}">年表</a></nav>
+<nav class="eranav">${toc}${spots.length ? `<a href="#spots" style="--c:${col(i)}">ゆかりの観光地</a>` : ''}</nav>
 ${p.sections.map((s, j) => `<section class="topic" id="s${j + 1}"><h2>${t3(s.title)}</h2>${langBlocks(s.text)}</section>`).join('\n')}
 ${spots.length ? `<section id="spots"><h2>${t3({ ja: 'ゆかりの観光地', en: 'Related places to visit', es: 'Lugares relacionados para visitar' })}</h2><ul class="spots">${spots.map(s => spotItem(s, '../../')).join('')}</ul></section>` : ''}
-<section class="era" id="chrono" style="--c:${col(i)}"><div class="erahead"><h2>${t3({ ja: '年表で見る', en: 'Timeline', es: 'Cronología' })}</h2></div>${table(e)}</section>
 <nav class="erapn">${pn(prev, '←')}${pn(next, '→')}</nav>
 <p class="animelinks"><a class="btn" href="../#era${i + 1}">${t3(timeline.title)} →</a></p>` }));
   });
