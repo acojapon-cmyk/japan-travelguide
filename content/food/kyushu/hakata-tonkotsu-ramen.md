@@ -1,7 +1,7 @@
 ---
-name_ja: とんこつラーメン（博多・久留米）
-name_en: Tonkotsu ramen (Hakata & Kurume)
-name_es: Ramen tonkotsu (Hakata y Kurume)
+name_ja: 博多ラーメン（とんこつ・福岡）
+name_en: Hakata ramen, tonkotsu (Fukuoka)
+name_es: Ramen de Hakata, tonkotsu (Fukuoka)
 prefecture: 福岡
 order: 1
 ---
