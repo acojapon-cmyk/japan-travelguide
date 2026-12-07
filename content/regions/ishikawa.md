@@ -3,7 +3,7 @@ name_ja: 石川
 name_en: Ishikawa
 name_es: Ishikawa
 order: 7.2
-area: chubu
+area: hokuriku
 prefectures: 石川県
 parent: hokuriku
 ---

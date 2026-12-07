@@ -1,9 +1,9 @@
 ---
-name_ja: 北陸
-name_en: Hokuriku
-name_es: Hokuriku
+name_ja: 北陸（富山・石川・福井）
+name_en: Hokuriku (Toyama, Ishikawa, Fukui)
+name_es: Hokuriku (Toyama, Ishikawa, Fukui)
 order: 7
-area: chubu
+area: hokuriku
 prefectures: 富山県, 石川県, 福井県
 ---
 

@@ -3,7 +3,7 @@ name_ja: 東海地方（静岡・愛知・岐阜・三重）
 name_en: Tōkai Region (Shizuoka, Aichi, Gifu, Mie)
 name_es: Región de Tōkai (Shizuoka, Aichi, Gifu, Mie)
 order: 8
-area: chubu
+area: tokai
 prefectures: 静岡県, 愛知県, 岐阜県, 三重県
 ---
 

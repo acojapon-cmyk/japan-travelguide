@@ -2,9 +2,10 @@
 name_ja: 長野
 name_en: Nagano
 name_es: Nagano
-order: 6.7
-area: chubu
+order: 6.4
+area: koshinetsu
 prefectures: 長野県
+parent: koshinetsu
 ---
 
 ## テーマ

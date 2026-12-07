@@ -2,9 +2,10 @@
 name_ja: 山梨
 name_en: Yamanashi
 name_es: Yamanashi
-order: 6.5
-area: chubu
+order: 6.3
+area: koshinetsu
 prefectures: 山梨県
+parent: koshinetsu
 ---
 
 ## テーマ

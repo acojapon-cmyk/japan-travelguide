@@ -20,11 +20,25 @@
       "color": "#d9822b"
     },
     {
-      "key": "chubu",
-      "ja": "中部（甲信越・北陸・東海）",
-      "en": "Chūbu (Kōshin'etsu, Hokuriku & Tōkai)",
-      "es": "Chūbu (Kōshin'etsu, Hokuriku y Tōkai)",
+      "key": "koshinetsu",
+      "ja": "甲信越",
+      "en": "Kōshin'etsu",
+      "es": "Kōshin'etsu",
       "color": "#3f9e6e"
+    },
+    {
+      "key": "hokuriku",
+      "ja": "北陸",
+      "en": "Hokuriku",
+      "es": "Hokuriku",
+      "color": "#2f7fa0"
+    },
+    {
+      "key": "tokai",
+      "ja": "東海",
+      "en": "Tōkai",
+      "es": "Tōkai",
+      "color": "#9a6b3f"
     },
     {
       "key": "kansai",
@@ -88,17 +102,25 @@
       ]
     },
     {
-      "key": "hokuriku-koshinetsu",
-      "ja": "北陸・甲信越",
-      "en": "Hokuriku & Kōshin'etsu",
-      "es": "Hokuriku y Kōshin'etsu",
+      "key": "koshinetsu",
+      "ja": "甲信越",
+      "en": "Kōshin'etsu",
+      "es": "Kōshin'etsu",
       "prefectures": [
-        "新潟県",
+        "山梨県",
+        "長野県",
+        "新潟県"
+      ]
+    },
+    {
+      "key": "hokuriku",
+      "ja": "北陸",
+      "en": "Hokuriku",
+      "es": "Hokuriku",
+      "prefectures": [
         "富山県",
         "石川県",
-        "福井県",
-        "山梨県",
-        "長野県"
+        "福井県"
       ]
     },
     {

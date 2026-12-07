@@ -3,7 +3,7 @@ name_ja: 静岡
 name_en: Shizuoka
 name_es: Shizuoka
 order: 8.05
-area: chubu
+area: tokai
 prefectures: 静岡県
 parent: tokai
 ---

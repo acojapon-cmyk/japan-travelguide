@@ -3,7 +3,7 @@ name_ja: 愛知
 name_en: Aichi
 name_es: Aichi
 order: 8.1
-area: chubu
+area: tokai
 prefectures: 愛知県
 parent: tokai
 ---

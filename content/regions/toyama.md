@@ -3,7 +3,7 @@ name_ja: 富山
 name_en: Toyama
 name_es: Toyama
 order: 7.1
-area: chubu
+area: hokuriku
 prefectures: 富山県
 parent: hokuriku
 ---

@@ -3,7 +3,7 @@ name_ja: 福井
 name_en: Fukui
 name_es: Fukui
 order: 7.3
-area: chubu
+area: hokuriku
 prefectures: 福井県
 parent: hokuriku
 ---

@@ -2,9 +2,10 @@
 name_ja: 新潟
 name_en: Niigata
 name_es: Niigata
-order: 6.3
-area: chubu
+order: 6.5
+area: koshinetsu
 prefectures: 新潟県
+parent: koshinetsu
 ---
 
 ## テーマ

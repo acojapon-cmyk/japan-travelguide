@@ -3,7 +3,7 @@ name_ja: 岐阜
 name_en: Gifu
 name_es: Gifu
 order: 8.2
-area: chubu
+area: tokai
 prefectures: 岐阜県
 parent: tokai
 ---

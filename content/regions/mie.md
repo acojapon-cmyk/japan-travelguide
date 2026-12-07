@@ -3,7 +3,7 @@ name_ja: 三重
 name_en: Mie
 name_es: Mie
 order: 8.3
-area: chubu
+area: tokai
 prefectures: 三重県
 parent: tokai
 ---
