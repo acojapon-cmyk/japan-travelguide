@@ -721,104 +721,110 @@ title_es: Cronología de la historia de Japón
 期間: 1603〜1868 / 1603–1868 / 1603–1868
 
 ### 1603
-- 日本: 徳川家康が江戸に幕府を開く。1613年、伊達政宗が支倉常長をスペイン・ローマへ送る。
-- Japan: Tokugawa Ieyasu founds the shogunate in Edo; in 1613 Date Masamune sends Hasekura Tsunenaga to Spain and Rome.
-- Japón: Tokugawa Ieyasu funda el shogunato en Edo; en 1613 Date Masamune envía a Hasekura Tsunenaga a España y Roma.
-- 世界: 1616年　中国で後金（のちの清）が建国。シェイクスピアとセルバンテスが亡くなる。
-- World: 1616: the Later Jin (later Qing) is founded in China; Shakespeare and Cervantes die.
-- Mundo: 1616: se funda el Jin posterior (luego Qing) en China; muere Shakespeare (y Cervantes).
+- 日本: 徳川家康が江戸幕府を開く。
+- Japan: Ieyasu founds the Edo shogunate.
+- Japón: Ieyasu funda el shogunato Edo.
+- 世界: 1616年　シェイクスピアとセルバンテスが死去。
+- World: 1616: Shakespeare and Cervantes die.
+- Mundo: 1616: mueren Shakespeare y Cervantes.
 
 ### 1639
-- 日本: 鎖国が完成する。1637年に島原・天草一揆。長崎の出島でオランダ・中国とだけ貿易。
-- Japan: The closed-country policy is completed after the 1637 Shimabara Rebellion; trade continues only with the Dutch and Chinese at Nagasaki.
-- Japón: Se completa el aislamiento tras la rebelión de Shimabara (1637); solo se comercia con holandeses y chinos en Nagasaki.
-- 世界: 1620年　メイフラワー号がアメリカに到着。1642年〜　イギリスのピューリタン革命。
-- World: 1620: the Mayflower reaches America; from 1642: the English Civil War.
-- Mundo: 1620: el Mayflower llega a América; desde 1642: la guerra civil inglesa.
+- 日本: 鎖国が完成。
+- Japan: Japan closes to most foreign trade.
+- Japón: Japón se cierra al comercio exterior.
+- 世界: 1620年　メイフラワー号がアメリカへ。
+- World: 1620: the Mayflower reaches America.
+- Mundo: 1620: el Mayflower llega a América.
 
 ### 1642
+- 表示: くわしくのみ
 - 分類: 社会
-- 日本: 寛永の大飢饉。冷害などで多くの人が亡くなり、幕府は農民を守る政策を進める。
-- Japan: The Kan'ei famine: cold weather and crop failure kill many, and the shogunate adopts policies to protect farmers.
-- Japón: La hambruna de Kan'ei: el frío y las malas cosechas causan muchas muertes, y el shogunato adopta políticas para proteger a los campesinos.
-- 世界: 1644年　中国で明がほろび、清が北京に入る。
-- World: 1644: the Ming dynasty falls and the Qing enter Beijing.
-- Mundo: 1644: cae la dinastía Ming y los Qing entran en Pekín.
+- 日本: 寛永の大飢饉。
+- Japan: The Kan'ei famine.
+- Japón: La hambruna de Kan'ei.
+- 世界: 1644年　中国で明がほろびる。
+- World: 1644: the Ming dynasty falls.
+- Mundo: 1644: cae la dinastía Ming.
 
 ### 1688
-- 日本: 元禄文化。松尾芭蕉『おくのほそ道』（1689年の旅）、井原西鶴、近松門左衛門。
-- Japan: Genroku culture: Matsuo Bashō's Narrow Road to the Deep North (journey of 1689), Ihara Saikaku and Chikamatsu Monzaemon.
-- Japón: Cultura Genroku: Senda hacia tierras hondas de Matsuo Bashō (viaje de 1689), Ihara Saikaku y Chikamatsu Monzaemon.
-- 世界: 1688年　イギリスの名誉革命。1687年　ニュートンが万有引力を発表。
-- World: 1688: England's Glorious Revolution; 1687: Newton publishes the law of universal gravitation.
-- Mundo: 1688: Revolución Gloriosa en Inglaterra; 1687: Newton publica la ley de la gravitación universal.
+- 日本: 元禄文化。芭蕉・近松が活躍。
+- Japan: Genroku culture: Bashō and Chikamatsu.
+- Japón: Cultura Genroku: Bashō y Chikamatsu.
+- 世界: 1688年　イギリスの名誉革命。
+- World: 1688: England's Glorious Revolution.
+- Mundo: 1688: Revolución Gloriosa en Inglaterra.
 
 ### 1716
-- 日本: 徳川吉宗が享保の改革を行う。
-- Japan: Tokugawa Yoshimune carries out the Kyōhō Reforms.
-- Japón: Tokugawa Yoshimune lleva a cabo las reformas Kyōhō.
-- 世界: 1760年代〜　イギリスで産業革命が始まる。
-- World: from the 1760s: the Industrial Revolution begins in Britain.
-- Mundo: desde la década de 1760: comienza la Revolución Industrial en Gran Bretaña.
+- 日本: 徳川吉宗の享保の改革。
+- Japan: Yoshimune's Kyōhō Reforms.
+- Japón: Reformas Kyōhō de Yoshimune.
+- 世界: 1760年代〜　イギリスで産業革命。
+- World: 1760s on: the Industrial Revolution.
+- Mundo: Desde 1760: la Revolución Industrial.
 
 ### 1732
+- 表示: くわしくのみ
 - 分類: 社会
-- 日本: 享保の大飢饉。西日本でイナゴなどの害虫が大発生。翌年、江戸で初めての打ちこわし。
-- Japan: The Kyōhō famine: locust swarms devastate western Japan; the next year Edo sees its first riots against rice merchants (uchikowashi).
-- Japón: La hambruna de Kyōhō: plagas de langostas arrasan el oeste de Japón; al año siguiente Edo vive sus primeros disturbios contra los comerciantes de arroz (uchikowashi).
-- 世界: 1740年　オーストリア継承戦争が始まる。
-- World: 1740: the War of the Austrian Succession begins.
-- Mundo: 1740: comienza la guerra de Sucesión austriaca.
+- 日本: 享保の大飢饉。
+- Japan: The Kyōhō famine.
+- Japón: La hambruna de Kyōhō.
+- 世界: 1740年　オーストリア継承戦争。
+- World: 1740: War of the Austrian Succession.
+- Mundo: 1740: guerra de Sucesión austriaca.
 
 ### 1774
-- 日本: 杉田玄白らが『解体新書』を出版し、蘭学が広まる。
-- Japan: Sugita Genpaku and others publish a translated Dutch anatomy book, and Western learning spreads.
-- Japón: Sugita Genpaku y otros publican un libro de anatomía traducido del holandés y se difunde el saber occidental.
-- 世界: 1776年　アメリカ独立宣言。1789年　フランス革命。
-- World: 1776: American Declaration of Independence; 1789: the French Revolution.
-- Mundo: 1776: Declaración de Independencia de EE. UU.; 1789: la Revolución francesa.
+- 表示: くわしくのみ
+- 日本: 『解体新書』で蘭学が広まる。
+- Japan: A Dutch anatomy book spreads Western learning.
+- Japón: Un libro de anatomía holandés difunde la ciencia occidental.
+- 世界: 1776年　アメリカ独立宣言。
+- World: 1776: American Declaration of Independence.
+- Mundo: 1776: Declaración de Independencia de EE. UU.
 
 ### 1782〜1787
+- 表示: くわしくのみ
 - 分類: 社会
-- 日本: 天明の大飢饉。浅間山の噴火（1783年）や冷害で東北を中心に多くの人が亡くなり、各地で百姓一揆・打ちこわしが起きる。
-- Japan: The Tenmei famine: the eruption of Mount Asama (1783) and cold summers kill many, especially in Tohoku, and peasant uprisings and riots break out.
-- Japón: La hambruna de Tenmei: la erupción del monte Asama (1783) y los veranos fríos causan muchas muertes, sobre todo en Tohoku, y estallan revueltas campesinas y disturbios.
-- 世界: 1783年　アイスランドのラキ火山が噴火し、北半球で異常気象。
-- World: 1783: Iceland's Laki volcano erupts, disrupting the climate of the Northern Hemisphere.
-- Mundo: 1783: erupción del volcán Laki en Islandia, que altera el clima del hemisferio norte.
+- 日本: 天明の大飢饉。
+- Japan: The Tenmei famine.
+- Japón: La hambruna de Tenmei.
+- 世界: 1789年　フランス革命。
+- World: 1789: the French Revolution.
+- Mundo: 1789: la Revolución francesa.
 
 ### 1830年代 / 1830s / Década de 1830
-- 日本: 化政文化。葛飾北斎『富嶽三十六景』、歌川広重『東海道五十三次』など浮世絵が人気。
-- Japan: Kasei culture: ukiyo-e prints such as Hokusai's Thirty-six Views of Mount Fuji and Hiroshige's Fifty-three Stations of the Tōkaidō.
-- Japón: Cultura Kasei: grabados ukiyo-e como Treinta y seis vistas del monte Fuji de Hokusai y Cincuenta y tres estaciones del Tōkaidō de Hiroshige.
-- 世界: 1840年　中国とイギリスのアヘン戦争。1810〜20年代　中南米の国々が独立。
-- World: 1840: the Opium War between China and Britain; 1810s–20s: Latin American countries win independence.
-- Mundo: 1840: guerra del Opio entre China y Gran Bretaña; décadas de 1810–20: independencia de los países latinoamericanos.
+- 表示: くわしくのみ
+- 日本: 北斎・広重の浮世絵が人気。
+- Japan: Hokusai and Hiroshige's ukiyo-e prints.
+- Japón: Los grabados ukiyo-e de Hokusai e Hiroshige.
+- 世界: 1810〜20年代　中南米の国々が独立。
+- World: 1810s–20s: Latin American independence.
+- Mundo: Décadas de 1810–20: independencia latinoamericana.
 
 ### 1833〜1839
+- 表示: くわしくのみ
 - 分類: 社会
-- 日本: 天保の大飢饉。1837年、大坂で元役人の大塩平八郎が貧しい人々を救うため反乱を起こす。
-- Japan: The Tenpō famine; in 1837 the former Osaka official Ōshio Heihachirō rebels to help the poor.
-- Japón: La hambruna de Tenpō; en 1837 el exfuncionario de Osaka Ōshio Heihachirō se rebela para ayudar a los pobres.
-- 世界: 1834年　ドイツ関税同盟が発足。1837年　イギリスでヴィクトリア女王が即位。
-- World: 1834: the German Customs Union (Zollverein) is formed; 1837: Queen Victoria takes the British throne.
-- Mundo: 1834: se forma la Unión Aduanera Alemana (Zollverein); 1837: la reina Victoria sube al trono británico.
+- 日本: 天保の大飢饉。大塩平八郎の乱。
+- Japan: The Tenpō famine; Ōshio Heihachirō's revolt.
+- Japón: La hambruna de Tenpō; revuelta de Ōshio Heihachirō.
+- 世界: 1840年　アヘン戦争。
+- World: 1840: the Opium War.
+- Mundo: 1840: guerra del Opio.
 
 ### 1853
-- 日本: ペリーが浦賀に来航。1854年に開国、1858年に日米修好通商条約。
-- Japan: Commodore Perry arrives at Uraga; Japan opens in 1854 and signs a commercial treaty with the US in 1858.
-- Japón: El comodoro Perry llega a Uraga; Japón se abre en 1854 y firma un tratado comercial con EE. UU. en 1858.
-- 世界: 1857年　インド大反乱。1859年　ダーウィンが『種の起源』を出版。1861年　アメリカの南北戦争が始まる。
-- World: 1857: the Indian Rebellion; 1859: Darwin publishes On the Origin of Species; 1861: the American Civil War begins.
-- Mundo: 1857: rebelión de la India; 1859: Darwin publica El origen de las especies; 1861: comienza la guerra de Secesión estadounidense.
+- 日本: ペリーが来航し、開国へ。
+- Japan: Perry arrives; Japan opens up.
+- Japón: Llega Perry; Japón se abre.
+- 世界: 1861年　アメリカの南北戦争。
+- World: 1861: the American Civil War.
+- Mundo: 1861: guerra de Secesión estadounidense.
 
 ### 1867
-- 日本: 徳川慶喜が大政奉還。1868年に戊辰戦争が始まり、江戸幕府が終わる。
-- Japan: Tokugawa Yoshinobu returns power to the emperor; the Boshin War begins in 1868 and the Edo shogunate ends.
-- Japón: Tokugawa Yoshinobu devuelve el poder al emperador; en 1868 comienza la guerra Boshin y termina el shogunato Edo.
-- 世界: 1869年　スエズ運河が開通。アメリカ大陸横断鉄道が完成。
-- World: 1869: the Suez Canal opens; the US transcontinental railroad is completed.
-- Mundo: 1869: se abre el canal de Suez; se completa el ferrocarril transcontinental de EE. UU.
+- 日本: 大政奉還。江戸幕府が終わる。
+- Japan: Power returns to the emperor; the shogunate ends.
+- Japón: El poder vuelve al emperador; termina el shogunato.
+- 世界: 1869年　スエズ運河が開通。
+- World: 1869: the Suez Canal opens.
+- Mundo: 1869: se abre el canal de Suez.
 
 ## 明治時代 / Meiji period / Período Meiji
 期間: 1868〜1912 / 1868–1912 / 1868–1912
