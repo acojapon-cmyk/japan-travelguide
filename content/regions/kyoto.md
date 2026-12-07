@@ -6,6 +6,7 @@ order: 11
 area: kansai
 prefectures: 京都府
 parent: kansai
+寺社を先に: はい
 ---
 
 ## テーマ

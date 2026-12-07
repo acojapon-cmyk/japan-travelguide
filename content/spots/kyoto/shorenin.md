@@ -1,5 +1,6 @@
 ---
 name_ja: 青蓮院門跡
+寺社: はい
 name_en: Shōren-in Temple
 name_es: Templo Shōren-in
 yomi: しょうれんいんもんぜき

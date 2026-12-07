@@ -1,5 +1,6 @@
 ---
 name_ja: 将軍塚青龍殿
+寺社: はい
 name_en: Shōgunzuka Seiryūden
 name_es: Shōgunzuka Seiryūden
 yomi: しょうぐんづかせいりゅうでん

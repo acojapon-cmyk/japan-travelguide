@@ -1,5 +1,6 @@
 ---
 name_ja: 下鴨神社と糺の森
+寺社: はい
 name_en: Shimogamo Shrine & Tadasu no Mori
 name_es: Santuario Shimogamo y bosque Tadasu no Mori
 yomi: しもがもじんじゃとただすのもり

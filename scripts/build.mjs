@@ -138,7 +138,22 @@ for (const dir of fs.readdirSync(spotsDir)) {
 // 観光スポットは「yomi:」（読み仮名）の五十音順に並べる。yomi が無いときは日本語名で並べる
 const jaCollator = new Intl.Collator('ja');
 const yomiKey = s => (s.meta.yomi || s.name.ja || '').replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[・\s「」“”"'：:、（）()]/g, '');
-for (const r of regions) r.spots.sort((a, b) => jaCollator.compare(yomiKey(a), yomiKey(b)) || a.slug.localeCompare(b.slug));
+// 地域の front matter に「寺社を先に: はい」と書くと、寺院・神社などを一覧の上にまとめる（それぞれのグループの中は五十音順）。
+// 判定: 名前の最後が 寺・院・神社・堂・御所・城・神宮（後ろの（ ）や * は無視。「八坂神社・祇園祭」のように・の前でも可）。
+// 判定から漏れる／外したいスポットは、スポットの front matter に「寺社: はい」または「寺社: いいえ」と書けば優先される
+const SHRINE_TEMPLE_END = /(寺|院|神社|堂|御所|城|神宮)$/;
+const isShrineTemple = s => {
+  const v = String(s.meta['寺社'] || '').trim();
+  if (/^(はい|yes|true|○|◯)$/i.test(v)) return true;
+  if (/^(いいえ|no|false|×)$/i.test(v)) return false;
+  const base = s.name.ja.replace(/\s*[（(][^（）()]*[）)]\s*$/, '').trim();
+  return SHRINE_TEMPLE_END.test(base) || SHRINE_TEMPLE_END.test(base.split('・')[0].trim());
+};
+for (const r of regions) {
+  const templesFirst = /^(はい|yes|true|○|◯)$/i.test(String(r.meta['寺社を先に'] || r.meta.temples_first || '').trim());
+  r.spots.sort((a, b) => (templesFirst ? isShrineTemple(b) - isShrineTemple(a) : 0)
+    || jaCollator.compare(yomiKey(a), yomiKey(b)) || a.slug.localeCompare(b.slug));
+}
 
 // ---------- 温泉・名物料理 ----------
 function prefIds(file, str) {
