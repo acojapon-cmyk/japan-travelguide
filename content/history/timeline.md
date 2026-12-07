@@ -33,17 +33,17 @@ title_es: Cronología de la historia de Japón
 - 日本: 縄文土器が作られ始める。世界でも最も古い土器の一つ。
 - Japan: Jōmon pottery begins, among the oldest pottery in the world.
 - Japón: Comienza la cerámica Jōmon, una de las más antiguas del mundo.
-- 世界: 約1万2000年前〜　西アジアで農耕・牧畜が始まる。
-- World: c. 12,000 BP on: farming and herding begin in West Asia.
-- Mundo: Desde hace c. 12.000 años: comienzan la agricultura y la ganadería en Asia occidental.
+- 世界: 約1万2000年前〜　西アジアで農耕・牧畜が始まる。約1万1700年前　最後の氷期が終わり、地球が暖かくなる。
+- World: c. 12,000 BP on: farming and herding begin in West Asia; c. 11,700 years ago: the last Ice Age ends and the climate warms.
+- Mundo: Desde hace c. 12.000 años: comienzan la agricultura y la ganadería en Asia occidental; hace c. 11.700 años: termina la última glaciación y el clima se templa.
 
 ### 約5900〜4200年前 / c. 5,900–4,200 years ago / hace c. 5.900–4.200 años
 - 日本: 三内丸山（青森）に大きな集落が営まれる。
 - Japan: A large settlement flourishes at Sannai-Maruyama (Aomori).
 - Japón: Florece un gran poblado en Sannai-Maruyama (Aomori).
-- 世界: 前3000年ごろ　メソポタミア・エジプトで文明が生まれる。前2500年ごろ　ギザのピラミッド。
-- World: c. 3000 BC: civilizations arise in Mesopotamia and Egypt; c. 2500 BC: the Pyramids of Giza.
-- Mundo: c. 3000 a. C.: surgen las civilizaciones de Mesopotamia y Egipto; c. 2500 a. C.: pirámides de Guiza.
+- 世界: 前3000年ごろ　メソポタミア・エジプトで文明が生まれる。前2600年ごろ　インダス川流域でインダス文明が栄える。前2500年ごろ　ギザのピラミッド。
+- World: c. 3000 BC: civilizations arise in Mesopotamia and Egypt; c. 2600 BC: the Indus Valley civilization flourishes; c. 2500 BC: the Pyramids of Giza.
+- Mundo: c. 3000 a. C.: surgen las civilizaciones de Mesopotamia y Egipto; c. 2600 a. C.: florece la civilización del valle del Indo; c. 2500 a. C.: pirámides de Guiza.
 
 ## 弥生時代 / Yayoi period / Período Yayoi
 期間: 紀元前10世紀ごろ〜3世紀中ごろ / c. 10th century BC – mid-3rd century AD / c. siglo X a. C. – mediados del siglo III
@@ -52,25 +52,25 @@ title_es: Cronología de la historia de Japón
 - 日本: 大陸から稲作が伝わり、九州北部から広がる。金属器も使われ始める。
 - Japan: Rice farming arrives from the continent and spreads from northern Kyushu; metal tools come into use.
 - Japón: El cultivo del arroz llega del continente y se extiende desde el norte de Kyushu; se empiezan a usar metales.
-- 世界: 前6〜前5世紀　孔子・釈迦が活躍。前5世紀　ギリシャのアテネで民主政。
-- World: 6th–5th c. BC: Confucius and the Buddha; 5th c. BC: democracy in Athens.
-- Mundo: Siglos VI–V a. C.: Confucio y Buda; siglo V a. C.: democracia en Atenas.
+- 世界: 前6〜前5世紀　孔子・釈迦が活躍。前5世紀　ギリシャのアテネで民主政。前4世紀　アレクサンドロス大王がインドまで遠征し、ギリシャ文化が東方に広がる。
+- World: 6th–5th c. BC: Confucius and the Buddha; 5th c. BC: democracy in Athens; 4th c. BC: Alexander the Great campaigns as far as India, spreading Greek culture east.
+- Mundo: Siglos VI–V a. C.: Confucio y Buda; siglo V a. C.: democracia en Atenas; siglo IV a. C.: Alejandro Magno llega hasta la India y difunde la cultura griega hacia el este.
 
 ### 57
 - 日本: 倭の奴国の王が中国の後漢に使いを送り、金印を授かる（志賀島で発見）。
 - Japan: The king of Na in Wa sends envoys to Han China and receives a gold seal (found on Shikanoshima).
 - Japón: El rey de Na, en Wa, envía emisarios a la China Han y recibe un sello de oro (hallado en Shikanoshima).
-- 世界: 前221年　秦の始皇帝が中国を統一。前27年　ローマ帝国が始まる。
-- World: 221 BC: Qin Shi Huang unifies China; 27 BC: the Roman Empire begins.
-- Mundo: 221 a. C.: Qin Shi Huang unifica China; 27 a. C.: comienza el Imperio romano.
+- 世界: 前221年　秦の始皇帝が中国を統一。前27年　ローマ帝国が始まる。前4年ごろ　イエスが生まれる。
+- World: 221 BC: Qin Shi Huang unifies China; 27 BC: the Roman Empire begins; c. 4 BC: Jesus is born.
+- Mundo: 221 a. C.: Qin Shi Huang unifica China; 27 a. C.: comienza el Imperio romano; c. 4 a. C.: nace Jesús.
 
 ### 239
 - 日本: 邪馬台国の女王・卑弥呼が魏に使いを送る。
 - Japan: Queen Himiko of Yamatai sends envoys to the Wei kingdom in China.
 - Japón: La reina Himiko de Yamatai envía emisarios al reino de Wei, en China.
-- 世界: 220年　中国で後漢が滅び三国時代（魏・呉・蜀）へ。
-- World: 220: the Han dynasty falls and China enters the Three Kingdoms period.
-- Mundo: 220: cae la dinastía Han y China entra en el período de los Tres Reinos.
+- 世界: 220年　中国で後漢が滅び三国時代（魏・呉・蜀）へ。226年　ペルシャでササン朝が成立。
+- World: 220: the Han dynasty falls and China enters the Three Kingdoms period; 226: the Sasanian Empire is founded in Persia.
+- Mundo: 220: cae la dinastía Han y China entra en el período de los Tres Reinos; 226: se funda el Imperio sasánida en Persia.
 
 ## 古墳時代 / Kofun period / Período Kofun
 期間: 3世紀中ごろ〜7世紀ごろ / mid-3rd – 7th century / mediados del siglo III – siglo VII
@@ -79,17 +79,17 @@ title_es: Cronología de la historia de Japón
 - 日本: 大きな前方後円墳が造られ、ヤマト王権が各地の豪族をまとめていく。
 - Japan: Large keyhole-shaped burial mounds are built as the Yamato kingship unites regional clans.
 - Japón: Se construyen grandes túmulos en forma de cerradura mientras el reino de Yamato une a los clanes regionales.
-- 世界: 375年　ゲルマン人の大移動が始まる。395年　ローマ帝国が東西に分かれる。
-- World: 375: the Germanic migrations begin; 395: the Roman Empire splits into East and West.
-- Mundo: 375: comienzan las migraciones germánicas; 395: el Imperio romano se divide en Oriente y Occidente.
+- 世界: 320年ごろ　インドでグプタ朝が始まる。375年　ゲルマン人の大移動が始まる。395年　ローマ帝国が東西に分かれる。
+- World: c. 320: the Gupta Empire begins in India; 375: the Germanic migrations begin; 395: the Roman Empire splits into East and West.
+- Mundo: c. 320: comienza el Imperio gupta en la India; 375: comienzan las migraciones germánicas; 395: el Imperio romano se divide en Oriente y Occidente.
 
 ### 538
 - 日本: 百済から仏教が伝わる（552年説もある）。
 - Japan: Buddhism arrives from the Korean kingdom of Baekje (some say 552).
 - Japón: El budismo llega desde el reino coreano de Baekje (otros dicen 552).
-- 世界: 476年　西ローマ帝国が滅亡。
-- World: 476: the Western Roman Empire falls.
-- Mundo: 476: cae el Imperio romano de Occidente.
+- 世界: 476年　西ローマ帝国が滅亡。527年　ビザンツ帝国でユスティニアヌス帝が即位し、ローマ法をまとめる。
+- World: 476: the Western Roman Empire falls; 527: Justinian becomes Byzantine emperor and codifies Roman law.
+- Mundo: 476: cae el Imperio romano de Occidente; 527: Justiniano se convierte en emperador bizantino y compila el derecho romano.
 
 ## 飛鳥時代 / Asuka period / Período Asuka
 期間: 592〜710 / 592–710 / 592–710
@@ -106,23 +106,26 @@ title_es: Cronología de la historia de Japón
 - 日本: 大化の改新。天皇中心の国づくりが始まる。
 - Japan: The Taika Reforms begin building a state centered on the emperor.
 - Japón: Las reformas Taika inician un Estado centrado en el emperador.
-- 世界: 618年　中国で唐が建国。
-- World: 618: the Tang dynasty is founded in China.
-- Mundo: 618: se funda la dinastía Tang en China.
+- 世界: 618年　中国で唐が建国。629年　唐の僧・玄奘がインドへ旅立つ（『西遊記』のモデル）。
+- World: 618: the Tang dynasty is founded in China; 629: the Tang monk Xuanzang sets out for India (the model for Journey to the West).
+- Mundo: 618: se funda la dinastía Tang en China; 629: el monje Tang Xuanzang parte hacia la India (modelo de Viaje al Oeste).
 
 ### 701
 - 日本: 大宝律令が完成し、法律による政治の仕組みが整う。国名「日本」が使われ始める。
 - Japan: The Taihō Code establishes government by law; the name 'Nihon' comes into use.
 - Japón: El Código Taihō establece un gobierno basado en leyes; empieza a usarse el nombre «Nihon».
-- 世界: 676年　新羅が朝鮮半島を統一。
-- World: 676: Silla unifies the Korean Peninsula.
-- Mundo: 676: Silla unifica la península de Corea.
+- 世界: 676年　新羅が朝鮮半島を統一。690年　武則天が中国史上ただ一人の女帝となる。
+- World: 676: Silla unifies the Korean Peninsula; 690: Wu Zetian becomes the only empress regnant in Chinese history.
+- Mundo: 676: Silla unifica la península de Corea; 690: Wu Zetian se convierte en la única emperatriz reinante de la historia de China.
 
 ### 708
 - 分類: 経済
 - 日本: 和同開珎がつくられ、本格的にお金が使われ始める。
 - Japan: Wadō Kaichin coins are minted, and money comes into wider use.
 - Japón: Se acuñan las monedas Wadō Kaichin y el dinero empieza a usarse más.
+- 世界: 696年ごろ　ウマイヤ朝が独自のイスラム金貨（ディーナール）をつくり始める。
+- World: c. 696: the Umayyads begin minting their own Islamic gold coin (dinar).
+- Mundo: c. 696: los omeyas empiezan a acuñar su propia moneda de oro islámica (dinar).
 
 ## 奈良時代 / Nara period / Período Nara
 期間: 710〜794 / 710–794 / 710–794
@@ -164,6 +167,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 墾田永年私財法。723年の三世一身法（3代までの私有）に続き、開いた土地をいつまでも私有できるようになる。公地公民の仕組みがくずれ、貴族や寺社の私有地＝荘園が広がるもとになる。同じ年、聖武天皇が大仏をつくる詔を出す。
 - Japan: Following the 723 law allowing new fields to be held for three generations, a law now lets cleared land be owned permanently. The state-owned land system weakens, and private estates (shōen) of nobles and temples spread. The same year, Emperor Shōmu decrees the making of a Great Buddha.
 - Japón: Tras la ley de 723 que permitía poseer los nuevos campos durante tres generaciones, una ley permite ahora la propiedad perpetua de las tierras roturadas. Se debilita el sistema de tierras estatales y se extienden los dominios privados (shōen) de nobles y templos. Ese mismo año, Shōmu ordena hacer un Gran Buda.
+- 世界: 756年　イベリア半島のコルドバに後ウマイヤ朝が成立。
+- World: 756: the Umayyad Emirate of Córdoba is founded in the Iberian Peninsula.
+- Mundo: 756: se funda el Emirato omeya de Córdoba en la península ibérica.
 
 ### 752
 - 日本: 東大寺の大仏（盧舎那仏）の開眼供養。インドの僧も招かれた国際的な式典だった。754年、5度の失敗と失明を乗りこえた唐の僧・鑑真が奈良に着き、正式な戒律を伝える。759年に唐招提寺を開く。
@@ -185,6 +191,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 日本最古の歌集『万葉集』がまとまる（最後の歌が759年）。天皇から防人（さきもり）・農民まで約4500首を収め、大伴家持が編集に深く関わったとされる。漢字の音で日本語を書く「万葉仮名」が使われた。
 - Japan: The Man'yōshū, Japan's oldest poetry anthology (its last poem dates from 759), is compiled, probably with Ōtomo no Yakamochi as a key editor. Its some 4,500 poems by emperors, frontier guards and farmers are written in man'yōgana, Chinese characters used for their sounds.
 - Japón: Se compila el Man'yōshū, la antología poética más antigua de Japón (su último poema es de 759), probablemente con Ōtomo no Yakamochi como editor principal. Sus unos 4.500 poemas de emperadores, guardias fronterizos y campesinos se escriben en man'yōgana, caracteres chinos usados por su sonido.
+- 世界: 8世紀　唐で詩人の李白・杜甫が活躍。
+- World: 8th c.: the poets Li Bai and Du Fu are active in Tang China.
+- Mundo: Siglo VIII: los poetas Li Bai y Du Fu escriben en la China Tang.
 
 ### 764・769
 - 日本: 藤原仲麻呂（恵美押勝）が反乱を起こして敗れ、僧の道鏡が称徳天皇の信任を得て法王となる。769年、道鏡を天皇にせよという宇佐八幡の神託を和気清麻呂が否定（宇佐八幡宮神託事件）。仏教勢力が政治に入りこみすぎたことが、のちの遷都の一因となる。
@@ -358,6 +367,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 宋で学んだ栄西が帰国し、座禅で悟りをめざす臨済宗を伝える。茶の種も持ち帰り、1211年に『喫茶養生記』を書いて喫茶の習慣を広める。禅は武士の気風に合い、幕府に保護される。
 - Japan: Eisai returns from Song China and introduces Rinzai Zen, which seeks enlightenment through seated meditation. He also brings tea seeds and in 1211 writes a book on the health benefits of tea, spreading tea drinking. Zen suits the warrior ethos and is protected by the shogunate.
 - Japón: Eisai regresa de la China Song e introduce el zen Rinzai, que busca la iluminación mediante la meditación sentada. También trae semillas de té y en 1211 escribe un libro sobre sus beneficios para la salud, difundiendo su consumo. El zen encaja con el espíritu guerrero y es protegido por el shogunato.
+- 世界: 12世紀末　カンボジアでジャヤヴァルマン7世がアンコール・トムを築く。
+- World: Late 12th c.: Jayavarman VII builds Angkor Thom in Cambodia.
+- Mundo: Finales del siglo XII: Jayavarman VII construye Angkor Thom en Camboya.
 
 ### 1192
 - 日本: 源頼朝が征夷大将軍となる。鎌倉を本拠に、将軍と御家人（家来の武士）が「御恩と奉公」で結ばれる武士の政権（幕府）が本格的に整う。鶴岡八幡宮が武士の守り神として整えられる。
@@ -436,6 +448,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 西日本で米と麦の二毛作が広がり、牛馬を使った農業や草木の灰の肥料で生産が増える。寺社の門前や交通の要地で月3回の定期市（三斎市）が開かれ、宋から輸入した銭（宋銭）での売り買いが広がる。運送業の問丸、金貸しの借上も現れる。
 - Japan: Double cropping of rice and barley spreads in western Japan, and oxen, horses and ash fertilizer raise harvests. Markets held three times a month appear before temples and at crossroads, and trade with imported Song coins spreads, along with forwarding agents (toimaru) and moneylenders (kashiage).
 - Japón: Se extiende la doble cosecha de arroz y cebada en el oeste de Japón, y los bueyes, caballos y abonos de ceniza aumentan la producción. Aparecen mercados tres veces al mes ante los templos y en los cruces de caminos, y se extiende el comercio con monedas Song importadas, junto con transportistas (toimaru) y prestamistas (kashiage).
+- 世界: 13世紀　ヨーロッパで商業都市が発達し、北ドイツの都市はハンザ同盟で結びつく。イタリアでは銀行業が栄える。
+- World: 13th c.: trading cities grow in Europe; North German towns form the Hanseatic League, and banking flourishes in Italy.
+- Mundo: Siglo XIII: crecen las ciudades comerciales en Europa; las del norte de Alemania forman la Liga Hanseática y la banca florece en Italia.
 
 ### 1297
 - 分類: 経済
@@ -503,9 +518,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 山城国一揆（1485年）で武士を追い出し自治。加賀の一向一揆（1488年）では浄土真宗の門徒が約100年にわたり国を治める。
 - Japan: In the Yamashiro uprising (1485) locals expel warriors and govern themselves; in the Kaga Ikkō uprising (1488) followers of Jōdo Shinshū Buddhism rule the province for about a century.
 - Japón: En la revuelta de Yamashiro (1485) los habitantes expulsan a los guerreros y se autogobiernan; en la de Kaga (1488) los seguidores del budismo Jōdo Shinshū gobiernan la provincia durante casi un siglo.
-- 世界: 1479年　スペイン王国が成立。
-- World: 1479: the Kingdom of Spain is formed.
-- Mundo: 1479: se forma el Reino de España.
+- 世界: 1479年　スペイン王国が成立。1488年　ポルトガルのディアスがアフリカ南端の喜望峰に到達。
+- World: 1479: the Kingdom of Spain is formed; 1488: the Portuguese Bartolomeu Dias reaches the Cape of Good Hope.
+- Mundo: 1479: se forma el Reino de España; 1488: el portugués Bartolomeu Dias llega al cabo de Buena Esperanza.
 
 ### 1543
 - 日本: 種子島にポルトガル人が来て鉄砲が伝わる。
@@ -538,9 +553,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 織田信長が安土城を築く。1582年、本能寺の変で信長が倒れる。
 - Japan: Oda Nobunaga builds Azuchi Castle; in 1582 he dies in the Honnō-ji Incident.
 - Japón: Oda Nobunaga construye el castillo de Azuchi; en 1582 muere en el incidente de Honnō-ji.
-- 世界: 1581年　オランダがスペインから独立を宣言。
-- World: 1581: the Netherlands declares independence from Spain.
-- Mundo: 1581: los Países Bajos declaran su independencia de España.
+- 世界: 1580年　スペインがポルトガルを併合。1581年　オランダがスペインから独立を宣言。
+- World: 1580: Spain annexes Portugal; 1581: the Netherlands declares independence from Spain.
+- Mundo: 1580: España anexiona Portugal; 1581: los Países Bajos declaran su independencia de España.
 
 ### 1582・1588
 - 分類: 経済
@@ -563,9 +578,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 関ヶ原の戦いで徳川家康が勝利する。
 - Japan: Tokugawa Ieyasu wins the Battle of Sekigahara.
 - Japón: Tokugawa Ieyasu vence en la batalla de Sekigahara.
-- 世界: 1600年　イギリスが東インド会社を設立。
-- World: 1600: England founds the East India Company.
-- Mundo: 1600: Inglaterra funda la Compañía de las Indias Orientales.
+- 世界: 1598年　フランスでナントの勅令が出され、信仰の自由が認められる。1600年　イギリスが東インド会社を設立。
+- World: 1598: the Edict of Nantes grants religious tolerance in France; 1600: England founds the East India Company.
+- Mundo: 1598: el Edicto de Nantes concede la tolerancia religiosa en Francia; 1600: Inglaterra funda la Compañía de las Indias Orientales.
 
 ## 江戸時代 / Edo period / Período Edo
 期間: 1603〜1868 / 1603–1868 / 1603–1868
@@ -591,6 +606,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 寛永の大飢饉。冷害などで多くの人が亡くなり、幕府は農民を守る政策を進める。
 - Japan: The Kan'ei famine: cold weather and crop failure kill many, and the shogunate adopts policies to protect farmers.
 - Japón: La hambruna de Kan'ei: el frío y las malas cosechas causan muchas muertes, y el shogunato adopta políticas para proteger a los campesinos.
+- 世界: 1644年　中国で明がほろび、清が北京に入る。
+- World: 1644: the Ming dynasty falls and the Qing enter Beijing.
+- Mundo: 1644: cae la dinastía Ming y los Qing entran en Pekín.
 
 ### 1688
 - 日本: 元禄文化。松尾芭蕉『おくのほそ道』（1689年の旅）、井原西鶴、近松門左衛門。
@@ -613,6 +631,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 享保の大飢饉。西日本でイナゴなどの害虫が大発生。翌年、江戸で初めての打ちこわし。
 - Japan: The Kyōhō famine: locust swarms devastate western Japan; the next year Edo sees its first riots against rice merchants (uchikowashi).
 - Japón: La hambruna de Kyōhō: plagas de langostas arrasan el oeste de Japón; al año siguiente Edo vive sus primeros disturbios contra los comerciantes de arroz (uchikowashi).
+- 世界: 1740年　オーストリア継承戦争が始まる。
+- World: 1740: the War of the Austrian Succession begins.
+- Mundo: 1740: comienza la guerra de Sucesión austriaca.
 
 ### 1774
 - 日本: 杉田玄白らが『解体新書』を出版し、蘭学が広まる。
@@ -644,17 +665,17 @@ title_es: Cronología de la historia de Japón
 - 日本: 天保の大飢饉。1837年、大坂で元役人の大塩平八郎が貧しい人々を救うため反乱を起こす。
 - Japan: The Tenpō famine; in 1837 the former Osaka official Ōshio Heihachirō rebels to help the poor.
 - Japón: La hambruna de Tenpō; en 1837 el exfuncionario de Osaka Ōshio Heihachirō se rebela para ayudar a los pobres.
-- 世界: 1834年　ドイツ関税同盟が発足。
-- World: 1834: the German Customs Union (Zollverein) is formed.
-- Mundo: 1834: se forma la Unión Aduanera Alemana (Zollverein).
+- 世界: 1834年　ドイツ関税同盟が発足。1837年　イギリスでヴィクトリア女王が即位。
+- World: 1834: the German Customs Union (Zollverein) is formed; 1837: Queen Victoria takes the British throne.
+- Mundo: 1834: se forma la Unión Aduanera Alemana (Zollverein); 1837: la reina Victoria sube al trono británico.
 
 ### 1853
 - 日本: ペリーが浦賀に来航。1854年に開国、1858年に日米修好通商条約。
 - Japan: Commodore Perry arrives at Uraga; Japan opens in 1854 and signs a commercial treaty with the US in 1858.
 - Japón: El comodoro Perry llega a Uraga; Japón se abre en 1854 y firma un tratado comercial con EE. UU. en 1858.
-- 世界: 1861年　アメリカの南北戦争が始まる。
-- World: 1861: the American Civil War begins.
-- Mundo: 1861: comienza la guerra de Secesión estadounidense.
+- 世界: 1857年　インド大反乱。1859年　ダーウィンが『種の起源』を出版。1861年　アメリカの南北戦争が始まる。
+- World: 1857: the Indian Rebellion; 1859: Darwin publishes On the Origin of Species; 1861: the American Civil War begins.
+- Mundo: 1857: rebelión de la India; 1859: Darwin publica El origen de las especies; 1861: comienza la guerra de Secesión estadounidense.
 
 ### 1867
 - 日本: 徳川慶喜が大政奉還。1868年に戊辰戦争が始まり、江戸幕府が終わる。
@@ -671,9 +692,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 明治維新。江戸を東京と改め、1869年に天皇が東京へ移る。
 - Japan: The Meiji Restoration: Edo is renamed Tokyo, and the emperor moves there in 1869.
 - Japón: Restauración Meiji: Edo pasa a llamarse Tokio y el emperador se traslada allí en 1869.
-- 世界: 1871年　ドイツ帝国が成立。
-- World: 1871: the German Empire is founded.
-- Mundo: 1871: se funda el Imperio alemán.
+- 世界: 1870年　イタリアの統一が完成。1871年　ドイツ帝国が成立。
+- World: 1870: the unification of Italy is completed; 1871: the German Empire is founded.
+- Mundo: 1870: se completa la unificación de Italia; 1871: se funda el Imperio alemán.
 
 ### 1871
 - 日本: 廃藩置県。藩がなくなり、府県が置かれる（今の47都道府県のもと）。1872年、新橋〜横浜に鉄道。
@@ -696,9 +717,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 大日本帝国憲法が発布される。1890年、第1回帝国議会。
 - Japan: The Meiji Constitution is promulgated; the first Imperial Diet meets in 1890.
 - Japón: Se promulga la Constitución Meiji; en 1890 se reúne la primera Dieta Imperial.
-- 世界: 1889年　パリ万博でエッフェル塔が完成。
-- World: 1889: the Eiffel Tower is completed for the Paris World's Fair.
-- Mundo: 1889: se termina la torre Eiffel para la Exposición Universal de París.
+- 世界: 1888年　ブラジルが奴隷制を廃止。1889年　パリ万博でエッフェル塔が完成。
+- World: 1888: Brazil abolishes slavery; 1889: the Eiffel Tower is completed for the Paris World's Fair.
+- Mundo: 1888: Brasil abolece la esclavitud; 1889: se termina la torre Eiffel para la Exposición Universal de París.
 
 ### 1894・1904
 - 日本: 日清戦争（1894〜95年）と日露戦争（1904〜05年）。
@@ -732,9 +753,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 関東大震災。東京・横浜が大きな被害を受ける。1925年に普通選挙法（男子）。
 - Japan: The Great Kantō Earthquake devastates Tokyo and Yokohama; universal male suffrage is enacted in 1925.
 - Japón: El gran terremoto de Kantō devasta Tokio y Yokohama; en 1925 se aprueba el sufragio universal masculino.
-- 世界: 1920年　国際連盟が発足。
-- World: 1920: the League of Nations is founded.
-- Mundo: 1920: se funda la Sociedad de Naciones.
+- 世界: 1920年　国際連盟が発足。1922年　ソビエト連邦が成立。
+- World: 1920: the League of Nations is founded; 1922: the Soviet Union is founded.
+- Mundo: 1920: se funda la Sociedad de Naciones; 1922: se funda la Unión Soviética.
 
 ## 昭和時代 / Shōwa period / Período Shōwa
 期間: 1926〜1989 / 1926–1989 / 1926–1989
@@ -786,9 +807,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 高度経済成長。1956年の経済白書は「もはや戦後ではない」と書いた。1960年に所得倍増計画、1968年にGNP（国民総生産）が資本主義国で世界2位に。テレビ・洗濯機・冷蔵庫（三種の神器）が家庭に広まる。
 - Japan: Rapid economic growth: a 1956 white paper declared 'the postwar period is over'; the 1960 Income Doubling Plan followed, and in 1968 Japan's GNP became the second largest in the capitalist world. TVs, washing machines and refrigerators (the 'three sacred treasures') spread into homes.
 - Japón: El alto crecimiento económico: un libro blanco de 1956 declaró «la posguerra ha terminado»; en 1960 llegó el Plan de Duplicación de la Renta, y en 1968 el PNB de Japón fue el segundo del mundo capitalista. Televisores, lavadoras y neveras (los «tres tesoros sagrados») llegan a los hogares.
-- 世界: 1957年　ソ連が人工衛星スプートニクを打ち上げる。
-- World: 1957: the Soviet Union launches Sputnik.
-- Mundo: 1957: la URSS lanza el Sputnik.
+- 世界: 1957年　ソ連が人工衛星スプートニクを打ち上げる。1960年　アフリカで17か国が独立（アフリカの年）。
+- World: 1957: the Soviet Union launches Sputnik; 1960: 17 African countries gain independence ("Year of Africa").
+- Mundo: 1957: la URSS lanza el Sputnik; 1960: 17 países africanos se independizan («Año de África»).
 
 ### 1964
 - 日本: 東京オリンピック、東海道新幹線が開業。高度経済成長の時代。
@@ -820,9 +841,9 @@ title_es: Cronología de la historia de Japón
 - 日本: バブル景気。1985年のプラザ合意後の金融緩和で株や土地の値段が急上昇する。1989年末に日経平均株価が最高値（3万8915円）。
 - Japan: The bubble economy: after the 1985 Plaza Accord, easy money sends stock and land prices soaring; the Nikkei peaks at 38,915 at the end of 1989.
 - Japón: La economía de burbuja: tras el Acuerdo del Plaza (1985), el dinero fácil dispara las acciones y el suelo; el Nikkei alcanza su máximo (38.915) a finales de 1989.
-- 世界: 1986年　チェルノブイリ原発事故。
-- World: 1986: the Chernobyl nuclear disaster.
-- Mundo: 1986: el desastre nuclear de Chernóbil.
+- 世界: 1986年　チェルノブイリ原発事故。1987年　ニューヨーク株式市場が大暴落（ブラックマンデー）。
+- World: 1986: the Chernobyl nuclear disaster; 1987: the New York stock market crashes (Black Monday).
+- Mundo: 1986: el desastre nuclear de Chernóbil; 1987: se desploma la bolsa de Nueva York (lunes negro).
 
 ## 平成時代 / Heisei period / Período Heisei
 期間: 1989〜2019 / 1989–2019 / 1989–2019
@@ -849,9 +870,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 阪神・淡路大震災。
 - Japan: The Great Hanshin-Awaji Earthquake.
 - Japón: El gran terremoto de Hanshin-Awaji.
-- 世界: 1995年　WTO（世界貿易機関）が発足。
-- World: 1995: the World Trade Organization is founded.
-- Mundo: 1995: se funda la Organización Mundial del Comercio.
+- 世界: 1994年　南アフリカでマンデラが初の黒人大統領になる。1995年　WTO（世界貿易機関）が発足。
+- World: 1994: Nelson Mandela becomes South Africa's first Black president; 1995: the World Trade Organization is founded.
+- Mundo: 1994: Nelson Mandela es el primer presidente negro de Sudáfrica; 1995: se funda la Organización Mundial del Comercio.
 
 ### 1997
 - 分類: 経済
