@@ -127,13 +127,17 @@ for (const dir of fs.readdirSync(spotsDir)) {
     const region = regionByKey[rkey];
     if (!region) { errors.push(`${rel(file)}: region「${rkey}」という地域がありません。`); continue; }
     if (!meta.name_ja) errors.push(`${rel(file)}: name_ja（日本語の名前）が空です。`);
-    region.spots.push({ slug, file, meta, region, order: Number(meta.order) || 999, kids: (meta.kids || '').trim(),
-      name: { ja: meta.name_ja, en: meta.name_en, es: meta.name_es }, ...classify(sections) });
+    // おすすめ印: 「おすすめ: はい」（recommended: yes も可）。名前の最後に「*」「＊」を付けても同じ扱い（* は名前から外す）
+    const star = /[*＊]\s*$/.test(meta.name_ja || '');
+    const nameJa = (meta.name_ja || '').replace(/\s*[*＊]+\s*$/, '');
+    const rec = star || /^(はい|yes|true|○|◯)$/i.test((meta['おすすめ'] || meta.recommended || '').trim());
+    region.spots.push({ slug, file, meta, region, order: Number(meta.order) || 999, kids: (meta.kids || '').trim(), rec,
+      name: { ja: nameJa, en: meta.name_en, es: meta.name_es }, ...classify(sections) });
   }
 }
 // 観光スポットは「yomi:」（読み仮名）の五十音順に並べる。yomi が無いときは日本語名で並べる
 const jaCollator = new Intl.Collator('ja');
-const yomiKey = s => (s.meta.yomi || s.meta.name_ja || '').replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[・\s「」“”"'：:、（）()]/g, '');
+const yomiKey = s => (s.meta.yomi || s.name.ja || '').replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[・\s「」“”"'：:、（）()]/g, '');
 for (const r of regions) r.spots.sort((a, b) => jaCollator.compare(yomiKey(a), yomiKey(b)) || a.slug.localeCompare(b.slug));
 
 // ---------- 温泉・名物料理 ----------
@@ -504,6 +508,8 @@ const AUDIENCE = {
 };
 const isIsland = s => /^(はい|yes|true)$/i.test(s.meta.island || '');
 const ISLAND_T = { ja: '島・離島', en: 'Islands', es: 'Islas' };
+const REC_T = { ja: 'おすすめ', en: 'Recommended', es: 'Recomendado' };
+const recBadge = s => s.rec ? `<span class="badge rec">★ ${LANGS.map(l => esc(REC_T[l])).join(' · ')}</span>` : '';
 const kidsBadge = k => !k ? '' : `<span class="badge">${LANGS.map(l => esc((AUDIENCE[k] || { ja: k + '向け' })[l])).filter(Boolean).join(' · ')}</span>`;
 
 function layout({ depth, title, body, desc = '' }) {
@@ -554,7 +560,7 @@ const topRegions = regions.filter(r => !r.parent);
 const allSpots = regions.flatMap(r => r.spots);
 
 function spotItem(s, up) {
-  return `<li><a href="${up}spots/${s.region.key}/${s.slug}/"><span class="nm">${t3(s.name)}</span>${kidsBadge(s.kids)}</a></li>`;
+  return `<li><a href="${up}spots/${s.region.key}/${s.slug}/"><span class="nm">${t3(s.name)}</span>${recBadge(s)}${kidsBadge(s.kids)}</a></li>`;
 }
 
 // トップページ
@@ -614,9 +620,9 @@ ${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" 
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
   write('index.html', layout({ depth: 0, title: `${site.title.ja} | ${site.title.en} | ${site.title.es}`, body, desc: site.title.en }));
   const index = allSpots.map(s => ({
-    u: `spots/${s.region.key}/${s.slug}/`, n: s.name, k: s.kids ? 1 : 0, r: s.region.name, g: s.region.key,
+    u: `spots/${s.region.key}/${s.slug}/`, n: s.name, k: s.kids ? 1 : 0, ...(s.rec ? { o: 1 } : {}), r: s.region.name, g: s.region.key,
     c: areaColor[s.region.meta.area || regionByKey[s.region.parent]?.meta.area] || '',
-    t: [s.name.ja, s.name.en, s.name.es, s.region.name.ja, s.region.name.en, s.meta.keywords || '',
+    t: [s.name.ja, s.name.en, s.name.es, s.region.name.ja, s.region.name.en, s.meta.keywords || '', s.rec ? 'おすすめ recommended recomendado' : '',
       ...Object.values(s.topics).flatMap(o => Object.values(o))].map(plain).join(' '),
   }));
   const TH = { onsen: { ja: '温泉', en: 'Hot springs', es: 'Aguas termales' }, food: { ja: '名物料理', en: 'Food', es: 'Gastronomía' } };
@@ -656,7 +662,7 @@ for (const r of regions) {
     const body = `<nav class="crumbs"><a href="${up}">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a>${parent ? ` › <a href="${up}regions/${parent.key}/">${esc(parent.name.ja)}</a>` : ''} › <a href="${up}regions/${r.key}/">${esc(r.name.ja)}</a></nav>
 <div class="head"><a href="${up}regions/${r.key}/"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120"></a>
 <h1>${t3(s.name)}</h1>
-<p class="region">${t3(r.name)}</p>${kidsBadge(s.kids)}</div>
+<p class="region">${t3(r.name)}</p>${recBadge(s)}${kidsBadge(s.kids)}</div>
 ${topicSection(T.sights, s.topics.sights)}
 ${topicSection(T.hist, s.topics.hist)}
 ${topicSection(T.pts, s.topics.pts)}

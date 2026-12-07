@@ -24,6 +24,7 @@ h2 .l-en::before,h2 .l-es::before{content:" / "}
 .region{margin:.2em 0;color:var(--sub);font-size:.85rem}
 .region span{display:inline}.region .l-en::before,.region .l-es::before{content:" / "}
 .badge{display:inline-block;background:#fff2cc;border:1px solid #e6c35c;color:#7a5a00;border-radius:999px;padding:1px 10px;font-size:.75rem;margin-top:4px}
+.badge.rec{background:#c8102e;border-color:#c8102e;color:#fff;font-weight:bold;margin-right:4px}
 .lb{background:#fff;border:1px solid var(--line);border-left:4px solid #999;border-radius:8px;padding:8px 14px;margin:8px 0}
 .lb-ja{border-left-color:var(--ja)}.lb-en{border-left-color:var(--en)}.lb-es{border-left-color:var(--es)}
 .lt{font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
