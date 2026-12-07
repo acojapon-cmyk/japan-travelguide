@@ -4,6 +4,7 @@ name_en: Chion-in Temple
 name_es: Templo Chion-in
 yomi: ちおんいん
 region: kyoto
+おすすめ: はい
 order: 26
 kids: 
 ---

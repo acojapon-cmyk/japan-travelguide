@@ -4,6 +4,7 @@ name_en: Tō-ji
 name_es: Tō-ji
 yomi: とうじ
 region: kyoto
+おすすめ: はい
 order: 13
 kids: 
 ---

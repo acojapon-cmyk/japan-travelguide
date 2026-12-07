@@ -4,6 +4,7 @@ name_en: Kyoto International Manga Museum
 name_es: Museo Internacional del Manga de Kioto
 yomi: きょうとこくさいまんがみゅーじあむ
 region: kyoto
+おすすめ: はい
 order: 21
 kids: 若者・家族
 ---

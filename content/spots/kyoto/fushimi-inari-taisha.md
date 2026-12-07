@@ -5,6 +5,7 @@ name_en: Fushimi Inari Taisha
 name_es: Fushimi Inari Taisha
 yomi: ふしみいなりたいしゃ
 region: kyoto
+おすすめ: はい
 order: 2
 kids: 
 ---

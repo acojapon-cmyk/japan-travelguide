@@ -4,6 +4,7 @@ name_en: Saihō-ji (Moss Temple)
 name_es: Saihō-ji (Templo del Musgo)
 yomi: さいほうじ
 region: kyoto
+おすすめ: はい
 order: 23
 kids: 
 ---

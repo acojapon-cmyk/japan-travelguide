@@ -4,6 +4,7 @@ name_en: Ninna-ji Temple
 name_es: Templo Ninna-ji
 yomi: にんなじ
 region: kyoto
+おすすめ: はい
 order: 27
 kids: 
 ---

@@ -4,6 +4,7 @@ name_en: Sanjūsangen-dō
 name_es: Sanjūsangen-dō
 yomi: さんじゅうさんげんどう
 region: kyoto
+おすすめ: はい
 order: 11
 kids: 
 ---

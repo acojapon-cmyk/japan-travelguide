@@ -4,6 +4,7 @@ name_en: Eikandō (Zenrin-ji Temple)
 name_es: Eikandō (templo Zenrin-ji)
 yomi: えいかんどう
 region: kyoto
+おすすめ: はい
 order: 24
 kids: 
 ---
