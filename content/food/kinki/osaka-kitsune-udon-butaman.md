@@ -2,7 +2,7 @@
 name_ja: きつねうどん・豚まん（大阪）
 name_en: Kitsune udon & butaman (Osaka)
 name_es: Kitsune udon y butaman (Osaka)
-order: 10
+order: 2.8
 ---
 
 ## 由来・背景
