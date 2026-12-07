@@ -1,5 +1,6 @@
 ---
 name_ja: 伏見稲荷大社
+寺社: はい
 name_en: Fushimi Inari Taisha
 name_es: Fushimi Inari Taisha
 yomi: ふしみいなりたいしゃ
