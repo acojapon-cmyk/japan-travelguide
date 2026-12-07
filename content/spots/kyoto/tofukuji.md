@@ -1,11 +1,12 @@
 ---
-name_ja: 東福寺*
+name_ja: 東福寺
 name_en: Tōfuku-ji Temple
 name_es: Templo Tōfuku-ji
 yomi: とうふくじ
 region: kyoto
 order: 28
 kids: 
+おすすめ: はい
 ---
 
 ## 主な見どころ
