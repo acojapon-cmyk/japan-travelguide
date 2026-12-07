@@ -1,5 +1,5 @@
 ---
-name_ja: 東福寺
+name_ja: 東福寺*
 name_en: Tōfuku-ji Temple
 name_es: Templo Tōfuku-ji
 yomi: とうふくじ
