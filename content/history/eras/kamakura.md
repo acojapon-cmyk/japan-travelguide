@@ -1,4 +1,5 @@
 ---
+timeline: そのまま
 era: 鎌倉時代
 title_ja: 鎌倉時代をくわしく
 title_en: The Kamakura period in detail

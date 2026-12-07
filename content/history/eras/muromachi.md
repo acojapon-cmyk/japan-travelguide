@@ -1,4 +1,5 @@
 ---
+timeline: そのまま
 era: 南北朝・室町時代
 title_ja: 南北朝・室町時代（戦国時代をふくむ）をくわしく
 title_en: The Nanboku-chō & Muromachi periods (incl. the Warring States) in detail
