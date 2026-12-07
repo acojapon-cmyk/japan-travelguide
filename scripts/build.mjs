@@ -705,6 +705,9 @@ ${extraSections(s.extra)}
     const a = areaOfPref((x.prefs || x.region.prefs || [])[0]);
     (a ? onsenGroups.find(g => g.key === a.key) : other).items.push(x);
   }
+  // 地域の中は都道府県順（北から南、JISコード順）。同じ県の中は order 順のまま
+  const prefNo = x => Number((x.prefs || x.region.prefs || [])[0]) || 99;
+  for (const g of [...onsenGroups, other]) g.items.sort((p, q) => prefNo(p) - prefNo(q));
   if (other.items.length) onsenGroups.push(other);
   for (let i = onsenGroups.length - 1; i >= 0; i--) if (!onsenGroups[i].items.length) onsenGroups.splice(i, 1);
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
