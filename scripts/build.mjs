@@ -197,6 +197,7 @@ function readTimeline(file) {
       row = { year: tri(x[1]), jp: {}, w: {} }; era.rows.push(row);
     } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && row) {
       if (/^(分類|Category|Categoría)$/i.test(x[1].trim())) { row.cat = x[2].trim(); return; }
+      if (/^(表示|Show)$/i.test(x[1].trim())) { row.detailOnly = /くわしく|詳しく|detail/i.test(x[2]); return; }
       if (/^(要点|Key)$/i.test(x[1].trim())) { const v = x[2].trim().match(/^([^|｜]+?)\s*[|｜]\s*(.+)$/); row.key = { year: v ? v[1].trim() : null, text: tri(v ? v[2] : x[2].trim()) }; return; }
       const k = KEY[x[1].trim()];
       if (!k) errors.push(`${rel(file)} ${n + 1}行目: 「${x[1]}」は使えません（日本/Japan/Japón/世界/World/Mundo）。`);
@@ -737,7 +738,7 @@ if (timeline) {
   const table = (e, rows = e.rows) => `<table class="tl"><thead>${head}</thead><tbody>${rows.map(r => `<tr${r.cat ? ` class="cat-${CAT[r.cat]?.key || 'other'}"` : ''}><th class="y">${cell(r.year)}${r.cat ? `<em class="tag" title="${esc(CAT[r.cat] ? CAT[r.cat].en + ' / ' + CAT[r.cat].es : r.cat)}">${esc(r.cat)}</em>` : ''}</th><td>${cell(r.jp)}</td><td class="w">${cell(r.w)}</td></tr>`).join('')}</tbody></table>`;
   // 時代別ページがある時代は、年ごとの項目を年表ページに出さず、その時代のページの「年表で見る」にだけ出す（ユーザー要望 2026-12-07）
   const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}" style="--c:${col(i)}"><div class="erahead"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}${pageOf(e) ? `<p class="eramore"><a href="${pageOf(e).key}/">${t3(MORE)} →</a></p>` : ''}</div>
-${pageOf(e) && !pageOf(e).keepRows ? eraSummary(pageOf(e)) + (e.rows.some(r => r.key) ? `<h3 class="erakey">${t3({ ja: '主な出来事', en: 'Key events', es: 'Acontecimientos clave' })}</h3><ul class="keyev">${e.rows.filter(r => r.key).map(r => `<li><b>${esc(r.key.year || r.year.ja)}</b><span>${cell(r.key.text)}</span></li>`).join('')}</ul><p class="small erafull"><a href="${pageOf(e).key}/#chrono">${t3({ ja: 'この時代の年表をすべて見る', en: 'Full timeline of this period', es: 'Cronología completa del período' })} →</a></p>` : '') : table(e)}</section>`).join('');
+${pageOf(e) && !pageOf(e).keepRows ? eraSummary(pageOf(e)) + (e.rows.some(r => r.key) ? `<h3 class="erakey">${t3({ ja: '主な出来事', en: 'Key events', es: 'Acontecimientos clave' })}</h3><ul class="keyev">${e.rows.filter(r => r.key).map(r => `<li><b>${esc(r.key.year || r.year.ja)}</b><span>${cell(r.key.text)}</span></li>`).join('')}</ul><p class="small erafull"><a href="${pageOf(e).key}/#chrono">${t3({ ja: 'この時代の年表をすべて見る', en: 'Full timeline of this period', es: 'Cronología completa del período' })} →</a></p>` : '') : table(e, e.rows.filter(r => !r.detailOnly))}</section>`).join('');
   // 時代別の詳しいページ
   const withPage = timeline.eras.map((e, i) => ({ e, i, p: pageOf(e) })).filter(x => x.p);
   const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));

@@ -9,6 +9,7 @@ title_es: Cronología de la historia de Japón
 ・「## 時代名（日本語） / 英語 / スペイン語」で時代の見出し。
 ・その下の「期間: 日本語 / 英語 / スペイン語」が時代の年代。
 ・「### 年」で1行（年は日本語・英語・スペイン語に共通。「約3万8000年前」のような文字も可）。
+・「- 表示: くわしくのみ」と書いた行は、年表ページには出ず、その時代のページの「年表で見る」にだけ出ます。
 ・「- 分類: 経済」「- 分類: 社会」と書くと、年の下に色付きの小さな札が付きます（省略可）。
 ・行の中に「- 日本:」「- Japan:」「- Japón:」で日本の出来事、
   「- 世界:」「- World:」「- Mundo:」で同じころの世界の主な出来事（なければ省略可）。
@@ -143,6 +144,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 711: los musulmanes entran en la península ibérica.
 
 ### 713
+- 表示: くわしくのみ
 - 日本: 各国に『風土記』を作らせる。
 - Japan: Provinces compile local records (Fudoki).
 - Japón: Las provincias redactan crónicas locales (Fudoki).
@@ -151,6 +153,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 732: los francos frenan el avance musulmán.
 
 ### 724・729
+- 表示: くわしくのみ
 - 日本: 多賀城を築く。藤原氏が台頭。
 - Japan: Taga Castle built; the Fujiwara rise.
 - Japón: Se construye Taga; ascienden los Fujiwara.
@@ -186,6 +189,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 751: batalla de Talas.
 
 ### 756
+- 表示: くわしくのみ
 - 日本: 正倉院に宝物が納められる。
 - Japan: Shōsōin treasures stored.
 - Japón: Se guardan los tesoros del Shōsōin.
@@ -194,6 +198,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 755: rebelión de An Lushan en China.
 
 ### 759ごろ / c. 759 / c. 759
+- 表示: くわしくのみ
 - 要点: 759 | 『万葉集』がまとまる / The Man'yōshū poetry anthology is compiled / Se compila la antología poética Man'yōshū
 - 日本: 『万葉集』がまとまる。
 - Japan: The Man'yōshū anthology.
@@ -203,6 +208,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: Siglo VIII: los poetas Li Bai y Du Fu.
 
 ### 764・769
+- 表示: くわしくのみ
 - 日本: 僧・道鏡が権力をにぎる。
 - Japan: The monk Dōkyō gains power.
 - Japón: El monje Dōkyō acapara el poder.
@@ -231,6 +237,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 800: Carlomagno, coronado emperador.
 
 ### 802
+- 表示: くわしくのみ
 - 日本: 坂上田村麻呂が東北を平定。
 - Japan: Tamuramaro subdues the northeast.
 - Japón: Tamuramaro somete el noreste.
@@ -248,6 +255,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: Siglo IX: Casa de la Sabiduría de Bagdad.
 
 ### 866
+- 表示: くわしくのみ
 - 日本: 藤原良房が摂政に。
 - Japan: Fujiwara no Yoshifusa becomes regent.
 - Japón: Fujiwara no Yoshifusa, regente.
@@ -265,6 +273,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 907: cae la dinastía Tang.
 
 ### 901
+- 表示: くわしくのみ
 - 日本: 菅原道真が大宰府へ左遷。
 - Japan: Michizane exiled to Dazaifu.
 - Japón: Michizane, desterrado a Dazaifu.
@@ -273,6 +282,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 909: se funda el califato fatimí.
 
 ### 905
+- 表示: くわしくのみ
 - 日本: 『古今和歌集』ができる。
 - Japan: The Kokinshū anthology.
 - Japón: La antología Kokinshū.
@@ -281,6 +291,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 918: se funda Goryeo en Corea.
 
 ### 935〜941
+- 表示: くわしくのみ
 - 分類: 社会
 - 日本: 平将門の乱。武士の台頭。
 - Japan: Masakado's revolt; samurai rise.
@@ -299,6 +310,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: c. 1000: los vikingos llegan a América del Norte.
 
 ### 1051〜1087
+- 表示: くわしくのみ
 - 日本: 東北の合戦で源氏が台頭。
 - Japan: Wars in Tōhoku; the Minamoto rise.
 - Japón: Guerras en Tōhoku; ascienden los Minamoto.
@@ -307,6 +319,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1066: conquista normanda de Inglaterra.
 
 ### 1053
+- 表示: くわしくのみ
 - 日本: 平等院鳳凰堂が建つ。
 - Japan: Byōdō-in's Phoenix Hall built.
 - Japón: Se construye el Pabellón del Fénix.
@@ -323,6 +336,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1096: primera cruzada.
 
 ### 1124
+- 表示: くわしくのみ
 - 日本: 中尊寺金色堂が建つ。
 - Japan: Chūson-ji's Golden Hall built.
 - Japón: Se construye el Pabellón Dorado del Chūson-ji.
@@ -331,6 +345,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1127: los Jin conquistan el norte de China.
 
 ### 1156・1159
+- 表示: くわしくのみ
 - 日本: 保元・平治の乱で平氏が勝つ。
 - Japan: The Taira win the Hōgen and Heiji wars.
 - Japón: Los Taira vencen en Hōgen y Heiji.
@@ -339,6 +354,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: Siglo XII: se construye Angkor Wat.
 
 ### 1167
+- 表示: くわしくのみ
 - 分類: 経済
 - 日本: 平清盛が太政大臣に。
 - Japan: Taira no Kiyomori becomes Grand Minister.
@@ -348,6 +364,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1163: se inicia Notre-Dame.
 
 ### 1175
+- 表示: くわしくのみ
 - 日本: 法然が浄土宗を開く。
 - Japan: Hōnen founds Pure Land Buddhism.
 - Japón: Hōnen funda el budismo de la Tierra Pura.
@@ -377,6 +394,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1189: tercera cruzada.
 
 ### 1191
+- 表示: くわしくのみ
 - 日本: 栄西が臨済宗と茶を伝える。
 - Japan: Eisai brings Zen and tea.
 - Japón: Eisai trae el zen y el té.
@@ -394,6 +412,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1192: el islam llega al norte de la India.
 
 ### 1199〜1205
+- 表示: くわしくのみ
 - 日本: 北条氏が執権として実権。
 - Japan: The Hōjō rule as regents.
 - Japón: Los Hōjō gobiernan como regentes.
@@ -402,6 +421,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1204: los cruzados saquean Constantinopla.
 
 ### 1203
+- 表示: くわしくのみ
 - 日本: 運慶・快慶の金剛力士像。
 - Japan: Unkei and Kaikei's guardian statues.
 - Japón: Los guardianes de Unkei y Kaikei.
@@ -410,6 +430,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1206: Gengis Kan une a los mongoles.
 
 ### 1205・1212
+- 表示: くわしくのみ
 - 日本: 『新古今和歌集』『方丈記』。
 - Japan: Shin Kokinshū and Hōjōki.
 - Japón: Shin Kokinshū y Hōjōki.
@@ -427,6 +448,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1219: campaña mongola hacia el oeste.
 
 ### 1224・1227
+- 表示: くわしくのみ
 - 日本: 親鸞・道元の新しい仏教。
 - Japan: Shinran and Dōgen's new Buddhism.
 - Japón: El nuevo budismo de Shinran y Dōgen.
@@ -443,6 +465,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1234: los mongoles destruyen a los Jin.
 
 ### 1252・1253
+- 表示: くわしくのみ
 - 日本: 鎌倉大仏。日蓮が日蓮宗。
 - Japan: Kamakura Great Buddha; Nichiren's school.
 - Japón: Gran Buda de Kamakura; escuela de Nichiren.
@@ -460,6 +483,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1271: Kublai Kan funda la dinastía Yuan.
 
 ### 13世紀後半 / Late 13th c. / Finales del siglo XIII
+- 表示: くわしくのみ
 - 分類: 経済
 - 日本: 定期市と宋銭が広まる。
 - Japan: Markets and Chinese coins spread.
@@ -469,6 +493,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: Siglo XIII: prosperan las ciudades hanseáticas.
 
 ### 1297
+- 表示: くわしくのみ
 - 分類: 経済
 - 日本: 永仁の徳政令。
 - Japan: Einin debt-relief edict.
@@ -508,6 +533,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1368: se funda la dinastía Ming.
 
 ### 1428
+- 表示: くわしくのみ
 - 分類: 社会
 - 日本: 正長の土一揆。
 - Japan: Shōchō peasant uprising.
@@ -517,6 +543,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1429: Juana de Arco en Orleans.
 
 ### 1429
+- 表示: くわしくのみ
 - 日本: 琉球王国ができる。
 - Japan: Ryūkyū Kingdom unified.
 - Japón: Se unifica el reino de Ryūkyū.
@@ -534,6 +561,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1453: cae el Imperio bizantino.
 
 ### 1485・1488
+- 表示: くわしくのみ
 - 分類: 社会
 - 日本: 山城・加賀で一揆が自治。
 - Japan: Leagues rule Yamashiro and Kaga.
@@ -590,6 +618,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: Década de 1570: la plata de Potosí recorre el mundo.
 
 ### 1576・1577
+- 表示: くわしくのみ
 - 分類: 経済
 - 日本: 安土城と楽市。
 - Japan: Azuchi Castle and free markets.
@@ -599,6 +628,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1577: Drake da la vuelta al mundo.
 
 ### 1580
+- 表示: くわしくのみ
 - 日本: 石山本願寺が降伏。
 - Japan: Ishiyama Hongan-ji surrenders.
 - Japón: Se rinde el Ishiyama Hongan-ji.
@@ -625,6 +655,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: Finales del siglo XVI: revolución de los precios.
 
 ### 1583〜1586
+- 表示: くわしくのみ
 - 日本: 秀吉が大坂城を築く。
 - Japan: Hideyoshi builds Osaka Castle.
 - Japón: Hideyoshi construye el castillo de Osaka.
@@ -633,6 +664,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1584: Inglaterra intenta colonizar Virginia.
 
 ### 1587
+- 表示: くわしくのみ
 - 日本: バテレン追放令。
 - Japan: Missionaries ordered out.
 - Japón: Expulsión de los misioneros.
@@ -650,6 +682,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1588: derrota de la Armada Invencible.
 
 ### 1591
+- 表示: くわしくのみ
 - 日本: 千利休が切腹。桃山文化。
 - Japan: Rikyū's death; Momoyama culture.
 - Japón: Muerte de Rikyū; cultura Momoyama.
@@ -658,6 +691,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: Década de 1590: Shakespeare.
 
 ### 1592・1597
+- 表示: くわしくのみ
 - 日本: 秀吉が朝鮮に出兵。
 - Japan: Hideyoshi invades Korea.
 - Japón: Hideyoshi invade Corea.
@@ -666,6 +700,7 @@ title_es: Cronología de la historia de Japón
 - Mundo: 1596: los neerlandeses llegan a Java.
 
 ### 1596・1597
+- 表示: くわしくのみ
 - 日本: 二十六聖人の殉教。
 - Japan: The 26 Martyrs of Nagasaki.
 - Japón: Los 26 mártires de Nagasaki.
