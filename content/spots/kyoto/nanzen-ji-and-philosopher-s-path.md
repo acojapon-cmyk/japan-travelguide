@@ -4,6 +4,7 @@ name_en: Nanzen-ji & Philosopher's Path
 name_es: Nanzen-ji y el Camino del Filósofo
 yomi: なんぜんじ・てつがくのみち
 region: kyoto
+おすすめ: はい
 order: 14
 kids: 
 ---

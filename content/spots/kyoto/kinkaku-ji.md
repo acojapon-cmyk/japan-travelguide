@@ -4,6 +4,7 @@ name_en: Kinkaku-ji (Rokuon-ji)
 name_es: Kinkaku-ji (Rokuon-ji)
 yomi: きんかくじ
 region: kyoto
+おすすめ: はい
 order: 3
 kids: 
 ---
