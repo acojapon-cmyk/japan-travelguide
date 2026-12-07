@@ -1,5 +1,5 @@
 ---
-name_ja: 高台寺
+name_ja: 高台寺*
 name_en: Kōdai-ji Temple
 name_es: Templo Kōdai-ji
 yomi: こうだいじ
