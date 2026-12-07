@@ -2,6 +2,7 @@
 name_ja: 琉球料理（ゴーヤーチャンプルー・ラフテー）
 name_en: Ryukyuan cuisine (goya champuru, rafute)
 name_es: Cocina ryukyuana (goya champuru, rafute)
+prefecture: 沖縄
 order: 2
 ---
 

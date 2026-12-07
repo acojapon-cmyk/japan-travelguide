@@ -2,6 +2,7 @@
 name_ja: 芋煮（山形・宮城）
 name_en: Imoni (Yamagata, Miyagi)
 name_es: Imoni (Yamagata, Miyagi)
+prefecture: 山形
 order: 4
 ---
 

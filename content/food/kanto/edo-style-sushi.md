@@ -2,6 +2,7 @@
 name_ja: 江戸前寿司
 name_en: Edo-style sushi
 name_es: Sushi estilo Edo
+prefecture: 東京
 order: 1
 ---
 

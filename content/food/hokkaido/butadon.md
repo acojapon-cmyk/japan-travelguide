@@ -2,6 +2,7 @@
 name_ja: 豚丼（帯広）
 name_en: Butadon pork rice bowl (Obihiro)
 name_es: Butadon, bol de cerdo (Obihiro)
+prefecture: 北海道
 order: 6
 ---
 

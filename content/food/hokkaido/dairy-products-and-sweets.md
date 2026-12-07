@@ -2,6 +2,7 @@
 name_ja: 乳製品・スイーツ
 name_en: Dairy products & sweets
 name_es: Productos lácteos y dulces
+prefecture: 北海道
 order: 5
 ---
 

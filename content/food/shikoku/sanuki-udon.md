@@ -2,6 +2,7 @@
 name_ja: 讃岐うどん（香川）
 name_en: Sanuki udon (Kagawa)
 name_es: Udon de Sanuki (Kagawa)
+prefecture: 香川
 order: 1
 ---
 

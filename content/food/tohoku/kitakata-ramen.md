@@ -2,6 +2,7 @@
 name_ja: 喜多方ラーメン（福島）
 name_en: Kitakata ramen (Fukushima)
 name_es: Ramen de Kitakata (Fukushima)
+prefecture: 福島
 order: 6
 ---
 

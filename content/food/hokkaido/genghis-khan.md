@@ -2,6 +2,7 @@
 name_ja: ジンギスカン
 name_en: Genghis Khan (jingisukan)
 name_es: Genghis Khan (jingisukan)
+prefecture: 北海道
 order: 2
 ---
 

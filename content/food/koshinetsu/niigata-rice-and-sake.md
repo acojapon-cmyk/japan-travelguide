@@ -2,6 +2,7 @@
 name_ja: 新潟の米と日本酒
 name_en: Niigata rice & sake
 name_es: Arroz y sake de Niigata
+prefecture: 新潟
 order: 2
 ---
 

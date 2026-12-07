@@ -2,6 +2,7 @@
 name_ja: 下関のふぐ（山口）
 name_en: Fugu in Shimonoseki (Yamaguchi)
 name_es: Fugu de Shimonoseki (Yamaguchi)
+prefecture: 山口
 order: 5
 ---
 

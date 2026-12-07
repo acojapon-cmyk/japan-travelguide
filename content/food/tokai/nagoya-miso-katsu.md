@@ -2,6 +2,7 @@
 name_ja: 味噌カツ（名古屋）
 name_en: Miso katsu (Nagoya)
 name_es: Miso katsu (Nagoya)
+prefecture: 愛知
 order: 1.1
 ---
 

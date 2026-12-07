@@ -2,6 +2,7 @@
 name_ja: 札幌味噌ラーメン
 name_en: Sapporo miso ramen
 name_es: Ramen de miso de Sapporo
+prefecture: 北海道
 order: 3
 ---
 

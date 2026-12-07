@@ -2,6 +2,7 @@
 name_ja: 稲庭うどん（秋田）
 name_en: Inaniwa udon (Akita)
 name_es: Udon de Inaniwa (Akita)
+prefecture: 秋田
 order: 10
 ---
 

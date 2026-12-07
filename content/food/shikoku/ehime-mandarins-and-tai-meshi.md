@@ -2,6 +2,7 @@
 name_ja: 愛媛のみかん・鯛めし（愛媛）
 name_en: Ehime mandarins & tai-meshi (Ehime)
 name_es: Mandarinas y tai-meshi de Ehime (Ehime)
+prefecture: 愛媛
 order: 4
 ---
 

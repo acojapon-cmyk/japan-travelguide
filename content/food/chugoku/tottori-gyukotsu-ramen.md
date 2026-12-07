@@ -2,6 +2,7 @@
 name_ja: 牛骨ラーメン（鳥取）
 name_en: Beef-bone ramen (Tottori)
 name_es: Ramen de hueso de ternera (Tottori)
+prefecture: 鳥取
 order: 10
 ---
 

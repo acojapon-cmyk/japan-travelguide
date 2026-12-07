@@ -2,6 +2,7 @@
 name_ja: ミックスジュース（大阪）
 name_en: Mixed fruit juice (Osaka)
 name_es: Zumo mixto de frutas (Osaka)
+prefecture: 大阪
 order: 2.7
 ---
 

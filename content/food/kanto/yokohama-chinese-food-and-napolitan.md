@@ -2,6 +2,7 @@
 name_ja: 横浜の中華・ナポリタン
 name_en: Yokohama Chinese food & Napolitan
 name_es: Cocina china de Yokohama y napolitana
+prefecture: 神奈川
 order: 4
 ---
 

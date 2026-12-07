@@ -2,6 +2,7 @@
 name_ja: 中津からあげ（大分）
 name_en: Nakatsu karaage (Ōita)
 name_es: Karaage de Nakatsu (Ōita)
+prefecture: 大分
 order: 12
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 沖縄そば
 name_en: Okinawa soba
 name_es: Okinawa soba
+prefecture: 沖縄
 order: 1
 ---
 

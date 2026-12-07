@@ -2,6 +2,7 @@
 name_ja: 佐世保バーガー（長崎）
 name_en: Sasebo burger (Nagasaki)
 name_es: Hamburguesa de Sasebo (Nagasaki)
+prefecture: 長崎
 order: 7
 ---
 

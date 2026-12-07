@@ -2,6 +2,7 @@
 name_ja: 肉吸い・かすうどん（大阪）
 name_en: Nikusui & kasu udon (Osaka)
 name_es: Nikusui y kasu udon (Osaka)
+prefecture: 大阪
 order: 2.4
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 鰹のたたき（高知）
 name_en: Katsuo no tataki (Kōchi)
 name_es: Katsuo no tataki (Kōchi)
+prefecture: 高知
 order: 2
 ---
 

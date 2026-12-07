@@ -2,6 +2,7 @@
 name_ja: 白熊（かき氷・鹿児島）
 name_en: Shirokuma shaved ice (Kagoshima)
 name_es: Shirokuma, hielo raspado (Kagoshima)
+prefecture: 鹿児島
 order: 10
 ---
 

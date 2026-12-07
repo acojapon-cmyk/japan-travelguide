@@ -2,6 +2,7 @@
 name_ja: 近江牛・鮒寿司（滋賀）
 name_en: Ōmi beef & funazushi (Shiga)
 name_es: Ternera de Ōmi y funazushi (Shiga)
+prefecture: 滋賀
 order: 8
 ---
 

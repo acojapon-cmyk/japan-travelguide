@@ -2,6 +2,7 @@
 name_ja: きりたんぽ鍋（秋田）
 name_en: Kiritanpo hot pot (Akita)
 name_es: Olla de kiritanpo (Akita)
+prefecture: 秋田
 order: 2
 ---
 

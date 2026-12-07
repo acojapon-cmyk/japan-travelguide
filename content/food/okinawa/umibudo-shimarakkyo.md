@@ -2,6 +2,7 @@
 name_ja: 海ぶどう・島らっきょう
 name_en: Umi-budō sea grapes & shima-rakkyō
 name_es: Umi-budō (uvas de mar) y shima-rakkyō
+prefecture: 沖縄
 order: 7
 ---
 

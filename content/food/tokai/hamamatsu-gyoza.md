@@ -2,6 +2,7 @@
 name_ja: 浜松餃子（静岡）
 name_en: Hamamatsu gyōza (Shizuoka)
 name_es: Gyōza de Hamamatsu (Shizuoka)
+prefecture: 静岡
 order: 5
 ---
 

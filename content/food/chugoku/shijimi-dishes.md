@@ -2,6 +2,7 @@
 name_ja: 宍道湖のしじみ料理（島根）
 name_en: Lake Shinji shijimi clams (Shimane)
 name_es: Almejas shijimi del lago Shinji (Shimane)
+prefecture: 島根
 order: 9
 ---
 

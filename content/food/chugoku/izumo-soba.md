@@ -2,6 +2,7 @@
 name_ja: 出雲そば（島根）
 name_en: Izumo soba (Shimane)
 name_es: Soba de Izumo (Shimane)
+prefecture: 島根
 order: 2
 ---
 

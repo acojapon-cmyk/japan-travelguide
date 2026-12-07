@@ -2,6 +2,7 @@
 name_ja: 味噌煮込みうどん・きしめん（名古屋）
 name_en: Miso-nikomi udon & kishimen (Nagoya)
 name_es: Miso-nikomi udon y kishimen (Nagoya)
+prefecture: 愛知
 order: 1.3
 ---
 

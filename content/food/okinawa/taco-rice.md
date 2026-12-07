@@ -2,6 +2,7 @@
 name_ja: タコライス
 name_en: Taco rice
 name_es: Taco rice
+prefecture: 沖縄
 order: 4
 ---
 

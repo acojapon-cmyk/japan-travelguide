@@ -2,6 +2,7 @@
 name_ja: 大阪寿司・バッテラ（大阪）
 name_en: Osaka-zushi & battera (Osaka)
 name_es: Osaka-zushi y battera (Osaka)
+prefecture: 大阪
 order: 2.3
 ---
 

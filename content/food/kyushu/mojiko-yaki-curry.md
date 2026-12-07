@@ -2,6 +2,7 @@
 name_ja: 焼きカレー（福岡・門司港）
 name_en: Yaki curry baked curry (Mojikō, Fukuoka)
 name_es: Yaki curry, curry gratinado (Mojikō, Fukuoka)
+prefecture: 福岡
 order: 13
 ---
 

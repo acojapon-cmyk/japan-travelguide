@@ -2,6 +2,7 @@
 name_ja: いかめし（森町）
 name_en: Ikameshi squid stuffed with rice (Mori)
 name_es: Ikameshi, calamar relleno de arroz (Mori)
+prefecture: 北海道
 order: 9
 ---
 

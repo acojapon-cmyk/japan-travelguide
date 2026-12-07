@@ -2,6 +2,7 @@
 name_ja: 鍋焼きラーメン（高知・須崎）
 name_en: Nabeyaki ramen (Susaki, Kōchi)
 name_es: Nabeyaki ramen (Susaki, Kōchi)
+prefecture: 高知
 order: 5
 ---
 

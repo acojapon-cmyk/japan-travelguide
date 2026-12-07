@@ -2,6 +2,7 @@
 name_ja: スープカレー
 name_en: Soup curry
 name_es: Curry de sopa (soup curry)
+prefecture: 北海道
 order: 4
 ---
 

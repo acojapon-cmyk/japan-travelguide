@@ -2,6 +2,7 @@
 name_ja: 徳島ラーメン・すだち（徳島）
 name_en: Tokushima ramen & sudachi (Tokushima)
 name_es: Ramen de Tokushima y sudachi (Tokushima)
+prefecture: 徳島
 order: 3
 ---
 

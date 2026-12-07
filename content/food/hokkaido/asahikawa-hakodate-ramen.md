@@ -2,6 +2,7 @@
 name_ja: 旭川ラーメン・函館塩ラーメン
 name_en: Asahikawa & Hakodate ramen
 name_es: Ramen de Asahikawa y de Hakodate
+prefecture: 北海道
 order: 8
 ---
 

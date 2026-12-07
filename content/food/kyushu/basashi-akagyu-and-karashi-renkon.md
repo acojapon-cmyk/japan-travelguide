@@ -2,6 +2,7 @@
 name_ja: 馬刺し・あか牛・からし蓮根（熊本）
 name_en: Basashi, akagyu & karashi-renkon (Kumamoto)
 name_es: Basashi, akagyu y karashi-renkon (Kumamoto)
+prefecture: 熊本
 order: 3
 ---
 

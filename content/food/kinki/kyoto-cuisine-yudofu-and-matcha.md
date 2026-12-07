@@ -2,6 +2,7 @@
 name_ja: 京料理・湯豆腐・抹茶（京都）
 name_en: Kyoto cuisine, yudōfu & matcha
 name_es: Cocina de Kioto, yudōfu y matcha
+prefecture: 京都
 order: 1
 ---
 

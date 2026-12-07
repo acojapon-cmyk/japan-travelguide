@@ -2,6 +2,7 @@
 name_ja: じゃこ天・宇和島鯛めし（愛媛）
 name_en: Jakoten & Uwajima tai-meshi (Ehime)
 name_es: Jakoten y tai-meshi de Uwajima (Ehime)
+prefecture: 愛媛
 order: 6
 ---
 

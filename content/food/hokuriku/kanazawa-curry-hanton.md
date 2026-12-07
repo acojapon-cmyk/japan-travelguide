@@ -2,6 +2,7 @@
 name_ja: 金沢カレー・ハントンライス（石川）
 name_en: Kanazawa curry & hanton rice (Ishikawa)
 name_es: Curry de Kanazawa y hanton rice (Ishikawa)
+prefecture: 石川
 order: 10
 ---
 

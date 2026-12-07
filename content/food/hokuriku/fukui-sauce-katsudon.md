@@ -2,6 +2,7 @@
 name_ja: ソースカツ丼（福井）
 name_en: Sauce katsu-don (Fukui)
 name_es: Katsu-don con salsa (Fukui)
+prefecture: 福井
 order: 11
 ---
 

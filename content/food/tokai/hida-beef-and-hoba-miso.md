@@ -2,6 +2,7 @@
 name_ja: 飛騨牛・朴葉味噌（岐阜）
 name_en: Hida beef & hoba miso (Gifu)
 name_es: Ternera de Hida y hoba miso (Gifu)
+prefecture: 岐阜
 order: 2
 ---
 

@@ -2,6 +2,7 @@
 name_ja: ザンギ（北海道の唐揚げ）
 name_en: Zangi (Hokkaido fried chicken)
 name_es: Zangi (pollo frito de Hokkaido)
+prefecture: 北海道
 order: 7
 ---
 

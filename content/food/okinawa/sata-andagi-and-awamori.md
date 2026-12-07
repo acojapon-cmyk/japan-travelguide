@@ -2,6 +2,7 @@
 name_ja: サーターアンダギー・泡盛
 name_en: Sata andagi & awamori
 name_es: Sata andagi y awamori
+prefecture: 沖縄
 order: 3
 ---
 

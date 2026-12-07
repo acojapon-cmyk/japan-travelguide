@@ -2,6 +2,7 @@
 name_ja: 冷や汁（宮崎）
 name_en: Hiyajiru chilled miso soup (Miyazaki)
 name_es: Hiyajiru, sopa fría de miso (Miyazaki)
+prefecture: 宮崎
 order: 11
 ---
 

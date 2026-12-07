@@ -2,6 +2,7 @@
 name_ja: 信州そば（長野）
 name_en: Shinshū soba (Nagano)
 name_es: Soba de Shinshū (Nagano)
+prefecture: 長野
 order: 1
 ---
 

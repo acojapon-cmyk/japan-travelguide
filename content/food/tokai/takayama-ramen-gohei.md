@@ -2,6 +2,7 @@
 name_ja: 高山ラーメン・みたらし団子（岐阜）
 name_en: Takayama ramen & mitarashi dango (Gifu)
 name_es: Ramen de Takayama y mitarashi dango (Gifu)
+prefecture: 岐阜
 order: 9
 ---
 

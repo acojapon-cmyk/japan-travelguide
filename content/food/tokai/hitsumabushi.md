@@ -2,6 +2,7 @@
 name_ja: ひつまぶし（名古屋）
 name_en: Hitsumabushi (Nagoya)
 name_es: Hitsumabushi (Nagoya)
+prefecture: 愛知
 order: 7
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 広島風お好み焼き・牡蠣（広島）
 name_en: Hiroshima-style okonomiyaki & oysters (Hiroshima)
 name_es: Okonomiyaki estilo Hiroshima y ostras (Hiroshima)
+prefecture: 広島
 order: 1
 ---
 

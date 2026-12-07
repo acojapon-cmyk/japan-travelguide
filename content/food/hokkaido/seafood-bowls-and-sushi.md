@@ -2,6 +2,7 @@
 name_ja: 海鮮丼・寿司（札幌・小樽・函館）
 name_en: Seafood bowls & sushi (Sapporo, Otaru, Hakodate)
 name_es: Cuencos de marisco y sushi (Sapporo, Otaru, Hakodate)
+prefecture: 北海道
 order: 1
 ---
 

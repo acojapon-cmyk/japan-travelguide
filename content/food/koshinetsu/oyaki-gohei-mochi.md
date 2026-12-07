@@ -2,6 +2,7 @@
 name_ja: おやき・五平餅（長野）
 name_en: Oyaki & gohei-mochi (Nagano)
 name_es: Oyaki y gohei-mochi (Nagano)
+prefecture: 長野
 order: 7
 ---
 

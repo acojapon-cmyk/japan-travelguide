@@ -2,6 +2,7 @@
 name_ja: 川越の芋スイーツ（埼玉）
 name_en: Kawagoe sweet-potato treats (Saitama)
 name_es: Dulces de boniato de Kawagoe (Saitama)
+prefecture: 埼玉
 order: 9
 ---
 

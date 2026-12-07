@@ -2,6 +2,7 @@
 name_ja: 宇都宮餃子（栃木）
 name_en: Utsunomiya gyoza (Tochigi)
 name_es: Gyoza de Utsunomiya (Tochigi)
+prefecture: 栃木
 order: 5
 ---
 

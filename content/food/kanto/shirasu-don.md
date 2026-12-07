@@ -2,6 +2,7 @@
 name_ja: しらす丼（鎌倉・湘南）
 name_en: Shirasu-don (Kamakura & Shōnan)
 name_es: Shirasu-don (Kamakura y Shōnan)
+prefecture: 神奈川
 order: 11
 ---
 

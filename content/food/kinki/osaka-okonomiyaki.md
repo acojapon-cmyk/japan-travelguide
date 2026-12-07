@@ -2,6 +2,7 @@
 name_ja: お好み焼き・ねぎ焼き（大阪）
 name_en: Okonomiyaki & negiyaki (Osaka)
 name_es: Okonomiyaki y negiyaki (Osaka)
+prefecture: 大阪
 order: 2.1
 ---
 

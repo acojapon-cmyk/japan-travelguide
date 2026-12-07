@@ -2,6 +2,7 @@
 name_ja: 水沢うどん・焼きまんじゅう（群馬）
 name_en: Mizusawa udon & yaki-manjū (Gunma)
 name_es: Udon de Mizusawa y yaki-manjū (Gunma)
+prefecture: 群馬
 order: 7
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 金沢の海鮮・加賀料理（石川）
 name_en: Kanazawa seafood & Kaga cuisine (Ishikawa)
 name_es: Marisco de Kanazawa y cocina de Kaga (Ishikawa)
+prefecture: 石川
 order: 3
 ---
 

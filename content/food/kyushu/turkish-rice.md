@@ -2,6 +2,7 @@
 name_ja: トルコライス（長崎）
 name_en: Toruko rice (Nagasaki)
 name_es: Toruko rice (Nagasaki)
+prefecture: 長崎
 order: 8
 ---
 

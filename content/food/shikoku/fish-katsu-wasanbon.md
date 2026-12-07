@@ -2,6 +2,7 @@
 name_ja: フィッシュカツ・和三盆（徳島）
 name_en: Fish katsu & wasanbon sugar (Tokushima)
 name_es: Fish katsu y azúcar wasanbon (Tokushima)
+prefecture: 徳島
 order: 8
 ---
 

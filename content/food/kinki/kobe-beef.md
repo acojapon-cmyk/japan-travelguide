@@ -2,6 +2,7 @@
 name_ja: 神戸ビーフ（兵庫）
 name_en: Kobe beef (Hyōgo)
 name_es: Ternera de Kobe (Hyōgo)
+prefecture: 兵庫
 order: 3
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 瓦そば（山口）
 name_en: Kawara soba (Yamaguchi)
 name_es: Kawara soba (Yamaguchi)
+prefecture: 山口
 order: 8
 ---
 

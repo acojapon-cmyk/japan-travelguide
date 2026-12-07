@@ -2,6 +2,7 @@
 name_ja: あんこう鍋・水戸納豆（茨城）
 name_en: Monkfish hot pot & Mito nattō (Ibaraki)
 name_es: Olla de rape y nattō de Mito (Ibaraki)
+prefecture: 茨城
 order: 8
 ---
 

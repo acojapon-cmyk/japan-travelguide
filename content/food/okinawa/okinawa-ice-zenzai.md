@@ -2,6 +2,7 @@
 name_ja: ブルーシールアイス・沖縄ぜんざい
 name_en: Blue Seal ice cream & Okinawa zenzai
 name_es: Helado Blue Seal y zenzai de Okinawa
+prefecture: 沖縄
 order: 6
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 名古屋めし（愛知）
 name_en: Nagoya Meshi (Aichi)
 name_es: Nagoya Meshi (Aichi)
+prefecture: 愛知
 order: 1
 ---
 

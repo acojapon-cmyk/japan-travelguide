@@ -2,6 +2,7 @@
 name_ja: 越前ガニ・おろしそば（福井）
 name_en: Echizen crab & oroshi soba (Fukui)
 name_es: Cangrejo de Echizen y oroshi soba (Fukui)
+prefecture: 福井
 order: 5
 ---
 

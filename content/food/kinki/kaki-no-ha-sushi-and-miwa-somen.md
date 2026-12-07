@@ -2,6 +2,7 @@
 name_ja: 柿の葉寿司・三輪そうめん（奈良）
 name_en: Kaki-no-ha sushi & Miwa somen (Nara)
 name_es: Kaki-no-ha sushi y somen de Miwa (Nara)
+prefecture: 奈良
 order: 4
 ---
 

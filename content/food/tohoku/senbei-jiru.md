@@ -2,6 +2,7 @@
 name_ja: せんべい汁（青森・八戸）
 name_en: Senbei-jiru (Hachinohe, Aomori)
 name_es: Senbei-jiru (Hachinohe, Aomori)
+prefecture: 青森
 order: 9
 ---
 

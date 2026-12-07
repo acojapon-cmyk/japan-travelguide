@@ -2,6 +2,7 @@
 name_ja: 横手やきそば（秋田）
 name_en: Yokote yakisoba (Akita)
 name_es: Yakisoba de Yokote (Akita)
+prefecture: 秋田
 order: 7
 ---
 

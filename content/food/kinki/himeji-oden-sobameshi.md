@@ -2,6 +2,7 @@
 name_ja: 姫路おでん・神戸そばめし（兵庫）
 name_en: Himeji oden & Kobe sobameshi (Hyōgo)
 name_es: Oden de Himeji y sobameshi de Kobe (Hyōgo)
+prefecture: 兵庫
 order: 7
 ---
 

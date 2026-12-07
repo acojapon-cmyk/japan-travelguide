@@ -2,6 +2,7 @@
 name_ja: 天むす・小倉トースト（名古屋）
 name_en: Tenmusu & ogura toast (Nagoya)
 name_es: Tenmusu y tostada ogura (Nagoya)
+prefecture: 愛知
 order: 1.4
 ---
 

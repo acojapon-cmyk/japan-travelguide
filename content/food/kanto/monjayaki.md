@@ -2,6 +2,7 @@
 name_ja: もんじゃ焼き（月島）
 name_en: Monjayaki (Tsukishima)
 name_es: Monjayaki (Tsukishima)
+prefecture: 東京
 order: 3
 ---
 

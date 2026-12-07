@@ -2,6 +2,7 @@
 name_ja: 博多ラーメン・もつ鍋・屋台（福岡）
 name_en: Hakata ramen, motsunabe & yatai (Fukuoka)
 name_es: Ramen de Hakata, motsunabe y yatai (Fukuoka)
+prefecture: 福岡
 order: 1
 ---
 

@@ -185,6 +185,11 @@ function readIntro(file) {
 const onsen = readItems('content/onsen');
 for (const o of onsen) o.prefs = prefIds(o.file, o.meta.prefectures);
 const foodAreas = (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: readItems(`content/food/${a.key}`) }));
+// 名物料理は地域の中を都道府県順（北から南、JISコード順）に並べる。各ファイルの「prefecture: 大阪」で県を指定（無ければ地域の最後）。同じ県の中は order 順
+for (const a of foodAreas) {
+  for (const f of a.items) f.prefNo = f.meta.prefecture ? Number(prefIds(f.file, f.meta.prefecture)[0]) || 99 : 99;
+  a.items.sort((p, q) => p.prefNo - q.prefNo);
+}
 if (fs.existsSync(path.join(ROOT, 'content/food'))) for (const d of fs.readdirSync(path.join(ROOT, 'content/food')))
   if (fs.statSync(path.join(ROOT, 'content/food', d)).isDirectory() && !foodAreas.find(a => a.key === d))
     errors.push(`content/food/${d}: この地域の記号は data/site.json の foodAreas にありません。`);

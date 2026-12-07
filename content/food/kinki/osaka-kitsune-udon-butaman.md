@@ -2,6 +2,7 @@
 name_ja: きつねうどん・豚まん（大阪）
 name_en: Kitsune udon & butaman (Osaka)
 name_es: Kitsune udon y butaman (Osaka)
+prefecture: 大阪
 order: 2.8
 ---
 

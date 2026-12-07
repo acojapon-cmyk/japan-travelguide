@@ -2,6 +2,7 @@
 name_ja: 岡山の白桃・フルーツ（岡山）
 name_en: Okayama white peaches & fruit (Okayama)
 name_es: Melocotones blancos y frutas de Okayama (Okayama)
+prefecture: 岡山
 order: 4
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 明石焼き（兵庫）
 name_en: Akashi-yaki (Hyōgo)
 name_es: Akashi-yaki (Hyōgo)
+prefecture: 兵庫
 order: 6
 ---
 

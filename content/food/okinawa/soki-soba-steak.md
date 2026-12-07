@@ -2,6 +2,7 @@
 name_ja: ソーキそば・沖縄のステーキ
 name_en: Sōki soba & Okinawa steak
 name_es: Sōki soba y bistec de Okinawa
+prefecture: 沖縄
 order: 5
 ---
 

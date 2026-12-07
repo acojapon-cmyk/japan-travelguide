@@ -2,6 +2,7 @@
 name_ja: 手羽先（名古屋）
 name_en: Tebasaki chicken wings (Nagoya)
 name_es: Alitas tebasaki (Nagoya)
+prefecture: 愛知
 order: 1.2
 ---
 

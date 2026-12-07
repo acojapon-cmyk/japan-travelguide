@@ -2,6 +2,7 @@
 name_ja: 佐野ラーメン（栃木）
 name_en: Sano ramen (Tochigi)
 name_es: Ramen de Sano (Tochigi)
+prefecture: 栃木
 order: 6
 ---
 

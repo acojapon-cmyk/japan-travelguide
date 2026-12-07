@@ -2,6 +2,7 @@
 name_ja: ずんだ餅（宮城）
 name_en: Zunda mochi (Miyagi)
 name_es: Zunda mochi (Miyagi)
+prefecture: 宮城
 order: 8
 ---
 

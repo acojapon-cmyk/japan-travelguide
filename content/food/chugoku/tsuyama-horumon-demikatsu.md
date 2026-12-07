@@ -2,6 +2,7 @@
 name_ja: 津山ホルモンうどん・デミカツ丼（岡山）
 name_en: Tsuyama horumon udon & demi-katsu-don (Okayama)
 name_es: Horumon udon de Tsuyama y demi-katsu-don (Okayama)
+prefecture: 岡山
 order: 6
 ---
 

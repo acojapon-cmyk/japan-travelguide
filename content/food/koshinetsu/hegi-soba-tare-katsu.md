@@ -2,6 +2,7 @@
 name_ja: へぎそば・タレカツ丼（新潟）
 name_en: Hegi soba & tare-katsu-don (Niigata)
 name_es: Hegi soba y tare-katsu-don (Niigata)
+prefecture: 新潟
 order: 8
 ---
 

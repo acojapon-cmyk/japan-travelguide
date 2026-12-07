@@ -2,6 +2,7 @@
 name_ja: おばんざい・にしんそば（京都）
 name_en: Obanzai & nishin soba (Kyoto)
 name_es: Obanzai y nishin soba (Kioto)
+prefecture: 京都
 order: 9
 ---
 

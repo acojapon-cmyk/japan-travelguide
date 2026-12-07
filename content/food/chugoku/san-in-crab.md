@@ -2,6 +2,7 @@
 name_ja: 山陰のカニ（鳥取・島根）
 name_en: San'in crab (Tottori, Shimane)
 name_es: Cangrejo de San'in (Tottori, Shimane)
+prefecture: 鳥取
 order: 3
 ---
 

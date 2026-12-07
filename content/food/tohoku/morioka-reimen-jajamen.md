@@ -2,6 +2,7 @@
 name_ja: 盛岡冷麺・じゃじゃ麺（岩手）
 name_en: Morioka reimen & jajamen (Iwate)
 name_es: Reimen y jajamen de Morioka (Iwate)
+prefecture: 岩手
 order: 5
 ---
 

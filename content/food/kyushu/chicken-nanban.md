@@ -2,6 +2,7 @@
 name_ja: チキン南蛮（宮崎）
 name_en: Chicken nanban (Miyazaki)
 name_es: Chicken nanban (Miyazaki)
+prefecture: 宮崎
 order: 6
 ---
 

@@ -2,6 +2,7 @@
 name_ja: ポーク玉子おにぎり
 name_en: Pork tamago onigiri
 name_es: Onigiri de pork y huevo
+prefecture: 沖縄
 order: 8
 ---
 

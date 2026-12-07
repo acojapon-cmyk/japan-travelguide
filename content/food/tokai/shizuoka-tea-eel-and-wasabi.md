@@ -2,6 +2,7 @@
 name_ja: 静岡のお茶・うなぎ・わさび
 name_en: Shizuoka tea, eel & wasabi
 name_es: Té, anguila y wasabi de Shizuoka
+prefecture: 静岡
 order: 4
 ---
 

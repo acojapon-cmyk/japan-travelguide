@@ -2,6 +2,7 @@
 name_ja: 富士宮やきそば（静岡）
 name_en: Fujinomiya yakisoba (Shizuoka)
 name_es: Yakisoba de Fujinomiya (Shizuoka)
+prefecture: 静岡
 order: 6
 ---
 

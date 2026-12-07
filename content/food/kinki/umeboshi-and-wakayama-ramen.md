@@ -2,6 +2,7 @@
 name_ja: 梅干し・和歌山ラーメン（和歌山）
 name_en: Umeboshi & Wakayama ramen (Wakayama)
 name_es: Umeboshi y ramen de Wakayama (Wakayama)
+prefecture: 和歌山
 order: 5
 ---
 

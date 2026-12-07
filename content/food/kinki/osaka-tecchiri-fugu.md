@@ -2,6 +2,7 @@
 name_ja: てっちり（ふぐ鍋・大阪）
 name_en: Tecchiri, fugu hot pot (Osaka)
 name_es: Tecchiri, olla de fugu (Osaka)
+prefecture: 大阪
 order: 2.6
 ---
 

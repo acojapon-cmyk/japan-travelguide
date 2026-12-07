@@ -2,6 +2,7 @@
 name_ja: 富山ブラック（ラーメン）
 name_en: Toyama Black ramen
 name_es: Ramen Toyama Black
+prefecture: 富山
 order: 9
 ---
 

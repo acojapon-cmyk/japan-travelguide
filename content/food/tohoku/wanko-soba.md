@@ -2,6 +2,7 @@
 name_ja: わんこそば（岩手）
 name_en: Wanko soba (Iwate)
 name_es: Wanko soba (Iwate)
+prefecture: 岩手
 order: 3
 ---
 

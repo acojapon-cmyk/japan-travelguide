@@ -2,6 +2,7 @@
 name_ja: 伊勢うどん・松阪牛・伊勢海老（三重）
 name_en: Ise udon, Matsusaka beef & Ise lobster (Mie)
 name_es: Udon de Ise, ternera de Matsusaka y langosta de Ise (Mie)
+prefecture: 三重
 order: 3
 ---
 

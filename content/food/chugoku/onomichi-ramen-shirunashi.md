@@ -2,6 +2,7 @@
 name_ja: 尾道ラーメン・汁なし担担麺（広島）
 name_en: Onomichi ramen & soupless tantanmen (Hiroshima)
 name_es: Ramen de Onomichi y tantanmen sin caldo (Hiroshima)
+prefecture: 広島
 order: 7
 ---
 

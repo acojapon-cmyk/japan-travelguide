@@ -2,6 +2,7 @@
 name_ja: いか焼き（大阪）
 name_en: Ikayaki, Osaka style
 name_es: Ikayaki al estilo de Osaka
+prefecture: 大阪
 order: 2.5
 ---
 

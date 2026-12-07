@@ -2,6 +2,7 @@
 name_ja: とり天・地獄蒸し（大分）
 name_en: Tori-ten & jigoku-mushi (Ōita)
 name_es: Tori-ten y jigoku-mushi (Ōita)
+prefecture: 大分
 order: 5
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 骨付鳥（香川・丸亀）
 name_en: Honetsuki-dori roasted chicken leg (Marugame, Kagawa)
 name_es: Honetsuki-dori, muslo de pollo asado (Marugame, Kagawa)
+prefecture: 香川
 order: 7
 ---
 

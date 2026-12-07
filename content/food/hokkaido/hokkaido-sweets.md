@@ -2,6 +2,7 @@
 name_ja: 白い恋人・六花亭などの北海道菓子
 name_en: Hokkaido sweets (Shiroi Koibito, Rokkatei and more)
 name_es: Dulces de Hokkaido (Shiroi Koibito, Rokkatei y más)
+prefecture: 北海道
 order: 10
 ---
 

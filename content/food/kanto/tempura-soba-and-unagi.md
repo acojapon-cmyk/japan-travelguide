@@ -2,6 +2,7 @@
 name_ja: 天ぷら・そば・うなぎ（東京）
 name_en: Tempura, soba & unagi (Tokyo)
 name_es: Tempura, soba y anguila (Tokio)
+prefecture: 東京
 order: 2
 ---
 

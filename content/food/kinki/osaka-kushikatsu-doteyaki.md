@@ -2,6 +2,7 @@
 name_ja: 串カツ・どて焼き（大阪）
 name_en: Kushikatsu & doteyaki (Osaka)
 name_es: Kushikatsu y doteyaki (Osaka)
+prefecture: 大阪
 order: 2.2
 ---
 

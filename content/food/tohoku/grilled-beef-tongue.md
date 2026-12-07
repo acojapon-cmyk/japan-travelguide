@@ -2,6 +2,7 @@
 name_ja: 牛タン（仙台）
 name_en: Grilled beef tongue (Sendai)
 name_es: Lengua de ternera a la parrilla (Sendai)
+prefecture: 宮城
 order: 1
 ---
 

@@ -2,6 +2,7 @@
 name_ja: ます寿司・白えび（富山）
 name_en: Masu-zushi & white shrimp (Toyama)
 name_es: Masu-zushi y gambas blancas (Toyama)
+prefecture: 富山
 order: 4
 ---
 

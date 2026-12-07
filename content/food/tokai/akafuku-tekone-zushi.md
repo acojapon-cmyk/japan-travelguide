@@ -2,6 +2,7 @@
 name_ja: 赤福・てこね寿司（三重）
 name_en: Akafuku & tekone-zushi (Mie)
 name_es: Akafuku y tekone-zushi (Mie)
+prefecture: 三重
 order: 8
 ---
 

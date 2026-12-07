@@ -2,6 +2,7 @@
 name_ja: 黒豚・さつま揚げ・芋焼酎（鹿児島）
 name_en: Kurobuta, satsuma-age & sweet-potato shōchū (Kagoshima)
 name_es: Kurobuta, satsuma-age y shōchū de boniato (Kagoshima)
+prefecture: 鹿児島
 order: 4
 ---
 

@@ -2,6 +2,7 @@
 name_ja: 呼子のイカ・佐賀牛（佐賀）
 name_en: Yobuko squid & Saga beef (Saga)
 name_es: Calamar de Yobuko y ternera de Saga (Saga)
+prefecture: 佐賀
 order: 9
 ---
 

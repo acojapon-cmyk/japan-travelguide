@@ -2,6 +2,7 @@
 name_ja: 長崎ちゃんぽん・カステラ（長崎）
 name_en: Nagasaki champon & castella (Nagasaki)
 name_es: Champon y castella de Nagasaki (Nagasaki)
+prefecture: 長崎
 order: 2
 ---
 

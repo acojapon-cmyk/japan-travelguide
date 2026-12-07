@@ -2,6 +2,7 @@
 name_ja: ほうとう（山梨）
 name_en: Hōtō noodle stew (Yamanashi)
 name_es: Hōtō, guiso de fideos (Yamanashi)
+prefecture: 山梨
 order: 6
 ---
 

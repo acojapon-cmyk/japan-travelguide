@@ -2,6 +2,7 @@
 name_ja: どら焼き・人形焼（東京下町）
 name_en: Dorayaki & ningyō-yaki (old Tokyo)
 name_es: Dorayaki y ningyō-yaki (Tokio tradicional)
+prefecture: 東京
 order: 10
 ---
 

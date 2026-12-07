@@ -2,6 +2,7 @@
 name_ja: たこ焼き（大阪）
 name_en: Takoyaki (Osaka)
 name_es: Takoyaki (Osaka)
+prefecture: 大阪
 order: 2
 ---
 
