@@ -135,552 +135,552 @@ title_es: Cronología de la historia de Japón
 
 ### 710
 - 要点: 平城京（奈良）に都を移す / The capital moves to Heijō-kyō (Nara) / La capital se traslada a Heijō-kyō (Nara)
-- 日本: 都が平城京（奈良）に移る。712年『古事記』、720年『日本書紀』。
-- Japan: The capital moves to Heijō-kyō (Nara); the Kojiki (712) and Nihon Shoki (720) are compiled.
-- Japón: La capital pasa a Heijō-kyō (Nara); se compilan el Kojiki (712) y el Nihon Shoki (720).
-- 世界: 711年　イスラム勢力（ウマイヤ朝）がイベリア半島に進出。
-- World: 711: Muslim (Umayyad) forces enter the Iberian Peninsula.
-- Mundo: 711: las fuerzas musulmanas (omeyas) entran en la península ibérica.
+- 日本: 平城京（奈良）に遷都。
+- Japan: Capital moves to Heijō-kyō (Nara).
+- Japón: La capital pasa a Heijō-kyō (Nara).
+- 世界: 711年　イスラム勢力がイベリア半島へ。
+- World: 711: Muslims enter Iberia.
+- Mundo: 711: los musulmanes entran en la península ibérica.
 
 ### 713
-- 日本: 各国に『風土記』をつくらせる。
-- Japan: Each province is ordered to compile a Fudoki (local record).
-- Japón: Cada provincia debe redactar un Fudoki (crónica local).
-- 世界: 732年　トゥール・ポワティエ間の戦いで、フランク王国がイスラム軍の北上を止める。
-- World: 732: at the Battle of Tours, the Franks halt the Muslim advance north.
-- Mundo: 732: en la batalla de Poitiers, los francos detienen el avance musulmán hacia el norte.
+- 日本: 各国に『風土記』を作らせる。
+- Japan: Provinces compile local records (Fudoki).
+- Japón: Las provincias redactan crónicas locales (Fudoki).
+- 世界: 732年　フランク王国がイスラム軍を止める。
+- World: 732: the Franks halt the Muslim advance.
+- Mundo: 732: los francos frenan el avance musulmán.
 
 ### 724・729
-- 日本: 東北に多賀城を築く。長屋王の変で藤原氏が力をのばす。
-- Japan: Taga Castle is built in the northeast; the Fujiwara rise after Prince Nagaya's fall.
-- Japón: Se construye el castillo de Taga en el noreste; los Fujiwara ascienden tras la caída del príncipe Nagaya.
-- 世界: 726年　ビザンツ帝国で聖像禁止令が出される。
-- World: 726: the Byzantine Empire bans religious images (Iconoclasm).
-- Mundo: 726: el Imperio bizantino prohíbe las imágenes religiosas (iconoclasia).
+- 日本: 多賀城を築く。藤原氏が台頭。
+- Japan: Taga Castle built; the Fujiwara rise.
+- Japón: Se construye Taga; ascienden los Fujiwara.
+- 世界: 726年　ビザンツで聖像禁止令。
+- World: 726: Byzantine Iconoclasm.
+- Mundo: 726: iconoclasia bizantina.
 
 ### 740・741
-- 日本: 聖武天皇が都を転々とし、全国に国分寺を建てるよう命じる。
-- Japan: Emperor Shōmu moves the capital several times and orders state temples in every province.
-- Japón: El emperador Shōmu cambia varias veces de capital y ordena templos estatales en cada provincia.
-- 世界: 750年　アッバース朝がウマイヤ朝を倒す。
-- World: 750: the Abbasids overthrow the Umayyad caliphate.
-- Mundo: 750: los abasíes derrocan al califato omeya.
+- 日本: 全国に国分寺を建てる命令。
+- Japan: State temples ordered in every province.
+- Japón: Se ordenan templos estatales en cada provincia.
+- 世界: 750年　アッバース朝が成立。
+- World: 750: the Abbasid caliphate begins.
+- Mundo: 750: comienza el califato abasí.
 
 ### 743
 - 要点: 墾田永年私財法。荘園が広がるもとに / New land may be owned privately, the origin of private estates / Se permite poseer tierras nuevas, origen de los dominios privados
 - 分類: 経済
-- 日本: 墾田永年私財法で開墾地の私有を認め、荘園が広がるもとに。
-- Japan: New fields may be owned forever, leading to private estates (shōen).
-- Japón: Se permite poseer para siempre las tierras nuevas, origen de los dominios (shōen).
-- 世界: 756年　イベリア半島のコルドバに後ウマイヤ朝が成立。
-- World: 756: the Umayyad Emirate of Córdoba is founded in the Iberian Peninsula.
-- Mundo: 756: se funda el Emirato omeya de Córdoba en la península ibérica.
+- 日本: 墾田永年私財法。荘園のもとに。
+- Japan: New land may be owned privately.
+- Japón: Se permite poseer tierras nuevas.
+- 世界: 756年　コルドバに後ウマイヤ朝。
+- World: 756: Emirate of Córdoba founded.
+- Mundo: 756: se funda el Emirato de Córdoba.
 
 ### 752
 - 要点: 東大寺の大仏が完成 / The Great Buddha of Tōdai-ji is consecrated / Se consagra el Gran Buda del Tōdai-ji
-- 日本: 東大寺の大仏が完成。754年、唐の僧・鑑真が来る。
-- Japan: The Great Buddha of Tōdai-ji is consecrated; the monk Jianzhen arrives from China in 754.
-- Japón: Se consagra el Gran Buda del Tōdai-ji; el monje Jianzhen llega de China en 754.
-- 世界: 751年　タラス河畔の戦いで唐がアッバース朝に敗れ、製紙法が西方へ伝わるきっかけに。
-- World: 751: the Tang lose to the Abbasids at the Battle of Talas, and papermaking begins spreading west.
-- Mundo: 751: los Tang pierden ante los abasíes en la batalla de Talas y la fabricación de papel empieza a extenderse hacia el oeste.
+- 日本: 東大寺の大仏が完成。
+- Japan: Great Buddha of Tōdai-ji completed.
+- Japón: Se termina el Gran Buda del Tōdai-ji.
+- 世界: 751年　タラス河畔の戦い。
+- World: 751: Battle of Talas.
+- Mundo: 751: batalla de Talas.
 
 ### 756
-- 日本: 聖武天皇の遺品が東大寺に納められる（正倉院宝物）。
-- Japan: Emperor Shōmu's treasures are given to Tōdai-ji (the Shōsōin).
-- Japón: Los tesoros del emperador Shōmu se donan al Tōdai-ji (el Shōsōin).
-- 世界: 755年　唐で安史の乱が起こり、唐の力が弱まる。
-- World: 755: the An Lushan Rebellion weakens Tang China.
-- Mundo: 755: la rebelión de An Lushan debilita a la China Tang.
+- 日本: 正倉院に宝物が納められる。
+- Japan: Shōsōin treasures stored.
+- Japón: Se guardan los tesoros del Shōsōin.
+- 世界: 755年　唐で安史の乱。
+- World: 755: An Lushan Rebellion in China.
+- Mundo: 755: rebelión de An Lushan en China.
 
 ### 759ごろ / c. 759 / c. 759
 - 要点: 759 | 『万葉集』がまとまる / The Man'yōshū poetry anthology is compiled / Se compila la antología poética Man'yōshū
-- 日本: 日本最古の歌集『万葉集』がまとまる。
-- Japan: The Man'yōshū, Japan's oldest poetry anthology, is compiled.
-- Japón: Se compila el Man'yōshū, la antología poética más antigua de Japón.
-- 世界: 8世紀　唐で詩人の李白・杜甫が活躍。
-- World: 8th c.: the poets Li Bai and Du Fu are active in Tang China.
-- Mundo: Siglo VIII: los poetas Li Bai y Du Fu escriben en la China Tang.
+- 日本: 『万葉集』がまとまる。
+- Japan: The Man'yōshū anthology.
+- Japón: La antología Man'yōshū.
+- 世界: 8世紀　唐で李白・杜甫が活躍。
+- World: 8th c.: poets Li Bai and Du Fu.
+- Mundo: Siglo VIII: los poetas Li Bai y Du Fu.
 
 ### 764・769
-- 日本: 僧・道鏡が権力をにぎるが、天皇になる企ては阻まれる。
-- Japan: The monk Dōkyō gains power, but his bid to become emperor is blocked.
-- Japón: El monje Dōkyō acapara poder, pero se frena su intento de ser emperador.
-- 世界: 768年　カール大帝がフランク王となる。
-- World: 768: Charlemagne becomes king of the Franks.
-- Mundo: 768: Carlomagno se convierte en rey de los francos.
+- 日本: 僧・道鏡が権力をにぎる。
+- Japan: The monk Dōkyō gains power.
+- Japón: El monje Dōkyō acapara el poder.
+- 世界: 768年　カール大帝が即位。
+- World: 768: Charlemagne becomes king.
+- Mundo: 768: Carlomagno llega al trono.
 
 ### 784
-- 日本: 寺院の力を離れるため、都を長岡京に移す。
-- Japan: The capital moves to Nagaoka-kyō, away from Nara's temples.
-- Japón: La capital pasa a Nagaoka-kyō, lejos de los templos de Nara.
-- 世界: 786年　アッバース朝でハールーン・アッラシードが即位し、バグダードが繁栄する。
-- World: 786: Harun al-Rashid becomes Abbasid caliph, and Baghdad flourishes.
-- Mundo: 786: Harún al-Rashid se convierte en califa abasí y Bagdad florece.
+- 日本: 長岡京に遷都。
+- Japan: Capital moves to Nagaoka-kyō.
+- Japón: La capital pasa a Nagaoka-kyō.
+- 世界: 786年　バグダードが繁栄。
+- World: 786: Baghdad flourishes.
+- Mundo: 786: Bagdad florece.
 
 ## 平安時代 / Heian period / Período Heian
 期間: 794〜1185ごろ / 794 – c. 1185 / 794 – c. 1185
 
 ### 794
 - 要点: 平安京（京都）に都を移す / The capital moves to Heian-kyō (Kyoto) / La capital se traslada a Heian-kyō (Kioto)
-- 日本: 桓武天皇が都を平安京（京都）に移す。
-- Japan: Emperor Kanmu moves the capital to Heian-kyō (Kyoto).
-- Japón: El emperador Kanmu traslada la capital a Heian-kyō (Kioto).
-- 世界: 800年　フランク王国のカール大帝が西ローマ皇帝となる。
-- World: 800: Charlemagne of the Franks is crowned emperor of the West.
-- Mundo: 800: Carlomagno, rey de los francos, es coronado emperador de Occidente.
+- 日本: 平安京（京都）に遷都。
+- Japan: Capital moves to Heian-kyō (Kyoto).
+- Japón: La capital pasa a Heian-kyō (Kioto).
+- 世界: 800年　カール大帝が西ローマ皇帝に。
+- World: 800: Charlemagne crowned emperor.
+- Mundo: 800: Carlomagno, coronado emperador.
 
 ### 802
-- 日本: 坂上田村麻呂が東北に胆沢城を築き、蝦夷のアテルイが降伏。
-- Japan: Sakanoue no Tamuramaro builds Isawa Castle; the Emishi leader Aterui surrenders.
-- Japón: Sakanoue no Tamuramaro construye el castillo de Isawa; el líder emishi Aterui se rinde.
-- 世界: 802年　カンボジアでジャヤヴァルマン2世がアンコール朝を開く。
-- World: 802: Jayavarman II founds the Angkor (Khmer) empire in Cambodia.
-- Mundo: 802: Jayavarman II funda el imperio de Angkor (jemer) en Camboya.
+- 日本: 坂上田村麻呂が東北を平定。
+- Japan: Tamuramaro subdues the northeast.
+- Japón: Tamuramaro somete el noreste.
+- 世界: 802年　カンボジアでアンコール朝。
+- World: 802: Angkor empire founded.
+- Mundo: 802: se funda el imperio de Angkor.
 
 ### 805・806
 - 要点: 最澄が天台宗、空海が真言宗を開く / Saichō founds Tendai and Kūkai founds Shingon Buddhism / Saichō funda el Tendai y Kūkai el Shingon
-- 日本: 最澄が天台宗、空海が真言宗を開く。
-- Japan: Saichō founds Tendai and Kūkai founds Shingon Buddhism.
-- Japón: Saichō funda el Tendai y Kūkai el Shingon.
-- 世界: 9世紀前半　バグダードの「知恵の館」でギリシャの学問がアラビア語に訳される。
-- World: Early 9th c.: Greek learning is translated into Arabic at Baghdad's House of Wisdom.
-- Mundo: Principios del siglo IX: el saber griego se traduce al árabe en la Casa de la Sabiduría de Bagdad.
+- 日本: 最澄が天台宗、空海が真言宗。
+- Japan: Saichō (Tendai) and Kūkai (Shingon).
+- Japón: Saichō (Tendai) y Kūkai (Shingon).
+- 世界: 9世紀　バグダードの「知恵の館」。
+- World: 9th c.: Baghdad's House of Wisdom.
+- Mundo: Siglo IX: Casa de la Sabiduría de Bagdad.
 
 ### 866
-- 日本: 藤原良房が摂政に。藤原氏の摂関政治が始まる。
-- Japan: Fujiwara no Yoshifusa becomes regent, starting Fujiwara regency rule.
-- Japón: Fujiwara no Yoshifusa es regente; empieza el gobierno de los regentes Fujiwara.
-- 世界: 843年　ヴェルダン条約でフランク王国が3つに分かれる。
-- World: 843: the Treaty of Verdun splits the Frankish realm in three.
-- Mundo: 843: el Tratado de Verdún divide el reino franco en tres.
+- 日本: 藤原良房が摂政に。
+- Japan: Fujiwara no Yoshifusa becomes regent.
+- Japón: Fujiwara no Yoshifusa, regente.
+- 世界: 843年　フランク王国が3つに分裂。
+- World: 843: the Frankish realm splits in three.
+- Mundo: 843: el reino franco se divide en tres.
 
 ### 894
 - 要点: 遣唐使を停止。日本風の国風文化・かな文字へ / Missions to Tang China end; Japanese culture and kana script flourish / Terminan las misiones a China; florecen la cultura japonesa y el kana
-- 日本: 遣唐使を停止。かな文字など日本風の国風文化が育つ。
-- Japan: Missions to Tang China end; kana and a native Japanese culture flourish.
-- Japón: Terminan las misiones a China; florecen el kana y una cultura propia.
-- 世界: 875年　唐で黄巣の乱が起こり、907年に唐が滅びる。
-- World: 875: the Huang Chao rebellion shakes Tang China, which falls in 907.
-- Mundo: 875: la rebelión de Huang Chao sacude la China Tang, que cae en 907.
+- 日本: 遣唐使停止。国風文化へ。
+- Japan: Missions to China end; native culture grows.
+- Japón: Fin de las misiones a China; cultura propia.
+- 世界: 907年　唐が滅びる。
+- World: 907: the Tang dynasty falls.
+- Mundo: 907: cae la dinastía Tang.
 
 ### 901
-- 日本: 菅原道真が大宰府に左遷され、のちに学問の神（天神）となる。
-- Japan: Sugawara no Michizane is exiled to Dazaifu; later worshipped as Tenjin, god of learning.
-- Japón: Sugawara no Michizane es desterrado a Dazaifu; luego se le venera como Tenjin, dios del saber.
-- 世界: 909年　北アフリカでファーティマ朝が成立。
-- World: 909: the Fatimid caliphate is founded in North Africa.
-- Mundo: 909: se funda el califato fatimí en el norte de África.
+- 日本: 菅原道真が大宰府へ左遷。
+- Japan: Michizane exiled to Dazaifu.
+- Japón: Michizane, desterrado a Dazaifu.
+- 世界: 909年　ファーティマ朝が成立。
+- World: 909: Fatimid caliphate founded.
+- Mundo: 909: se funda el califato fatimí.
 
 ### 905
-- 日本: 最初の勅撰和歌集『古今和歌集』ができる。
-- Japan: The Kokinshū, the first imperial poetry anthology, is compiled.
-- Japón: Se compila el Kokinshū, la primera antología poética imperial.
-- 世界: 918年　朝鮮で高麗が建国（936年に朝鮮半島を統一）。
-- World: 918: Goryeo is founded in Korea (unifying the peninsula in 936).
-- Mundo: 918: se funda Goryeo en Corea (unifica la península en 936).
+- 日本: 『古今和歌集』ができる。
+- Japan: The Kokinshū anthology.
+- Japón: La antología Kokinshū.
+- 世界: 918年　朝鮮で高麗が建国。
+- World: 918: Goryeo founded in Korea.
+- Mundo: 918: se funda Goryeo en Corea.
 
 ### 935〜941
 - 分類: 社会
-- 日本: 平将門・藤原純友の乱。武士が力をもち始める。
-- Japan: Revolts of Taira no Masakado and Fujiwara no Sumitomo; samurai begin to rise.
-- Japón: Revueltas de Taira no Masakado y Fujiwara no Sumitomo; empiezan a surgir los samuráis.
-- 世界: 960年　中国で宋が建国。962年　神聖ローマ帝国が始まる。
-- World: 960: the Song dynasty is founded in China; 962: the Holy Roman Empire begins.
-- Mundo: 960: se funda la dinastía Song en China; 962: comienza el Sacro Imperio Romano Germánico.
+- 日本: 平将門の乱。武士の台頭。
+- Japan: Masakado's revolt; samurai rise.
+- Japón: Revuelta de Masakado; surgen los samuráis.
+- 世界: 962年　神聖ローマ帝国が始まる。
+- World: 962: Holy Roman Empire begins.
+- Mundo: 962: nace el Sacro Imperio.
 
 ### 1000年ごろ / c. 1000 / c. 1000
 - 要点: 藤原道長の全盛。『源氏物語』『枕草子』 / Fujiwara no Michinaga at his height; The Tale of Genji / Apogeo de Fujiwara no Michinaga; La historia de Genji
-- 日本: 藤原道長の全盛。紫式部『源氏物語』、清少納言『枕草子』。
-- Japan: Fujiwara no Michinaga at his height; The Tale of Genji and The Pillow Book.
-- Japón: Apogeo de Fujiwara no Michinaga; La historia de Genji y El libro de la almohada.
-- 世界: 1000年ごろ　ヴァイキングのレイフ・エリクソンが北アメリカに到達。
-- World: c. 1000: the Viking Leif Erikson reaches North America.
-- Mundo: c. 1000: el vikingo Leif Erikson llega a América del Norte.
+- 日本: 藤原道長の全盛。『源氏物語』。
+- Japan: Michinaga's height; The Tale of Genji.
+- Japón: Apogeo de Michinaga; La historia de Genji.
+- 世界: 1000年ごろ　ヴァイキングが北米に到達。
+- World: c. 1000: Vikings reach North America.
+- Mundo: c. 1000: los vikingos llegan a América del Norte.
 
 ### 1051〜1087
-- 日本: 東北の前九年・後三年合戦。源氏が東国で力をつける。
-- Japan: Wars in Tōhoku make the Minamoto leaders of eastern warriors.
-- Japón: Guerras en Tōhoku convierten a los Minamoto en líderes de los guerreros del este.
-- 世界: 1066年　ノルマン人がイングランドを征服。
-- World: 1066: the Norman conquest of England.
+- 日本: 東北の合戦で源氏が台頭。
+- Japan: Wars in Tōhoku; the Minamoto rise.
+- Japón: Guerras en Tōhoku; ascienden los Minamoto.
+- 世界: 1066年　ノルマン人がイングランド征服。
+- World: 1066: Norman conquest of England.
 - Mundo: 1066: conquista normanda de Inglaterra.
 
 ### 1053
-- 日本: 平等院鳳凰堂が建つ。極楽浄土への信仰が広まる。
-- Japan: The Phoenix Hall of Byōdō-in is built as Pure Land faith spreads.
-- Japón: Se construye el Pabellón del Fénix del Byōdō-in; se extiende la fe en la Tierra Pura.
-- 世界: 1054年　キリスト教会が東西（カトリックと正教会）に分裂。
-- World: 1054: the Christian Church splits into Catholic and Orthodox.
-- Mundo: 1054: la Iglesia cristiana se divide en católica y ortodoxa.
+- 日本: 平等院鳳凰堂が建つ。
+- Japan: Byōdō-in's Phoenix Hall built.
+- Japón: Se construye el Pabellón del Fénix.
+- 世界: 1054年　キリスト教会が東西に分裂。
+- World: 1054: East–West Schism.
+- Mundo: 1054: Cisma de Oriente y Occidente.
 
 ### 1086
 - 日本: 白河上皇が院政を始める。
-- Japan: Retired Emperor Shirakawa begins "cloister rule" (insei).
-- Japón: El emperador retirado Shirakawa inicia el «gobierno enclaustrado» (insei).
-- 世界: 1096年　第1回十字軍。1099年にエルサレムを占領。
-- World: 1096: the First Crusade, which takes Jerusalem in 1099.
-- Mundo: 1096: primera cruzada, que toma Jerusalén en 1099.
+- Japan: Cloister rule (insei) begins.
+- Japón: Comienza el gobierno enclaustrado (insei).
+- 世界: 1096年　第1回十字軍。
+- World: 1096: First Crusade.
+- Mundo: 1096: primera cruzada.
 
 ### 1124
-- 日本: 奥州藤原氏が平泉に中尊寺金色堂を建てる。
-- Japan: The Northern Fujiwara build the Golden Hall of Chūson-ji in Hiraizumi.
-- Japón: Los Fujiwara del Norte construyen el Pabellón Dorado del Chūson-ji en Hiraizumi.
-- 世界: 1115年　中国東北部で金が建国し、1127年に宋（北宋）をほろぼす。
-- World: 1115: the Jin dynasty is founded in Manchuria and conquers northern Song China in 1127.
-- Mundo: 1115: se funda la dinastía Jin en Manchuria, que conquista la China Song del norte en 1127.
+- 日本: 中尊寺金色堂が建つ。
+- Japan: Chūson-ji's Golden Hall built.
+- Japón: Se construye el Pabellón Dorado del Chūson-ji.
+- 世界: 1127年　宋が金に敗れ南へ。
+- World: 1127: the Jin conquer northern Song China.
+- Mundo: 1127: los Jin conquistan el norte de China.
 
 ### 1156・1159
-- 日本: 保元・平治の乱で平清盛が勝ち、武士が政治の中心に。
-- Japan: Taira no Kiyomori wins the Hōgen and Heiji Disturbances; warriors take center stage.
-- Japón: Taira no Kiyomori vence en las rebeliones de Hōgen y Heiji; los guerreros toman el poder.
-- 世界: 12世紀前半　カンボジアでアンコール・ワットが建てられる。
-- World: Early 12th c.: Angkor Wat is built in Cambodia.
-- Mundo: Primera mitad del siglo XII: se construye Angkor Wat en Camboya.
+- 日本: 保元・平治の乱で平氏が勝つ。
+- Japan: The Taira win the Hōgen and Heiji wars.
+- Japón: Los Taira vencen en Hōgen y Heiji.
+- 世界: 12世紀　アンコール・ワットが建つ。
+- World: 12th c.: Angkor Wat built.
+- Mundo: Siglo XII: se construye Angkor Wat.
 
 ### 1167
 - 分類: 経済
-- 日本: 平清盛が太政大臣に。宋との貿易を進める。
-- Japan: Taira no Kiyomori becomes Grand Minister and promotes trade with Song China.
-- Japón: Taira no Kiyomori es Gran Ministro e impulsa el comercio con la China Song.
-- 世界: 1163年　パリのノートルダム大聖堂の建設が始まる。
-- World: 1163: construction of Notre-Dame de Paris begins.
-- Mundo: 1163: comienza la construcción de Notre-Dame de París.
+- 日本: 平清盛が太政大臣に。
+- Japan: Taira no Kiyomori becomes Grand Minister.
+- Japón: Taira no Kiyomori, Gran Ministro.
+- 世界: 1163年　ノートルダム大聖堂の建設開始。
+- World: 1163: Notre-Dame begun.
+- Mundo: 1163: se inicia Notre-Dame.
 
 ### 1175
 - 日本: 法然が浄土宗を開く。
-- Japan: Hōnen founds Pure Land (Jōdo) Buddhism.
-- Japón: Hōnen funda el budismo de la Tierra Pura (Jōdo).
-- 世界: 1171年　サラディンがエジプトにアイユーブ朝を開く。
-- World: 1171: Saladin founds the Ayyubid dynasty in Egypt.
-- Mundo: 1171: Saladino funda la dinastía ayubí en Egipto.
+- Japan: Hōnen founds Pure Land Buddhism.
+- Japón: Hōnen funda el budismo de la Tierra Pura.
+- 世界: 1171年　サラディンがアイユーブ朝を開く。
+- World: 1171: Saladin founds the Ayyubid dynasty.
+- Mundo: 1171: Saladino funda la dinastía ayubí.
 
 ### 1180〜1185
 - 要点: 源平合戦。1185年、壇ノ浦で平氏が滅亡 / The Genpei War; the Taira fall at Dan-no-ura in 1185 / Guerra Genpei; los Taira caen en Dan-no-ura en 1185
-- 日本: 源平合戦。1185年、壇ノ浦で平氏が滅亡。
-- Japan: The Genpei War; the Taira are destroyed at Dan-no-ura in 1185.
-- Japón: Guerra Genpei; los Taira son aniquilados en Dan-no-ura en 1185.
-- 世界: 1187年　サラディンが十字軍からエルサレムを奪い返す。
-- World: 1187: Saladin retakes Jerusalem from the Crusaders.
-- Mundo: 1187: Saladino recupera Jerusalén de los cruzados.
+- 日本: 源平合戦。平氏が滅亡。
+- Japan: Genpei War; the Taira fall.
+- Japón: Guerra Genpei; caen los Taira.
+- 世界: 1187年　サラディンがエルサレム奪回。
+- World: 1187: Saladin retakes Jerusalem.
+- Mundo: 1187: Saladino recupera Jerusalén.
 
 ## 鎌倉時代 / Kamakura period / Período Kamakura
 期間: 1185ごろ〜1333 / c. 1185–1333 / c. 1185–1333
 
 ### 1185・1189
 - 要点: 1185 | 源頼朝が守護・地頭を置く / Minamoto no Yoritomo appoints military governors and stewards / Minamoto no Yoritomo nombra gobernadores militares y administradores
-- 日本: 源頼朝が守護・地頭を置く。1189年、奥州藤原氏をほろぼす。
-- Japan: Yoritomo appoints military governors and stewards; destroys the Northern Fujiwara in 1189.
-- Japón: Yoritomo nombra gobernadores militares y administradores; aniquila a los Fujiwara del Norte en 1189.
-- 世界: 1189年　第3回十字軍（イングランドのリチャード獅子心王など）。
-- World: 1189: the Third Crusade (Richard the Lionheart of England and others).
-- Mundo: 1189: tercera cruzada (Ricardo Corazón de León de Inglaterra, entre otros).
+- 日本: 頼朝が守護・地頭を置く。
+- Japan: Yoritomo appoints shugo and jitō.
+- Japón: Yoritomo nombra shugo y jitō.
+- 世界: 1189年　第3回十字軍。
+- World: 1189: Third Crusade.
+- Mundo: 1189: tercera cruzada.
 
 ### 1191
-- 日本: 栄西が宋から臨済宗と茶を伝える。
-- Japan: Eisai brings Rinzai Zen and tea from Song China.
-- Japón: Eisai trae de China el zen Rinzai y el té.
-- 世界: 12世紀末　カンボジアでジャヤヴァルマン7世がアンコール・トムを築く。
-- World: Late 12th c.: Jayavarman VII builds Angkor Thom in Cambodia.
-- Mundo: Finales del siglo XII: Jayavarman VII construye Angkor Thom en Camboya.
+- 日本: 栄西が臨済宗と茶を伝える。
+- Japan: Eisai brings Zen and tea.
+- Japón: Eisai trae el zen y el té.
+- 世界: 12世紀末　アンコール・トムが築かれる。
+- World: Late 12th c.: Angkor Thom built.
+- Mundo: Finales del siglo XII: se construye Angkor Thom.
 
 ### 1192
 - 要点: 頼朝が征夷大将軍に。鎌倉幕府 / Yoritomo becomes shogun in Kamakura / Yoritomo se convierte en shogun en Kamakura
-- 日本: 源頼朝が征夷大将軍となり、鎌倉幕府が整う。
-- Japan: Minamoto no Yoritomo becomes shogun; the Kamakura shogunate takes shape.
-- Japón: Minamoto no Yoritomo es shogun; se consolida el shogunato de Kamakura.
-- 世界: 1192年　インドでイスラム勢力が北インドに広がる。
-- World: 1192: Islamic rule spreads across northern India.
-- Mundo: 1192: el dominio islámico se extiende por el norte de la India.
+- 日本: 頼朝が征夷大将軍に。
+- Japan: Yoritomo becomes shogun.
+- Japón: Yoritomo se convierte en shogun.
+- 世界: 1192年　北インドにイスラム勢力。
+- World: 1192: Islamic rule reaches northern India.
+- Mundo: 1192: el islam llega al norte de la India.
 
 ### 1199〜1205
-- 日本: 頼朝の死後、北条氏が執権として実権をにぎる。
-- Japan: After Yoritomo's death, the Hōjō take power as regents (shikken).
-- Japón: Tras la muerte de Yoritomo, los Hōjō toman el poder como regentes (shikken).
-- 世界: 1204年　第4回十字軍がコンスタンティノープルを占領する。
-- World: 1204: the Fourth Crusade sacks Constantinople.
-- Mundo: 1204: la cuarta cruzada saquea Constantinopla.
+- 日本: 北条氏が執権として実権。
+- Japan: The Hōjō rule as regents.
+- Japón: Los Hōjō gobiernan como regentes.
+- 世界: 1204年　十字軍がコンスタンティノープル占領。
+- World: 1204: Crusaders sack Constantinople.
+- Mundo: 1204: los cruzados saquean Constantinopla.
 
 ### 1203
-- 日本: 運慶・快慶らが東大寺南大門の金剛力士像をつくる。
-- Japan: Unkei and Kaikei carve the guardian statues of Tōdai-ji's Great South Gate.
-- Japón: Unkei y Kaikei tallan los guardianes de la Gran Puerta Sur del Tōdai-ji.
-- 世界: 1206年　チンギス・ハンがモンゴル高原を統一。
+- 日本: 運慶・快慶の金剛力士像。
+- Japan: Unkei and Kaikei's guardian statues.
+- Japón: Los guardianes de Unkei y Kaikei.
+- 世界: 1206年　チンギス・ハンがモンゴル統一。
 - World: 1206: Genghis Khan unites the Mongols.
 - Mundo: 1206: Gengis Kan une a los mongoles.
 
 ### 1205・1212
-- 日本: 『新古今和歌集』『方丈記』。『平家物語』も語られる。
-- Japan: The Shin Kokinshū and Hōjōki; The Tale of the Heike is recited.
-- Japón: El Shin Kokinshū y el Hōjōki; se recita el Cantar de Heike.
-- 世界: 1215年　イギリスでマグナ・カルタ（大憲章）。
-- World: 1215: Magna Carta in England.
-- Mundo: 1215: Carta Magna en Inglaterra.
+- 日本: 『新古今和歌集』『方丈記』。
+- Japan: Shin Kokinshū and Hōjōki.
+- Japón: Shin Kokinshū y Hōjōki.
+- 世界: 1215年　イギリスでマグナ・カルタ。
+- World: 1215: Magna Carta.
+- Mundo: 1215: Carta Magna.
 
 ### 1219・1221
 - 要点: 1221 | 承久の乱。幕府が朝廷に勝つ / Jōkyū War: the shogunate defeats the imperial court / Guerra Jōkyū: el shogunato vence a la corte
-- 日本: 源氏の将軍が絶える。1221年、承久の乱で幕府が朝廷に勝つ。
-- Japan: The Minamoto shogun line ends; the shogunate defeats the court in the 1221 Jōkyū War.
-- Japón: Se extingue la línea Minamoto; el shogunato vence a la corte en la guerra Jōkyū (1221).
-- 世界: 1219年　チンギス・ハンの西方遠征が始まり、中央アジアのホラズム王国を攻める。
-- World: 1219: Genghis Khan's western campaign begins with the attack on the Khwarazmian Empire in Central Asia.
-- Mundo: 1219: comienza la campaña de Gengis Kan hacia el oeste con el ataque al imperio corasmio en Asia Central.
+- 日本: 承久の乱で幕府が勝つ。
+- Japan: The shogunate wins the Jōkyū War.
+- Japón: El shogunato gana la guerra Jōkyū.
+- 世界: 1219年　モンゴルの西方遠征。
+- World: 1219: Mongol campaign to the west.
+- Mundo: 1219: campaña mongola hacia el oeste.
 
 ### 1224・1227
-- 日本: 親鸞が浄土真宗、道元が曹洞宗を開く。
-- Japan: Shinran founds True Pure Land and Dōgen brings Sōtō Zen.
-- Japón: Shinran funda la Verdadera Tierra Pura y Dōgen trae el zen Sōtō.
-- 世界: 1227年　チンギス・ハンが亡くなる。
+- 日本: 親鸞・道元の新しい仏教。
+- Japan: Shinran and Dōgen's new Buddhism.
+- Japón: El nuevo budismo de Shinran y Dōgen.
+- 世界: 1227年　チンギス・ハンが死去。
 - World: 1227: Genghis Khan dies.
 - Mundo: 1227: muere Gengis Kan.
 
 ### 1232
-- 日本: 北条泰時が武士の法律「御成敗式目」を定める。
-- Japan: Hōjō Yasutoki issues the Goseibai Shikimoku, the first warrior law code.
-- Japón: Hōjō Yasutoki promulga el Goseibai Shikimoku, primer código para guerreros.
+- 日本: 御成敗式目を定める。
+- Japan: First warrior law code.
+- Japón: Primer código de leyes guerreras.
 - 世界: 1234年　モンゴルが金をほろぼす。
-- World: 1234: the Mongols destroy the Jin dynasty.
-- Mundo: 1234: los mongoles destruyen la dinastía Jin.
+- World: 1234: Mongols destroy the Jin.
+- Mundo: 1234: los mongoles destruyen a los Jin.
 
 ### 1252・1253
-- 日本: 鎌倉大仏の鋳造が始まる。日蓮が日蓮宗を開く。
-- Japan: Casting of the Kamakura Great Buddha begins; Nichiren founds his school.
-- Japón: Comienza la fundición del Gran Buda de Kamakura; Nichiren funda su escuela.
-- 世界: 1258年　モンゴル軍がバグダードを攻め落とし、アッバース朝がほろびる。
-- World: 1258: the Mongols sack Baghdad, ending the Abbasid caliphate.
-- Mundo: 1258: los mongoles saquean Bagdad y ponen fin al califato abasí.
+- 日本: 鎌倉大仏。日蓮が日蓮宗。
+- Japan: Kamakura Great Buddha; Nichiren's school.
+- Japón: Gran Buda de Kamakura; escuela de Nichiren.
+- 世界: 1258年　モンゴルがバグダード攻略。
+- World: 1258: Mongols sack Baghdad.
+- Mundo: 1258: los mongoles saquean Bagdad.
 
 ### 1274・1281
 - 要点: 元（モンゴル）軍が2度攻めてくる（元寇） / Two Mongol invasions are repelled / Se rechazan dos invasiones mongolas
-- 日本: 元（モンゴル）軍が2度九州に攻めてくるが、退ける（元寇）。
-- Japan: Two Mongol invasions of Kyushu are repelled.
-- Japón: Se rechazan dos invasiones mongolas de Kyushu.
-- 世界: 1271年　フビライが国号を元とする。マルコ・ポーロが元を訪れる。
-- World: 1271: Kublai Khan founds the Yuan dynasty; Marco Polo visits China.
-- Mundo: 1271: Kublai Kan funda la dinastía Yuan; Marco Polo visita China.
+- 日本: 元寇。モンゴル軍を2度退ける。
+- Japan: Two Mongol invasions repelled.
+- Japón: Se rechazan dos invasiones mongolas.
+- 世界: 1271年　フビライが元を建国。
+- World: 1271: Kublai Khan founds the Yuan.
+- Mundo: 1271: Kublai Kan funda la dinastía Yuan.
 
 ### 13世紀後半 / Late 13th c. / Finales del siglo XIII
 - 分類: 経済
-- 日本: 二毛作や定期市が広がり、宋銭で売り買いされる。
-- Japan: Double cropping and regular markets spread; Chinese coins are used in trade.
-- Japón: Se extienden la doble cosecha y los mercados; se comercia con monedas chinas.
-- 世界: 13世紀　ヨーロッパで商業都市が発達（ハンザ同盟など）。
-- World: 13th c.: trading cities grow in Europe (Hanseatic League).
-- Mundo: Siglo XIII: crecen las ciudades comerciales en Europa (Liga Hanseática).
+- 日本: 定期市と宋銭が広まる。
+- Japan: Markets and Chinese coins spread.
+- Japón: Se extienden mercados y monedas chinas.
+- 世界: 13世紀　ハンザ同盟の都市が栄える。
+- World: 13th c.: Hanseatic towns prosper.
+- Mundo: Siglo XIII: prosperan las ciudades hanseáticas.
 
 ### 1297
 - 分類: 経済
-- 日本: 困窮した御家人を救うため徳政令を出すが、混乱をまねく。
-- Japan: A debt-relief edict for impoverished vassals backfires.
-- Japón: Un edicto de condonación de deudas para vasallos empobrecidos causa desorden.
-- 世界: 1299年　オスマン帝国が建国されたとされる。
-- World: 1299: traditional date of the founding of the Ottoman Empire.
-- Mundo: 1299: fecha tradicional de la fundación del Imperio otomano.
+- 日本: 永仁の徳政令。
+- Japan: Einin debt-relief edict.
+- Japón: Edicto de condonación Einin.
+- 世界: 1299年　オスマン帝国が建国。
+- World: 1299: Ottoman Empire founded.
+- Mundo: 1299: se funda el Imperio otomano.
 
 ### 1324〜1333
 - 要点: 1333 | 鎌倉幕府がほろびる / The Kamakura shogunate falls / Cae el shogunato de Kamakura
-- 日本: 後醍醐天皇らが兵をあげ、1333年に鎌倉幕府がほろびる。
-- Japan: Emperor Go-Daigo's supporters rise up, and the Kamakura shogunate falls in 1333.
-- Japón: Los partidarios del emperador Go-Daigo se alzan y el shogunato de Kamakura cae en 1333.
-- 世界: 1325年　メキシコでアステカ人が都テノチティトランを築く。
-- World: 1325: the Aztecs found their capital, Tenochtitlan, in Mexico.
-- Mundo: 1325: los aztecas fundan su capital, Tenochtitlan, en México.
+- 日本: 鎌倉幕府がほろびる。
+- Japan: The Kamakura shogunate falls.
+- Japón: Cae el shogunato de Kamakura.
+- 世界: 1325年　アステカの都テノチティトラン。
+- World: 1325: Aztecs found Tenochtitlan.
+- Mundo: 1325: los aztecas fundan Tenochtitlan.
 
 ## 南北朝・室町時代 / Nanboku-chō & Muromachi periods / Períodos Nanboku-chō y Muromachi
 期間: 1336〜1573 / 1336–1573 / 1336–1573
 
 ### 1336
 - 要点: 南北朝の対立。1338年に足利尊氏が室町幕府 / Two rival imperial courts; Ashikaga Takauji's shogunate (1338) / Dos cortes rivales; shogunato de Ashikaga Takauji (1338)
-- 日本: 朝廷が南朝（吉野）と北朝（京都）に分かれる。1338年、足利尊氏が室町幕府を開く。
-- Japan: The imperial court splits into Southern (Yoshino) and Northern (Kyoto) courts; in 1338 Ashikaga Takauji founds the Muromachi shogunate.
-- Japón: La corte se divide en la del Sur (Yoshino) y la del Norte (Kioto); en 1338 Ashikaga Takauji funda el shogunato Muromachi.
-- 世界: 1339年　英仏の百年戦争が始まる。1347年〜　ヨーロッパでペスト（黒死病）が大流行。
-- World: 1339: the Hundred Years' War between England and France begins; from 1347: the Black Death in Europe.
-- Mundo: 1339: comienza la guerra de los Cien Años entre Inglaterra y Francia; desde 1347: peste negra en Europa.
+- 日本: 南北朝に分裂。足利尊氏が幕府。
+- Japan: Two rival courts; Takauji's shogunate.
+- Japón: Dos cortes rivales; shogunato de Takauji.
+- 世界: 1339年　英仏の百年戦争。
+- World: 1339: Hundred Years' War.
+- Mundo: 1339: guerra de los Cien Años.
 
 ### 1397
 - 要点: 足利義満が金閣を建てる / Ashikaga Yoshimitsu builds the Golden Pavilion / Ashikaga Yoshimitsu construye el Pabellón Dorado
-- 日本: 足利義満が金閣を建てる。1392年に南北朝が統一される。
-- Japan: Ashikaga Yoshimitsu builds the Golden Pavilion; the two courts were reunited in 1392.
-- Japón: Ashikaga Yoshimitsu construye el Pabellón Dorado; las dos cortes se reunificaron en 1392.
-- 世界: 1368年　中国で明が建国。1392年　朝鮮王朝が始まる。
-- World: 1368: the Ming dynasty is founded; 1392: the Joseon dynasty begins in Korea.
-- Mundo: 1368: se funda la dinastía Ming; 1392: comienza la dinastía Joseon en Corea.
+- 日本: 足利義満が金閣を建てる。
+- Japan: Yoshimitsu builds the Golden Pavilion.
+- Japón: Yoshimitsu construye el Pabellón Dorado.
+- 世界: 1368年　中国で明が建国。
+- World: 1368: Ming dynasty founded.
+- Mundo: 1368: se funda la dinastía Ming.
 
 ### 1428
 - 分類: 社会
-- 日本: 正長の土一揆。近江・京都周辺の農民が借金の帳消し（徳政）を求めて立ち上がる。
-- Japan: The Shōchō uprising: peasants around Ōmi and Kyoto rise up demanding cancellation of debts.
-- Japón: La revuelta de Shōchō: los campesinos de Ōmi y Kioto se alzan exigiendo la cancelación de deudas.
-- 世界: 1429年　ジャンヌ・ダルクがオルレアンを解放。
-- World: 1429: Joan of Arc relieves Orléans.
-- Mundo: 1429: Juana de Arco libera Orleans.
+- 日本: 正長の土一揆。
+- Japan: Shōchō peasant uprising.
+- Japón: Revuelta campesina de Shōchō.
+- 世界: 1429年　ジャンヌ・ダルクが活躍。
+- World: 1429: Joan of Arc at Orléans.
+- Mundo: 1429: Juana de Arco en Orleans.
 
 ### 1429
-- 日本: 尚巴志が沖縄を統一し、琉球王国ができる。
-- Japan: Shō Hashi unifies Okinawa, founding the Ryūkyū Kingdom.
-- Japón: Shō Hashi unifica Okinawa y funda el reino de Ryūkyū.
-- 世界: 1405年〜　明の鄭和が大艦隊でアフリカまで航海。
-- World: from 1405: Ming admiral Zheng He sails great fleets as far as Africa.
-- Mundo: desde 1405: el almirante Ming Zheng He navega con grandes flotas hasta África.
+- 日本: 琉球王国ができる。
+- Japan: Ryūkyū Kingdom unified.
+- Japón: Se unifica el reino de Ryūkyū.
+- 世界: 1405年〜　明の鄭和の大航海。
+- World: 1405 on: Zheng He's voyages.
+- Mundo: Desde 1405: viajes de Zheng He.
 
 ### 1467
 - 要点: 応仁の乱。戦国時代へ / The Ōnin War begins the Warring States era / La guerra Ōnin abre la era de los Estados en guerra
-- 日本: 応仁の乱が始まり、戦国時代へ。1489年ごろ足利義政の銀閣。
-- Japan: The Ōnin War begins, leading into the Warring States period; Ashikaga Yoshimasa's Silver Pavilion follows around 1489.
-- Japón: Comienza la guerra de Ōnin, que da paso a la época de los Estados en guerra; hacia 1489, el Pabellón de Plata de Ashikaga Yoshimasa.
-- 世界: 1453年　東ローマ帝国が滅亡。1450年ごろ　グーテンベルクの活版印刷。
-- World: 1453: the Byzantine Empire falls; c. 1450: Gutenberg's printing press.
-- Mundo: 1453: cae el Imperio bizantino; c. 1450: la imprenta de Gutenberg.
+- 日本: 応仁の乱。戦国時代へ。
+- Japan: Ōnin War; Warring States begin.
+- Japón: Guerra Ōnin; empiezan los Estados en guerra.
+- 世界: 1453年　東ローマ帝国が滅亡。
+- World: 1453: Byzantine Empire falls.
+- Mundo: 1453: cae el Imperio bizantino.
 
 ### 1485・1488
 - 分類: 社会
-- 日本: 山城国一揆（1485年）で武士を追い出し自治。加賀の一向一揆（1488年）では浄土真宗の門徒が約100年にわたり国を治める。
-- Japan: In the Yamashiro uprising (1485) locals expel warriors and govern themselves; in the Kaga Ikkō uprising (1488) followers of Jōdo Shinshū Buddhism rule the province for about a century.
-- Japón: En la revuelta de Yamashiro (1485) los habitantes expulsan a los guerreros y se autogobiernan; en la de Kaga (1488) los seguidores del budismo Jōdo Shinshū gobiernan la provincia durante casi un siglo.
-- 世界: 1479年　スペイン王国が成立。1488年　ポルトガルのディアスがアフリカ南端の喜望峰に到達。
-- World: 1479: the Kingdom of Spain is formed; 1488: the Portuguese Bartolomeu Dias reaches the Cape of Good Hope.
-- Mundo: 1479: se forma el Reino de España; 1488: el portugués Bartolomeu Dias llega al cabo de Buena Esperanza.
+- 日本: 山城・加賀で一揆が自治。
+- Japan: Leagues rule Yamashiro and Kaga.
+- Japón: Ligas gobiernan Yamashiro y Kaga.
+- 世界: 1488年　ディアスが喜望峰に到達。
+- World: 1488: Dias reaches the Cape of Good Hope.
+- Mundo: 1488: Dias llega al cabo de Buena Esperanza.
 
 ### 1543
 - 要点: 種子島に鉄砲が伝わる / Firearms arrive at Tanegashima / Las armas de fuego llegan a Tanegashima
-- 日本: 種子島にポルトガル人が来て鉄砲が伝わる。
-- Japan: Portuguese arrive at Tanegashima, bringing firearms.
-- Japón: Los portugueses llegan a Tanegashima y traen las armas de fuego.
-- 世界: 1492年　コロンブスがアメリカ大陸に到達。1517年　ルターの宗教改革。
-- World: 1492: Columbus reaches the Americas; 1517: Luther's Reformation.
-- Mundo: 1492: Colón llega a América; 1517: la Reforma de Lutero.
+- 日本: 鉄砲が伝わる。
+- Japan: Firearms arrive.
+- Japón: Llegan las armas de fuego.
+- 世界: 1492年　コロンブスがアメリカ到達。
+- World: 1492: Columbus reaches America.
+- Mundo: 1492: Colón llega a América.
 
 ### 1549
 - 要点: ザビエルがキリスト教を伝える / Francis Xavier brings Christianity / Francisco Javier trae el cristianismo
-- 日本: フランシスコ・ザビエルが鹿児島に来てキリスト教を伝える。
-- Japan: Francis Xavier arrives in Kagoshima and introduces Christianity.
-- Japón: Francisco Javier llega a Kagoshima e introduce el cristianismo.
-- 世界: 1521年　スペインがアステカ王国を征服。1533年　インカ帝国を征服。
-- World: 1521: Spain conquers the Aztec Empire; 1533: the Inca Empire.
-- Mundo: 1521: España conquista el Imperio azteca; 1533: el Imperio inca.
+- 日本: ザビエルがキリスト教を伝える。
+- Japan: Xavier brings Christianity.
+- Japón: Javier trae el cristianismo.
+- 世界: 1521年　スペインがアステカを征服。
+- World: 1521: Spain conquers the Aztecs.
+- Mundo: 1521: España conquista a los aztecas.
 
 ### 1560
-- 日本: 桶狭間の戦いで織田信長が今川義元を破る。1573年、室町幕府が滅ぶ。
-- Japan: Oda Nobunaga defeats Imagawa Yoshimoto at Okehazama; the Muromachi shogunate ends in 1573.
-- Japón: Oda Nobunaga derrota a Imagawa Yoshimoto en Okehazama; el shogunato Muromachi termina en 1573.
-- 世界: 1571年　レパントの海戦でスペインなどの連合艦隊がオスマン帝国を破る。
-- World: 1571: at the Battle of Lepanto, Spain and its allies defeat the Ottoman fleet.
-- Mundo: 1571: en la batalla de Lepanto, España y sus aliados derrotan a la flota otomana.
+- 日本: 桶狭間の戦い。
+- Japan: Battle of Okehazama.
+- Japón: Batalla de Okehazama.
+- 世界: 1571年　レパントの海戦。
+- World: 1571: Battle of Lepanto.
+- Mundo: 1571: batalla de Lepanto.
 
 ## 安土桃山時代 / Azuchi-Momoyama period / Período Azuchi-Momoyama
 期間: 1573〜1603 / 1573–1603 / 1573–1603
 
 ### 1573
 - 要点: 織田信長が室町幕府をほろぼす / Oda Nobunaga ends the Muromachi shogunate / Oda Nobunaga pone fin al shogunato Muromachi
-- 日本: 織田信長が将軍を追放し、室町幕府がほろびる。
-- Japan: Oda Nobunaga expels the shogun, ending the Muromachi shogunate.
-- Japón: Oda Nobunaga expulsa al shogun y termina el shogunato Muromachi.
-- 世界: 1572年　フランスでサン・バルテルミの虐殺。
-- World: 1572: the St. Bartholomew's Day massacre in France.
-- Mundo: 1572: matanza de San Bartolomé en Francia.
+- 日本: 室町幕府がほろびる。
+- Japan: Muromachi shogunate ends.
+- Japón: Termina el shogunato Muromachi.
+- 世界: 1572年　サン・バルテルミの虐殺。
+- World: 1572: St. Bartholomew's massacre.
+- Mundo: 1572: matanza de San Bartolomé.
 
 ### 1575
 - 要点: 長篠の戦い。鉄砲が戦いを変える / Battle of Nagashino: guns change warfare / Batalla de Nagashino: las armas de fuego cambian la guerra
-- 日本: 長篠の戦い。織田・徳川軍が鉄砲で武田軍を破る。
-- Japan: Battle of Nagashino: Oda–Tokugawa muskets defeat the Takeda.
-- Japón: Batalla de Nagashino: los arcabuces Oda–Tokugawa derrotan a los Takeda.
-- 世界: 1570年代　南米ポトシ銀山の銀がマニラ経由で中国へ流れこむ。
-- World: 1570s: silver from Potosí flows to China via Manila.
-- Mundo: Década de 1570: la plata de Potosí llega a China vía Manila.
+- 日本: 長篠の戦い。
+- Japan: Battle of Nagashino.
+- Japón: Batalla de Nagashino.
+- 世界: 1570年代　ポトシ銀が世界へ。
+- World: 1570s: Potosí silver spreads worldwide.
+- Mundo: Década de 1570: la plata de Potosí recorre el mundo.
 
 ### 1576・1577
 - 分類: 経済
-- 日本: 信長が安土城を築き、城下で自由な商売（楽市）を認める。
-- Japan: Nobunaga builds Azuchi Castle and declares a free market in its town.
-- Japón: Nobunaga construye el castillo de Azuchi y declara mercado libre en su ciudad.
-- 世界: 1577年　イギリスのドレークが世界一周の航海に出発（1580年に帰国）。
-- World: 1577: Francis Drake of England sets out to sail around the world (returning in 1580).
-- Mundo: 1577: el inglés Francis Drake emprende la vuelta al mundo (regresa en 1580).
+- 日本: 安土城と楽市。
+- Japan: Azuchi Castle and free markets.
+- Japón: Castillo de Azuchi y mercados libres.
+- 世界: 1577年　ドレークが世界一周へ。
+- World: 1577: Drake sails around the world.
+- Mundo: 1577: Drake da la vuelta al mundo.
 
 ### 1580
-- 日本: 石山本願寺が降伏。長崎がイエズス会に寄進され、南蛮貿易が栄える。
-- Japan: Hongan-ji surrenders; Nagasaki is granted to the Jesuits as Portuguese trade thrives.
-- Japón: El Hongan-ji se rinde; Nagasaki se cede a los jesuitas y florece el comercio portugués.
-- 世界: 1580年　スペインがポルトガルを併合。1581年　オランダがスペインから独立を宣言。
-- World: 1580: Spain annexes Portugal; 1581: the Netherlands declares independence from Spain.
-- Mundo: 1580: España anexiona Portugal; 1581: los Países Bajos declaran su independencia de España.
+- 日本: 石山本願寺が降伏。
+- Japan: Ishiyama Hongan-ji surrenders.
+- Japón: Se rinde el Ishiyama Hongan-ji.
+- 世界: 1580年　スペインがポルトガル併合。
+- World: 1580: Spain annexes Portugal.
+- Mundo: 1580: España anexiona Portugal.
 
 ### 1582
 - 要点: 本能寺の変で信長が倒れる / Nobunaga dies in the Honnō-ji Incident / Nobunaga muere en el incidente de Honnō-ji
-- 日本: 本能寺の変で信長が倒れる。少年使節がヨーロッパへ。
-- Japan: Nobunaga dies in the Honnō-ji Incident; a boys' embassy sails for Europe.
-- Japón: Nobunaga muere en el incidente de Honnō-ji; una embajada de muchachos parte a Europa.
-- 世界: 1582年　ローマ教皇グレゴリウス13世がグレゴリオ暦を定める（今の世界の暦）。
-- World: 1582: Pope Gregory XIII introduces the Gregorian calendar, used worldwide today.
-- Mundo: 1582: el papa Gregorio XIII introduce el calendario gregoriano, hoy usado en todo el mundo.
+- 日本: 本能寺の変。
+- Japan: Honnō-ji Incident.
+- Japón: Incidente de Honnō-ji.
+- 世界: 1582年　グレゴリオ暦。
+- World: 1582: Gregorian calendar.
+- Mundo: 1582: calendario gregoriano.
 
 ### 1582〜1591
 - 分類: 経済
-- 日本: 秀吉の検地・刀狩で、武士と農民の身分が分かれる。
-- Japan: Hideyoshi's land surveys and sword hunt separate warriors from farmers.
-- Japón: El catastro y la caza de espadas de Hideyoshi separan a guerreros y campesinos.
-- 世界: 16世紀後半　アメリカ大陸の銀でヨーロッパの物価が上がる（価格革命）。
-- World: Late 16th c.: American silver drives up European prices.
-- Mundo: Finales del siglo XVI: la plata americana dispara los precios en Europa.
+- 日本: 太閤検地と刀狩。
+- Japan: Land survey and sword hunt.
+- Japón: Catastro y caza de espadas.
+- 世界: 16世紀後半　ヨーロッパで価格革命。
+- World: Late 16th c.: Price Revolution.
+- Mundo: Finales del siglo XVI: revolución de los precios.
 
 ### 1583〜1586
-- 日本: 秀吉が大坂城を築き、関白・太政大臣となる。
-- Japan: Hideyoshi builds Osaka Castle and becomes imperial regent and Grand Minister.
-- Japón: Hideyoshi construye el castillo de Osaka y es regente imperial y Gran Ministro.
-- 世界: 1584年　イギリスのローリーが北アメリカにヴァージニア植民地をつくろうとする。
-- World: 1584: England's Walter Raleigh attempts to found a colony in Virginia, North America.
-- Mundo: 1584: el inglés Walter Raleigh intenta fundar una colonia en Virginia (América del Norte).
+- 日本: 秀吉が大坂城を築く。
+- Japan: Hideyoshi builds Osaka Castle.
+- Japón: Hideyoshi construye el castillo de Osaka.
+- 世界: 1584年　イギリスが北米植民を試みる。
+- World: 1584: English attempt a Virginia colony.
+- Mundo: 1584: Inglaterra intenta colonizar Virginia.
 
 ### 1587
-- 日本: 秀吉がバテレン追放令を出し、北野大茶湯を開く。
-- Japan: Hideyoshi orders missionaries out and hosts the Grand Kitano Tea Gathering.
-- Japón: Hideyoshi expulsa a los misioneros y celebra la Gran Reunión de Té de Kitano.
-- 世界: 1587年　イングランドでスコットランド女王メアリー・ステュアートが処刑される。
-- World: 1587: Mary, Queen of Scots, is executed in England.
-- Mundo: 1587: María Estuardo, reina de Escocia, es ejecutada en Inglaterra.
+- 日本: バテレン追放令。
+- Japan: Missionaries ordered out.
+- Japón: Expulsión de los misioneros.
+- 世界: 1587年　メアリー・ステュアート処刑。
+- World: 1587: Mary, Queen of Scots executed.
+- Mundo: 1587: ejecutan a María Estuardo.
 
 ### 1590
 - 要点: 豊臣秀吉が全国を統一 / Toyotomi Hideyoshi unifies Japan / Toyotomi Hideyoshi unifica Japón
-- 日本: 秀吉が全国を統一。家康が江戸に入る。
-- Japan: Hideyoshi unifies Japan; Ieyasu moves to Edo.
-- Japón: Hideyoshi unifica Japón; Ieyasu se instala en Edo.
-- 世界: 1588年　イギリスがスペインの無敵艦隊（アルマダ）を破る。
-- World: 1588: England defeats the Spanish Armada.
-- Mundo: 1588: Inglaterra derrota a la Armada Invencible española.
+- 日本: 秀吉が全国を統一。
+- Japan: Hideyoshi unifies Japan.
+- Japón: Hideyoshi unifica Japón.
+- 世界: 1588年　スペイン無敵艦隊が敗れる。
+- World: 1588: the Spanish Armada defeated.
+- Mundo: 1588: derrota de la Armada Invencible.
 
 ### 1591
-- 日本: 千利休が切腹。豪華な桃山文化が栄える。
-- Japan: Sen no Rikyū is forced to suicide; splendid Momoyama culture flourishes.
-- Japón: Sen no Rikyū es obligado al seppuku; florece la espléndida cultura Momoyama.
-- 世界: 1590年代　イギリスでシェイクスピアが劇作を始める。
-- World: 1590s: Shakespeare begins writing plays in England.
-- Mundo: Década de 1590: Shakespeare empieza a escribir teatro en Inglaterra.
+- 日本: 千利休が切腹。桃山文化。
+- Japan: Rikyū's death; Momoyama culture.
+- Japón: Muerte de Rikyū; cultura Momoyama.
+- 世界: 1590年代　シェイクスピアが活躍。
+- World: 1590s: Shakespeare.
+- Mundo: Década de 1590: Shakespeare.
 
 ### 1592・1597
-- 日本: 秀吉が朝鮮に出兵するが、死後に撤退する。
-- Japan: Hideyoshi invades Korea; troops withdraw after his death.
-- Japón: Hideyoshi invade Corea; las tropas se retiran tras su muerte.
-- 世界: 1596年　オランダの船団が初めてジャワ島（インドネシア）に到達する。
-- World: 1596: a Dutch fleet reaches Java (Indonesia) for the first time.
-- Mundo: 1596: una flota neerlandesa llega por primera vez a Java (Indonesia).
+- 日本: 秀吉が朝鮮に出兵。
+- Japan: Hideyoshi invades Korea.
+- Japón: Hideyoshi invade Corea.
+- 世界: 1596年　オランダ船がジャワへ。
+- World: 1596: the Dutch reach Java.
+- Mundo: 1596: los neerlandeses llegan a Java.
 
 ### 1596・1597
-- 日本: スペイン船サン・フェリペ号事件。長崎で26人が殉教。
-- Japan: The Spanish San Felipe incident; 26 Christians are martyred in Nagasaki.
-- Japón: Incidente del galeón español San Felipe; 26 cristianos mueren mártires en Nagasaki.
-- 世界: 1598年　スペイン国王フェリペ2世が亡くなる。
-- World: 1598: King Philip II of Spain dies.
-- Mundo: 1598: muere el rey Felipe II de España.
+- 日本: 二十六聖人の殉教。
+- Japan: The 26 Martyrs of Nagasaki.
+- Japón: Los 26 mártires de Nagasaki.
+- 世界: 1598年　フェリペ2世が死去。
+- World: 1598: Philip II of Spain dies.
+- Mundo: 1598: muere Felipe II.
 
 ### 1600
 - 要点: 関ヶ原の戦いで徳川家康が勝利 / Tokugawa Ieyasu wins at Sekigahara / Tokugawa Ieyasu vence en Sekigahara
-- 日本: 関ヶ原の戦いで徳川家康が勝利。
-- Japan: Tokugawa Ieyasu wins the Battle of Sekigahara.
-- Japón: Tokugawa Ieyasu vence en la batalla de Sekigahara.
-- 世界: 1600年　イギリスが東インド会社を設立。
-- World: 1600: England founds the East India Company.
-- Mundo: 1600: Inglaterra funda la Compañía de las Indias Orientales.
+- 日本: 関ヶ原の戦い。
+- Japan: Battle of Sekigahara.
+- Japón: Batalla de Sekigahara.
+- 世界: 1600年　イギリス東インド会社。
+- World: 1600: English East India Company.
+- Mundo: 1600: Compañía Inglesa de las Indias Orientales.
 
 ## 江戸時代 / Edo period / Período Edo
 期間: 1603〜1868 / 1603–1868 / 1603–1868
