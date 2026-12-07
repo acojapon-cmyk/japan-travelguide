@@ -694,13 +694,25 @@ ${extraSections(s.extra)}
   const allP = [...new Set(onsen.flatMap(o => o.prefs))];
   write('assets/maps/onsen.svg', mapSvg(allP, { title: 'Onsen', marker: false }));
   for (const o of onsen) { write(`assets/maps/onsen-${o.slug}.svg`, mapSvg(o.prefs, { title: o.name.en })); write(`assets/maps/zoom-onsen-${o.slug}.svg`, zoomMapSvg(o.prefs, { title: o.name.en })); }
+  // 地域別にまとめる（地域は「名物料理」と同じ data/site.json の foodAreas。温泉の prefectures の最初の県で決まる）
+  const onsenLi = x => x.region
+    ? `<li><a href="../spots/${x.region.key}/${x.slug}/"><img src="../assets/maps/${x.region.key}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(x.name)}</span></a></li>`
+    : `<li><a href="${x.slug}/"><img src="../assets/maps/onsen-${x.slug}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(x.name)}</span></a></li>`;
+  const areaOfPref = id => foodAreas.find(a => a.prefs.includes(id));
+  const onsenGroups = foodAreas.map(a => ({ key: a.key, ja: a.ja, en: a.en, es: a.es, items: [] }));
+  const other = { key: 'other', ja: 'その他', en: 'Other', es: 'Otros', items: [] };
+  for (const x of [...onsen, ...onsenSpots]) {
+    const a = areaOfPref((x.prefs || x.region.prefs || [])[0]);
+    (a ? onsenGroups.find(g => g.key === a.key) : other).items.push(x);
+  }
+  if (other.items.length) onsenGroups.push(other);
+  for (let i = onsenGroups.length - 1; i >= 0; i--) if (!onsenGroups[i].items.length) onsenGroups.splice(i, 1);
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
   const title = intro?.title || { ja: '全国の有名温泉地', en: 'Famous Hot-Spring Areas', es: 'Zonas termales' };
   write('onsen/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/onsen.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
-<section><ul class="regions">${onsen.map(o => `<li><a href="${o.slug}/"><img src="../assets/maps/onsen-${o.slug}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(o.name)}</span></a></li>`).join('')}</ul></section>
-${onsenSpots.length ? `<section><h2>${t3({ ja: '観光スポットに載っている温泉地', en: 'Hot springs among the sightseeing spots', es: 'Aguas termales entre los lugares turísticos' })}</h2><ul class="regions">${onsenSpots.map(s => `<li><a href="../spots/${s.region.key}/${s.slug}/"><img src="../assets/maps/${s.region.key}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(s.name)}</span></a></li>`).join('')}</ul></section>` : ''}` }));
+${onsenGroups.map(g => `<section><h2 class="withmap"><img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(g)}<span class="n">${g.items.length}</span></h2><ul class="regions">${g.items.map(onsenLi).join('')}</ul></section>`).join('')}` }));
   onsen.forEach((o, i) => {
     const prev = onsen[i - 1], next = onsen[i + 1];
     write(`onsen/${o.slug}/index.html`, layout({ depth: 2, title: `${o.name.ja} | ${o.name.en} | ${o.name.es}`, desc: plain(o.topics.hist?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../">${esc(title.ja)}</a></nav>
