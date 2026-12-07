@@ -206,6 +206,36 @@ function readTimeline(file) {
 }
 const timeline = readTimeline(path.join(ROOT, 'content/history/timeline.md'));
 
+// 時代別の詳しいページ: content/history/eras/<記号>.md（書き方はファイル先頭の説明を参照）
+// 「## 見出し / English / Español」の下に「### 日本語」「### English」「### Español」で本文を書く。
+function readEraPages(dir) {
+  if (!fs.existsSync(dir)) return [];
+  const LKEY = { '日本語': 'ja', 'english': 'en', 'español': 'es', 'espanol': 'es' };
+  return fs.readdirSync(dir).filter(f => f.endsWith('.md')).sort().map(f => {
+    const file = path.join(dir, f);
+    const key = f.replace(/\.md$/, '');
+    if (!/^[a-z0-9-]+$/.test(key)) errors.push(`${rel(file)}: ファイル名は半角英小文字・数字・ハイフン(-)だけにしてください。`);
+    const { meta, sections } = readMd(file);
+    if (!meta.era) errors.push(`${rel(file)}: era:（年表の時代名、例「奈良時代」）がありません。`);
+    const secs = sections.map(s => {
+      const [ja, en, es] = s.heading.split(/\s+\/\s+/).map(x => x.trim());
+      const text = {}; let l = null;
+      s.body.replace(/<!--[\s\S]*?-->/g, '').split('\n').forEach(line => {
+        const h = line.match(/^###\s+(.+?)\s*$/);
+        if (h) { l = LKEY[h[1].toLowerCase()] || null; if (!l) errors.push(`${rel(file)}「${ja}」: 「### ${h[1]}」は使えません（### 日本語 / ### English / ### Español）。`); else text[l] = ''; return; }
+        if (l) text[l] += line + '\n';
+      });
+      for (const k in text) text[k] = text[k].trim();
+      if (!text.ja) errors.push(`${rel(file)}「${ja}」: 「### 日本語」の本文がありません。`);
+      return { title: { ja, en: en || ja, es: es || en || ja }, text };
+    });
+    const spots = (meta.spots || '').split(/[,、，]/).map(x => x.trim()).filter(Boolean);
+    return { key, file, era: meta.era, title: { ja: meta.title_ja, en: meta.title_en, es: meta.title_es }, lead: { ja: meta.lead_ja, en: meta.lead_en, es: meta.lead_es }, spots, sections: secs };
+  });
+}
+const eraPages = timeline ? readEraPages(path.join(ROOT, 'content/history/eras')) : [];
+if (timeline) for (const p of eraPages) if (!timeline.eras.find(e => e.name.ja === p.era)) errors.push(`${rel(p.file)}: era「${p.era}」が年表（content/history/timeline.md）の「## 時代名」に見つかりません。`);
+
 // ---------- 年中行事とお祭りカレンダー ----------
 // content/calendar/events.md を読み込む（書き方はファイル先頭の説明を参照）
 function readCalendar(file) {
@@ -699,8 +729,30 @@ if (timeline) {
   const col = i => ERA_COLORS[i % ERA_COLORS.length];
   const nav = timeline.eras.map((e, i) => `<a href="#era${i + 1}" style="--c:${col(i)}">${esc(e.name.ja)}</a>`).join('');
   const head = `<tr><th>${t3({ ja: '年', en: 'Year', es: 'Año' })}</th><th>${t3({ ja: '日本の出来事', en: 'Japan', es: 'Japón' })}</th><th class="w">${t3({ ja: '世界の主な出来事', en: 'World', es: 'Mundo' })}</th></tr>`;
-  const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}" style="--c:${col(i)}"><div class="erahead"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}</div>
-<table class="tl"><thead>${head}</thead><tbody>${e.rows.map(r => `<tr${r.cat ? ` class="cat-${CAT[r.cat]?.key || 'other'}"` : ''}><th class="y">${cell(r.year)}${r.cat ? `<em class="tag" title="${esc(CAT[r.cat] ? CAT[r.cat].en + ' / ' + CAT[r.cat].es : r.cat)}">${esc(r.cat)}</em>` : ''}</th><td>${cell(r.jp)}</td><td class="w">${cell(r.w)}</td></tr>`).join('')}</tbody></table></section>`).join('');
+  const MORE = { ja: 'この時代をくわしく', en: 'More', es: 'Más' };
+  const pageOf = e => eraPages.find(p => p.era === e.name.ja);
+  const table = e => `<table class="tl"><thead>${head}</thead><tbody>${e.rows.map(r => `<tr${r.cat ? ` class="cat-${CAT[r.cat]?.key || 'other'}"` : ''}><th class="y">${cell(r.year)}${r.cat ? `<em class="tag" title="${esc(CAT[r.cat] ? CAT[r.cat].en + ' / ' + CAT[r.cat].es : r.cat)}">${esc(r.cat)}</em>` : ''}</th><td>${cell(r.jp)}</td><td class="w">${cell(r.w)}</td></tr>`).join('')}</tbody></table>`;
+  const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}" style="--c:${col(i)}"><div class="erahead"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}${pageOf(e) ? `<p class="eramore"><a href="${pageOf(e).key}/">${t3(MORE)} →</a></p>` : ''}</div>
+${table(e)}</section>`).join('');
+  // 時代別の詳しいページ
+  const withPage = timeline.eras.map((e, i) => ({ e, i, p: pageOf(e) })).filter(x => x.p);
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  withPage.forEach(({ e, i, p }, n) => {
+    const prev = withPage[n - 1], next = withPage[n + 1];
+    const spots = p.spots.map(k => { const s = spotBy[k]; if (!s) errors.push(`${rel(p.file)}: spots のリンク先「${k}」の観光スポットが見つかりません。`); return s; }).filter(Boolean);
+    const toc = p.sections.map((s, j) => `<a href="#s${j + 1}" style="--c:${col(i)}">${esc(s.title.ja)}</a>`).join('');
+    const pn = (x, arrow) => x ? `<a href="../${x.p.key}/" style="--c:${col(x.i)}">${arrow === '←' ? '← ' : ''}${t3(x.e.name)}${arrow === '→' ? ' →' : ''}</a>` : '<span></span>';
+    write(`history/${p.key}/index.html`, layout({ depth: 2, title: `${p.title.ja || e.name.ja} | ${p.title.en || e.name.en} | ${p.title.es || e.name.es}`, desc: p.lead.en || e.name.en, body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../#era${i + 1}">${t3(timeline.title)}</a></nav>
+<section class="era erapage" style="--c:${col(i)}"><div class="erahead"><h2>${t3(p.title.ja ? p.title : e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}</div></section>
+${p.lead.ja ? `<div class="eralead">${langBlocks(p.lead)}</div>` : ''}
+<nav class="eranav">${toc}${spots.length ? `<a href="#spots" style="--c:${col(i)}">ゆかりの観光地</a>` : ''}<a href="#chrono" style="--c:${col(i)}">年表</a></nav>
+${p.sections.map((s, j) => `<section class="topic" id="s${j + 1}"><h2>${t3(s.title)}</h2>${langBlocks(s.text)}</section>`).join('\n')}
+${spots.length ? `<section id="spots"><h2>${t3({ ja: 'ゆかりの観光地', en: 'Related places to visit', es: 'Lugares relacionados para visitar' })}</h2><ul class="spots">${spots.map(s => spotItem(s, '../../')).join('')}</ul></section>` : ''}
+<section class="era" id="chrono" style="--c:${col(i)}"><div class="erahead"><h2>${t3({ ja: '年表で見る', en: 'Timeline', es: 'Cronología' })}</h2></div>${table(e)}</section>
+<nav class="erapn">${pn(prev, '←')}${pn(next, '→')}</nav>
+<p class="animelinks"><a class="btn" href="../#era${i + 1}">${t3(timeline.title)} →</a></p>` }));
+  });
+  if (errors.length) { errors.forEach(x => console.error(' - ' + x)); process.exit(1); }
   write('history/index.html', layout({ depth: 1, title: `${timeline.title.ja} | ${timeline.title.en} | ${timeline.title.es}`, desc: timeline.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(timeline.title)}</h1>
 <nav class="eranav">${nav}</nav>
