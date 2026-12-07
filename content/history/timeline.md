@@ -542,42 +542,115 @@ title_es: Cronología de la historia de Japón
 - 日本: 桶狭間の戦いで織田信長が今川義元を破る。1573年、室町幕府が滅ぶ。
 - Japan: Oda Nobunaga defeats Imagawa Yoshimoto at Okehazama; the Muromachi shogunate ends in 1573.
 - Japón: Oda Nobunaga derrota a Imagawa Yoshimoto en Okehazama; el shogunato Muromachi termina en 1573.
-- 世界: 1571年　スペインがマニラを拠点にアジア貿易。レパントの海戦。
-- World: 1571: Spain makes Manila its Asian trade base; the Battle of Lepanto.
-- Mundo: 1571: España hace de Manila su base comercial en Asia; batalla de Lepanto.
+- 世界: 1571年　レパントの海戦でスペインなどの連合艦隊がオスマン帝国を破る。
+- World: 1571: at the Battle of Lepanto, Spain and its allies defeat the Ottoman fleet.
+- Mundo: 1571: en la batalla de Lepanto, España y sus aliados derrotan a la flota otomana.
 
 ## 安土桃山時代 / Azuchi-Momoyama period / Período Azuchi-Momoyama
 期間: 1573〜1603 / 1573–1603 / 1573–1603
 
-### 1576
-- 日本: 織田信長が安土城を築く。1582年、本能寺の変で信長が倒れる。
-- Japan: Oda Nobunaga builds Azuchi Castle; in 1582 he dies in the Honnō-ji Incident.
-- Japón: Oda Nobunaga construye el castillo de Azuchi; en 1582 muere en el incidente de Honnō-ji.
+### 1573
+- 日本: 織田信長が将軍足利義昭を京都から追放し、室町幕府がほろびる。信長はそれまでに、敵対した比叡山延暦寺を焼き討ち（1571年）し、石山本願寺（大坂）を中心とする一向一揆とも戦っていた。
+- Japan: Oda Nobunaga drives Shogun Ashikaga Yoshiaki out of Kyoto, ending the Muromachi shogunate. Nobunaga had already burned the hostile Enryaku-ji on Mount Hiei (1571) and was fighting the Ikkō-ikki, armed True Pure Land believers centered on Ishiyama Hongan-ji in Osaka.
+- Japón: Oda Nobunaga expulsa de Kioto al shogun Ashikaga Yoshiaki y pone fin al shogunato Muromachi. Ya había incendiado el hostil Enryaku-ji del monte Hiei (1571) y combatía a los Ikkō-ikki, creyentes armados de la Verdadera Tierra Pura con base en el Ishiyama Hongan-ji de Osaka.
+- 世界: 1571年　スペインがマニラを拠点にアジア貿易。1572年　フランスでサン・バルテルミの虐殺（カトリックによるプロテスタントの大量殺害）。
+- World: 1571: Spain makes Manila its Asian trade base; 1572: the St. Bartholomew's Day massacre of Protestants in France.
+- Mundo: 1571: España hace de Manila su base comercial en Asia; 1572: matanza de San Bartolomé contra los protestantes en Francia.
+
+### 1575
+- 日本: 長篠の戦い（愛知県）。織田・徳川の連合軍が、馬防柵と大量の鉄砲で、強力な騎馬武者で知られた武田勝頼の軍を破る。1543年に伝わった鉄砲が、戦い方と城づくりを大きく変えていく。
+- Japan: At the Battle of Nagashino (Aichi), the Oda–Tokugawa army, using wooden barriers and massed muskets, defeats Takeda Katsuyori's famed cavalry. Firearms, introduced in 1543, transform warfare and castle building.
+- Japón: En la batalla de Nagashino (Aichi), el ejército Oda–Tokugawa, con empalizadas y arcabuces en masa, derrota a la famosa caballería de Takeda Katsuyori. Las armas de fuego, llegadas en 1543, transforman la guerra y la construcción de castillos.
+- 世界: 1570年代　南米ポトシ銀山（ボリビア）で水銀を使う精錬法が広まり、大量のスペイン銀がマニラ経由で中国にも流れこむ。
+- World: 1570s: mercury refining spreads at the Potosí silver mines (Bolivia), and huge amounts of Spanish silver flow to China via Manila.
+- Mundo: Década de 1570: se extiende la amalgama con mercurio en las minas de plata de Potosí (Bolivia) y enormes cantidades de plata española llegan a China vía Manila.
+
+### 1576・1577
+- 分類: 経済
+- 日本: 信長が琵琶湖のほとりに安土城を築く。高い天守をもつ初めての本格的な城とされる。1577年、城下町に楽市令を出し、だれでも税なしで自由に商売できるようにする。各地の関所も廃止し、商工業と物の流れをさかんにする。
+- Japan: Nobunaga builds Azuchi Castle on Lake Biwa, considered the first full-scale castle with a towering keep. In 1577 he declares a free market (rakuichi) in the castle town, letting anyone trade without taxes or guild fees, and abolishes toll barriers to stimulate commerce.
+- Japón: Nobunaga construye el castillo de Azuchi junto al lago Biwa, considerado el primer gran castillo con una alta torre del homenaje. En 1577 declara mercado libre (rakuichi) en la ciudad castillo, donde cualquiera puede comerciar sin impuestos ni gremios, y suprime los peajes para estimular el comercio.
+- 世界: 1577年　イギリスのドレークが世界一周の航海に出発（1580年に帰国）。
+- World: 1577: Francis Drake of England sets out to sail around the world (returning in 1580).
+- Mundo: 1577: el inglés Francis Drake emprende la vuelta al mundo (regresa en 1580).
+
+### 1580
+- 日本: 11年続いた石山合戦が終わり、石山本願寺が信長に降伏する。同じ年、キリシタン大名の大村純忠が長崎をイエズス会に寄進する。ポルトガル船との南蛮貿易で、鉄砲・火薬・生糸などが入り、銀が輸出される。
+- Japan: The 11-year Ishiyama war ends as Hongan-ji surrenders to Nobunaga. The same year the Christian lord Ōmura Sumitada grants Nagasaki to the Jesuits. Through "Nanban" trade with Portuguese ships, guns, gunpowder and raw silk come in and Japanese silver goes out.
+- Japón: Termina la guerra de Ishiyama, de 11 años, con la rendición del Hongan-ji ante Nobunaga. Ese mismo año, el señor cristiano Ōmura Sumitada cede Nagasaki a los jesuitas. Con el comercio «Nanban» con barcos portugueses llegan armas, pólvora y seda cruda, y sale plata japonesa.
 - 世界: 1580年　スペインがポルトガルを併合。1581年　オランダがスペインから独立を宣言。
 - World: 1580: Spain annexes Portugal; 1581: the Netherlands declares independence from Spain.
 - Mundo: 1580: España anexiona Portugal; 1581: los Países Bajos declaran su independencia de España.
 
-### 1582・1588
+### 1582
+- 日本: 九州のキリシタン大名が4人の少年をヨーロッパへ送る（天正遣欧少年使節）。使節は1584年にスペイン国王フェリペ2世、1585年にローマ教皇に会う。同じ1582年、信長が家臣の明智光秀に京都の本能寺で討たれ（本能寺の変）、羽柴（豊臣）秀吉が山崎の戦いで光秀を破る。
+- Japan: Christian lords of Kyushu send four boys to Europe (the Tenshō embassy); they meet King Philip II of Spain in 1584 and the Pope in 1585. That same year Nobunaga is attacked by his general Akechi Mitsuhide at Honnō-ji in Kyoto and dies, and Hashiba (Toyotomi) Hideyoshi defeats Mitsuhide at Yamazaki.
+- Japón: Señores cristianos de Kyushu envían a cuatro muchachos a Europa (embajada Tenshō); en 1584 los recibe el rey Felipe II de España y en 1585 el papa. Ese mismo año, Nobunaga es atacado por su general Akechi Mitsuhide en el Honnō-ji de Kioto y muere, y Hashiba (Toyotomi) Hideyoshi derrota a Mitsuhide en Yamazaki.
+- 世界: 1582年　ローマ教皇グレゴリウス13世がグレゴリオ暦を定める（今の世界の暦）。
+- World: 1582: Pope Gregory XIII introduces the Gregorian calendar, used worldwide today.
+- Mundo: 1582: el papa Gregorio XIII introduce el calendario gregoriano, hoy usado en todo el mundo.
+
+### 1582〜1591
 - 分類: 経済
-- 日本: 豊臣秀吉が全国で検地（太閤検地）を行い、1588年に刀狩で農民から武器を取り上げる。武士と農民の身分が分かれていく。
-- Japan: Hideyoshi surveys land nationwide (Taikō kenchi) and in 1588 confiscates farmers' weapons ('sword hunt'), separating warriors from farmers.
-- Japón: Hideyoshi realiza un catastro nacional (Taikō kenchi) y en 1588 confisca las armas de los campesinos («caza de espadas»), separando guerreros y campesinos.
-- 世界: 1582年　ローマ教皇がグレゴリオ暦を定める。
-- World: 1582: the Pope introduces the Gregorian calendar.
-- Mundo: 1582: el papa introduce el calendario gregoriano.
+- 日本: 秀吉が全国で検地（太閤検地）を行い、田畑の広さと収穫量を「石高」で表して、耕す農民を台帳に記す。1588年の刀狩で農民から武器を取り上げ、1591年には武士・町人・農民の身分の移動を禁じる。武士と農民がはっきり分かれ、江戸時代の社会のもとになる。
+- Japan: Hideyoshi surveys land nationwide (Taikō kenchi), measuring fields by their rice yield (kokudaka) and registering the farmers who till them. The 1588 "sword hunt" disarms farmers, and in 1591 changes between warrior, townsman and farmer status are banned. This sharp division of warriors and farmers becomes the base of Edo society.
+- Japón: Hideyoshi realiza un catastro nacional (Taikō kenchi) que mide los campos por su rendimiento en arroz (kokudaka) y registra a los campesinos que los cultivan. La «caza de espadas» de 1588 desarma a los campesinos, y en 1591 se prohíbe cambiar de estamento entre guerreros, comerciantes y campesinos. Esta separación es la base de la sociedad Edo.
+- 世界: 16世紀後半　アメリカ大陸の銀がヨーロッパに大量に流れこみ、物価が大きく上がる（価格革命）。
+- World: Late 16th c.: silver from the Americas floods into Europe and prices soar (the "Price Revolution").
+- Mundo: Finales del siglo XVI: la plata americana inunda Europa y los precios se disparan («revolución de los precios»).
+
+### 1583〜1586
+- 日本: 秀吉が賤ヶ岳の戦いで柴田勝家を破り、信長の後継者となる。1583年から石山本願寺の跡に大坂城を築く。1584年の小牧・長久手の戦いのあと徳川家康と和解し、1585年に関白、1586年に太政大臣となって「豊臣」の姓を与えられる。
+- Japan: Hideyoshi defeats Shibata Katsuie at Shizugatake and becomes Nobunaga's successor. From 1583 he builds Osaka Castle on the site of Ishiyama Hongan-ji. After the Battle of Komaki–Nagakute (1584) he makes peace with Tokugawa Ieyasu, becomes imperial regent (kanpaku) in 1585 and Grand Minister in 1586, receiving the surname Toyotomi.
+- Japón: Hideyoshi derrota a Shibata Katsuie en Shizugatake y se convierte en el sucesor de Nobunaga. Desde 1583 construye el castillo de Osaka en el lugar del Ishiyama Hongan-ji. Tras la batalla de Komaki–Nagakute (1584) se reconcilia con Tokugawa Ieyasu, es nombrado regente imperial (kanpaku) en 1585 y Gran Ministro en 1586, y recibe el apellido Toyotomi.
+- 世界: 1584年　イギリスのローリーが北アメリカにヴァージニア植民地をつくろうとする。
+- World: 1584: England's Walter Raleigh attempts to found a colony in Virginia, North America.
+- Mundo: 1584: el inglés Walter Raleigh intenta fundar una colonia en Virginia (América del Norte).
+
+### 1587
+- 日本: 秀吉が九州を平定し、バテレン追放令を出して宣教師に国外退去を命じる（貿易は続けたため徹底されなかった）。同じ年、京都の北野天満宮で、身分を問わずだれでも参加できる大茶会（北野大茶湯）を開く。
+- Japan: Hideyoshi conquers Kyushu and orders Christian missionaries to leave Japan, though the edict is loosely enforced because trade continues. The same year he hosts the Grand Kitano Tea Gathering at Kitano Tenmangū in Kyoto, open to people of every rank.
+- Japón: Hideyoshi somete Kyushu y ordena la expulsión de los misioneros cristianos, aunque el edicto se aplica poco porque el comercio continúa. Ese mismo año organiza la Gran Reunión de Té de Kitano, en el Kitano Tenmangū de Kioto, abierta a gente de todo rango.
+- 世界: 1587年　イングランドでスコットランド女王メアリー・ステュアートが処刑される。
+- World: 1587: Mary, Queen of Scots, is executed in England.
+- Mundo: 1587: María Estuardo, reina de Escocia, es ejecutada en Inglaterra.
 
 ### 1590
-- 日本: 豊臣秀吉が全国を統一。1583年に大坂城を築き、千利休が茶の湯を大成する。
-- Japan: Toyotomi Hideyoshi unifies Japan; he built Osaka Castle from 1583, and Sen no Rikyū perfects the tea ceremony.
-- Japón: Toyotomi Hideyoshi unifica Japón; construyó el castillo de Osaka desde 1583 y Sen no Rikyū perfecciona la ceremonia del té.
-- 世界: 1588年　イギリスがスペインの無敵艦隊を破る。
+- 日本: 秀吉が小田原の北条氏をほろぼし、東北の大名も従えて全国を統一する（奥州仕置）。徳川家康は関東へ移され、江戸を本拠地とする。これがのちの東京の発展の始まりとなる。
+- Japan: Hideyoshi destroys the Hōjō of Odawara and brings the Tōhoku lords under control, completing the unification of Japan. Tokugawa Ieyasu is moved to the Kantō and makes Edo his base, the beginning of today's Tokyo.
+- Japón: Hideyoshi derrota a los Hōjō de Odawara y somete a los señores de Tōhoku, completando la unificación de Japón. Tokugawa Ieyasu es trasladado a Kantō y establece su base en Edo, origen del actual Tokio.
+- 世界: 1588年　イギリスがスペインの無敵艦隊（アルマダ）を破る。
 - World: 1588: England defeats the Spanish Armada.
 - Mundo: 1588: Inglaterra derrota a la Armada Invencible española.
 
+### 1591
+- 日本: 茶の湯を「わび茶」として大成した千利休が、秀吉の怒りを買い切腹を命じられる。この時代の文化は桃山文化とよばれ、天守のある城、狩野永徳らの金箔を使った豪華な障壁画、南蛮屏風、出雲阿国のかぶき踊り（1603年）など、大名や豪商の力を示す華やかさが特徴。
+- Japan: Sen no Rikyū, who perfected the wabi style of tea, is ordered by Hideyoshi to commit ritual suicide. Momoyama culture is known for its splendor, reflecting the power of lords and rich merchants: castles with keeps, gold-leaf screen and wall paintings by Kanō Eitoku and others, Nanban screens of Portuguese visitors, and Izumo no Okuni's kabuki dance (1603).
+- Japón: Sen no Rikyū, que perfeccionó el estilo wabi del té, es obligado por Hideyoshi a hacerse el seppuku. La cultura Momoyama destaca por su esplendor, reflejo del poder de señores y ricos mercaderes: castillos con torre, biombos y pinturas murales con pan de oro de Kanō Eitoku y otros, biombos Nanban con visitantes portugueses y la danza kabuki de Izumo no Okuni (1603).
+- 世界: 1590年代　イギリスでシェイクスピアが劇作を始める。
+- World: 1590s: Shakespeare begins writing plays in England.
+- Mundo: Década de 1590: Shakespeare empieza a escribir teatro en Inglaterra.
+
+### 1592・1597
+- 日本: 秀吉が明の征服をめざして朝鮮に大軍を送る（文禄・慶長の役）。李舜臣の水軍や明の援軍、民衆の抵抗にあい、1598年に秀吉が亡くなると撤退する。朝鮮に大きな被害を与え、連れてこられた朝鮮の陶工たちが有田焼（佐賀県）などのもとを築く。
+- Japan: Aiming to conquer Ming China, Hideyoshi sends huge armies into Korea (1592 and 1597). Facing Admiral Yi Sun-sin's navy, Ming reinforcements and popular resistance, the Japanese withdraw after Hideyoshi's death in 1598. Korea suffers great devastation, and Korean potters brought to Japan found traditions such as Arita ware (Saga).
+- Japón: Con el objetivo de conquistar la China Ming, Hideyoshi envía grandes ejércitos a Corea (1592 y 1597). Ante la flota del almirante Yi Sun-sin, los refuerzos Ming y la resistencia popular, los japoneses se retiran tras la muerte de Hideyoshi en 1598. Corea sufre una gran devastación, y alfareros coreanos llevados a Japón fundan tradiciones como la cerámica de Arita (Saga).
+- 世界: 1596年　オランダの船団が初めてジャワ島（インドネシア）に到達する。
+- World: 1596: a Dutch fleet reaches Java (Indonesia) for the first time.
+- Mundo: 1596: una flota neerlandesa llega por primera vez a Java (Indonesia).
+
+### 1596・1597
+- 日本: 土佐（高知県）に漂着したスペイン船サン・フェリペ号の事件をきっかけに、秀吉はキリスト教への警戒を強める。1597年、スペインから来たフランシスコ会の宣教師や日本人信者ら26人が長崎で処刑される（日本二十六聖人）。
+- Japan: After the Spanish galleon San Felipe is wrecked in Tosa (Kōchi), Hideyoshi grows more suspicious of Christianity. In 1597, 26 people, including Franciscan missionaries from Spain and Japanese believers, are executed in Nagasaki (the Twenty-Six Martyrs of Japan).
+- Japón: Tras el naufragio del galeón español San Felipe en Tosa (Kōchi), Hideyoshi desconfía aún más del cristianismo. En 1597 son ejecutadas 26 personas, entre ellas misioneros franciscanos de España y creyentes japoneses, en Nagasaki (los Veintiséis Mártires de Japón).
+- 世界: 1598年　スペイン国王フェリペ2世が亡くなる。
+- World: 1598: King Philip II of Spain dies.
+- Mundo: 1598: muere el rey Felipe II de España.
+
 ### 1600
-- 日本: 関ヶ原の戦いで徳川家康が勝利する。
-- Japan: Tokugawa Ieyasu wins the Battle of Sekigahara.
-- Japón: Tokugawa Ieyasu vence en la batalla de Sekigahara.
+- 日本: 秀吉の死後、徳川家康（東軍）と石田三成（西軍）の対立が深まり、関ヶ原の戦い（岐阜県）で家康が勝利する。家康が天下の実権をにぎり、1603年に江戸幕府を開く。同じ1600年、オランダ船リーフデ号が豊後（大分県）に着き、乗っていたイギリス人ウィリアム・アダムス（三浦按針）が家康に仕える。
+- Japan: After Hideyoshi's death, rivalry grows between Tokugawa Ieyasu (Eastern Army) and Ishida Mitsunari (Western Army), and Ieyasu wins the Battle of Sekigahara (Gifu). He takes control of the country and founds the Edo shogunate in 1603. Also in 1600, the Dutch ship Liefde reaches Bungo (Ōita), and the Englishman William Adams aboard later serves Ieyasu as an adviser.
+- Japón: Tras la muerte de Hideyoshi crece la rivalidad entre Tokugawa Ieyasu (Ejército del Este) e Ishida Mitsunari (Ejército del Oeste), e Ieyasu vence en la batalla de Sekigahara (Gifu). Toma el control del país y funda el shogunato Edo en 1603. También en 1600, el barco neerlandés Liefde llega a Bungo (Ōita), y el inglés William Adams, que iba a bordo, pasa a servir a Ieyasu como consejero.
 - 世界: 1598年　フランスでナントの勅令が出され、信仰の自由が認められる。1600年　イギリスが東インド会社を設立。
 - World: 1598: the Edict of Nantes grants religious tolerance in France; 1600: England founds the East India Company.
 - Mundo: 1598: el Edicto de Nantes concede la tolerancia religiosa en Francia; 1600: Inglaterra funda la Compañía de las Indias Orientales.
