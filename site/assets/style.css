@@ -205,3 +205,4 @@ p.tags .tag { margin: 0; }
 .erapn{display:flex;justify-content:space-between;gap:8px;margin:16px 0 8px}
 .erapn a{background:var(--c);color:#fff;border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:700;text-decoration:none}
 .erapn a span{color:#fff}.erapn a .l-en,.erapn a .l-es{display:none}
+.erasum{background:#fff;border:1px solid #e3ddd5;border-top:0;border-radius:0 0 10px 10px;padding:4px 12px 8px}
