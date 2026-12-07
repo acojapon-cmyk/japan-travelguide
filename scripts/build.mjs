@@ -379,7 +379,13 @@ function readAnime(file, def) {
   const extra = eras.filter(e => /^別枠/.test(e.name.ja)), main = eras.filter(e => !/^別枠/.test(e.name.ja));
   const sorted = (meta.order || '新しい順') === '古い順' ? eras : [...main.reverse(), ...extra];
   for (const e of sorted) { e.extra = /^別枠/.test(e.name.ja); if ((meta.order || '新しい順') !== '古い順') e.works.reverse(); }
-  return { file: rel(file), title: { ja: meta.title_ja || def.ja, en: meta.title_en || def.en, es: meta.title_es || def.es }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, eras: sorted };
+  // 公式サイト（front matter の official_1, official_2 …: 「名前 ja / en / es | URL | 説明 ja / en / es」）
+  const officials = Object.keys(meta).filter(k => /^official_\d+$/.test(k)).sort().map(k => {
+    const [nm, url, d] = meta[k].split('|').map(x => x.trim());
+    if (!/^https?:\/\//.test(url || '')) errors.push(`${rel(file)}: ${k} のURLが正しくありません（名前 | https://… | 説明）。`);
+    return { name: tri(nm), url, desc: d ? tri(d) : {} };
+  });
+  return { officials, file: rel(file), title: { ja: meta.title_ja || def.ja, en: meta.title_en || def.en, es: meta.title_es || def.es }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, eras: sorted };
 }
 const anime = readAnime(path.join(ROOT, 'content/anime/history.md'), { ja: '日本のアニメ史', en: 'History of Japanese Anime', es: 'Historia del anime japonés' });
 const miyazaki = readAnime(path.join(ROOT, 'content/anime/miyazaki.md'), { ja: '宮崎駿とジブリのアニメ', en: 'Miyazaki Hayao and Studio Ghibli', es: 'Miyazaki Hayao y Studio Ghibli' });
@@ -829,6 +835,7 @@ function animePage(anime, out, depth, crumbs, extraTop) {
   write(out, layout({ depth, title: `${anime.title.ja} | ${anime.title.en} | ${anime.title.es}`, desc: anime.title.en, body: `<nav class="crumbs"><a href="${up}">${home}</a>${crumbs}</nav>
 <h1>${t3(anime.title)}</h1>
 ${extraTop}
+${anime.officials.length ? `<section class="officials"><h2>${t3({ ja: '公式サイト', en: 'Official websites', es: 'Sitios oficiales' })}</h2>${anime.officials.map(o => `<article class="ev aw"><h3>${t3(o.name)}</h3><div class="evd">${para(o.desc)}</div><p class="offsite" style="--c:#2e7d32"><a href="${esc(o.url)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a></p></article>`).join('')}</section>` : ''}
 ${anime.note.ja ? `<div class="small legend">${para(anime.note)}</div>` : ''}
 <p class="small legend tags">${tag(TY['テレビ'], 't-tv')}${tag(TY['映画'], 't-film')}　${tag(TG['男子'], 't-boys')}${tag(TG['女子'], 't-girls')}${tag(TG['両方'], 't-all')}</p>
 <nav class="eranav">${nav}</nav>
