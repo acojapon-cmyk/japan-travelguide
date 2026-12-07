@@ -62,6 +62,7 @@ footer.site p span{display:block}
 .crumbs span{display:inline}.crumbs .l-en::before,.crumbs .l-es::before{content:"/"; margin:0 2px}
 h2.withmap{display:flex;align-items:center;gap:8px;border-left:none;padding-left:0}
 h2.withmap img{width:44px;height:44px;flex:none;background:#fff;border:1px solid var(--line);border-radius:8px}
+h2.withmap .n{margin-left:auto;font-size:.75rem;font-weight:500;color:var(--sub)}
 .prefsel{margin:10px 0 4px;text-align:left}
 .prefsel label{display:block;font-size:.9em;margin-bottom:4px}
 .prefsel select{width:100%;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff}
