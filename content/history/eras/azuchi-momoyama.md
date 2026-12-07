@@ -1,4 +1,5 @@
 ---
+timeline: そのまま
 era: 安土桃山時代
 title_ja: 安土桃山時代をくわしく
 title_en: The Azuchi-Momoyama period in detail

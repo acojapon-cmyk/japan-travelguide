@@ -1,4 +1,5 @@
 ---
+timeline: そのまま
 era: 平安時代
 title_ja: 平安時代をくわしく
 title_en: The Heian period in detail

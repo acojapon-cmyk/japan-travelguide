@@ -1,4 +1,5 @@
 ---
+timeline: そのまま
 era: 奈良時代
 title_ja: 奈良時代をくわしく
 title_en: The Nara period in detail
