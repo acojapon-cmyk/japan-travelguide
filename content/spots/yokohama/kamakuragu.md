@@ -5,6 +5,7 @@ name_es: Santuario Kamakura-gū
 yomi: かまくらぐう
 region: yokohama
 エリア: 鎌倉
+寺社: はい
 order: 25
 kids: 子ども・家族
 ---

@@ -5,6 +5,7 @@ name_es: Santuario Tsurugaoka Hachimangū (Kamakura)
 yomi: つるがおかはちまんぐう
 region: yokohama
 エリア: 鎌倉
+寺社: はい
 order: 10
 kids: 
 ---

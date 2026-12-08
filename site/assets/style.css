@@ -38,6 +38,9 @@ ul.spots .nm .l-en,ul.spots .nm .l-es{font-size:.8rem;color:var(--sub)}
 h3.spotarea{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:18px 0 4px;padding:4px 10px;font-size:1rem;background:#f3f1ec;border-radius:8px}
 h3.spotarea .l-en,h3.spotarea .l-es{font-size:.8rem;font-weight:500;color:var(--sub)}
 h3.spotarea .n{margin-left:auto;font-size:.75rem;font-weight:500;color:var(--sub)}
+h4.spotsub{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:12px 0 0;padding-left:8px;border-left:4px solid #b8860b;font-size:.92rem}
+h4.spotsub .l-en,h4.spotsub .l-es{font-size:.75rem;font-weight:500;color:var(--sub)}
+h4.spotsub .n{margin-left:auto;font-size:.75rem;font-weight:500;color:var(--sub)}
 ul.spots .reg{font-size:.75rem;color:var(--sub)}
 ul.regions{display:grid;grid-template-columns:1fr;gap:8px}
 @media(min-width:560px){ul.regions{grid-template-columns:1fr 1fr}}

@@ -6,6 +6,7 @@ order: 5
 area: kanto
 prefectures: 神奈川県
 エリア: 横浜 / Yokohama, 川崎 / Kawasaki, 鎌倉 / Kamakura, 藤沢 / Fujisawa
+寺社を先に: 鎌倉
 ---
 
 ## テーマ
