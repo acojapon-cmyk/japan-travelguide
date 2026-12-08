@@ -898,7 +898,7 @@ if (bwords) {
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
   write('assets/maps/bwords.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M32 10 C 26 18, 26 26, 32 32 C 38 26, 38 18, 32 10z" fill="#e57373"/><path d="M32 32 C 24 30, 16 24, 12 18 C 20 18, 28 24, 32 32z" fill="#f48fb1"/><path d="M32 32 C 40 30, 48 24, 52 18 C 44 18, 36 24, 32 32z" fill="#f48fb1"/><path d="M14 36 h36 a4 4 0 0 1 0 0 v16 a3 3 0 0 1 -3 3 h-30 a3 3 0 0 1 -3 -3z" fill="#7b5e3b"/><text x="32" y="51" font-size="14" text-anchor="middle" fill="#fff" font-family="serif" font-weight="bold">あ A</text></svg>');
   const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
-  const GCOL = ['#7b5e3b', '#d23c2f', '#00897b', '#8e24aa'];
+  const GCOL = ['#7b5e3b', '#c9a227', '#00897b', '#d23c2f', '#8e24aa', '#1e88e5'];
   const FL = { meaning: { ja: '意味', en: 'Meaning', es: 'Significado' }, orig: { ja: 'もとの意味（仏教）', en: 'Original Buddhist meaning', es: 'Significado budista original' }, now: { ja: '今の意味', en: 'Meaning today', es: 'Significado actual' }, ex: { ja: '例', en: 'Example', es: 'Ejemplo' } };
   const para = o => LANGS.filter(l => o?.[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(o[l])}</p>`).join('');
   const linkHtml = (arr, where) => { const ls = arr.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/religion/buddhist-words.md（${where}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean); return ls.length ? `<p class="evlinks">→ ${ls.join(' / ')}</p>` : ''; };
