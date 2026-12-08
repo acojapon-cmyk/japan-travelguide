@@ -7,6 +7,7 @@ region: kagoshima
 order: 12
 kids: 家族
 island: はい
+公式サイト: https://www.tokunoshima-kanko.com/, https://www.okinoerabujima.info/
 ---
 
 ## 主な見どころ

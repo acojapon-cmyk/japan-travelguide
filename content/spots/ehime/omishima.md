@@ -7,6 +7,7 @@ region: ehime
 order: 5
 kids: 家族
 island: はい
+公式サイト: https://oomishimagu.jp/
 ---
 
 ## 主な見どころ

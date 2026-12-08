@@ -7,6 +7,7 @@ region: hokkaido
 order: 11
 kids: 家族
 island: はい
+公式サイト: https://www.town.okushiri.lg.jp/
 ---
 
 ## 主な見どころ

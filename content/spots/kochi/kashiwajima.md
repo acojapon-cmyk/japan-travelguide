@@ -7,6 +7,7 @@ region: kochi
 order: 7
 kids: 若者・家族
 island: はい
+公式サイト: https://www.otsuki-kanko.jp/
 ---
 
 ## 主な見どころ

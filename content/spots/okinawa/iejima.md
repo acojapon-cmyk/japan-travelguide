@@ -7,6 +7,7 @@ region: okinawa
 order: 18
 kids: 家族
 island: はい
+公式サイト: https://www.iejima.org/
 ---
 
 ## 主な見どころ

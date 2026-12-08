@@ -7,6 +7,7 @@ region: okinawa
 order: 10
 kids: 家族
 island: はい
+公式サイト: https://www.city.miyakojima.lg.jp/kanko/
 ---
 
 ## 主な見どころ

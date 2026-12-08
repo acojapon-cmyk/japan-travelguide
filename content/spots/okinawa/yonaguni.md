@@ -7,6 +7,7 @@ region: okinawa
 order: 19
 kids: 若者
 island: はい
+公式サイト: https://www.town.yonaguni.okinawa.jp/
 ---
 
 ## 主な見どころ
