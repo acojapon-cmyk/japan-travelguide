@@ -5,6 +5,7 @@ name_es: Odaiba y Toyosu
 yomi: おだいば・とよす
 region: tokyo
 order: 16
+公式サイト: https://www.shijou.metro.tokyo.lg.jp/
 kids: 
 ---
 

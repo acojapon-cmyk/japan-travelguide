@@ -5,6 +5,7 @@ name_es: Kuramae y Kappabashi (Taitō)
 yomi: くらまえ・かっぱばし
 region: tokyo
 order: 20
+公式サイト: https://www.kappabashi.or.jp/
 kids: 
 ---
 

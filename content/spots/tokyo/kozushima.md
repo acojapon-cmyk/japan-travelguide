@@ -5,6 +5,7 @@ name_es: Isla Kōzushima (Tokio)
 yomi: こうづしま
 region: tokyo
 order: 33
+公式サイト: https://kozushima.com/
 kids: 若者・家族
 island: はい
 ---

@@ -5,6 +5,7 @@ name_es: Santuario Meiji (Shibuya / Harajuku)
 yomi: めいじじんぐう
 region: tokyo
 order: 2
+公式サイト: https://www.meijijingu.or.jp/
 kids: 
 ---
 

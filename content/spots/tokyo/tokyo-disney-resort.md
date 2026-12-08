@@ -5,6 +5,7 @@ name_es: Tokyo Disney Resort (Urayasu, Chiba)
 yomi: とうきょうでぃずにーりぞーと
 region: tokyo
 order: 9
+公式サイト: https://www.tokyodisneyresort.jp/
 kids: 
 ---
 

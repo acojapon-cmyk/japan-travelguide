@@ -5,6 +5,7 @@ name_es: Islas Ogasawara (Chichijima y Hahajima)
 yomi: おがさわらしょとう
 region: tokyo
 order: 36
+公式サイト: https://www.ogasawaramura.com/
 kids: 若者・家族
 island: はい
 ---

@@ -5,6 +5,7 @@ name_es: Asakusa y Sensō-ji
 yomi: あさくさ・せんそうじ
 region: tokyo
 order: 1
+公式サイト: https://www.senso-ji.jp/
 kids: 
 ---
 

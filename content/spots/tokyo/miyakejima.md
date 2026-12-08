@@ -5,6 +5,7 @@ name_es: Isla Miyakejima (Tokio)
 yomi: みやけじま
 region: tokyo
 order: 34
+公式サイト: https://www.miyakejima.gr.jp/
 kids: 家族
 island: はい
 ---

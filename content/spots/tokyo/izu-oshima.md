@@ -5,6 +5,7 @@ name_es: Isla Izu Ōshima (Tokio)
 yomi: いずおおしま
 region: tokyo
 order: 31
+公式サイト: https://www.izu-oshima.or.jp/
 kids: 若者・家族
 island: はい
 ---

@@ -5,6 +5,7 @@ name_es: Palacio Imperial / sitio del Castillo de Edo
 yomi: こうきょ・えどじょうあと
 region: tokyo
 order: 3
+公式サイト: https://sankan.kunaicho.go.jp/
 kids: 
 ---
 

@@ -5,6 +5,7 @@ name_es: Parque de Ueno y estanque Shinobazu (Taitō)
 yomi: うえのこうえん・しのばずのいけ
 region: tokyo
 order: 19
+公式サイト: https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/index_top.html
 kids: 
 ---
 

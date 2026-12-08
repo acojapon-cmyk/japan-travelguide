@@ -5,6 +5,7 @@ name_es: Zoo de Ueno
 yomi: うえのどうぶつえん
 region: tokyo
 order: 27
+公式サイト: https://www.tokyo-zoo.net/zoo/ueno/
 kids: 子ども・若者
 ---
 

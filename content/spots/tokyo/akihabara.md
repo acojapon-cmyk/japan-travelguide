@@ -5,6 +5,7 @@ name_es: Akihabara
 yomi: あきはばら
 region: tokyo
 order: 6
+公式サイト: https://www.akiba.or.jp/
 kids: 
 ---
 

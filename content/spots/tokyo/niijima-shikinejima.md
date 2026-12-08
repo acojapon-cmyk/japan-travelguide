@@ -5,6 +5,7 @@ name_es: Niijima y Shikinejima (Tokio)
 yomi: にいじま・しきねじま
 region: tokyo
 order: 32
+公式サイト: https://niijima-info.jp/, https://www.shikinejima.tokyo/
 kids: 若者
 island: はい
 ---
