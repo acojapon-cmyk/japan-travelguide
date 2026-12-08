@@ -6,6 +6,7 @@ yomi: ふじきゅうはいらんど
 region: yamanashi
 order: 4
 kids: 若者
+公式サイト: https://www.fujiq.jp/
 ---
 
 ## 主な見どころ

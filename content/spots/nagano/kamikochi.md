@@ -6,6 +6,7 @@ yomi: かみこうち
 region: nagano
 order: 3
 kids: 
+公式サイト: https://www.kamikochi.or.jp/
 ---
 
 ## 主な見どころ

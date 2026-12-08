@@ -6,6 +6,7 @@ yomi: かるいざわ
 region: nagano
 order: 4
 kids: 家族
+公式サイト: https://karuizawa-kankokyokai.jp/
 ---
 
 ## 主な見どころ

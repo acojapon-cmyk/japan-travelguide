@@ -6,6 +6,7 @@ yomi: あづみのちひろびじゅつかん
 region: nagano
 order: 21
 kids: 子ども・家族
+公式サイト: https://chihiro.jp/azumino/
 ---
 
 ## 主な見どころ

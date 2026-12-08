@@ -6,6 +6,7 @@ yomi: つきおかおんせん
 region: niigata
 order: 17
 kids: 家族
+公式サイト: https://www.tsukiokaonsen.gr.jp/
 ---
 
 ## 主な見どころ

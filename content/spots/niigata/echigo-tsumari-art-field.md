@@ -6,6 +6,7 @@ yomi: だいちのげいじゅつさい
 region: niigata
 order: 11
 kids: 若者・家族
+公式サイト: https://www.echigo-tsumari.jp/
 ---
 
 ## 主な見どころ

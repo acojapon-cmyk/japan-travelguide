@@ -6,6 +6,7 @@ yomi: えちごゆざわ・なえば
 region: niigata
 order: 4
 kids: 若者
+公式サイト: https://www.naeba.gr.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: こうふ
 region: yamanashi
 order: 7
 kids: 家族
+公式サイト: https://www.takedajinja.or.jp/
 ---
 
 ## 主な見どころ

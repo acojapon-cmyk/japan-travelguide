@@ -6,6 +6,7 @@ yomi: はくば
 region: nagano
 order: 5
 kids: 若者
+公式サイト: https://www.hakubavalley.com/
 ---
 
 ## 主な見どころ
