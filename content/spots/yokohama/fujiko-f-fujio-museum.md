@@ -4,6 +4,7 @@ name_en: Fujiko F. Fujio Museum
 name_es: Museo Fujiko F. Fujio
 yomi: ふじこえふふじおみゅーじあむ
 region: yokohama
+エリア: 川崎
 order: 28
 kids: 子ども・家族
 ---

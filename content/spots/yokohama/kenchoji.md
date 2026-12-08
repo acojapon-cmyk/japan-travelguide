@@ -4,6 +4,7 @@ name_en: Kenchō-ji Temple
 name_es: Templo Kenchō-ji
 yomi: けんちょうじ
 region: yokohama
+エリア: 鎌倉
 order: 13
 kids: 
 ---

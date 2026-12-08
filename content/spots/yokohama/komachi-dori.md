@@ -4,6 +4,7 @@ name_en: Komachi-dōri Street
 name_es: Calle Komachi-dōri
 yomi: こまちどおり
 region: yokohama
+エリア: 鎌倉
 order: 17
 kids: 若者
 ---

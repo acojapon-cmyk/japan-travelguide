@@ -4,6 +4,7 @@ name_en: Yokohama Red Brick Warehouse
 name_es: Almacén de Ladrillo Rojo de Yokohama
 yomi: よこはまあかれんがそうこ
 region: yokohama
+エリア: 横浜
 order: 3
 kids: 
 ---

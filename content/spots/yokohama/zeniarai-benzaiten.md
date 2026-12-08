@@ -4,6 +4,7 @@ name_en: Zeniarai Benzaiten Shrine
 name_es: Santuario Zeniarai Benzaiten
 yomi: ぜにあらいべんざいてん
 region: yokohama
+エリア: 鎌倉
 order: 19
 kids: 家族
 ---

@@ -4,6 +4,7 @@ name_en: Kawasaki Factory Night Views
 name_es: Vistas nocturnas de las fábricas de Kawasaki
 yomi: かわさきのこうじょうやけい
 region: yokohama
+エリア: 川崎
 order: 30
 kids: 若者
 ---

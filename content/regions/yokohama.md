@@ -5,6 +5,7 @@ name_es: Yokohama (Kanagawa)
 order: 5
 area: kanto
 prefectures: 神奈川県
+エリア: 横浜 / Yokohama, 川崎 / Kawasaki, 鎌倉 / Kamakura, 藤沢 / Fujisawa
 ---
 
 ## テーマ

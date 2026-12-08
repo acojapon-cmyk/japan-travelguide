@@ -4,6 +4,7 @@ name_en: Kawasaki-juku on the Tōkaidō
 name_es: Kawasaki-juku en el Tōkaidō
 yomi: とうかいどうかわさきしゅく
 region: yokohama
+エリア: 川崎
 order: 33
 kids: 
 ---

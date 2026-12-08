@@ -4,6 +4,7 @@ name_en: Great Buddha of Kamakura (Kōtoku-in)
 name_es: Gran Buda de Kamakura (Kōtoku-in)
 yomi: かまくらだいぶつ
 region: yokohama
+エリア: 鎌倉
 order: 11
 kids: 子ども・家族
 ---

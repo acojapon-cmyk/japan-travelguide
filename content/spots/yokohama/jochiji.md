@@ -4,6 +4,7 @@ name_en: Jōchi-ji Temple
 name_es: Templo Jōchi-ji
 yomi: じょうちじ
 region: yokohama
+エリア: 鎌倉
 order: 23
 kids: 
 ---

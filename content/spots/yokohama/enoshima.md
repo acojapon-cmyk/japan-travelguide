@@ -1,9 +1,10 @@
 ---
-name_ja: 江の島（藤沢市）
-name_en: Enoshima Island (Fujisawa)
-name_es: Isla Enoshima (Fujisawa)
+name_ja: 江の島
+name_en: Enoshima Island
+name_es: Isla Enoshima
 yomi: えのしま
 region: yokohama
+エリア: 藤沢
 order: 9
 kids: 子ども・若者
 island: はい

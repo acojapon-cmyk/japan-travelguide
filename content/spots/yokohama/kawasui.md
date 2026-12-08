@@ -4,6 +4,7 @@ name_en: Kawasui Kawasaki Aquarium
 name_es: Acuario Kawasui de Kawasaki
 yomi: かわすい
 region: yokohama
+エリア: 川崎
 order: 31
 kids: 子ども・家族
 ---

@@ -4,6 +4,7 @@ name_en: Kawasaki Daishi (Heiken-ji Temple)
 name_es: Kawasaki Daishi (Templo Heiken-ji)
 yomi: かわさきだいし
 region: yokohama
+エリア: 川崎
 order: 27
 kids: 家族
 ---

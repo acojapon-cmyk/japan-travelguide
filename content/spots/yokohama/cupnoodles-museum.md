@@ -4,6 +4,8 @@ name_en: Cupnoodles Museum
 name_es: Museo Cupnoodles
 yomi: かっぷぬーどるみゅーじあむ
 region: yokohama
+エリア: 横浜
+公式サイト: https://www.cupnoodles-museum.jp/ja/yokohama/
 order: 8
 kids: 子ども・若者
 ---

@@ -4,6 +4,7 @@ name_en: Sugimoto-dera Temple
 name_es: Templo Sugimoto-dera
 yomi: すぎもとでら
 region: yokohama
+エリア: 鎌倉
 order: 22
 kids: 
 ---

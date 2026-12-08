@@ -127,6 +127,8 @@ for (const dir of fs.readdirSync(spotsDir)) {
     const region = regionByKey[rkey];
     if (!region) { errors.push(`${rel(file)}: region「${rkey}」という地域がありません。`); continue; }
     if (!meta.name_ja) errors.push(`${rel(file)}: name_ja（日本語の名前）が空です。`);
+    for (const u of String(meta['公式サイト'] || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean))
+      if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(file)}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`);
     // おすすめ印: 「おすすめ: はい」（recommended: yes も可）。名前の最後に「*」「＊」を付けても同じ扱い（* は名前から外す）
     const star = /[*＊]\s*$/.test(meta.name_ja || '');
     const nameJa = (meta.name_ja || '').replace(/\s*[*＊]+\s*$/, '');
@@ -149,9 +151,34 @@ const isShrineTemple = s => {
   const base = s.name.ja.replace(/\s*[（(][^（）()]*[）)]\s*$/, '').trim();
   return SHRINE_TEMPLE_END.test(base) || SHRINE_TEMPLE_END.test(base.split('・')[0].trim());
 };
+// エリア（市町村）別: 地域の front matter に「エリア: 横浜 / Yokohama, 川崎 / Kawasaki, 鎌倉 / Kamakura」のように
+// 「日本語 / 英語 / スペイン語」（スペイン語を省くと英語と同じ）をカンマ区切りで書き、各スポットに「エリア: 鎌倉」と書く。
+// 一覧は書いた順のエリアごとにまとめ（エリアの中は五十音順）、名前の後ろに（鎌倉）(Kamakura) のように地名を付ける。
+// 名前の最後の（ ）にすでに地名が入っていれば付けない。エリアを書いていないスポットは最後に「その他」として並ぶ
+for (const r of regions) {
+  r.spotAreas = String(r.meta['エリア'] || '').split(/[,、，]/).map(x => x.trim()).filter(Boolean).map(x => {
+    const [ja, en, es] = x.split(/[/／]/).map(y => y.trim());
+    return { ja, en: en || ja, es: es || en || ja };
+  });
+  for (const s of r.spots) {
+    if (!r.spotAreas.length) { s.areaIdx = 0; continue; }
+    const a = String(s.meta['エリア'] || '').trim();
+    const i = a ? r.spotAreas.findIndex(x => x.ja === a) : -1;
+    if (a && i < 0) errors.push(`${rel(s.file)}: エリア「${a}」は地域ファイル content/regions/${r.key}.md の「エリア:」にありません（${r.spotAreas.map(x => x.ja).join('、')}）。`);
+    s.areaIdx = i < 0 ? r.spotAreas.length : i;
+    s.area = r.spotAreas[i] || null;
+    if (!s.area) continue;
+    for (const [k, open, close] of [['ja', '（', '）'], ['en', ' (', ')'], ['es', ' (', ')']]) {
+      const n = s.name[k] || '';
+      if (!n) continue;
+      const tail = n.match(/[（(]([^（）()]*)[）)]\s*$/);
+      if (!(tail && tail[1].includes(s.area[k]))) s.name[k] = n + open + s.area[k] + close;
+    }
+  }
+}
 for (const r of regions) {
   const templesFirst = /^(はい|yes|true|○|◯)$/i.test(String(r.meta['寺社を先に'] || r.meta.temples_first || '').trim());
-  r.spots.sort((a, b) => (templesFirst ? isShrineTemple(b) - isShrineTemple(a) : 0)
+  r.spots.sort((a, b) => (a.areaIdx - b.areaIdx) || (templesFirst ? isShrineTemple(b) - isShrineTemple(a) : 0)
     || jaCollator.compare(yomiKey(a), yomiKey(b)) || a.slug.localeCompare(b.slug));
 }
 
@@ -615,6 +642,27 @@ function spotItem(s, up) {
   return `<li><a href="${up}spots/${s.region.key}/${s.slug}/"><span class="nm">${t3(s.name)}</span>${recBadge(s)}${kidsBadge(s.kids)}</a></li>`;
 }
 
+// スポットの公式サイト: front matter に「公式サイト: https://…」（複数はカンマ区切り）
+const OFFICIAL_T = { ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' };
+function officialLinks(s) {
+  const urls = String(s.meta['公式サイト'] || s.meta.website || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean);
+  if (!urls.length) return '';
+  return `<p class="offsite" style="--c:#2e7d32">${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3(OFFICIAL_T)}${urls.length > 1 ? ` <small>(${esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, ''))})</small>` : ''} ↗</a>`).join('')}</p>`;
+}
+
+// 地域ページのスポット一覧。地域に「エリア:」があればエリアごとに小見出しを付ける
+const OTHER_AREA = { ja: 'その他', en: 'Other', es: 'Otros' };
+function spotListByArea(r, list, up) {
+  if (!r.spotAreas?.length) return `<ul class="spots">${list.map(s => spotItem(s, up)).join('')}</ul>`;
+  const out = [];
+  for (let i = 0; i <= r.spotAreas.length; i++) {
+    const g = list.filter(s => s.areaIdx === i);
+    if (!g.length) continue;
+    out.push(`<h3 class="spotarea">${t3((a => a.es === a.en ? { ja: a.ja, en: a.en } : a)(r.spotAreas[i] || OTHER_AREA))}<span class="n">${g.length}</span></h3><ul class="spots">${g.map(s => spotItem(s, up)).join('')}</ul>`);
+  }
+  return out.join('');
+}
+
 // トップページ
 {
   const links = {};
@@ -698,7 +746,7 @@ for (const r of regions) {
 ${topicSection(T.theme, r.topics.theme)}
 ${courseBy[r.key] || restBy[r.key] ? `<section><ul class="regions themes pair">${courseBy[r.key] ? `<li><a href="${up}courses/${r.key}/"><img src="${up}assets/maps/course.svg" alt="" width="64" height="64"><span class="nm">${t3(courseBy[r.key].title)}</span><span class="cnt">${courseBy[r.key].sections.reduce((n, s) => n + s.days.length, 0)}</span></a></li>` : ''}${restBy[r.key] ? `<li><a href="${up}restaurants/${r.key}/"><img src="${up}assets/maps/restaurant.svg" alt="" width="64" height="64"><span class="nm">${t3(restBy[r.key].title)}</span><span class="cnt">${restBy[r.key].genres.reduce((n, g) => n + g.items.filter(i => i.budget).length, 0)}</span></a></li>` : ''}</ul></section>` : ''}
 ${subs.length ? `<section><ul class="regions">${subs.map(c => `<li><a href="${up}regions/${c.key}/"><img src="${up}assets/maps/${c.key}.svg" alt="" width="64" height="64"><span class="nm">${t3(c.name)}</span><span class="cnt">${c.spots.length}</span></a></li>`).join('')}</ul></section>` : ''}
-${r.spots.some(s => !isIsland(s)) ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2><ul class="spots">${r.spots.filter(s => !isIsland(s)).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
+${r.spots.some(s => !isIsland(s)) ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2>${spotListByArea(r, r.spots.filter(s => !isIsland(s)), up)}</section>` : ''}
 ${r.spots.some(isIsland) ? `<section><h2>${t3(ISLAND_T)}</h2><ul class="spots">${r.spots.filter(isIsland).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
 ${topicSection(T.origins, r.topics.origins)}
 ${topicSection(T.notes, r.topics.notes)}
@@ -716,6 +764,7 @@ for (const r of regions) {
 <div class="head"><a href="${up}regions/${r.key}/"><img class="minimap" src="${up}assets/maps/zoom-${r.key}.svg" alt="${esc(r.name.en)} map" width="120" height="120"></a>
 <h1>${t3(s.name)}</h1>
 <p class="region">${t3(r.name)}</p>${recBadge(s)}${kidsBadge(s.kids)}</div>
+${officialLinks(s)}
 ${topicSection(T.sights, s.topics.sights)}
 ${topicSection(T.hist, s.topics.hist)}
 ${topicSection(T.pts, s.topics.pts)}

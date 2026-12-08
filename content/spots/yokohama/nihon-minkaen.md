@@ -4,6 +4,8 @@ name_en: Japan Open-Air Folk House Museum
 name_es: Museo al aire libre de casas tradicionales de Japón
 yomi: にほんみんかえん
 region: yokohama
+エリア: 川崎
+公式サイト: https://www.nihonminkaen.jp/
 order: 29
 kids: 家族
 ---

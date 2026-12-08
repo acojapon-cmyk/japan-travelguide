@@ -4,6 +4,7 @@ name_en: Hōkoku-ji Temple (Bamboo Temple)
 name_es: Templo Hōkoku-ji (Templo del Bambú)
 yomi: ほうこくじ
 region: yokohama
+エリア: 鎌倉
 order: 16
 kids: 
 ---

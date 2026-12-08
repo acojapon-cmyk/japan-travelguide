@@ -4,6 +4,7 @@ name_en: Enoden Line, Shichirigahama & Kamakura-Kōkōmae
 name_es: Línea Enoden, Shichirigahama y Kamakura-Kōkōmae
 yomi: えのでんとしちりがはま
 region: yokohama
+エリア: 鎌倉
 order: 18
 kids: 若者
 ---

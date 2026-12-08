@@ -35,6 +35,9 @@ ul.spots li a{display:block;background:#fff;border:1px solid var(--line);border-
 ul.spots .nm span{display:block;line-height:1.4}
 ul.spots .nm .l-ja{font-weight:700}
 ul.spots .nm .l-en,ul.spots .nm .l-es{font-size:.8rem;color:var(--sub)}
+h3.spotarea{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:18px 0 4px;padding:4px 10px;font-size:1rem;background:#f3f1ec;border-radius:8px}
+h3.spotarea .l-en,h3.spotarea .l-es{font-size:.8rem;font-weight:500;color:var(--sub)}
+h3.spotarea .n{margin-left:auto;font-size:.75rem;font-weight:500;color:var(--sub)}
 ul.spots .reg{font-size:.75rem;color:var(--sub)}
 ul.regions{display:grid;grid-template-columns:1fr;gap:8px}
 @media(min-width:560px){ul.regions{grid-template-columns:1fr 1fr}}

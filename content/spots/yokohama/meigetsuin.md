@@ -4,6 +4,7 @@ name_en: Meigetsu-in Temple
 name_es: Templo Meigetsu-in
 yomi: めいげついん
 region: yokohama
+エリア: 鎌倉
 order: 15
 kids: 
 ---

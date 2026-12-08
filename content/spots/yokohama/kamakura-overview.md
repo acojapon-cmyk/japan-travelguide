@@ -1,9 +1,10 @@
 ---
-name_ja: 鎌倉（古都の全体像と回り方）
-name_en: Kamakura (overview and how to get around)
-name_es: Kamakura (visión general y cómo recorrerla)
+name_ja: 古都の全体像と回り方
+name_en: The Old Capital: Overview & How to Get Around
+name_es: La antigua capital: visión general y cómo recorrerla
 yomi: かまくら
 region: yokohama
+エリア: 鎌倉
 order: 7
 kids: 
 ---
