@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 20
 kids: 
+公式サイト: https://www.tokeiji.com/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: yokohama
 エリア: 川崎
 order: 32
 kids: 
+公式サイト: https://www.taromuseum.jp/
 ---
 
 ## 主な見どころ

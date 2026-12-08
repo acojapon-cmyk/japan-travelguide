@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 18
 kids: 若者
+公式サイト: https://www.enoden.co.jp/
 ---
 
 ## 主な見どころ

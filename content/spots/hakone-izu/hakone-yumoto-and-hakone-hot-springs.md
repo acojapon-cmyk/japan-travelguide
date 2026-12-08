@@ -6,6 +6,7 @@ yomi: はこねゆもと・はこねのおんせん
 region: hakone-izu
 order: 1
 kids: 
+公式サイト: https://www.hakone.or.jp/
 ---
 
 ## 主な見どころ

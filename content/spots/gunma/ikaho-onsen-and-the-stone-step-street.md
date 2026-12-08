@@ -6,6 +6,7 @@ yomi: いかほおんせん・いしだんまち
 region: gunma
 order: 2
 kids: 
+公式サイト: https://www.ikaho-kankou.com/
 ---
 
 ## 主な見どころ

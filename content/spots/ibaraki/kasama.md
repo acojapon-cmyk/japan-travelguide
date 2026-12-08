@@ -6,6 +6,7 @@ yomi: かさま
 region: ibaraki
 order: 9
 kids: 
+公式サイト: https://www.kasama.or.jp/
 ---
 
 ## 主な見どころ

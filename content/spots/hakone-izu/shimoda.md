@@ -6,6 +6,7 @@ yomi: しもだ
 region: hakone-izu
 order: 10
 kids: 
+公式サイト: https://www.shimoda-city.info/
 ---
 
 ## 主な見どころ

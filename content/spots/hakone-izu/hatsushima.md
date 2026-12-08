@@ -7,6 +7,7 @@ region: hakone-izu
 order: 12
 kids: 子ども・家族
 island: はい
+公式サイト: https://www.hatsushima.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: みと・かいらくえん
 region: ibaraki
 order: 1
 kids: 
+公式サイト: https://ibaraki-kairakuen.jp/
 ---
 
 ## 主な見どころ

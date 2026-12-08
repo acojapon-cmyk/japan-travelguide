@@ -6,6 +6,7 @@ yomi: にっこうとうしょうぐう・にっこうのしゃじ
 region: tochigi
 order: 1
 kids: 
+公式サイト: https://www.toshogu.jp/
 ---
 
 ## 主な見どころ

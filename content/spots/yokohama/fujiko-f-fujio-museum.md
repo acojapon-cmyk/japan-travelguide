@@ -7,6 +7,7 @@ region: yokohama
 エリア: 川崎
 order: 28
 kids: 子ども・家族
+公式サイト: https://fujiko-museum.com/
 ---
 
 ## 主な見どころ

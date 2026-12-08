@@ -6,6 +6,7 @@ yomi: おおあらい
 region: ibaraki
 order: 6
 kids: 家族
+公式サイト: https://www.aquaworld-oarai.com/
 ---
 
 ## 主な見どころ

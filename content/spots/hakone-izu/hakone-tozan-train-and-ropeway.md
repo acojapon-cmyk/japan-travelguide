@@ -6,6 +6,7 @@ yomi: はこねとざんでんしゃ・ろーぷうぇい
 region: hakone-izu
 order: 5
 kids: 
+公式サイト: https://www.hakonenavi.jp/
 ---
 
 ## 主な見どころ

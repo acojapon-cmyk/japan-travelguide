@@ -7,6 +7,7 @@ region: yokohama
 エリア: 横浜
 order: 2
 kids: 
+公式サイト: https://hikawamaru.nyk.com/
 ---
 
 ## 主な見どころ

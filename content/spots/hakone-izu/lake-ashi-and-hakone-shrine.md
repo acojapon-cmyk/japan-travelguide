@@ -6,6 +6,7 @@ yomi: あしのこ・はこねじんじゃ
 region: hakone-izu
 order: 3
 kids: 
+公式サイト: https://hakonejinja.or.jp/
 ---
 
 ## 主な見どころ

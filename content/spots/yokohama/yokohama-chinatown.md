@@ -7,6 +7,7 @@ region: yokohama
 エリア: 横浜
 order: 4
 kids: 
+公式サイト: https://www.chinatown.or.jp/
 ---
 
 ## 主な見どころ

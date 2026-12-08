@@ -6,6 +6,7 @@ yomi: とうぶわーるどすくうぇあ
 region: tochigi
 order: 2
 kids: 子ども・若者
+公式サイト: https://www.tobuws.co.jp/
 ---
 
 ## 主な見どころ

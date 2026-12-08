@@ -6,6 +6,7 @@ yomi: いとうおんせん
 region: hakone-izu
 order: 8
 kids: 
+公式サイト: https://itospa.com/
 ---
 
 ## 主な見どころ

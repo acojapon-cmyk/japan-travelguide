@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 7
 kids: 
+公式サイト: https://www.trip-kamakura.com/
 ---
 
 ## 主な見どころ

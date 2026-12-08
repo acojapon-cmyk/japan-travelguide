@@ -6,6 +6,7 @@ yomi: あしかがふらわーぱーく
 region: tochigi
 order: 9
 kids: 家族
+公式サイト: https://www.ashikaga.co.jp/
 ---
 
 ## 主な見どころ

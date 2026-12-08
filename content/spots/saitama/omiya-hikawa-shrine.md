@@ -6,6 +6,7 @@ yomi: おおみやひかわじんじゃ
 region: saitama
 order: 3
 kids: 
+公式サイト: https://musashiichinomiya-hikawa.or.jp/
 ---
 
 ## 主な見どころ

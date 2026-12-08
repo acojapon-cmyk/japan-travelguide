@@ -7,6 +7,7 @@ region: yokohama
 エリア: 横浜
 order: 5
 kids: 
+公式サイト: https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/
 ---
 
 ## 主な見どころ

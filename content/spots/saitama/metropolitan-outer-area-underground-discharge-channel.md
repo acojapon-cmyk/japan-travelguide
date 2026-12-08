@@ -6,6 +6,7 @@ yomi: しゅとけんがいかくほうすいろ
 region: saitama
 order: 5
 kids: 
+公式サイト: https://gaikaku.jp/
 ---
 
 ## 主な見どころ

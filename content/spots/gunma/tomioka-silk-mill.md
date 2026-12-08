@@ -6,6 +6,7 @@ yomi: とみおかせいしじょう
 region: gunma
 order: 1
 kids: 
+公式サイト: https://www.tomioka-silk.jp/
 ---
 
 ## 主な見どころ

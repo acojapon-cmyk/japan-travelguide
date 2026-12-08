@@ -6,6 +6,7 @@ yomi: こくえいひたちかいひんこうえん
 region: ibaraki
 order: 2
 kids: 
+公式サイト: https://hitachikaihin.jp/
 ---
 
 ## 主な見どころ

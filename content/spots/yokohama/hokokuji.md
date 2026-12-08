@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 16
 kids: 
+公式サイト: https://houkokuji.or.jp/
 ---
 
 ## 主な見どころ
