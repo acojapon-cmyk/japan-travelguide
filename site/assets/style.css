@@ -220,3 +220,9 @@ p.tags .tag { margin: 0; }
 #results li.grp:first-child h2{margin-top:.4em}
 #results li.grp h2 .n{margin-left:auto;font-size:.75rem;font-weight:500;color:var(--sub)}
 #results .reg{display:none}
+/* 仏教用語ページ */
+.bwyomi { margin: .1em 0 .3em; font-size: .85em; color: var(--sub); }
+.bwdl dd p { margin: .15em 0; }
+.bwdl dd .l-en, .bwdl dd .l-es { color: var(--sub); }
+.bwsearch input { width: 100%; box-sizing: border-box; font-size: 1em; padding: .55em .8em; border: 1px solid #ccc; border-radius: .6em; }
+.relg[hidden], .relg .rtoc[hidden], .relg .evd[hidden], article.bw[hidden] { display: none !important; }

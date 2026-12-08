@@ -325,6 +325,38 @@ function readReligion(file) {
 }
 const religion = readReligion(path.join(ROOT, 'content/religion/religions.md'));
 
+// ---------- 仏教用語と仏教から生まれた言葉 ----------
+// content/religion/buddhist-words.md を読み込む（書き方はファイル先頭の説明を参照）
+function readBuddhistWords(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const WF = { '意味': 'meaning', 'もとの意味': 'orig', '今の意味': 'now', '例': 'ex' };
+  const groups = []; let g = null, it = null;
+  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+  body.split('\n').forEach((line, n) => {
+    let x;
+    if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { g = { name: tri(x[1]), desc: null, links: [], items: [] }; groups.push(g); it = null; }
+    else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
+      if (!g) { errors.push(`${rel(file)} ${n + 1}行目: 「## グループ」より前に「###」があります。`); return; }
+      it = { name: tri(x[1]), f: {}, links: [] }; g.items.push(it);
+    } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && g) {
+      const k = x[1].trim(), v = x[2].trim(), o = it || g;
+      if (/^(リンク|Link|Enlace)$/i.test(k)) o.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      else if (!it && k === '説明') g.desc = tri(v);
+      else if (it && k === '読み') it.yomi = v;
+      else if (it && k === '原語') it.src = v;
+      else if (it && WF[k]) it.f[WF[k]] = tri(v);
+      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（グループ: 説明/リンク、言葉: 読み/原語/意味/もとの意味/今の意味/例/リンク）。`);
+    }
+  });
+  return { title: { ja: meta.title_ja || '仏教用語と仏教から生まれた言葉', en: meta.title_en || 'Buddhist Terms and Everyday Words from Buddhism', es: meta.title_es || 'Términos budistas y palabras cotidianas de origen budista' }, intro: { ja: meta.intro_ja, en: meta.intro_en, es: meta.intro_es }, groups };
+}
+const bwords = readBuddhistWords(path.join(ROOT, 'content/religion/buddhist-words.md'));
+
 // ---------- おすすめモデルコース ----------
 // content/courses/<地域>.md を読み込む（書き方はファイル先頭の説明を参照）
 function readCourses(dir) {
@@ -632,6 +664,7 @@ ${areaHtml}
 ${calendar ? `<li><a href="calendar/"><img src="assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 ${religion ? `<li><a href="religion/"><img src="assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
+${bwords ? `<li><a href="religion/words/"><img src="assets/maps/bwords.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(bwords.title)}</span><span class="cnt">${bwords.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
 ${anime ? `<li><a href="anime/"><img src="assets/maps/anime.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(anime.title)}</span><span class="cnt">${anime.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${miyazaki ? `<li><a href="anime/miyazaki/"><img src="assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(film.title)}</span><span class="cnt">${film.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
@@ -854,8 +887,42 @@ if (religion) {
   write('religion/index.html', layout({ depth: 1, title: `${religion.title.ja} | ${religion.title.en} | ${religion.title.es}`, desc: religion.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(religion.title)}</h1>
 ${religion.source.ja ? `<div class="small legend">${para(religion.source)}</div>` : ''}
+${bwords ? `<p class="animelinks"><a class="btn" href="words/">${t3(bwords.title)} →</a></p>` : ''}
 <nav class="eranav">${nav}</nav>
 ${groups}` }));
+}
+
+
+// 仏教用語と仏教から生まれた言葉のページ
+if (bwords) {
+  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  write('assets/maps/bwords.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M32 10 C 26 18, 26 26, 32 32 C 38 26, 38 18, 32 10z" fill="#e57373"/><path d="M32 32 C 24 30, 16 24, 12 18 C 20 18, 28 24, 32 32z" fill="#f48fb1"/><path d="M32 32 C 40 30, 48 24, 52 18 C 44 18, 36 24, 32 32z" fill="#f48fb1"/><path d="M14 36 h36 a4 4 0 0 1 0 0 v16 a3 3 0 0 1 -3 3 h-30 a3 3 0 0 1 -3 -3z" fill="#7b5e3b"/><text x="32" y="51" font-size="14" text-anchor="middle" fill="#fff" font-family="serif" font-weight="bold">あ A</text></svg>');
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const GCOL = ['#7b5e3b', '#d23c2f', '#00897b', '#8e24aa'];
+  const FL = { meaning: { ja: '意味', en: 'Meaning', es: 'Significado' }, orig: { ja: 'もとの意味（仏教）', en: 'Original Buddhist meaning', es: 'Significado budista original' }, now: { ja: '今の意味', en: 'Meaning today', es: 'Significado actual' }, ex: { ja: '例', en: 'Example', es: 'Ejemplo' } };
+  const para = o => LANGS.filter(l => o?.[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(o[l])}</p>`).join('');
+  const linkHtml = (arr, where) => { const ls = arr.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/religion/buddhist-words.md（${where}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean); return ls.length ? `<p class="evlinks">→ ${ls.join(' / ')}</p>` : ''; };
+  const nav = bwords.groups.map((g, i) => `<a href="#g${i + 1}" style="--c:${GCOL[i % GCOL.length]}">${esc(g.name.ja)}</a>`).join('');
+  const groups = bwords.groups.map((g, i) => {
+    const toc = g.items.length > 3 ? `<p class="rtoc">${g.items.map((it, j) => `<a href="#g${i + 1}-${j + 1}">${esc(it.name.ja.replace(/（.*?）/g, ''))}</a>`).join('')}</p>` : '';
+    const items = g.items.map((it, j) => {
+      const dl = Object.keys(FL).filter(k => it.f[k]).map(k => `<dt>${t3(FL[k])}</dt><dd>${para(it.f[k])}</dd>`).join('');
+      const sub = [it.yomi, it.src ? `${it.src}` : ''].filter(Boolean).map(esc).join(' · ');
+      return `<article class="ev rel bw" id="g${i + 1}-${j + 1}" data-q="${esc([it.name.ja, it.name.en, it.name.es, it.yomi || '', it.src || ''].join(' ').toLowerCase())}"><h3>${t3(it.name)}</h3>${sub ? `<p class="bwyomi">${sub}</p>` : ''}${dl ? `<dl class="rdl bwdl">${dl}</dl>` : ''}${linkHtml(it.links, it.name.ja)}</article>`;
+    }).join('');
+    return `<section class="era month relg" id="g${i + 1}" style="--c:${GCOL[i % GCOL.length]}"><div class="erahead"><h2>${t3(g.name)}</h2></div>${g.desc ? `<div class="evd">${para(g.desc)}</div>` : ''}${linkHtml(g.links, g.name.ja)}${toc}${items ? `<div class="events">${items}</div>` : ''}</section>`;
+  }).join('');
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+  const ph = '言葉をさがす · Search · Buscar';
+  write('religion/words/index.html', layout({ depth: 2, title: `${bwords.title.ja} | ${bwords.title.en} | ${bwords.title.es}`, desc: bwords.title.en, body: `<nav class="crumbs"><a href="../../">${home}</a>${religion ? ` › <a href="../">${esc(religion.title.ja)}</a>` : ''}</nav>
+<h1>${t3(bwords.title)}</h1>
+${bwords.intro.ja ? `<div class="small legend">${para(bwords.intro)}</div>` : ''}
+${religion ? `<p class="animelinks"><a class="btn" href="../">${t3(religion.title)} →</a></p>` : ''}
+<p class="bwsearch"><input type="search" id="bwq" placeholder="${ph}" aria-label="${ph}"></p>
+<nav class="eranav">${nav}</nav>
+${groups}
+<p id="bwnone" class="small" hidden>${t3({ ja: '見つかりませんでした', en: 'No matches', es: 'Sin resultados' })}</p>
+<script>(function(){var q=document.getElementById('bwq'),none=document.getElementById('bwnone');q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),any=false;document.querySelectorAll('.relg').forEach(function(sec){var n=0;sec.querySelectorAll('article.bw').forEach(function(a){var ok=!v||a.dataset.q.indexOf(v)>=0||a.textContent.toLowerCase().indexOf(v)>=0;a.hidden=!ok;if(ok)n++;});sec.hidden=!!v&&!n;sec.querySelectorAll('.rtoc,.evd:not(article .evd)').forEach(function(e){e.hidden=!!v;});if(n)any=true;});none.hidden=any;});})();</script>` }));
 }
 
 // おすすめモデルコースのページ
