@@ -6,6 +6,7 @@ yomi: かくのだて
 region: akita
 order: 1
 kids: 
+公式サイト: https://tazawako-kakunodate.com/
 ---
 
 ## 主な見どころ

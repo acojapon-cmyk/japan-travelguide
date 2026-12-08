@@ -6,6 +6,7 @@ yomi: さっぽろ
 region: hokkaido
 order: 2
 kids: 
+公式サイト: https://www.sapporo.travel/
 ---
 
 ## 主な見どころ

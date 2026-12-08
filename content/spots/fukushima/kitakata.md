@@ -6,6 +6,7 @@ yomi: きたかた
 region: fukushima
 order: 6
 kids: 
+公式サイト: https://www.kitakata-kanko.jp/
 ---
 
 ## 主な見どころ

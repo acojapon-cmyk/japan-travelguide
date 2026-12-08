@@ -6,6 +6,7 @@ yomi: いしのもりまんがかん
 region: miyagi
 order: 13
 kids: 子ども・家族
+公式サイト: https://www.mangattan.jp/manga/
 ---
 
 ## 主な見どころ

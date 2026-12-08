@@ -6,6 +6,7 @@ yomi: あいぬぶんか・うぽぽい
 region: hokkaido
 order: 1
 kids: 
+公式サイト: https://ainu-upopoy.jp/
 ---
 
 ## 主な見どころ

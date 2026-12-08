@@ -6,6 +6,7 @@ yomi: ずいがんじ
 region: miyagi
 order: 2.1
 kids: 
+公式サイト: https://www.zuiganji.or.jp/
 ---
 
 ## 主な見どころ

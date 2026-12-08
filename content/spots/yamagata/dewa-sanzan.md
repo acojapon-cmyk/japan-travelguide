@@ -6,6 +6,7 @@ yomi: でわさんざん
 region: yamagata
 order: 4
 kids: 
+公式サイト: https://www.dewasanzan.jp/
 ---
 
 ## 主な見どころ

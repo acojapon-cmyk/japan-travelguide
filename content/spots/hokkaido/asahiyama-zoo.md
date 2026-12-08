@@ -6,6 +6,7 @@ yomi: あさひやまどうぶつえん
 region: hokkaido
 order: 6
 kids: 子ども・若者
+公式サイト: https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/
 ---
 
 ## 主な見どころ

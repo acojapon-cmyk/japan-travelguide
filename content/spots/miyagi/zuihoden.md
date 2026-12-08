@@ -6,6 +6,7 @@ yomi: ずいほうでん
 region: miyagi
 order: 1.2
 kids: 
+公式サイト: https://www.zuihoden.com/
 ---
 
 ## 主な見どころ

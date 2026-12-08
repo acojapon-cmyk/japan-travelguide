@@ -6,6 +6,7 @@ yomi: あいづわかまつ・つるがじょう
 region: fukushima
 order: 1
 kids: 
+公式サイト: https://www.tsurugajo.com/
 ---
 
 ## 主な見どころ

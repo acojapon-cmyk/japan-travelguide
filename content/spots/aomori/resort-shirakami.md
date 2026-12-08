@@ -6,6 +6,7 @@ yomi: ごのうせんりぞーとしらかみ
 region: aomori
 order: 14
 kids: 家族
+公式サイト: https://www.jreast.co.jp/akita/gonosen/
 ---
 
 ## 主な見どころ

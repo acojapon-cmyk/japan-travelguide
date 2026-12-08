@@ -6,6 +6,7 @@ yomi: くしろしつげん
 region: hokkaido
 order: 29
 kids: 家族
+公式サイト: https://www.env.go.jp/park/kushiro/
 ---
 
 ## 主な見どころ

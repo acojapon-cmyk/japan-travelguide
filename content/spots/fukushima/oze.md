@@ -6,6 +6,7 @@ yomi: おぜ
 region: fukushima
 order: 15
 kids: 
+公式サイト: https://www.oze-fnd.or.jp/
 ---
 
 ## 主な見どころ

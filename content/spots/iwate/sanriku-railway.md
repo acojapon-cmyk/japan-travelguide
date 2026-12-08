@@ -6,6 +6,7 @@ yomi: さんりくてつどう
 region: iwate
 order: 9
 kids: 家族
+公式サイト: https://www.sanrikutetsudou.com/
 ---
 
 ## 主な見どころ

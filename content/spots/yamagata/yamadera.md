@@ -6,6 +6,7 @@ yomi: やまでら・りっしゃくじ
 region: yamagata
 order: 1
 kids: 
+公式サイト: https://www.yamaderakankou.com/
 ---
 
 ## 主な見どころ

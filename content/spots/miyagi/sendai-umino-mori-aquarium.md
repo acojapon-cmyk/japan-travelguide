@@ -6,6 +6,7 @@ yomi: せんだいうみのもりすいぞくかん
 region: miyagi
 order: 3
 kids: 子ども・若者
+公式サイト: https://www.uminomori.jp/
 ---
 
 ## 主な見どころ

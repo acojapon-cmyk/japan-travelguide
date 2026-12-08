@@ -6,6 +6,7 @@ yomi: えんつういん
 region: miyagi
 order: 2.3
 kids: 
+公式サイト: https://www.entuuin.or.jp/
 ---
 
 ## 主な見どころ

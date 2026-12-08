@@ -6,6 +6,7 @@ yomi: とおの
 region: iwate
 order: 2
 kids: 
+公式サイト: https://tonojikan.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: うらばんだい・ごしきぬま
 region: fukushima
 order: 11
 kids: 家族
+公式サイト: https://www.urabandai-inf.com/
 ---
 
 ## 主な見どころ

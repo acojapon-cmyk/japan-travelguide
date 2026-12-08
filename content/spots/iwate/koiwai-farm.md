@@ -6,6 +6,7 @@ yomi: こいわいのうじょう
 region: iwate
 order: 5
 kids: 子ども・家族
+公式サイト: https://www.koiwaifarm.com/
 ---
 
 ## 主な見どころ

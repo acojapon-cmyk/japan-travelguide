@@ -6,6 +6,7 @@ yomi: あきたかんとうまつり
 region: akita
 order: 7
 kids: 家族
+公式サイト: https://www.kantou.gr.jp/
 ---
 
 ## 主な見どころ

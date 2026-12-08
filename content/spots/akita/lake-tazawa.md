@@ -6,6 +6,7 @@ yomi: たざわこ
 region: akita
 order: 10
 kids: 家族
+公式サイト: https://tazawako-kakunodate.com/
 ---
 
 ## 主な見どころ

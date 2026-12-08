@@ -6,6 +6,7 @@ yomi: まつしま
 region: miyagi
 order: 2
 kids: 
+公式サイト: https://www.matsushima-kanko.com/
 ---
 
 ## 主な見どころ

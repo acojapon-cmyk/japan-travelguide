@@ -6,6 +6,7 @@ yomi: くしろのわしょういちば
 region: hokkaido
 order: 30
 kids: 家族
+公式サイト: https://www.washoichiba.com/
 ---
 
 ## 主な見どころ

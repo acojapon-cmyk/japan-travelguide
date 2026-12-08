@@ -6,6 +6,7 @@ yomi: ほっかいどうりつほっぽうみんぞくはくぶつかん
 region: hokkaido
 order: 17
 kids: 
+公式サイト: https://hoppohm.org/
 ---
 
 ## 主な見どころ

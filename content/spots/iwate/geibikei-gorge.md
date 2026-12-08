@@ -6,6 +6,7 @@ yomi: げいびけい
 region: iwate
 order: 6
 kids: 
+公式サイト: https://geibikei.co.jp/
 ---
 
 ## 主な見どころ

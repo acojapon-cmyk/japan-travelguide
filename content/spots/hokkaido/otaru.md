@@ -6,6 +6,7 @@ yomi: おたる
 region: hokkaido
 order: 3
 kids: 
+公式サイト: https://otaru.gr.jp/
 ---
 
 ## 主な見どころ

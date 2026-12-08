@@ -6,6 +6,7 @@ yomi: さんないまるやまいせき
 region: aomori
 order: 1
 kids: 
+公式サイト: https://sannaimaruyama.pref.aomori.jp/
 ---
 
 ## 主な見どころ

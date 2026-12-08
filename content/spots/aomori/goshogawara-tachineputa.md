@@ -6,6 +6,7 @@ yomi: ごしょがわらたちねぷた
 region: aomori
 order: 5
 kids: 
+公式サイト: https://www.tachineputa.jp/
 ---
 
 ## 主な見どころ

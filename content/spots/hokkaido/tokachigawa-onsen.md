@@ -6,6 +6,7 @@ yomi: とかちがわおんせん
 region: hokkaido
 order: 21
 kids: 家族
+公式サイト: https://www.tokachigawa.net/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: おおうちじゅく
 region: fukushima
 order: 2
 kids: 
+公式サイト: https://ouchi-juku.com/
 ---
 
 ## 主な見どころ

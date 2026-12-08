@@ -6,6 +6,7 @@ yomi: とかちのていえんめぐり
 region: hokkaido
 order: 20
 kids: 家族
+公式サイト: https://www.tmf.jp/, https://www.manabegarden.jp/
 ---
 
 ## 主な見どころ

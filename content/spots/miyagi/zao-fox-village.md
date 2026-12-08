@@ -6,6 +6,7 @@ yomi: ざおうきつねむら
 region: miyagi
 order: 4
 kids: 家族
+公式サイト: https://zao-fox-village.com/
 ---
 
 ## 主な見どころ

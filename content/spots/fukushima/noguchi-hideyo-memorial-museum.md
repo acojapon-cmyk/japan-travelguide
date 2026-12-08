@@ -6,6 +6,7 @@ yomi: のぐちひでよきねんかん
 region: fukushima
 order: 10
 kids: 子ども・家族
+公式サイト: https://www.noguchihideyo.or.jp/
 ---
 
 ## 主な見どころ
