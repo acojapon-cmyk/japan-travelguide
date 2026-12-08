@@ -94,6 +94,18 @@ intro_es: El budismo llegó a Japón en el siglo VI y, a través de los sutras y
 - 原語: svastika（吉祥のしるし）
 - 意味: 仏さまの胸にある幸運のしるしで、日本の地図ではお寺の記号として使われています。ナチスのしるし（ハーケンクロイツ）とは向きも意味も違います。外国人向けの地図では五重塔の記号が使われることもあります。 / An auspicious sign found on the Buddha's chest, used as the symbol for temples on Japanese maps. It is not the Nazi symbol, which faces the other way and has a different meaning. Maps for foreign visitors sometimes use a pagoda symbol instead. / Un signo de buena fortuna en el pecho de Buda, usado como símbolo de templo en los mapas japoneses. No es el símbolo nazi, que gira al revés y tiene otro significado. Los mapas para extranjeros a veces usan una pagoda.
 
+### 布施 / Fuse (offering, giving) / Fuse (ofrenda, donación)
+- 読み: ふせ（fuse）
+- 原語: dāna
+- 意味: 見返りを求めずに人に施すこと。悟りに至るための6つの修行（六波羅蜜）の一つで、お金や物を与える「財施」、教えを説く「法施」、人の不安を取り除く「無畏施」があります。今では、お葬式や法事でお坊さんに渡すお礼を「お布施」と呼びます。 / Giving to others without expecting anything in return, one of the six practices leading to enlightenment (the six pāramitās). It includes giving money or goods, giving the teaching, and giving freedom from fear. Today o-fuse is the offering handed to a monk at a funeral or memorial service. / Dar a los demás sin esperar nada a cambio; una de las seis prácticas que llevan a la iluminación (las seis pāramitās). Incluye dar dinero o bienes, dar la enseñanza y liberar del miedo. Hoy o-fuse es la ofrenda que se entrega al monje en un funeral o servicio en memoria.
+
+### 三昧 / Zanmai (samādhi, absorption) / Zanmai (samādhi, absorción)
+- 読み: さんまい・ざんまい（sanmai, zanmai）
+- 原語: samādhi
+- もとの意味: 心を一つのことに集中させ、乱れない静かな状態。座禅や念仏の修行で目指す境地です。 / A calm state in which the mind is focused on one thing without distraction, sought in meditation and chanting. / Un estado de calma en que la mente se concentra en una sola cosa sin distracciones, buscado en la meditación y el canto.
+- 今の意味: 「読書三昧」「ぜいたく三昧」のように、一つのことに夢中になる、思う存分ふけること。 / Being absorbed in or indulging in something to your heart's content, as in dokusho-zanmai (reading all day) or zeitaku-zanmai (living in luxury). / Entregarse por completo a algo, como en dokusho-zanmai (leer sin parar) o zeitaku-zanmai (vivir en el lujo).
+- 例: 休みの日は温泉三昧でした。 / My days off were all about hot springs. / Mis días libres fueron solo aguas termales.
+
 ## 主な如来 / The main nyorai (buddhas) / Los principales nyorai (budas)
 
 - 説明: 如来は悟りを開いた仏で、仏像の中でいちばん位が高いグループです。飾りのない質素な衣だけを着て、頭の盛り上がり（肉髻）や巻き毛（螺髪）、額の白い毛（白毫）など、仏ならではの特徴があります。どの如来かは、手の形（印）や持ち物で見分けます。大日如来だけは例外で、冠や飾りを着けています。 / Nyorai are enlightened buddhas, the highest group of Buddhist statues. They wear only a plain robe and have special features such as a raised crown of the head, tight curls and a white tuft between the eyebrows. Each can be identified by hand gestures (mudrā) and the objects they hold. Dainichi is the exception: he wears a crown and jewellery. / Los nyorai son budas iluminados, el grupo más alto de las estatuas budistas. Visten solo un manto sencillo y tienen rasgos especiales, como una protuberancia en la cabeza, rizos apretados y un mechón blanco entre las cejas. Se distinguen por la posición de las manos (mudrā) y los objetos que sostienen. Dainichi es la excepción: lleva corona y joyas.
@@ -496,6 +508,114 @@ intro_es: El budismo llegó a Japón en el siglo VI y, a través de los sutras y
 - もとの意味: お寺の中の僧の住まい（坊）の主。 / The head of a monks' residence (bō) in a temple. / El responsable de una residencia de monjes (bō) en un templo.
 - 今の意味: お坊さんのくだけた言い方。髪をそった頭（「坊主頭」）や、男の子（「坊や」）のことも言います。 / A casual word for a monk; also a shaved head (bōzu-atama) or a little boy (bōya). / Forma coloquial de decir monje; también una cabeza rapada (bōzu-atama) o un niño (bōya).
 
+### しょっちゅう（始終） / Shotchū (all the time) / Shotchū (todo el tiempo)
+- 読み: しょっちゅう（shotchū）
+- もとの意味: 仏教の言葉「初中後（しょちゅうご）」「始中終（しちゅうじゅう）」から。説法の初め・中ほど・終わりのこと、つまり始めから終わりまでずっと、という意味でした（語源には諸説あり）。 / From the Buddhist phrases shochūgo or shichūjū, "beginning, middle and end" of a sermon, meaning from start to finish (theories vary). / De las expresiones budistas shochūgo o shichūjū, "principio, medio y final" de un sermón, es decir, de principio a fin (hay varias teorías).
+- 今の意味: いつも、たびたび。 / Always, very often. / Siempre, muy a menudo.
+- 例: 彼はしょっちゅう京都に行っている。 / He goes to Kyoto all the time. / Él va a Kioto continuamente.
+
+### あばた / Abata (pockmarks) / Abata (marcas de viruela)
+- 読み: あばた（abata）
+- 原語: arbuda
+- もとの意味: サンスクリット語で「できもの・水ぶくれ」のこと。寒さで体中に水ぶくれができる地獄「頞部陀（あぶだ）地獄」の名前でもあり、僧の言葉として日本に入りました。 / Sanskrit for a blister or tumour, and the name of a cold hell (Abuda) where the body is covered in blisters; it entered Japanese through monks. / En sánscrito, ampolla o bulto, y el nombre de un infierno helado (Abuda) donde el cuerpo se cubre de ampollas; entró al japonés a través de los monjes.
+- 今の意味: 天然痘などのあとに残る皮膚のくぼみ。「あばたもえくぼ」は、好きな人なら欠点も長所に見えるということわざです。 / Pockmarks left by smallpox and similar diseases. Abata mo ekubo, "pockmarks look like dimples", means love is blind. / Marcas en la piel dejadas por la viruela. Abata mo ekubo, "las marcas parecen hoyuelos", significa que el amor es ciego.
+
+### くしゃみ / Kushami (sneeze) / Kushami (estornudo)
+- 読み: くしゃみ（kushami）
+- もとの意味: くしゃみをすると魂が抜ける、早死にするといわれ、それを防ぐために唱えたおまじないの言葉「休息万命（くそくまんみょう）」「急急如律令」などがもとで、それが縮まって「くさめ」→「くしゃみ」になったといわれます。お釈迦さまがくしゃみをした弟子に「長生きせよ」と言ったという話も伝わります（諸説あり）。 / A sneeze was thought to let the soul escape or shorten life, so people chanted a protective charm such as kusoku manmyō; this is said to have shortened to kusame and then kushami. There is also a story that the Buddha told a sneezing disciple "live long" (theories vary). / Se creía que al estornudar se escapaba el alma o se acortaba la vida, así que se recitaba un conjuro protector como kusoku manmyō; se dice que se abrevió en kusame y luego kushami. También se cuenta que Buda dijo "vive mucho" a un discípulo que estornudó (hay varias teorías).
+- 今の意味: 鼻がむずむずして、思わず強く息を出すこと。 / A sneeze. / Un estornudo.
+
+### ののさま / Nonosama (Buddha, in baby talk) / Nonosama (Buda, en lenguaje infantil)
+- 読み: ののさま（nonosama）
+- 意味: 仏さまや神さま、また月や太陽など、ありがたく尊いものを指す幼児語です。「のんのさま」ともいい、手を合わせて「ののさま」と拝むように子どもに教えます。仏教の用語そのものではありませんが、仏さまを子どもに身近に伝える言葉として、仏教系の幼稚園の名前などにも使われています（語源ははっきりしません）。 / A baby-talk word for buddhas, gods and other revered things such as the moon or the sun, also nonnosama. Children are taught to put their hands together and bow to "nonosama". It is not itself a Buddhist term, but is used to make the Buddha familiar to children, for example in the names of Buddhist kindergartens (its origin is unclear). / Palabra infantil para budas, dioses y otras cosas veneradas como la luna o el sol; también nonnosama. Se enseña a los niños a juntar las manos ante "nonosama". No es en sí un término budista, pero se usa para acercar a Buda a los niños, por ejemplo en nombres de guarderías budistas (su origen no está claro).
+
+### もったいない / Mottainai (what a waste) / Mottainai (qué desperdicio)
+- 読み: もったいない（mottainai）
+- もとの意味: 「勿体（もったい）」は物の本来あるべき姿のこと。それがなくなるのを惜しむ言葉で、すべてのものは縁によってつながり、命があるという仏教の考えと結びつけて説明されます（「勿体」自体は仏教用語ではないという見方もあります）。 / Mottai is the proper, essential state of a thing, and mottainai regrets its loss. It is often explained through the Buddhist idea that all things are connected and have value (some say mottai itself is not a Buddhist term). / Mottai es el estado propio y esencial de una cosa, y mottainai lamenta su pérdida. Se explica a menudo con la idea budista de que todo está conectado y tiene valor (algunos dicen que mottai no es en sí un término budista).
+- 今の意味: まだ使えるのに捨てるのは惜しい、むだにするのは惜しいという気持ち。ノーベル平和賞のワンガリ・マータイさんが世界に紹介し、「MOTTAINAI」として国際的に知られています。 / A feeling of regret at wasting something still usable. Nobel Peace laureate Wangari Maathai introduced it to the world, and "MOTTAINAI" is now known internationally. / Pena por desperdiciar algo que aún sirve. La premio Nobel de la Paz Wangari Maathai lo dio a conocer al mundo y "MOTTAINAI" es hoy conocido internacionalmente.
+- 例: 料理を残すのはもったいない。 / It's a waste to leave food. / Es un desperdicio dejar comida.
+
+### 会釈 / Eshaku (a light bow) / Eshaku (leve reverencia)
+- 読み: えしゃく（eshaku）
+- もとの意味: 「和会通釈（わえつうしゃく）」の略。お経の中で矛盾するように見える教えを、つき合わせて調和させ、意味を通すことでした。 / Short for waetsūshaku: reconciling teachings in the sutras that seem to contradict each other so they make sense together. / Abreviatura de waetsūshaku: conciliar enseñanzas de los sutras que parecen contradecirse para que tengan sentido juntas.
+- 今の意味: 相手を思いやること、そこから軽く頭を下げてあいさつすること。日本のおじぎの中でいちばん軽いものです。 / Showing consideration for others, and so a light nod or bow, the lightest of Japanese bows. / Mostrar consideración por los demás y, de ahí, una leve inclinación de cabeza, la más ligera de las reverencias japonesas.
+
+### 大袈裟 / Ōgesa (exaggerated) / Ōgesa (exagerado)
+- 読み: おおげさ（ōgesa）
+- もとの意味: お坊さんが肩から掛ける大きな袈裟のこと。また、刀で肩から斜めに大きく切ることを「袈裟懸け」といいました。 / A large kesa, the robe a monk drapes over the shoulder; a diagonal sword cut from the shoulder was also called kesagake. / Un gran kesa, el manto que el monje lleva sobre el hombro; un corte de espada en diagonal desde el hombro también se llamaba kesagake.
+- 今の意味: 実際より大きく言ったり、したりすること。 / Exaggerated, over the top. / Exagerado, desmesurado.
+- 例: 大袈裟に痛がる。 / He makes a big fuss about the pain. / Exagera el dolor.
+
+### 呵責 / Kashaku (torment of conscience) / Kashaku (remordimiento)
+- 読み: かしゃく（kashaku）
+- もとの意味: 戒律を破った僧を、ほかの僧たちが責めとがめること。 / Monks rebuking a fellow monk who has broken the precepts. / Los monjes reprenden a otro monje que ha roto los preceptos.
+- 今の意味: 厳しく責めること。「良心の呵責」は、悪いことをしたと自分を責める気持ちです。 / Harsh blame; ryōshin no kashaku is the sting of a guilty conscience. / Reproche severo; ryōshin no kashaku es el remordimiento de conciencia.
+
+### 果報 / Kahō (reward, good fortune) / Kahō (recompensa, buena suerte)
+- 読み: かほう（kahō）
+- もとの意味: 前世や過去の行い（業）によって受ける報い。良い報いも悪い報いも言いました。 / The result one receives from past deeds (karma), good or bad. / El resultado que se recibe por las acciones pasadas (karma), bueno o malo.
+- 今の意味: 幸運。「果報者」は幸せ者、「果報は寝て待て」は、幸運はあせらず待てば来るということわざです。 / Good fortune. A kahōmono is a lucky person, and kahō wa nete mate, "wait for luck asleep", means good things come to those who wait. / Buena suerte. Un kahōmono es una persona afortunada, y kahō wa nete mate, "espera la suerte durmiendo", significa que lo bueno llega a quien sabe esperar.
+
+### 堪忍 / Kannin (patience, forgiveness) / Kannin (paciencia, perdón)
+- 読み: かんにん（kannin）
+- もとの意味: 苦しみをこらえ忍ぶこと。この世（娑婆）は苦しみを耐え忍ばなければならない世界なので「堪忍土（かんにんど）」とも呼ばれます。 / Enduring suffering. This world (shaba) is also called the "land of endurance" (kannindo), because suffering must be borne there. / Soportar el sufrimiento. Este mundo (shaba) también se llama "tierra del aguante" (kannindo), porque en él hay que soportar el sufrimiento.
+- 今の意味: 怒りをこらえて人を許すこと。関西では「かんにんな」（ごめんね）という謝る言葉としても使われます。 / Holding back anger and forgiving. In the Kansai region kannin na also means "sorry". / Contener la ira y perdonar. En la región de Kansai kannin na también significa "perdón".
+
+### 愚痴 / Guchi (grumbling) / Guchi (quejas)
+- 読み: ぐち（guchi）
+- 原語: moha
+- もとの意味: 心を毒する3つの煩悩（三毒＝貪り・怒り・愚かさ）の一つで、ものごとの道理がわからない愚かさのことでした。 / One of the three poisons of the mind (greed, anger and ignorance): the foolishness of not understanding how things truly are. / Uno de los tres venenos de la mente (codicia, ira e ignorancia): la necedad de no entender cómo son realmente las cosas.
+- 今の意味: 言ってもしかたのないことを言って嘆くこと。 / Complaining about things that cannot be helped. / Quejarse de lo que no tiene remedio.
+- 例: 仕事の愚痴をこぼす。 / To grumble about work. / Quejarse del trabajo.
+
+### 懺悔 / Zange (confession, repentance) / Zange (confesión, arrepentimiento)
+- 読み: さんげ（仏教）・ざんげ（zange）
+- 原語: kṣama（許しを請う）
+- もとの意味: 自分の犯した罪を仏や僧の前で告白し、悔い改めること。仏教では「さんげ」と読み、登山のときの掛け声「六根清浄（ろっこんしょうじょう）」も懺悔の言葉です。 / Confessing one's wrongdoings before the Buddha or monks and repenting. Read sange in Buddhism; the chant rokkon shōjō used by mountain pilgrims is also a form of repentance. / Confesar las faltas ante Buda o los monjes y arrepentirse. En el budismo se lee sange; el canto rokkon shōjō de los peregrinos de montaña también es una forma de arrepentimiento.
+- 今の意味: 過去の悪い行いを打ち明けて悔いること（「ざんげ」と読みます）。キリスト教の告解の訳語にも使われます。 / Confessing and regretting past misdeeds (read zange); also used for confession in Christianity. / Confesar y lamentar malas acciones pasadas (se lee zange); también se usa para la confesión cristiana.
+
+### 冗談 / Jōdan (joke) / Jōdan (broma)
+- 読み: じょうだん（jōdan）
+- もとの意味: 仏教で修行に関係のないむだ話を「雑談（ぞうだん）」といい、それがなまって「じょうだん」になったという説があります（ほかに「戯談」から来たという説もあり、はっきりしません）。 / One theory says it comes from zōdan, the Buddhist word for idle talk unrelated to practice; another links it to the word gidan (playful talk), so the origin is uncertain. / Una teoría dice que viene de zōdan, la palabra budista para la charla ociosa ajena a la práctica; otra lo relaciona con gidan (charla en broma), así que el origen es incierto.
+- 今の意味: ふざけて言う話、本気ではない話。 / A joke, something not meant seriously. / Una broma, algo que no se dice en serio.
+
+### 炬燵 / Kotatsu (heated table) / Kotatsu (mesa con calefactor)
+- 読み: こたつ（kotatsu）
+- もとの意味: 禅宗の僧が中国から伝えた言葉で、「火榻子（かとうし）」（火を入れた台）の唐音（中国の発音）がもとといわれます。禅寺で使われた暖房具が、のちに一般の家に広まりました（語源には諸説あり）。 / Said to have been brought from China by Zen monks, from the Chinese pronunciation of a word for a heated platform. The heater used in Zen temples later spread to ordinary homes (theories vary). / Se dice que lo trajeron de China los monjes zen, de la pronunciación china de una palabra para una plataforma con fuego. El calefactor de los templos zen se extendió después a los hogares (hay varias teorías).
+- 今の意味: 低いテーブルの下に熱源を置き、ふとんを掛けて足を温める日本の冬の暖房具。 / A low table with a heater underneath and a quilt over it to keep your legs warm, a Japanese winter favourite. / Una mesa baja con un calefactor debajo y una manta por encima para calentar las piernas, típica del invierno japonés.
+
+### 蒲団 / Futon (bedding) / Futon (ropa de cama)
+- 読み: ふとん（futon）
+- もとの意味: 蒲（がま）の葉で編んだ丸い敷物で、禅僧が座禅のときに座ったもの。「ふ」「とん」は唐音（中国の発音）です。 / A round cushion woven from cattail (gama) leaves that Zen monks sat on for meditation; futon is the Chinese-style reading. / Un cojín redondo tejido con hojas de enea (gama) en el que se sentaban los monjes zen para meditar; futon es la lectura de estilo chino.
+- 今の意味: 綿などを布で包んだ寝具。今では英語やスペイン語でも「futon」と呼ばれます。 / Bedding stuffed with cotton or similar; "futon" is now used in English and Spanish too. / Ropa de cama rellena de algodón u otro material; "futón" ya se usa también en inglés y español.
+
+### 初心 / Shoshin (beginner's mind) / Shoshin (mente de principiante)
+- 読み: しょしん（shoshin）
+- もとの意味: 初めて悟りを求める心を起こすこと（初発心）、また修行を始めたばかりの人のことでした。 / First awakening the wish for enlightenment, or a person just beginning Buddhist practice. / Despertar por primera vez el deseo de iluminación, o una persona que acaba de empezar la práctica budista.
+- 今の意味: 何かを始めたときの気持ちや、まだ慣れていないこと。能を大成した世阿弥の「初心忘るべからず」は、始めたころの未熟さと志を忘れるな、という教えです。禅の言葉として英語でも「beginner's mind」と紹介されます。 / One's feelings at the start of something, or inexperience. Zeami's saying shoshin wasuru bekarazu, "never forget your beginner's mind", warns not to forget the humility and resolve of the beginning. It is known in English as Zen "beginner's mind". / Los sentimientos al empezar algo, o la inexperiencia. La frase de Zeami shoshin wasuru bekarazu, "nunca olvides tu mente de principiante", recuerda no olvidar la humildad y la determinación del comienzo. Se conoce como la "mente de principiante" del zen.
+
+### 豆腐・納豆 / Tōfu and nattō / Tofu y natto
+- 読み: とうふ・なっとう（tōfu, nattō）
+- もとの意味: 豆腐は中国で生まれ、奈良時代から鎌倉時代にかけて、遣唐使や僧によって日本に伝わり、肉や魚を使わない寺の精進料理で広まりました。納豆は、寺の台所や事務を受け持つ「納所（なっしょ）」で作られた豆だったことからの名前といわれます（諸説あり）。 / Tofu was born in China and brought to Japan by envoys and monks between the Nara and Kamakura periods, spreading through shōjin ryōri, the meat-free temple cuisine. Nattō is said to be named after the nassho, the temple office and kitchen where the beans were made (theories vary). / El tofu nació en China y llegó a Japón con enviados y monjes entre las eras Nara y Kamakura, y se difundió con el shōjin ryōri, la cocina sin carne de los templos. Se dice que el natto debe su nombre al nassho, la oficina y cocina del templo donde se elaboraba (hay varias teorías).
+- 今の意味: どちらも大豆から作る日本の代表的な食べ物です。 / Both are classic Japanese foods made from soybeans. / Ambos son alimentos japoneses clásicos hechos de soja.
+
+### 未曾有 / Mizou (unprecedented) / Mizou (sin precedentes)
+- 読み: みぞう（mizou）
+- 原語: adbhuta
+- もとの意味: 「未（いま）だ曾（かつ）て有らず」。お経で、仏の不思議な力やすぐれた教えが、これまでにないほどすばらしいことを表す言葉でした。 / "Never before has there been": used in the sutras to praise the Buddha's wondrous powers and teaching as beyond anything seen before. / "Nunca antes ha habido": se usaba en los sutras para alabar los poderes y la enseñanza de Buda como algo nunca visto.
+- 今の意味: 今までに一度もなかったような大きなこと。「未曾有の大災害」のように、悪いことにもよく使います。 / Unprecedented, often of disasters, as in mizou no daisaigai (an unprecedented catastrophe). / Sin precedentes, a menudo de desastres, como en mizou no daisaigai (una catástrofe sin precedentes).
+
+### 楊枝 / Yōji (toothpick) / Yōji (palillo de dientes)
+- 読み: ようじ（yōji）
+- 原語: dantakāṣṭha（歯木）
+- もとの意味: お釈迦さまが弟子に勧めた、木の枝の先をかんで歯を清める道具（歯木）。インドでは楊柳（やなぎ）の枝が使われたため、この字が当てられ、仏教とともに日本に伝わりました。 / The chewing stick the Buddha recommended to his disciples for cleaning their teeth. Willow (yō) twigs were used in India, hence the characters, and it came to Japan with Buddhism. / El palito para masticar que Buda recomendó a sus discípulos para limpiarse los dientes. En la India se usaban ramitas de sauce (yō), de ahí los caracteres, y llegó a Japón con el budismo.
+- 今の意味: 歯の間に詰まったものを取ったり、食べ物を刺したりする小さな棒（つまようじ）。 / A toothpick (tsumayōji). / Un palillo de dientes (tsumayōji).
+
+### 用心 / Yōjin (caution) / Yōjin (precaución)
+- 読み: ようじん（yōjin）
+- もとの意味: 心を用いること、修行に心を集中して励むこと。道元の『学道用心集』のように、仏道を学ぶ心がまえを表しました。 / Applying the mind; focusing one's mind on practice, as in Dōgen's "Points to Watch in Studying the Way" (Gakudō Yōjinshū). / Aplicar la mente; concentrarse en la práctica, como en las "Advertencias para el estudio del Camino" (Gakudō Yōjinshū) de Dōgen.
+- 今の意味: 悪いことが起きないよう、前もって気をつけること。「火の用心」は冬の夜回りの掛け声です。 / Taking care in advance so nothing bad happens. Hi no yōjin, "beware of fire", is the call of winter night patrols. / Tener cuidado de antemano para que no pase nada malo. Hi no yōjin, "cuidado con el fuego", es el grito de las rondas nocturnas de invierno.
+
 ## 仏教から生まれた四字熟語・ことわざ / Idioms and proverbs from Buddhism / Expresiones y refranes de origen budista
 
 - 説明: 仏教の教えや言葉がもとになった、よく使われる四字熟語やことわざです。 / Common four-character idioms and proverbs based on Buddhist teachings and words. / Expresiones de cuatro caracteres y refranes comunes basados en enseñanzas budistas.
@@ -558,3 +678,33 @@ intro_es: El budismo llegó a Japón en el siglo VI y, a través de los sutras y
 ### 一期一会 / Ichigo ichie (once in a lifetime) / Ichigo ichie (una vez en la vida)
 - 読み: いちごいちえ（ichigo ichie）
 - 意味: 一生に一度だけの出会いと思って、心をこめてもてなすこと。茶道の心得で、「一期」は仏教で人の一生をいう言葉です。旅先での出会いにもよく使われます。 / Treating each meeting as a once-in-a-lifetime encounter. A tea-ceremony principle; ichigo is a Buddhist word for one's whole life. Often said of encounters while travelling. / Tratar cada encuentro como único en la vida. Es un principio de la ceremonia del té; ichigo es una palabra budista para toda la vida. Se dice a menudo de los encuentros en un viaje.
+
+### 阿鼻叫喚 / Abi kyōkan (pandemonium) / Abi kyōkan (pandemónium)
+- 読み: あびきょうかん（abi kyōkan）
+- もとの意味: 仏教の8つの地獄のうち、いちばん苦しい「阿鼻地獄（無間地獄）」と、熱湯や猛火の苦しみに泣き叫ぶ「叫喚地獄」を合わせた言葉。 / A combination of Abi (the "uninterrupted" hell, the worst of the eight hot hells) and Kyōkan (the hell of screaming, where sinners cry out in boiling water and fire). / Combinación de Abi (el infierno "ininterrumpido", el peor de los ocho infiernos ardientes) y Kyōkan (el infierno de los gritos, donde los condenados chillan en agua hirviendo y fuego).
+- 今の意味: 事故や災害などで、多くの人が泣き叫ぶ悲惨なありさま。 / A scene of chaos and screaming, as at an accident or disaster. / Una escena de caos y gritos, como en un accidente o desastre.
+
+### 一大事 / Ichidaiji (a serious matter) / Ichidaiji (un asunto grave)
+- 読み: いちだいじ（ichidaiji）
+- もとの意味: 法華経の「一大事因縁」から。仏がこの世に現れたのは、すべての人を悟りに導くというただ一つの大切な目的のためだ、という意味でした。 / From "the one great cause" in the Lotus Sutra: buddhas appear in the world for one great purpose, to lead all beings to enlightenment. / De "la gran causa única" del Sutra del Loto: los budas aparecen en el mundo con un solo gran propósito, llevar a todos los seres a la iluminación.
+- 今の意味: 放っておけない重大なできごと。 / A serious matter or emergency. / Un asunto grave o una emergencia.
+
+### 一念発起 / Ichinen hokki (making up one's mind) / Ichinen hokki (tomar la firme decisión)
+- 読み: いちねんほっき（ichinen hokki）
+- もとの意味: それまでの心を改め、ひたすら悟りを求めようと決心して仏門に入ること（発心）。 / Resolving with all one's heart to seek enlightenment and enter the Buddhist path. / Decidir con todo el corazón buscar la iluminación y entrar en el camino budista.
+- 今の意味: あることを成し遂げようと、強く決心すること。 / Firmly resolving to achieve something. / Decidir firmemente lograr algo.
+- 例: 一念発起して日本語の勉強を始めた。 / I made up my mind and started studying Japanese. / Me decidí y empecé a estudiar japonés.
+
+### 平常心 / Heijōshin (composure) / Heijōshin (serenidad)
+- 読み: へいじょうしん（heijōshin）
+- もとの意味: 中国・唐の禅僧、馬祖道一の言葉「平常心是道（びょうじょうしんこれどう）」から。特別なことではなく、ふだんのありのままの心こそが悟りの道である、という意味です。 / From the Tang Zen master Mazu's saying "Ordinary mind is the Way": not anything special, but one's everyday, natural mind is itself the path to enlightenment. / De la frase del maestro zen Mazu de la dinastía Tang, "La mente ordinaria es el Camino": no algo especial, sino la mente cotidiana y natural es el camino a la iluminación.
+- 今の意味: どんなときにも落ち着いた、いつもどおりの心。スポーツの試合や試験の前によく使われます。 / Staying calm and composed in any situation, often said before matches or exams. / Mantener la calma en cualquier situación; se dice a menudo antes de un partido o un examen.
+
+### 老婆心 / Rōbashin (unsolicited concern) / Rōbashin (preocupación no pedida)
+- 読み: ろうばしん（rōbashin）
+- もとの意味: 禅の言葉「老婆心切（ろうばしんせつ）」から。年老いた女性が孫を気づかうように、師が弟子にていねいに、くどいほど親切に教えることでした。 / From the Zen phrase rōbashinsetsu: a master teaching a disciple with the patient, almost fussy kindness of a grandmother caring for a grandchild. / De la expresión zen rōbashinsetsu: el maestro que enseña al discípulo con la amabilidad paciente, casi excesiva, de una abuela que cuida a su nieto.
+- 今の意味: 必要以上の親切心、おせっかい。「老婆心ながら」と、忠告をする前の謙遜した言い方としても使います。 / Excessive kindness or meddling; rōbashin nagara ("forgive an old woman's worry") is a humble way to begin giving advice. / Amabilidad excesiva o entrometimiento; rōbashin nagara ("perdone la preocupación de una vieja") es una forma humilde de empezar a dar un consejo.
+
+### 和顔愛語 / Wagen aigo (a kind face and loving words) / Wagen aigo (rostro amable y palabras cariñosas)
+- 読み: わげんあいご（wagen aigo）
+- 意味: 浄土の経典『無量寿経』に出てくる言葉で、おだやかでやさしい笑顔（和顔）と、思いやりのある言葉（愛語）で人に接すること。お金や物がなくてもできる布施（無財の七施）の一つとされ、日本では今も心がけを表す言葉として、お寺の掲示板や書道などでよく見られます。 / From the Pure Land "Sutra of Immeasurable Life": treating others with a gentle smile (wagen) and caring words (aigo). It is one of the seven kinds of giving that need no money, and in Japan it often appears on temple notice boards and in calligraphy as a guide for daily life. / Del "Sutra de la Vida Inconmensurable" de la Tierra Pura: tratar a los demás con una sonrisa amable (wagen) y palabras afectuosas (aigo). Es una de las siete formas de dar que no requieren dinero, y en Japón aparece a menudo en los tablones de los templos y en la caligrafía como guía de vida.
