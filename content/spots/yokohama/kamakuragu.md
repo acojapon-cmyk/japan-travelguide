@@ -4,6 +4,7 @@ name_en: Kamakura-gū Shrine
 name_es: Santuario Kamakura-gū
 yomi: かまくらぐう
 region: yokohama
+エリア: 鎌倉
 order: 25
 kids: 子ども・家族
 ---

@@ -4,6 +4,7 @@ name_en: Yamashita Park & Hikawa Maru
 name_es: Parque Yamashita y Hikawa Maru
 yomi: やましたこうえん・ひかわまる
 region: yokohama
+エリア: 横浜
 order: 2
 kids: 
 ---

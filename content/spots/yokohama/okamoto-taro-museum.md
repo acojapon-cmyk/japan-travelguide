@@ -4,6 +4,7 @@ name_en: Taro Okamoto Museum of Art, Kawasaki
 name_es: Museo de Arte Taro Okamoto de Kawasaki
 yomi: かわさきしおかもとたろうびじゅつかん
 region: yokohama
+エリア: 川崎
 order: 32
 kids: 
 ---

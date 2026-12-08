@@ -4,6 +4,7 @@ name_en: Engaku-ji Temple
 name_es: Templo Engaku-ji
 yomi: えんがくじ
 region: yokohama
+エリア: 鎌倉
 order: 14
 kids: 
 ---

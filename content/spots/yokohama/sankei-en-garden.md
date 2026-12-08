@@ -4,6 +4,7 @@ name_en: Sankei-en Garden
 name_es: Jardín Sankei-en
 yomi: さんけいえん
 region: yokohama
+エリア: 横浜
 order: 7
 kids: 
 ---

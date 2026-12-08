@@ -4,6 +4,7 @@ name_en: Tōkei-ji Temple
 name_es: Templo Tōkei-ji
 yomi: とうけいじ
 region: yokohama
+エリア: 鎌倉
 order: 20
 kids: 
 ---

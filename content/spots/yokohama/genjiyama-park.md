@@ -4,6 +4,7 @@ name_en: Genjiyama Park & Kamakura Hiking Trails
 name_es: Parque Genjiyama y senderos de Kamakura
 yomi: げんじやまこうえん
 region: yokohama
+エリア: 鎌倉
 order: 24
 kids: 家族
 ---

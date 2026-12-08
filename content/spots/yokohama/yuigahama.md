@@ -4,6 +4,7 @@ name_en: Yuigahama & Zaimokuza Beaches
 name_es: Playas de Yuigahama y Zaimokuza
 yomi: ゆいがはま
 region: yokohama
+エリア: 鎌倉
 order: 21
 kids: 若者・家族
 ---

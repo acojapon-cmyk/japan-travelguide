@@ -4,6 +4,7 @@ name_en: Hase-dera Temple (Kamakura)
 name_es: Templo Hase-dera (Kamakura)
 yomi: はせでら
 region: yokohama
+エリア: 鎌倉
 order: 12
 kids: 家族
 ---
