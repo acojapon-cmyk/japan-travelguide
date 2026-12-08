@@ -6,6 +6,7 @@ yomi: きのさきおんせん
 region: hyogo
 order: 4
 kids: 
+公式サイト: https://kinosaki-spa.gr.jp/
 ---
 
 ## 主な見どころ

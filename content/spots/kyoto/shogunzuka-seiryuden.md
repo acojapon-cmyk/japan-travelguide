@@ -7,6 +7,7 @@ yomi: しょうぐんづかせいりゅうでん
 region: kyoto
 order: 35
 kids: 家族
+公式サイト: https://www.shogunzuka.com/
 ---
 
 ## 主な見どころ

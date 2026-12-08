@@ -6,6 +6,7 @@ yomi: ひめじじょう
 region: hyogo
 order: 1
 kids: 
+公式サイト: https://www.himejicastle.jp/
 ---
 
 ## 主な見どころ

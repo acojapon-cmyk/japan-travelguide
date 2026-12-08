@@ -6,6 +6,7 @@ yomi: おおさかてんまんぐう・てんじんまつり
 region: osaka
 order: 11
 kids: 
+公式サイト: https://osakatemmangu.or.jp/
 ---
 
 ## 主な見どころ

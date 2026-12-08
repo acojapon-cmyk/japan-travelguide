@@ -6,6 +6,7 @@ yomi: きょうとこくりつはくぶつかん
 region: kyoto
 order: 43
 kids: 家族
+公式サイト: https://www.kyohaku.go.jp/
 ---
 
 ## 主な見どころ

@@ -8,6 +8,7 @@ region: kyoto
 おすすめ: はい
 order: 2
 kids: 
+公式サイト: https://inari.jp/
 ---
 
 ## 主な見どころ

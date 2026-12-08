@@ -7,6 +7,7 @@ region: shiga
 order: 7
 kids: 家族
 island: はい
+公式サイト: https://www.chikubushima.jp/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: hyogo
 order: 6
 kids: 家族
 island: はい
+公式サイト: https://www.awajishima-kanko.jp/
 ---
 
 ## 主な見どころ

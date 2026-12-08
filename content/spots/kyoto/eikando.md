@@ -7,6 +7,7 @@ region: kyoto
 おすすめ: はい
 order: 24
 kids: 
+公式サイト: https://www.eikando.or.jp/
 ---
 
 ## 主な見どころ

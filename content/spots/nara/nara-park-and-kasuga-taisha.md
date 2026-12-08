@@ -6,6 +6,7 @@ yomi: ならこうえん・かすがたいしゃ
 region: nara
 order: 2
 kids: 
+公式サイト: https://www.kasugataisha.or.jp/
 ---
 
 ## 主な見どころ

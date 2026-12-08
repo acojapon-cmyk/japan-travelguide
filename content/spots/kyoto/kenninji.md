@@ -6,6 +6,7 @@ yomi: けんにんじ
 region: kyoto
 order: 34
 kids: 
+公式サイト: https://www.kenninji.jp/
 ---
 
 ## 主な見どころ

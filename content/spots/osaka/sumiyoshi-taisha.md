@@ -6,6 +6,7 @@ yomi: すみよしたいしゃ
 region: osaka
 order: 4
 kids: 
+公式サイト: https://www.sumiyoshitaisha.net/
 ---
 
 ## 主な見どころ

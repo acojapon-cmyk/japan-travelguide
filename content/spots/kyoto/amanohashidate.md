@@ -6,6 +6,7 @@ yomi: あまのはしだて
 region: kyoto
 order: 45
 kids: 家族
+公式サイト: https://www.amanohashidate.jp/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: kyoto
 order: 28
 kids: 
 おすすめ: はい
+公式サイト: https://tofukuji.jp/
 ---
 
 ## 主な見どころ

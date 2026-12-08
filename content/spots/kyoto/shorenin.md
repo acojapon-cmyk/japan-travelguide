@@ -7,6 +7,7 @@ yomi: しょうれんいんもんぜき
 region: kyoto
 order: 31
 kids: 
+公式サイト: https://www.shorenin.com/
 ---
 
 ## 主な見どころ

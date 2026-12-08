@@ -6,6 +6,7 @@ yomi: にじょうじょう
 region: kyoto
 order: 5
 kids: 
+公式サイト: https://nijo-jocastle.city.kyoto.lg.jp/
 ---
 
 ## 主な見どころ

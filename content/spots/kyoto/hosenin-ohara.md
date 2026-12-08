@@ -6,6 +6,7 @@ yomi: ほうせんいん
 region: kyoto
 order: 44
 kids: 
+公式サイト: https://www.hosenin.net/
 ---
 
 ## 主な見どころ

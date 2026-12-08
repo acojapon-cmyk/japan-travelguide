@@ -6,6 +6,7 @@ yomi: きょうとてつどうはくぶつかん
 region: kyoto
 order: 20
 kids: 子ども・若者
+公式サイト: https://www.kyotorailwaymuseum.jp/
 ---
 
 ## 主な見どころ

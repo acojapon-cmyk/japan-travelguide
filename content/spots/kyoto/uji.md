@@ -6,6 +6,7 @@ yomi: うじ
 region: kyoto
 order: 16
 kids: 
+公式サイト: https://www.byodoin.or.jp/
 ---
 
 ## 主な見どころ

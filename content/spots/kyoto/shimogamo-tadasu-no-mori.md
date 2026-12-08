@@ -7,6 +7,7 @@ yomi: しもがもじんじゃとただすのもり
 region: kyoto
 order: 42
 kids: 家族
+公式サイト: https://www.shimogamo-jinja.or.jp/
 ---
 
 ## 主な見どころ

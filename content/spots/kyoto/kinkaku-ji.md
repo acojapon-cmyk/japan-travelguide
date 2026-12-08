@@ -7,6 +7,7 @@ region: kyoto
 おすすめ: はい
 order: 3
 kids: 
+公式サイト: https://www.shokoku-ji.jp/kinkakuji/
 ---
 
 ## 主な見どころ

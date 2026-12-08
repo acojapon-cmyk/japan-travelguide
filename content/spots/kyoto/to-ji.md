@@ -7,6 +7,7 @@ region: kyoto
 おすすめ: はい
 order: 13
 kids: 
+公式サイト: https://toji.or.jp/
 ---
 
 ## 主な見どころ

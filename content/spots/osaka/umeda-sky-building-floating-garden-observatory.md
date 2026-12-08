@@ -6,6 +6,7 @@ yomi: うめだすかいびる くうちゅうていえんてんぼうだい
 region: osaka
 order: 6
 kids: 
+公式サイト: https://www.skybldg.co.jp/
 ---
 
 ## 主な見どころ

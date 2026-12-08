@@ -6,6 +6,7 @@ yomi: こうべ
 region: hyogo
 order: 2
 kids: 
+公式サイト: https://www.feel-kobe.jp/
 ---
 
 ## 主な見どころ

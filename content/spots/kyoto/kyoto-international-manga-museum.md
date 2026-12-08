@@ -7,6 +7,7 @@ region: kyoto
 おすすめ: はい
 order: 21
 kids: 若者・家族
+公式サイト: https://www.kyotomm.jp/
 ---
 
 ## 主な見どころ

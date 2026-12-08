@@ -6,6 +6,7 @@ yomi: わかやまじょう
 region: wakayama
 order: 3
 kids: 
+公式サイト: https://wakayamajo.jp/
 ---
 
 ## 主な見どころ

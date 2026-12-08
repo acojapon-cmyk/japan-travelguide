@@ -6,6 +6,7 @@ yomi: ばんぱくきねんこうえん・たいようのとう
 region: osaka
 order: 9
 kids: 
+公式サイト: https://www.expo70-park.jp/
 ---
 
 ## 主な見どころ

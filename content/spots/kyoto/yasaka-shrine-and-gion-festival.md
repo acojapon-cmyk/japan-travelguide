@@ -6,6 +6,7 @@ yomi: やさかじんじゃ・ぎおんまつり
 region: kyoto
 order: 9
 kids: 
+公式サイト: https://www.yasaka-jinja.or.jp/
 ---
 
 ## 主な見どころ

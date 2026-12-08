@@ -6,6 +6,7 @@ yomi: にしじんおりかいかん
 region: kyoto
 order: 40
 kids: 家族
+公式サイト: https://www.nishijin.or.jp/
 ---
 
 ## 主な見どころ

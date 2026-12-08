@@ -7,6 +7,7 @@ region: kyoto
 おすすめ: はい
 order: 7
 kids: 
+公式サイト: https://www.tenryuji.com/
 ---
 
 ## 主な見どころ

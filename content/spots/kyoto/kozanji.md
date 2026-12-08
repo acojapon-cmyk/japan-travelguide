@@ -6,6 +6,7 @@ yomi: こうさんじ
 region: kyoto
 order: 33
 kids: 
+公式サイト: https://kosanji.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: しんせかい・つうてんかく
 region: osaka
 order: 16
 kids: 若者・家族
+公式サイト: https://www.tsutenkaku.co.jp/
 ---
 
 ## 主な見どころ
