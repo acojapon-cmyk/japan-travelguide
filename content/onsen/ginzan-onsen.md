@@ -4,6 +4,7 @@ name_en: Ginzan Onsen (Yamagata)
 name_es: Onsen de Ginzan (Yamagata)
 prefectures: 山形県
 order: 7
+公式サイト: https://www.ginzanonsen.jp/
 ---
 
 ## 主な見どころ

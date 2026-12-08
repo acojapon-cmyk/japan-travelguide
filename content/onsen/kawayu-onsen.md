@@ -4,6 +4,7 @@ name_en: Kawayu Onsen & Mount Iō (Hokkaidō)
 name_es: Kawayu Onsen y monte Iō (Hokkaidō)
 prefectures: 北海道
 order: 3.7
+公式サイト: https://www.kawayu-onsen.com/
 ---
 
 ## 主な見どころ

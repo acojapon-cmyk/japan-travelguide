@@ -4,6 +4,7 @@ name_en: Dōgo Onsen (Matsuyama, Ehime)
 name_es: Onsen de Dōgo (Matsuyama, Ehime)
 prefectures: 愛媛県
 order: 28
+公式サイト: https://dogo.jp/
 ---
 
 ## 主な見どころ

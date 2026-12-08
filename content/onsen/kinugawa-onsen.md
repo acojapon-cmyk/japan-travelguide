@@ -4,6 +4,7 @@ name_en: Kinugawa Onsen (Tochigi)
 name_es: Onsen de Kinugawa (Tochigi)
 prefectures: 栃木県
 order: 10
+公式サイト: https://www.nikko-kankou.org/
 ---
 
 ## 主な見どころ

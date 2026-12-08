@@ -4,6 +4,7 @@ name_en: Hakone-Yumoto & Hakone Hot Springs
 name_es: Hakone-Yumoto y los baños termales de Hakone
 prefectures: 神奈川県
 order: 14
+公式サイト: https://www.hakone.or.jp/
 ---
 
 ## 主な見どころ

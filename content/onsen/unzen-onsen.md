@@ -4,6 +4,7 @@ name_en: Unzen Onsen (Nagasaki)
 name_es: Onsen de Unzen (Nagasaki)
 prefectures: 長崎県
 order: 30
+公式サイト: https://www.unzen.org/
 ---
 
 ## 主な見どころ

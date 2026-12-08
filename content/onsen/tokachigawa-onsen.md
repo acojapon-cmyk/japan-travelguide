@@ -4,6 +4,7 @@ name_en: Tokachigawa Onsen (Hokkaidō)
 name_es: Onsen de Tokachigawa (Hokkaidō)
 prefectures: 北海道
 order: 3.3
+公式サイト: https://www.tokachigawa.net/
 ---
 
 ## 主な見どころ

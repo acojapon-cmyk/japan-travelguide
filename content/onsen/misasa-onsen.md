@@ -4,6 +4,7 @@ name_en: Misasa Onsen (Tottori)
 name_es: Onsen de Misasa (Tottori)
 prefectures: 鳥取県
 order: 26.8
+公式サイト: https://www.misasaonsen.jp/
 ---
 
 ## 主な見どころ

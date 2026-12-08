@@ -4,6 +4,7 @@ name_en: Sukayu Onsen (Aomori)
 name_es: Onsen de Sukayu (Aomori)
 prefectures: 青森県
 order: 4
+公式サイト: https://sukayu.jp/
 ---
 
 ## 主な見どころ

@@ -4,6 +4,7 @@ name_en: Awara Onsen (Fukui)
 name_es: Awara Onsen (Fukui)
 prefectures: 福井県
 order: 17.5
+公式サイト: https://awara.info/
 ---
 
 ## 主な見どころ

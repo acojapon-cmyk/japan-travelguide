@@ -4,6 +4,7 @@ name_en: Atami Onsen (Shizuoka)
 name_es: Onsen de Atami (Shizuoka)
 prefectures: 静岡県
 order: 22
+公式サイト: https://www.ataminews.gr.jp/
 ---
 
 ## 主な見どころ

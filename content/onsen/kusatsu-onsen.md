@@ -4,6 +4,7 @@ name_en: Kusatsu Onsen (Gunma)
 name_es: Onsen de Kusatsu (Gunma)
 prefectures: 群馬県
 order: 13
+公式サイト: https://www.kusatsu-onsen.ne.jp/
 ---
 
 ## 主な見どころ

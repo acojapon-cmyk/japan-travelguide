@@ -4,6 +4,7 @@ name_en: Ikaho Onsen & the stone-step street (Gunma)
 name_es: Ikaho Onsen y la calle de los escalones de piedra (Gunma)
 prefectures: 群馬県
 order: 12
+公式サイト: https://www.ikaho-kankou.com/
 ---
 
 ## 主な見どころ

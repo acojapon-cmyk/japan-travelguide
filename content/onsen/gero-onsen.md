@@ -4,6 +4,7 @@ name_en: Gero Onsen (Gifu)
 name_es: Onsen de Gero (Gifu)
 prefectures: 岐阜県
 order: 20
+公式サイト: https://www.gero-spa.com/
 ---
 
 ## 主な見どころ

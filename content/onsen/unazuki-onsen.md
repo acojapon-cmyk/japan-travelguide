@@ -4,6 +4,7 @@ name_en: Unazuki Onsen & Kurobe Gorge (Toyama)
 name_es: Unazuki Onsen y desfiladero de Kurobe (Toyama)
 prefectures: 富山県
 order: 15.5
+公式サイト: https://www.unazuki-onsen.com/
 ---
 
 ## 主な見どころ

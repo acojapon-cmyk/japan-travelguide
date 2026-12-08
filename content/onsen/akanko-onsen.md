@@ -4,6 +4,7 @@ name_en: Akanko Onsen (Hokkaidō)
 name_es: Onsen del lago Akan (Hokkaidō)
 prefectures: 北海道
 order: 3.5
+公式サイト: https://www.lake-akan.com/
 ---
 
 ## 主な見どころ

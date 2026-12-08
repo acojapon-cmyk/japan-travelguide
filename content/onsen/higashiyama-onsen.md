@@ -4,6 +4,7 @@ name_en: Higashiyama Onsen (Aizu, Fukushima)
 name_es: Onsen de Higashiyama (Aizu, Fukushima)
 prefectures: 福島県
 order: 9
+公式サイト: https://www.aizu-higashiyama.com/
 ---
 
 ## 主な見どころ

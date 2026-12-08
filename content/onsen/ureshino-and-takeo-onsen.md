@@ -4,6 +4,7 @@ name_en: Ureshino Onsen & Takeo Onsen
 name_es: Onsen de Ureshino y de Takeo
 prefectures: 佐賀県
 order: 29
+公式サイト: https://www.takeo-kk.net/
 ---
 
 ## 主な見どころ

@@ -219,6 +219,8 @@ function readIntro(file) {
 }
 const onsen = readItems('content/onsen');
 for (const o of onsen) o.prefs = prefIds(o.file, o.meta.prefectures);
+for (const o of onsen) for (const u of String(o.meta['公式サイト'] || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean))
+  if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(o.file)}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`);
 const foodAreas = (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: readItems(`content/food/${a.key}`) }));
 // 名物料理は地域の中を都道府県順（北から南、JISコード順）に並べる。各ファイルの「prefecture: 大阪」で県を指定（無ければ地域の最後）。同じ県の中は order 順
 for (const a of foodAreas) {
@@ -823,6 +825,7 @@ ${onsenGroups.map(g => `<section><h2 class="withmap"><img src="../assets/maps/fo
     const prev = onsen[i - 1], next = onsen[i + 1];
     write(`onsen/${o.slug}/index.html`, layout({ depth: 2, title: `${o.name.ja} | ${o.name.en} | ${o.name.es}`, desc: plain(o.topics.hist?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../">${esc(title.ja)}</a></nav>
 <div class="head"><img class="minimap" src="../../assets/maps/zoom-onsen-${o.slug}.svg" alt="" width="120" height="120"><h1>${t3(o.name)}</h1></div>
+${officialLinks(o)}
 ${topicSection(T.sights, o.topics.sights)}${topicSection(T.hist, o.topics.hist)}${topicSection(T.pts, o.topics.pts)}${extraSections(o.extra)}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>` }));
   });

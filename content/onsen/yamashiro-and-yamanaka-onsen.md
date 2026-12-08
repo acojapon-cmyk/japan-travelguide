@@ -4,6 +4,7 @@ name_en: Yamashiro & Yamanaka Onsen (Kaga, Ishikawa)
 name_es: Onsen de Yamashiro y Yamanaka (Kaga, Ishikawa)
 prefectures: 石川県
 order: 16
+公式サイト: https://www.tabimati.net/
 ---
 
 ## 主な見どころ

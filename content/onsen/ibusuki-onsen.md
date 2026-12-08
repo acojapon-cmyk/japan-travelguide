@@ -4,6 +4,7 @@ name_en: Ibusuki Onsen & sand baths (Kagoshima)
 name_es: Onsen de Ibusuki y baños de arena (Kagoshima)
 prefectures: 鹿児島県
 order: 34
+公式サイト: https://www.ibusuki.or.jp/
 ---
 
 ## 主な見どころ

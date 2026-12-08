@@ -4,6 +4,7 @@ name_en: Itō Onsen (Shizuoka)
 name_es: Onsen de Itō (Shizuoka)
 prefectures: 静岡県
 order: 21
+公式サイト: https://itospa.com/
 ---
 
 ## 主な見どころ

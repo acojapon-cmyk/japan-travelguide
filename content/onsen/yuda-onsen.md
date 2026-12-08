@@ -4,6 +4,7 @@ name_en: Yuda Onsen (Yamaguchi)
 name_es: Onsen de Yuda (Yamaguchi)
 prefectures: 山口県
 order: 27.5
+公式サイト: https://yudaonsen.com/
 ---
 
 ## 主な見どころ

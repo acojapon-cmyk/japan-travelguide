@@ -4,6 +4,7 @@ name_en: Nozawa Onsen (Nagano)
 name_es: Onsen de Nozawa (Nagano)
 prefectures: 長野県
 order: 18
+公式サイト: https://nozawakanko.jp/
 ---
 
 ## 主な見どころ

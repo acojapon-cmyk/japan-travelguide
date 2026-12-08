@@ -4,6 +4,7 @@ name_en: Jōzankei Onsen (Hokkaido)
 name_es: Onsen de Jōzankei (Hokkaido)
 prefectures: 北海道
 order: 1
+公式サイト: https://jozankei.jp/
 ---
 
 ## 主な見どころ

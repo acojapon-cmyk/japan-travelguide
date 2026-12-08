@@ -4,6 +4,7 @@ name_en: Arima Onsen (Hyōgo)
 name_es: Onsen de Arima (Hyōgo)
 prefectures: 兵庫県
 order: 25
+公式サイト: https://www.arima-onsen.com/
 ---
 
 ## 主な見どころ

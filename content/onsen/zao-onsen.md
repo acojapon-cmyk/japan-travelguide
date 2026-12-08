@@ -4,6 +4,7 @@ name_en: Zaō Onsen (Yamagata)
 name_es: Onsen de Zaō (Yamagata)
 prefectures: 山形県
 order: 8
+公式サイト: https://zaomountainresort.com/
 ---
 
 ## 主な見どころ

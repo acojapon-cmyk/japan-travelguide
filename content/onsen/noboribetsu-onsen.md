@@ -4,6 +4,7 @@ name_en: Noboribetsu Onsen (Hokkaido)
 name_es: Onsen de Noboribetsu (Hokkaido)
 prefectures: 北海道
 order: 3
+公式サイト: https://noboribetsu-spa.jp/
 ---
 
 ## 主な見どころ
