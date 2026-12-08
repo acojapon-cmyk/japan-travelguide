@@ -6,6 +6,7 @@ yomi: はまなこ
 region: shizuoka
 order: 15
 kids: 子ども・家族
+公式サイト: https://www.kanzanji.gr.jp/
 ---
 
 ## 主な見どころ

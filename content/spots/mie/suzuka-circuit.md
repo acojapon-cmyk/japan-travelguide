@@ -6,6 +6,7 @@ yomi: すずかさーきっと
 region: mie
 order: 17
 kids: 若者
+公式サイト: https://www.suzukacircuit.jp/
 ---
 
 ## 主な見どころ

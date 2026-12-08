@@ -6,6 +6,7 @@ yomi: りにあ・てつどうかん
 region: aichi
 order: 7
 kids: 子ども・若者
+公式サイト: https://museum.jr-central.co.jp/
 ---
 
 ## 主な見どころ

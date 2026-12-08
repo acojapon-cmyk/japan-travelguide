@@ -6,6 +6,7 @@ yomi: とば・みきもとしんじゅしま
 region: mie
 order: 14
 kids: 
+公式サイト: https://www.mikimoto-pearl-island.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: りょうたんじ
 region: shizuoka
 order: 18
 kids: 
+公式サイト: https://www.ryotanji.com/
 ---
 
 ## 主な見どころ

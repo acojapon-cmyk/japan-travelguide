@@ -6,6 +6,7 @@ yomi: ふじさん
 region: shizuoka
 order: 1
 kids: 若者
+公式サイト: https://www.fujisan-climb.jp/
 ---
 
 ## 主な見どころ

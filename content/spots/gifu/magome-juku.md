@@ -6,6 +6,7 @@ yomi: まごめじゅく
 region: gifu
 order: 7
 kids: 
+公式サイト: https://kiso-magome.com/
 ---
 
 ## 主な見どころ

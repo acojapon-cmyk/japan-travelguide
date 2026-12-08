@@ -6,6 +6,7 @@ yomi: とこなめやきものさんぽみち
 region: aichi
 order: 12
 kids: 
+公式サイト: https://www.tokoname-kankou.net/
 ---
 
 ## 主な見どころ

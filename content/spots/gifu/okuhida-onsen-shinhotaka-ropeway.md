@@ -6,6 +6,7 @@ yomi: おくひだおんせんごう
 region: gifu
 order: 6
 kids: 家族
+公式サイト: https://shinhotaka-ropeway.jp/
 ---
 
 ## 主な見どころ

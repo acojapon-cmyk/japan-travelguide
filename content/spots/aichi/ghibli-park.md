@@ -6,6 +6,7 @@ yomi: じぶりぱーく
 region: aichi
 order: 6
 kids: 子ども・若者
+公式サイト: https://ghibli-park.jp/
 ---
 
 ## 主な見どころ

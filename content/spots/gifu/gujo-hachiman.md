@@ -6,6 +6,7 @@ yomi: ぐじょうはちまん
 region: gifu
 order: 9
 kids: 
+公式サイト: https://www.gujohachiman.com/
 ---
 
 ## 主な見どころ

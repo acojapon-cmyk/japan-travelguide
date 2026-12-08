@@ -6,6 +6,7 @@ yomi: くまのこどう
 region: tokai
 order: 15
 kids: 
+公式サイト: https://www.hongu.jp/
 ---
 
 ## 主な見どころ

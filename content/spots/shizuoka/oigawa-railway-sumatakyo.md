@@ -6,6 +6,7 @@ yomi: おおいがわてつどう
 region: shizuoka
 order: 11
 kids: 子ども・家族
+公式サイト: https://oigawa-railway.co.jp/
 ---
 
 ## 主な見どころ

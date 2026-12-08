@@ -6,6 +6,7 @@ yomi: すずきれきしかん
 region: shizuoka
 order: 19
 kids: 子ども・家族
+公式サイト: https://www.suzuki-rekishikan.jp/
 ---
 
 ## 主な見どころ

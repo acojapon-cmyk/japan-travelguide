@@ -6,6 +6,7 @@ yomi: なごやこうすいぞくかん
 region: aichi
 order: 15
 kids: 子ども・家族
+公式サイト: https://nagoyaaqua.jp/
 ---
 
 ## 主な見どころ

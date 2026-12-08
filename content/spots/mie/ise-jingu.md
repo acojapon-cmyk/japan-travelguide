@@ -6,6 +6,7 @@ yomi: いせじんぐう
 region: mie
 order: 12
 kids: 
+公式サイト: https://www.isejingu.or.jp/
 ---
 
 ## 主な見どころ
