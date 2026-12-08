@@ -6,6 +6,7 @@ yomi: うれしのおんせん・たけおおんせん
 region: saga
 order: 4
 kids: 
+公式サイト: https://www.takeo-kk.net/
 ---
 
 ## 主な見どころ

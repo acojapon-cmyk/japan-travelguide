@@ -6,6 +6,7 @@ yomi: しゅぜんじおんせん
 region: hakone-izu
 order: 9
 kids: 
+公式サイト: https://shuzenji-kankou.com/
 ---
 
 ## 主な見どころ

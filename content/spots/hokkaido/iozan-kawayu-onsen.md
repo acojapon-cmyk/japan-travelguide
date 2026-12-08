@@ -6,6 +6,7 @@ yomi: いおうざん
 region: hokkaido
 order: 25
 kids: 家族
+公式サイト: https://www.kawayu-onsen.com/
 ---
 
 ## 主な見どころ
