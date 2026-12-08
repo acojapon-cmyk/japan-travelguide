@@ -5,6 +5,7 @@ name_es: Gran Buda de Kamakura (Kōtoku-in)
 yomi: かまくらだいぶつ
 region: yokohama
 エリア: 鎌倉
+寺社: はい
 order: 11
 kids: 子ども・家族
 ---

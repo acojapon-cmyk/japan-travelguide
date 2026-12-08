@@ -148,7 +148,7 @@ const isShrineTemple = s => {
   const v = String(s.meta['寺社'] || '').trim();
   if (/^(はい|yes|true|○|◯)$/i.test(v)) return true;
   if (/^(いいえ|no|false|×)$/i.test(v)) return false;
-  const base = s.name.ja.replace(/\s*[（(][^（）()]*[）)]\s*$/, '').trim();
+  const base = (s.baseJa || s.name.ja).replace(/\s*[（(][^（）()]*[）)]\s*$/, '').trim();
   return SHRINE_TEMPLE_END.test(base) || SHRINE_TEMPLE_END.test(base.split('・')[0].trim());
 };
 // エリア（市町村）別: 地域の front matter に「エリア: 横浜 / Yokohama, 川崎 / Kawasaki, 鎌倉 / Kamakura」のように
@@ -167,6 +167,7 @@ for (const r of regions) {
     if (a && i < 0) errors.push(`${rel(s.file)}: エリア「${a}」は地域ファイル content/regions/${r.key}.md の「エリア:」にありません（${r.spotAreas.map(x => x.ja).join('、')}）。`);
     s.areaIdx = i < 0 ? r.spotAreas.length : i;
     s.area = r.spotAreas[i] || null;
+    s.baseJa = s.name.ja;
     if (!s.area) continue;
     for (const [k, open, close] of [['ja', '（', '）'], ['en', ' (', ')'], ['es', ' (', ')']]) {
       const n = s.name[k] || '';
@@ -177,8 +178,15 @@ for (const r of regions) {
   }
 }
 for (const r of regions) {
-  const templesFirst = /^(はい|yes|true|○|◯)$/i.test(String(r.meta['寺社を先に'] || r.meta.temples_first || '').trim());
-  r.spots.sort((a, b) => (a.areaIdx - b.areaIdx) || (templesFirst ? isShrineTemple(b) - isShrineTemple(a) : 0)
+  // 「寺社を先に: はい」は地域全体。エリアがある地域では「寺社を先に: 鎌倉, 川崎」のようにエリア名を書くと、そのエリアだけ
+  // 寺院・神社を「〇〇の寺院・神社」の小見出しでまとめ、残りを「〇〇のその他の見どころ」にする
+  const tfv = String(r.meta['寺社を先に'] || r.meta.temples_first || '').trim();
+  const tfAll = /^(はい|yes|true|○|◯)$/i.test(tfv);
+  const tfAreas = tfAll ? [] : tfv.split(/[,、，]/).map(x => x.trim()).filter(Boolean);
+  for (const x of tfAreas) if (!r.spotAreas.some(a => a.ja === x)) errors.push(`${rel(r.file)}: 「寺社を先に」のエリア「${x}」が「エリア:」にありません。`);
+  r.templeAreas = tfAreas;
+  for (const s of r.spots) s.templeGroup = (tfAll || (s.area && tfAreas.includes(s.area.ja))) && isShrineTemple(s);
+  r.spots.sort((a, b) => (a.areaIdx - b.areaIdx) || (b.templeGroup - a.templeGroup)
     || jaCollator.compare(yomiKey(a), yomiKey(b)) || a.slug.localeCompare(b.slug));
 }
 
@@ -658,7 +666,15 @@ function spotListByArea(r, list, up) {
   for (let i = 0; i <= r.spotAreas.length; i++) {
     const g = list.filter(s => s.areaIdx === i);
     if (!g.length) continue;
-    out.push(`<h3 class="spotarea">${t3((a => a.es === a.en ? { ja: a.ja, en: a.en } : a)(r.spotAreas[i] || OTHER_AREA))}<span class="n">${g.length}</span></h3><ul class="spots">${g.map(s => spotItem(s, up)).join('')}</ul>`);
+    const area = r.spotAreas[i] || OTHER_AREA;
+    let inner = `<ul class="spots">${g.map(s => spotItem(s, up)).join('')}</ul>`;
+    if (r.spotAreas[i] && r.templeAreas.includes(area.ja)) {
+      const tg = g.filter(s => s.templeGroup), og = g.filter(s => !s.templeGroup);
+      const sub = (label, list) => list.length ? `<h4 class="spotsub">${t3(label)}<span class="n">${list.length}</span></h4><ul class="spots">${list.map(s => spotItem(s, up)).join('')}</ul>` : '';
+      inner = sub({ ja: `${area.ja}の寺院・神社`, en: `Temples & shrines of ${area.en}`, es: `Templos y santuarios de ${area.es}` }, tg)
+        + sub({ ja: `${area.ja}のその他の見どころ`, en: `Other sights in ${area.en}`, es: `Otros lugares de ${area.es}` }, og);
+    }
+    out.push(`<h3 class="spotarea">${t3((a => a.es === a.en ? { ja: a.ja, en: a.en } : a)(area))}<span class="n">${g.length}</span></h3>${inner}`);
   }
   return out.join('');
 }
