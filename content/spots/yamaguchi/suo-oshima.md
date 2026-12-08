@@ -7,6 +7,7 @@ region: yamaguchi
 order: 13
 kids: 家族
 island: はい
+公式サイト: https://www.suo-oshima-kanko.net/
 ---
 
 ## 主な見どころ

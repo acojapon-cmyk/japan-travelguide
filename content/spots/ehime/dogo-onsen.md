@@ -6,6 +6,7 @@ yomi: どうごおんせん
 region: ehime
 order: 1
 kids: 
+公式サイト: https://dogo.jp/
 ---
 
 ## 主な見どころ

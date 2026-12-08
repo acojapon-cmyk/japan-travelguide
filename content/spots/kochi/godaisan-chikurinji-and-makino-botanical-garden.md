@@ -6,6 +6,7 @@ yomi: ごだいさん
 region: kochi
 order: 4
 kids: 家族
+公式サイト: https://www.makino.or.jp/
 ---
 
 ## 主な見どころ

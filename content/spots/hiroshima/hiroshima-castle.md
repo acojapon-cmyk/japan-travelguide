@@ -6,6 +6,7 @@ yomi: ひろしまじょう
 region: hiroshima
 order: 2
 kids: 家族
+公式サイト: https://hiroshimacastle.jp/
 ---
 
 ## 主な見どころ

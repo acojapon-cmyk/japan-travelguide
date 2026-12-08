@@ -6,6 +6,7 @@ yomi: まつえじょう
 region: shimane
 order: 2
 kids: 家族
+公式サイト: https://www.matsue-castle.jp/
 ---
 
 ## 主な見どころ

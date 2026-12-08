@@ -6,6 +6,7 @@ yomi: いずもたいしゃ
 region: shimane
 order: 1
 kids: 
+公式サイト: https://izumooyashiro.or.jp/
 ---
 
 ## 主な見どころ

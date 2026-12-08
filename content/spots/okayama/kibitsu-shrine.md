@@ -6,6 +6,7 @@ yomi: きびつじんじゃときびじ
 region: okayama
 order: 3
 kids: 家族
+公式サイト: https://www.kibitujinja.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: いやかずらはし
 region: tokushima
 order: 4
 kids: 
+公式サイト: https://miyoshi-tourism.jp/
 ---
 
 ## 主な見どころ

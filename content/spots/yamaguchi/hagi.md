@@ -6,6 +6,7 @@ yomi: はぎ
 region: yamaguchi
 order: 6
 kids: 
+公式サイト: https://www.hagishi.com/
 ---
 
 ## 主な見どころ

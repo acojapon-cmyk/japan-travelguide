@@ -6,6 +6,7 @@ yomi: あんぱんまんみゅーじあむ
 region: kochi
 order: 6
 kids: 子ども
+公式サイト: https://www.anpanman-museum.net/
 ---
 
 ## 主な見どころ

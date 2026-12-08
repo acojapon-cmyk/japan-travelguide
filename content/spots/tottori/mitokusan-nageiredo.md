@@ -6,6 +6,7 @@ yomi: みとくさんさんぶつじ なげいれどう
 region: tottori
 order: 7
 kids: 若者
+公式サイト: https://www.mitokusan.jp/
 ---
 
 ## 主な見どころ

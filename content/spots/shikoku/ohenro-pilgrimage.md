@@ -6,6 +6,7 @@ yomi: おへんろ
 region: shikoku
 order: 1
 kids: 
+公式サイト: https://www.88shikokuhenro.jp/
 ---
 
 ## 主な見どころ

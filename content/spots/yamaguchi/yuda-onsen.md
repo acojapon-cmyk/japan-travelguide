@@ -6,6 +6,7 @@ yomi: ゆだおんせん
 region: yamaguchi
 order: 5
 kids: 
+公式サイト: https://yudaonsen.com/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: kagawa
 order: 5
 kids: 
 island: はい
+公式サイト: https://benesse-artsite.jp/
 ---
 
 ## 主な見どころ

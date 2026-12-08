@@ -6,6 +6,7 @@ yomi: いわみぎんざん
 region: shimane
 order: 7
 kids: 
+公式サイト: https://ginzan.city.ohda.lg.jp/
 ---
 
 ## 主な見どころ

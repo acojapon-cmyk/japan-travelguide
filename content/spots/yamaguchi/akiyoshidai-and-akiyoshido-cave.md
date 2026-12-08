@@ -6,6 +6,7 @@ yomi: あきよしだい・あきよしどう
 region: yamaguchi
 order: 7
 kids: 家族
+公式サイト: https://karusuto.com/
 ---
 
 ## 主な見どころ
