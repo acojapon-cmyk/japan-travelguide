@@ -6,6 +6,7 @@ yomi: にんじゃでら
 region: ishikawa
 order: 8
 kids: 子ども・若者
+公式サイト: https://www.myouryuji.or.jp/
 ---
 
 ## 主な見どころ

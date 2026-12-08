@@ -6,6 +6,7 @@ yomi: けんろくえん
 region: ishikawa
 order: 5
 kids: 家族
+公式サイト: https://shiro-niwa.pref.ishikawa.lg.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: おやまじんじゃ
 region: ishikawa
 order: 11
 kids: 
+公式サイト: https://www.oyama-jinja.or.jp/
 ---
 
 ## 主な見どころ

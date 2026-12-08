@@ -6,6 +6,7 @@ yomi: たかおか
 region: toyama
 order: 5
 kids: 
+公式サイト: https://www.zuiryuji.jp/
 ---
 
 ## 主な見どころ

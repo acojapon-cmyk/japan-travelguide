@@ -6,6 +6,7 @@ yomi: おうみちょういちば
 region: ishikawa
 order: 9
 kids: 家族
+公式サイト: https://ohmicho-ichiba.com/
 ---
 
 ## 主な見どころ

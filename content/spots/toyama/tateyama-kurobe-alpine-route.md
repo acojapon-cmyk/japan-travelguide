@@ -6,6 +6,7 @@ yomi: たてやまくろべあるぺんるーと
 region: toyama
 order: 4
 kids: 
+公式サイト: https://www.alpen-route.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: かなざわ
 region: ishikawa
 order: 1
 kids: 
+公式サイト: https://www.kanazawa-kankoukyoukai.or.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: とやましがらすびじゅつかん
 region: toyama
 order: 4
 kids: 家族
+公式サイト: https://toyama-glass-art-museum.jp/
 ---
 
 ## 主な見どころ

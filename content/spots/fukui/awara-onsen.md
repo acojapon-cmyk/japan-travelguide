@@ -6,6 +6,7 @@ yomi: あわらおんせん
 region: fukui
 order: 10
 kids: 家族
+公式サイト: https://awara.info/
 ---
 
 ## 主な見どころ
