@@ -7,6 +7,7 @@ region: okinawa
 order: 12
 kids: 家族
 island: はい
+公式サイト: https://www.vill.zamami.okinawa.jp/, https://www.vill.tokashiki.okinawa.jp/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: niigata
 order: 7
 kids: 家族
 island: はい
+公式サイト: https://www.vill.awashimaura.lg.jp/
 ---
 
 ## 主な見どころ

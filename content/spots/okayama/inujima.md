@@ -7,6 +7,7 @@ region: okayama
 order: 8
 kids: 若者
 island: はい
+公式サイト: https://benesse-artsite.jp/art/seirensho.html
 ---
 
 ## 主な見どころ
