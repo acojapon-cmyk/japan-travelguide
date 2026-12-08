@@ -1,7 +1,7 @@
 ---
-title_ja: 仏教用語と仏教から生まれた言葉
-title_en: Buddhist Terms and Everyday Words from Buddhism
-title_es: Términos budistas y palabras cotidianas de origen budista
+title_ja: 仏教用語と派生語
+title_en: Buddhist Terms and Derived Words
+title_es: Términos budistas y palabras derivadas
 intro_ja: 仏教は6世紀に日本に伝わり、お経やお坊さんの言葉を通して、たくさんの言葉が日本語に入りました。「挨拶」「我慢」「玄関」など、ふだん何気なく使っている言葉にも、もとは仏教の言葉だったものが多くあります。語源には諸説あるものもあります。
 intro_en: Buddhism reached Japan in the 6th century, and through sutras and the words of monks many terms entered Japanese. Many everyday words, such as aisatsu (greeting), gaman (patience) and genkan (entrance hall), were originally Buddhist terms. Some etymologies have more than one theory.
 intro_es: El budismo llegó a Japón en el siglo VI y, a través de los sutras y las palabras de los monjes, muchos términos entraron en el japonés. Muchas palabras cotidianas, como aisatsu (saludo), gaman (aguante) o genkan (recibidor), eran originalmente términos budistas. Algunas etimologías tienen más de una teoría.

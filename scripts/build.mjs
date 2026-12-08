@@ -325,7 +325,7 @@ function readReligion(file) {
 }
 const religion = readReligion(path.join(ROOT, 'content/religion/religions.md'));
 
-// ---------- 仏教用語と仏教から生まれた言葉 ----------
+// ---------- 仏教用語と派生語 ----------
 // content/religion/buddhist-words.md を読み込む（書き方はファイル先頭の説明を参照）
 function readBuddhistWords(file) {
   if (!fs.existsSync(file)) return null;
@@ -353,7 +353,7 @@ function readBuddhistWords(file) {
       else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（グループ: 説明/リンク、言葉: 読み/原語/意味/もとの意味/今の意味/例/リンク）。`);
     }
   });
-  return { title: { ja: meta.title_ja || '仏教用語と仏教から生まれた言葉', en: meta.title_en || 'Buddhist Terms and Everyday Words from Buddhism', es: meta.title_es || 'Términos budistas y palabras cotidianas de origen budista' }, intro: { ja: meta.intro_ja, en: meta.intro_en, es: meta.intro_es }, groups };
+  return { title: { ja: meta.title_ja || '仏教用語と派生語', en: meta.title_en || 'Buddhist Terms and Derived Words', es: meta.title_es || 'Términos budistas y palabras derivadas' }, intro: { ja: meta.intro_ja, en: meta.intro_en, es: meta.intro_es }, groups };
 }
 const bwords = readBuddhistWords(path.join(ROOT, 'content/religion/buddhist-words.md'));
 
@@ -893,7 +893,7 @@ ${groups}` }));
 }
 
 
-// 仏教用語と仏教から生まれた言葉のページ
+// 仏教用語と派生語のページ
 if (bwords) {
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
   write('assets/maps/bwords.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M32 10 C 26 18, 26 26, 32 32 C 38 26, 38 18, 32 10z" fill="#e57373"/><path d="M32 32 C 24 30, 16 24, 12 18 C 20 18, 28 24, 32 32z" fill="#f48fb1"/><path d="M32 32 C 40 30, 48 24, 52 18 C 44 18, 36 24, 32 32z" fill="#f48fb1"/><path d="M14 36 h36 a4 4 0 0 1 0 0 v16 a3 3 0 0 1 -3 3 h-30 a3 3 0 0 1 -3 -3z" fill="#7b5e3b"/><text x="32" y="51" font-size="14" text-anchor="middle" fill="#fff" font-family="serif" font-weight="bold">あ A</text></svg>');
