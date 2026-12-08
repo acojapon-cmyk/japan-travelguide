@@ -5,6 +5,7 @@ name_es: Torre de Tokio
 yomi: とうきょうたわー
 region: tokyo
 order: 8
+公式サイト: https://www.tokyotower.co.jp/
 kids: 
 ---
 

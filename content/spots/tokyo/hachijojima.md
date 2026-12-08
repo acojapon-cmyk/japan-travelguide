@@ -5,6 +5,7 @@ name_es: Isla Hachijōjima (Tokio)
 yomi: はちじょうじま
 region: tokyo
 order: 35
+公式サイト: https://www.hachijo.gr.jp/
 kids: 家族
 island: はい
 ---

@@ -5,6 +5,7 @@ name_es: Tokyo Skytree
 yomi: とうきょうすかいつりー
 region: tokyo
 order: 28
+公式サイト: https://www.tokyo-skytree.jp/
 kids: 子ども・若者
 ---
 

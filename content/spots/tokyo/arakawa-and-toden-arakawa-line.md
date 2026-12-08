@@ -5,6 +5,7 @@ name_es: Arakawa y la línea Toden Arakawa (Tokyo Sakura Tram)
 yomi: あらかわ・とでんあらかわせん
 region: tokyo
 order: 26
+公式サイト: https://www.kotsu.metro.tokyo.jp/toden/
 kids: 
 ---
 

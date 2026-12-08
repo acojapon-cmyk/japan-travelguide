@@ -5,6 +5,7 @@ name_es: Mercado exterior de Tsukiji
 yomi: つきじじょうがいいちば
 region: tokyo
 order: 4
+公式サイト: http://www.tsukiji.or.jp/
 kids: 
 ---
 

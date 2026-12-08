@@ -5,6 +5,7 @@ name_es: Ryōgoku (sumo)
 yomi: りょうごく
 region: tokyo
 order: 14
+公式サイト: https://kokugikan.sumo.or.jp/
 kids: 
 ---
 

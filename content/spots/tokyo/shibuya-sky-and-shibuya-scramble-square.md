@@ -5,6 +5,7 @@ name_es: Shibuya Sky y Shibuya Scramble Square
 yomi: しぶやすかい・しぶやすくらんぶるすくえあ
 region: tokyo
 order: 15
+公式サイト: https://www.shibuya-scramble-square.com/sky/
 kids: 
 ---
 

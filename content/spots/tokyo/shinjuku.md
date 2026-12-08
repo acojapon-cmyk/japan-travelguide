@@ -5,6 +5,7 @@ name_es: Shinjuku (Gobierno Metropolitano, Shinjuku Gyoen, Kabukichō)
 yomi: しんじゅく
 region: tokyo
 order: 10
+公式サイト: https://policies.env.go.jp/national-garden/shinjukugyoen/index.html
 kids: 
 ---
 

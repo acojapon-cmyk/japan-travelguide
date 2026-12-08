@@ -5,6 +5,7 @@ name_es: Kameido Tenjin (Kōtō)
 yomi: かめいどてんじん
 region: tokyo
 order: 22
+公式サイト: https://kameidotenjin-sha.jp/
 kids: 
 ---
 

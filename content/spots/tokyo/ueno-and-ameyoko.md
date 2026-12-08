@@ -5,6 +5,7 @@ name_es: Ueno y Ameyoko
 yomi: うえの・あめよこ
 region: tokyo
 order: 11
+公式サイト: https://www.ameyoko.net/
 kids: 
 ---
 

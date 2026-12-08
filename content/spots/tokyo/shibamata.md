@@ -5,6 +5,7 @@ name_es: Shibamata (Katsushika)
 yomi: しばまた
 region: tokyo
 order: 24
+公式サイト: https://www.taishakuten.com/
 kids: 
 ---
 

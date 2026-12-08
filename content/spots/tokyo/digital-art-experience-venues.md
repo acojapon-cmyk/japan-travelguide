@@ -5,6 +5,7 @@ name_es: Espacios de arte digital (teamLab, etc.)
 yomi: でじたるあーとたいけんしせつ
 region: tokyo
 order: 30
+公式サイト: https://www.teamlab.art/jp/e/planets/, https://www.teamlab.art/jp/e/tokyo/
 kids: 子ども・若者
 ---
 

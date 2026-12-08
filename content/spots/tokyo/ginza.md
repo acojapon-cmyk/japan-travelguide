@@ -5,6 +5,7 @@ name_es: Ginza
 yomi: ぎんざ
 region: tokyo
 order: 12
+公式サイト: https://www.ginza.jp/
 kids: 
 ---
 

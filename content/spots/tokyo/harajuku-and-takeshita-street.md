@@ -5,6 +5,7 @@ name_es: Harajuku y calle Takeshita
 yomi: はらじゅく・たけしたどおり
 region: tokyo
 order: 29
+公式サイト: https://www.takeshita-street.com/
 kids: 若者
 ---
 

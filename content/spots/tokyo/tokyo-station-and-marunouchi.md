@@ -5,6 +5,7 @@ name_es: Estación de Tokio y Marunouchi
 yomi: とうきょうえき・まるのうち
 region: tokyo
 order: 13
+公式サイト: https://www.tokyostationcity.com/, https://www.marunouchi.com/
 kids: 
 ---
 
