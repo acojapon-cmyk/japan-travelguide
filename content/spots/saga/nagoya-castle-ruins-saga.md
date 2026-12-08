@@ -6,6 +6,7 @@ yomi: なごやじょうあと
 region: saga
 order: 8
 kids: 
+公式サイト: https://saga-museum.jp/nagoya/
 ---
 
 ## 主な見どころ

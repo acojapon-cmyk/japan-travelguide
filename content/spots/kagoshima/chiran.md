@@ -6,6 +6,7 @@ yomi: ちらん
 region: kagoshima
 order: 5
 kids: 
+公式サイト: https://www.chiran-tokkou.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: あまのいわとじんじゃ
 region: miyazaki
 order: 8
 kids: 
+公式サイト: https://amanoiwato-jinja.jp/
 ---
 
 ## 主な見どころ

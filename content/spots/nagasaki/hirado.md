@@ -7,6 +7,7 @@ region: nagasaki
 order: 7
 kids: 
 island: はい
+公式サイト: https://www.hirado-net.com/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: okinawa
 order: 9
 kids: 家族
 island: はい
+公式サイト: https://yaeyama.or.jp/
 ---
 
 ## 主な見どころ

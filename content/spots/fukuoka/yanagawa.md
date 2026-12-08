@@ -6,6 +6,7 @@ yomi: やながわのかわくだり
 region: fukuoka
 order: 3
 kids: 
+公式サイト: https://www.yanagawa-net.com/
 ---
 
 ## 主な見どころ

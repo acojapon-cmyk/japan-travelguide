@@ -6,6 +6,7 @@ yomi: ゆふいんおんせん
 region: oita
 order: 2
 kids: 
+公式サイト: https://www.yufuin.gr.jp/
 ---
 
 ## 主な見どころ

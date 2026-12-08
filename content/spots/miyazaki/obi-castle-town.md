@@ -6,6 +6,7 @@ yomi: おびのじょうかまち
 region: miyazaki
 order: 4
 kids: 
+公式サイト: https://www.obijyo.com/
 ---
 
 ## 主な見どころ

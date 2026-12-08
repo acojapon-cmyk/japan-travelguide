@@ -7,6 +7,7 @@ region: kagoshima
 order: 7
 kids: 子ども・若者
 island: はい
+公式サイト: https://fanfun.jaxa.jp/visit/tanegashima/
 ---
 
 ## 主な見どころ

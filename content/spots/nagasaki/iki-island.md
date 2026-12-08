@@ -7,6 +7,7 @@ region: nagasaki
 order: 10
 kids: 
 island: はい
+公式サイト: https://www.ikikankou.com/
 ---
 
 ## 主な見どころ

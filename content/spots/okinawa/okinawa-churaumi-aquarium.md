@@ -6,6 +6,7 @@ yomi: おきなわちゅらうみすいぞくかん
 region: okinawa
 order: 2
 kids: 
+公式サイト: https://churaumi.okinawa/
 ---
 
 ## 主な見どころ

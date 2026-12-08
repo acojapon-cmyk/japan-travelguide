@@ -6,6 +6,7 @@ yomi: かわちふじえん
 region: fukuoka
 order: 12
 kids: 
+公式サイト: https://kawachi-fujien.com/
 ---
 
 ## 主な見どころ

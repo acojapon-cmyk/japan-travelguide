@@ -6,6 +6,7 @@ yomi: よしのがりいせき
 region: saga
 order: 1
 kids: 
+公式サイト: https://www.yoshinogari.jp/
 ---
 
 ## 主な見どころ

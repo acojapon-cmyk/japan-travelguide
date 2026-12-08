@@ -6,6 +6,7 @@ yomi: みはまあめりかんびれっじ
 region: okinawa
 order: 15
 kids: 若者
+公式サイト: https://www.okinawa-americanvillage.com/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: kagoshima
 order: 7
 kids: 家族
 island: はい
+公式サイト: https://www.amami-tourism.org/
 ---
 
 ## 主な見どころ

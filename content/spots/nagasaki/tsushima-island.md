@@ -7,6 +7,7 @@ region: nagasaki
 order: 11
 kids: 
 island: はい
+公式サイト: https://www.tsushima-net.org/
 ---
 
 ## 主な見どころ

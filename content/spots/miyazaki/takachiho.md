@@ -6,6 +6,7 @@ yomi: たかちほきょう・たかちほじんじゃ
 region: miyazaki
 order: 1
 kids: 
+公式サイト: https://www.takachiho-kanko.info/
 ---
 
 ## 主な見どころ

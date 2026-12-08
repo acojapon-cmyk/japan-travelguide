@@ -7,6 +7,7 @@ region: nagasaki
 order: 5
 kids: 
 island: はい
+公式サイト: https://www.gotokanko.jp/
 ---
 
 ## 主な見どころ

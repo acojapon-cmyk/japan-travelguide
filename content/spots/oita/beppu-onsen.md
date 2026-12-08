@@ -6,6 +6,7 @@ yomi: べっぷおんせん
 region: oita
 order: 5
 kids: 
+公式サイト: https://www.city.beppu.oita.jp/sangyou/kankou/
 ---
 
 ## 主な見どころ

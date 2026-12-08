@@ -6,6 +6,7 @@ yomi: ながさきげんばくしりょうかん・へいわこうえん・ば�
 region: nagasaki
 order: 2.5
 kids: 
+公式サイト: https://nabmuseum.jp/
 ---
 
 ## 主な見どころ

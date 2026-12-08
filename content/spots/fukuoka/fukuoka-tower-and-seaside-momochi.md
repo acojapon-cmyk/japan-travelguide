@@ -6,6 +6,7 @@ yomi: ふくおかたわー・しーさいどももち
 region: fukuoka
 order: 6
 kids: 
+公式サイト: https://www.fukuokatower.co.jp/
 ---
 
 ## 主な見どころ

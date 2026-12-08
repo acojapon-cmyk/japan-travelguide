@@ -6,6 +6,7 @@ yomi: にちなんかいがんとさんめっせにちなん
 region: miyazaki
 order: 5
 kids: 家族
+公式サイト: https://www.sun-messe.co.jp/
 ---
 
 ## 主な見どころ

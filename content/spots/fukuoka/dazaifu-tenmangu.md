@@ -6,6 +6,7 @@ yomi: だざいふてんまんぐう
 region: fukuoka
 order: 1
 kids: 
+公式サイト: https://www.dazaifutenmangu.or.jp/
 ---
 
 ## 主な見どころ

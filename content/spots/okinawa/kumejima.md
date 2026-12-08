@@ -7,6 +7,7 @@ region: okinawa
 order: 17
 kids: 若者・家族
 island: はい
+公式サイト: https://www.kanko-kumejima.com/
 ---
 
 ## 主な見どころ
