@@ -4,6 +4,7 @@ name_en: Okuhida Onsen Villages (Gifu)
 name_es: Termas de Okuhida (Gifu)
 prefectures: 岐阜県
 order: 19.5
+公式サイト: https://www.okuhida.or.jp/
 ---
 
 ## 主な見どころ

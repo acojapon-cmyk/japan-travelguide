@@ -6,6 +6,7 @@ yomi: べっしょおんせん
 region: nagano
 order: 19
 kids: 
+公式サイト: https://bessho-spa.jp/
 ---
 
 ## 主な見どころ

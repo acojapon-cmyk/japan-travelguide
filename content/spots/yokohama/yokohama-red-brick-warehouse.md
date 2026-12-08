@@ -7,6 +7,7 @@ region: yokohama
 エリア: 横浜
 order: 3
 kids: 
+公式サイト: https://www.yokohama-akarenga.jp/
 ---
 
 ## 主な見どころ

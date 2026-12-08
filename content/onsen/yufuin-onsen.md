@@ -4,6 +4,7 @@ name_en: Yufuin Onsen (Ōita)
 name_es: Onsen de Yufuin (Ōita)
 prefectures: 大分県
 order: 32
+公式サイト: https://www.yufuin.gr.jp/
 ---
 
 ## 主な見どころ

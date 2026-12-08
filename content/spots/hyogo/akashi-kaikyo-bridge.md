@@ -6,6 +6,7 @@ yomi: あかしかいきょうおおはし
 region: hyogo
 order: 7
 kids: 子ども・家族
+公式サイト: https://www.jb-honshi.co.jp/bridgeworld/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: つまごじゅく・ならいじゅく
 region: nagano
 order: 6
 kids: 
+公式サイト: https://tsumago.jp/
 ---
 
 ## 主な見どころ

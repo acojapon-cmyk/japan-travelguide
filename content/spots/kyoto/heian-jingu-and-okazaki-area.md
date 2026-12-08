@@ -6,6 +6,7 @@ yomi: へいあんじんぐう・おかざきえりあ
 region: kyoto
 order: 10
 kids: 
+公式サイト: https://www.heianjingu.or.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: とうやこ
 region: hokkaido
 order: 12
 kids: 家族
+公式サイト: https://www.laketoya.com/
 ---
 
 ## 主な見どころ

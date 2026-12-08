@@ -6,6 +6,7 @@ yomi: みのぶさんくおんじ
 region: yamanashi
 order: 8
 kids: 
+公式サイト: https://www.kuonji.jp/
 ---
 
 ## 主な見どころ

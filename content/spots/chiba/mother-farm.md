@@ -6,6 +6,7 @@ yomi: まざーぼくじょう
 region: chiba
 order: 6
 kids: 子ども
+公式サイト: https://www.motherfarm.co.jp/
 ---
 
 ## 主な見どころ

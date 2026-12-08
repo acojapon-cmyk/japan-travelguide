@@ -6,6 +6,7 @@ yomi: とうだいじ
 region: nara
 order: 1
 kids: 
+公式サイト: https://www.todaiji.or.jp/
 ---
 
 ## 主な見どころ

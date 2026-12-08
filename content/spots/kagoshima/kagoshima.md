@@ -6,6 +6,7 @@ yomi: かごしま
 region: kagoshima
 order: 6
 kids: 
+公式サイト: https://www.senganen.jp/
 ---
 
 ## 主な見どころ

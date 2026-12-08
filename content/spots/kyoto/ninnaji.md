@@ -7,6 +7,7 @@ region: kyoto
 おすすめ: はい
 order: 27
 kids: 
+公式サイト: https://ninnaji.jp/
 ---
 
 ## 主な見どころ

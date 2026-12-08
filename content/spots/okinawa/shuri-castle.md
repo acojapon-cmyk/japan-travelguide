@@ -6,6 +6,7 @@ yomi: しゅりじょう
 region: okinawa
 order: 1
 kids: 
+公式サイト: https://oki-park.jp/shurijo/
 ---
 
 ## 主な見どころ

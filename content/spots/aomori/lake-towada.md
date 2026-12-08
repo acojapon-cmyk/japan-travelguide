@@ -6,6 +6,7 @@ yomi: とわだこ
 region: aomori
 order: 8
 kids: 家族
+公式サイト: https://towadako.or.jp/
 ---
 
 ## 主な見どころ

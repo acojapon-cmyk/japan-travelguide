@@ -6,6 +6,7 @@ yomi: とくがわびじゅつかん
 region: aichi
 order: 9
 kids: 
+公式サイト: https://www.tokugawa-art-museum.jp/
 ---
 
 ## 主な見どころ

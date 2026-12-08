@@ -6,6 +6,7 @@ yomi: くれ やまとみゅーじあむ
 region: hiroshima
 order: 5
 kids: 子ども・家族
+公式サイト: https://yamato-museum.com/
 ---
 
 ## 主な見どころ

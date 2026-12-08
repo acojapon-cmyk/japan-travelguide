@@ -6,6 +6,7 @@ yomi: いわいずみちょう
 region: iwate
 order: 7
 kids: 家族
+公式サイト: https://www.iwate-ryusendo.jp/
 ---
 
 ## 主な見どころ

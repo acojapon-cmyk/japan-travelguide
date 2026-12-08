@@ -6,6 +6,7 @@ yomi: ぜんこうじ
 region: nagano
 order: 1
 kids: 
+公式サイト: https://www.zenkoji.jp/
 ---
 
 ## 主な見どころ

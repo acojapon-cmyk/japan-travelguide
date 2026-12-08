@@ -6,6 +6,7 @@ yomi: おぶせ
 region: nagano
 order: 14
 kids: 家族
+公式サイト: https://hokusai-kan.com/
 ---
 
 ## 主な見どころ

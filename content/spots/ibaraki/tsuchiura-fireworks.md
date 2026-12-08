@@ -6,6 +6,7 @@ yomi: つちうらぜんこくはなびきょうぎたいかい
 region: ibaraki
 order: 11
 kids: 若者・家族
+公式サイト: https://www.tsuchiura-hanabi.jp/
 ---
 
 ## 主な見どころ

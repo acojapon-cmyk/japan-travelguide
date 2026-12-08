@@ -6,6 +6,7 @@ yomi: おたぎねんぶつじ
 region: kyoto
 order: 39
 kids: 子ども・家族
+公式サイト: https://www.otagiji.com/
 ---
 
 ## 主な見どころ

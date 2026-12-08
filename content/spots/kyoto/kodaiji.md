@@ -7,6 +7,7 @@ region: kyoto
 order: 38
 kids: 
 おすすめ: はい
+公式サイト: https://www.kodaiji.com/
 ---
 
 ## 主な見どころ

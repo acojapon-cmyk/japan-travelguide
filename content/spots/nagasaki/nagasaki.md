@@ -6,6 +6,7 @@ yomi: ながさき
 region: nagasaki
 order: 2
 kids: 
+公式サイト: https://www.at-nagasaki.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: みずきしげるろーど
 region: tottori
 order: 4
 kids: 子ども・若者
+公式サイト: https://mizuki.sakaiminato.net/
 ---
 
 ## 主な見どころ

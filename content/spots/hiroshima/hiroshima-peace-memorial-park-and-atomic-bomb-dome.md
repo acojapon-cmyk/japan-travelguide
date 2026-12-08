@@ -6,6 +6,7 @@ yomi: ひろしま へいわきねんこうえん・げんばくどーむ
 region: hiroshima
 order: 1
 kids: 
+公式サイト: https://hpmmuseum.jp/
 ---
 
 ## 主な見どころ

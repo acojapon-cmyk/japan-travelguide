@@ -4,6 +4,7 @@ name_en: Tsukioka Onsen (Niigata)
 name_es: Tsukioka Onsen (Niigata)
 prefectures: 新潟県
 order: 15.2
+公式サイト: https://www.tsukiokaonsen.gr.jp/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: yokohama
 エリア: 横浜
 order: 6
 kids: 
+公式サイト: https://www.minatomirai21.com/
 ---
 
 ## 主な見どころ

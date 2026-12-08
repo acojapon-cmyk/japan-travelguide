@@ -6,6 +6,7 @@ yomi: ごだいどうとまつしまわんのゆうらんせん
 region: miyagi
 order: 2.2
 kids: 家族
+公式サイト: https://www.matsushima.or.jp/
 ---
 
 ## 主な見どころ

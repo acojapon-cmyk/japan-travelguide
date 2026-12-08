@@ -4,6 +4,7 @@ name_en: Shuzenji Onsen (Shizuoka)
 name_es: Onsen de Shuzenji (Shizuoka)
 prefectures: 静岡県
 order: 23
+公式サイト: https://shuzenji-kankou.com/
 ---
 
 ## 主な見どころ

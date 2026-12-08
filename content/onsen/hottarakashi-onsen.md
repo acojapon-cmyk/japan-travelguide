@@ -4,6 +4,7 @@ name_en: Hottarakashi Onsen (Yamanashi)
 name_es: Hottarakashi Onsen (Yamanashi)
 prefectures: 山梨県
 order: 17.8
+公式サイト: https://www.hottarakashi-onsen.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: いねのふなや
 region: kyoto
 order: 46
 kids: 家族
+公式サイト: https://www.ine-kankou.jp/
 ---
 
 ## 主な見どころ

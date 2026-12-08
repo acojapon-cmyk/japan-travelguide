@@ -6,6 +6,7 @@ yomi: あかめしじゅうはちたき
 region: mie
 order: 13
 kids: 家族
+公式サイト: https://www.akame48taki.com/
 ---
 
 ## 主な見どころ

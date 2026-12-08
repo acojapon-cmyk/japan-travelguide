@@ -6,6 +6,7 @@ yomi: はっこうださん
 region: aomori
 order: 9
 kids: 
+公式サイト: https://www.hakkoda-ropeway.jp/
 ---
 
 ## 主な見どころ

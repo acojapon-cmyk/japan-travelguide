@@ -6,6 +6,7 @@ yomi: きりしまじんぐう
 region: kagoshima
 order: 6
 kids: 
+公式サイト: https://www.kirishimajingu.or.jp/
 ---
 
 ## 主な見どころ

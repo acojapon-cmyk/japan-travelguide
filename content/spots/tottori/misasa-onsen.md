@@ -6,6 +6,7 @@ yomi: みささおんせん
 region: tottori
 order: 8
 kids: 家族
+公式サイト: https://www.misasaonsen.jp/
 ---
 
 ## 主な見どころ

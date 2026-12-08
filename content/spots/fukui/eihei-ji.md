@@ -6,6 +6,7 @@ yomi: えいへいじ
 region: fukui
 order: 3
 kids: 
+公式サイト: https://daihonzan-eiheiji.com/
 ---
 
 ## 主な見どころ

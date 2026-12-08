@@ -6,6 +6,7 @@ yomi: じゃんぐりあおきなわ
 region: okinawa
 order: 8
 kids: 家族
+公式サイト: https://www.junglia.jp/
 ---
 
 ## 主な見どころ

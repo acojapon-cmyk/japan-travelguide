@@ -6,6 +6,7 @@ yomi: ざおう：じゅひょうとおかま
 region: yamagata
 order: 2
 kids: 
+公式サイト: https://zaomountainresort.com/
 ---
 
 ## 主な見どころ

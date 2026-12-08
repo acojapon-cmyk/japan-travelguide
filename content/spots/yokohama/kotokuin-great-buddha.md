@@ -8,6 +8,7 @@ region: yokohama
 寺社: はい
 order: 11
 kids: 子ども・家族
+公式サイト: https://www.kotoku-in.jp/
 ---
 
 ## 主な見どころ

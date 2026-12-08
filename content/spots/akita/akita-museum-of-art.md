@@ -6,6 +6,7 @@ yomi: あきたけんりつびじゅつかん
 region: akita
 order: 9
 kids: 
+公式サイト: https://www.akita-museum-of-art.jp/
 ---
 
 ## 主な見どころ

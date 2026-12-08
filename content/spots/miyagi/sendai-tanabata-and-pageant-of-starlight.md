@@ -6,6 +6,7 @@ yomi: せんだいたなばたまつりとせんだいひかりのぺーじぇ�
 region: miyagi
 order: 1.4
 kids: 家族
+公式サイト: https://www.sendaitanabata.com/, https://www.sendaihikape.jp/
 ---
 
 ## 主な見どころ

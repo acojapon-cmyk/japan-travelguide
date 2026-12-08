@@ -6,6 +6,7 @@ yomi: むーみんばれーぱーく
 region: saitama
 order: 6
 kids: 子ども・家族
+公式サイト: https://metsa-hanno.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: しれとこ
 region: hokkaido
 order: 5
 kids: 
+公式サイト: https://www.shiretoko.asia/
 ---
 
 ## 主な見どころ

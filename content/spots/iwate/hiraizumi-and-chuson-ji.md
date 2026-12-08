@@ -6,6 +6,7 @@ yomi: ひらいずみ・ちゅうそんじ
 region: iwate
 order: 1
 kids: 
+公式サイト: https://www.chusonji.or.jp/
 ---
 
 ## 主な見どころ

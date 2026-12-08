@@ -4,6 +4,7 @@ name_en: Echigo-Yuzawa Onsen (Niigata)
 name_es: Onsen de Echigo-Yuzawa (Niigata)
 prefectures: 新潟県
 order: 15
+公式サイト: https://www.e-yuzawa.gr.jp/
 ---
 
 ## 主な見どころ

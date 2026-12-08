@@ -7,6 +7,7 @@ region: kyoto
 order: 1
 kids: 
 おすすめ: はい
+公式サイト: https://www.kiyomizudera.or.jp/
 ---
 
 ## 主な見どころ

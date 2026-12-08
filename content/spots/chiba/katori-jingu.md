@@ -6,6 +6,7 @@ yomi: かとりじんぐう
 region: chiba
 order: 3
 kids: 
+公式サイト: https://katori-jingu.or.jp/
 ---
 
 ## 主な見どころ

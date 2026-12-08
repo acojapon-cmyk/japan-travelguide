@@ -6,6 +6,7 @@ yomi: るりこういん
 region: kyoto
 order: 36
 kids: 
+公式サイト: https://rurikoin.komyoji.com/
 ---
 
 ## 主な見どころ

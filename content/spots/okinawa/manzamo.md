@@ -6,6 +6,7 @@ yomi: まんざもう
 region: okinawa
 order: 16
 kids: 
+公式サイト: https://www.manzamo.jp/
 ---
 
 ## 主な見どころ

@@ -4,6 +4,7 @@ name_en: Kinosaki Onsen (Hyōgo)
 name_es: Onsen de Kinosaki (Hyōgo)
 prefectures: 兵庫県
 order: 24
+公式サイト: https://kinosaki-spa.gr.jp/
 ---
 
 ## 主な見どころ

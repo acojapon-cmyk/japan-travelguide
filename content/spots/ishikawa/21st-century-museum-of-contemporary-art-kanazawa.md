@@ -6,6 +6,7 @@ yomi: かなざわにじゅういっせいきびじゅつかん
 region: ishikawa
 order: 7
 kids: 若者
+公式サイト: https://www.kanazawa21.jp/
 ---
 
 ## 主な見どころ

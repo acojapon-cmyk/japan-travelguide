@@ -6,6 +6,7 @@ yomi: せんじょうじきかーる
 region: nagano
 order: 17
 kids: 家族
+公式サイト: https://www.chuo-alps.com/
 ---
 
 ## 主な見どころ

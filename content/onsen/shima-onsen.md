@@ -4,6 +4,7 @@ name_en: Shima Onsen (Gunma)
 name_es: Onsen de Shima (Gunma)
 prefectures: 群馬県
 order: 11
+公式サイト: https://www.shimaonsen.com/
 ---
 
 ## 主な見どころ

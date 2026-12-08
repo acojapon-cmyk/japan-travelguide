@@ -6,6 +6,7 @@ yomi: ありた・いまり
 region: saga
 order: 2
 kids: 
+公式サイト: https://www.arita.jp/
 ---
 
 ## 主な見どころ

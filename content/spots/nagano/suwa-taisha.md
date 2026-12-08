@@ -6,6 +6,7 @@ yomi: すわたいしゃ
 region: nagano
 order: 12
 kids: 
+公式サイト: https://suwataisha.or.jp/
 ---
 
 ## 主な見どころ

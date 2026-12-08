@@ -6,6 +6,7 @@ yomi: えどわんだーらんどにっこうえどむら
 region: tochigi
 order: 6
 kids: 家族
+公式サイト: https://edowonderland.net/
 ---
 
 ## 主な見どころ

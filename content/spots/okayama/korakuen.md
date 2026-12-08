@@ -6,6 +6,7 @@ yomi: おかやまこうらくえん
 region: okayama
 order: 1
 kids: 家族
+公式サイト: https://okayama-korakuen.jp/
 ---
 
 ## 主な見どころ

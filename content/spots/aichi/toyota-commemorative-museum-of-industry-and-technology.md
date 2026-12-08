@@ -6,6 +6,7 @@ yomi: とよたさんぎょうぎじゅつきねんかん
 region: aichi
 order: 3
 kids: 
+公式サイト: https://www.tcmit.org/
 ---
 
 ## 主な見どころ

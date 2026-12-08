@@ -6,6 +6,7 @@ yomi: しんげんもちのこうじょうけんがく
 region: yamanashi
 order: 15
 kids: 子ども・家族
+公式サイト: https://www.kikyouya.co.jp/
 ---
 
 ## 主な見どころ

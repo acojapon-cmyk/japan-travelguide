@@ -6,6 +6,7 @@ yomi: なりたさんしんしょうじ
 region: chiba
 order: 1
 kids: 
+公式サイト: https://www.naritasan.or.jp/
 ---
 
 ## 主な見どころ

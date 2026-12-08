@@ -6,6 +6,7 @@ yomi: さかのうえのくもみゅーじあむ・まんすいそう
 region: ehime
 order: 4
 kids: 
+公式サイト: https://www.sakanouenokumomuseum.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: いとしま
 region: fukuoka
 order: 8
 kids: 
+公式サイト: https://www.itoshima-kanko.net/
 ---
 
 ## 主な見どころ

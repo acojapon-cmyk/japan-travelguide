@@ -7,6 +7,7 @@ region: hiroshima
 order: 4
 kids: 
 island: はい
+公式サイト: https://www.itsukushimajinja.jp/
 ---
 
 ## 主な見どころ

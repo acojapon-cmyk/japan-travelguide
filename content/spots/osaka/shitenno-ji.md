@@ -6,6 +6,7 @@ yomi: してんのうじ
 region: osaka
 order: 3
 kids: 
+公式サイト: https://www.shitennoji.or.jp/
 ---
 
 ## 主な見どころ

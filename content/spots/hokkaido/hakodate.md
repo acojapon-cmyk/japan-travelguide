@@ -6,6 +6,7 @@ yomi: はこだて
 region: hokkaido
 order: 4
 kids: 
+公式サイト: https://www.hakobura.jp/
 ---
 
 ## 主な見どころ

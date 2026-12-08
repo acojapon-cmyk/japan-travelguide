@@ -6,6 +6,7 @@ yomi: しまばら
 region: nagasaki
 order: 9
 kids: 
+公式サイト: https://shimabarajou.com/
 ---
 
 ## 主な見どころ

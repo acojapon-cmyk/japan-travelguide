@@ -6,6 +6,7 @@ yomi: げろおんせん
 region: gifu
 order: 5
 kids: 家族
+公式サイト: https://www.gero-spa.com/
 ---
 
 ## 主な見どころ

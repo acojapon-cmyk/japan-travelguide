@@ -6,6 +6,7 @@ yomi: にちよういち・ひろめいちば
 region: kochi
 order: 2
 kids: 若者・家族
+公式サイト: https://hirome.co.jp/
 ---
 
 ## 主な見どころ

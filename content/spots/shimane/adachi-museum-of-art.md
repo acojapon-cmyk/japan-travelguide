@@ -6,6 +6,7 @@ yomi: あだちびじゅつかん
 region: shimane
 order: 5
 kids: 
+公式サイト: https://adachi-museum.or.jp/
 ---
 
 ## 主な見どころ

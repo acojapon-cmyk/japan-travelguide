@@ -6,6 +6,7 @@ yomi: ながはま
 region: shiga
 order: 5
 kids: 
+公式サイト: https://www.kurokabe.co.jp/
 ---
 
 ## 主な見どころ

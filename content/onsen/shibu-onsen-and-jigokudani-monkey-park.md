@@ -5,6 +5,7 @@ name_es: Onsen de Shibu y Parque de Monos de Jigokudani (Nagano)
 prefectures: 長野県
 order: 19
 kids: 家族
+公式サイト: https://www.shibuonsen.net/, https://jigokudani-yaenkoen.co.jp/
 ---
 
 ## 主な見どころ

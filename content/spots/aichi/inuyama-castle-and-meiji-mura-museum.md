@@ -6,6 +6,7 @@ yomi: いぬやまじょうとはくぶつかんめいじむら
 region: aichi
 order: 4
 kids: 
+公式サイト: https://inuyama-castle.jp/, https://www.meijimura.com/
 ---
 
 ## 主な見どころ

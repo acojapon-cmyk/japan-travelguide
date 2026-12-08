@@ -6,6 +6,7 @@ yomi: おうみはちまん
 region: shiga
 order: 4
 kids: 
+公式サイト: https://www.omi8.com/
 ---
 
 ## 主な見どころ

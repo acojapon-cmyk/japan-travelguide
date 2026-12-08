@@ -6,6 +6,7 @@ yomi: くさつおんせん
 region: gunma
 order: 3
 kids: 家族
+公式サイト: https://www.kusatsu-onsen.ne.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: もじこうれとろ
 region: fukuoka
 order: 4
 kids: 
+公式サイト: https://www.mojiko.info/
 ---
 
 ## 主な見どころ

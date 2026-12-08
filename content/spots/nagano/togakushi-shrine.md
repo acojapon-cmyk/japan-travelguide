@@ -6,6 +6,7 @@ yomi: とがくしじんじゃ
 region: nagano
 order: 7
 kids: 
+公式サイト: https://www.togakushi-jinja.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: おおさきはちまんぐう
 region: miyagi
 order: 1.3
 kids: 
+公式サイト: https://www.oosaki-hachiman.or.jp/
 ---
 
 ## 主な見どころ

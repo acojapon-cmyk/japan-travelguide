@@ -6,6 +6,7 @@ yomi: やまなしけんりつびじゅつかん
 region: yamanashi
 order: 11
 kids: 
+公式サイト: https://www.art-museum.pref.yamanashi.jp/
 ---
 
 ## 主な見どころ

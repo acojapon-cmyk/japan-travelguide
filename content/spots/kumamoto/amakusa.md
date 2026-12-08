@@ -7,6 +7,7 @@ region: kumamoto
 order: 4
 kids: 
 island: はい
+公式サイト: https://www.t-island.jp/
 ---
 
 ## 主な見どころ

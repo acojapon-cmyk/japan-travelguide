@@ -6,6 +6,7 @@ yomi: かもがわしーわーるど
 region: chiba
 order: 5
 kids: 子ども・家族
+公式サイト: https://www.kamogawa-seaworld.jp/
 ---
 
 ## 主な見どころ

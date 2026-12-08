@@ -6,6 +6,7 @@ yomi: ゆにばーさる・すたじお・じゃぱん
 region: osaka
 order: 14
 kids: 子ども・若者
+公式サイト: https://www.usj.co.jp/
 ---
 
 ## 主な見どころ

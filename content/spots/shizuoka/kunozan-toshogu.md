@@ -6,6 +6,7 @@ yomi: くのうざんとうしょうぐう
 region: shizuoka
 order: 9
 kids: 
+公式サイト: https://www.toshogu.or.jp/
 ---
 
 ## 主な見どころ

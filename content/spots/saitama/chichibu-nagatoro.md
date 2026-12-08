@@ -6,6 +6,7 @@ yomi: ちちぶ・ながとろ
 region: saitama
 order: 2
 kids: 
+公式サイト: https://www.chichibu-jinja.or.jp/
 ---
 
 ## 主な見どころ

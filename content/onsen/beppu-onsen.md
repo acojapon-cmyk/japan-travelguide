@@ -4,6 +4,7 @@ name_en: Beppu Onsen (Ōita)
 name_es: Onsen de Beppu (Ōita)
 prefectures: 大分県
 order: 33
+公式サイト: https://www.city.beppu.oita.jp/sangyou/kankou/
 ---
 
 ## 主な見どころ

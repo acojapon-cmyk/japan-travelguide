@@ -6,6 +6,7 @@ yomi: たかやま
 region: gifu
 order: 8
 kids: 
+公式サイト: https://www.hidatakayama.or.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: えりんじ
 region: yamanashi
 order: 13
 kids: 
+公式サイト: https://www.erinji.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: あくあまりんふくしまとおなはま
 region: fukushima
 order: 12
 kids: 子ども・家族
+公式サイト: https://www.aquamarine.or.jp/
 ---
 
 ## 主な見どころ

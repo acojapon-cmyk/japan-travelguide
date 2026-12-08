@@ -4,6 +4,7 @@ name_en: Bessho Onsen (Nagano)
 name_es: Bessho Onsen (Nagano)
 prefectures: 長野県
 order: 19.2
+公式サイト: https://bessho-spa.jp/
 ---
 
 ## 主な見どころ

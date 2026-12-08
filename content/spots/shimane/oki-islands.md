@@ -7,6 +7,7 @@ region: shimane
 order: 9
 kids: 若者・家族
 island: はい
+公式サイト: https://www.oki-dougo.info/
 ---
 
 ## 主な見どころ

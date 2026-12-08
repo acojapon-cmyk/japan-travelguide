@@ -6,6 +6,7 @@ yomi: たかさきだるま
 region: gunma
 order: 8
 kids: 家族
+公式サイト: https://www.daruma.or.jp/
 ---
 
 ## 主な見どころ

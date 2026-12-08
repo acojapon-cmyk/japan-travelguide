@@ -6,6 +6,7 @@ yomi: かいゆうかん
 region: osaka
 order: 15
 kids: 子ども・若者
+公式サイト: https://www.kaiyukan.com/
 ---
 
 ## 主な見どころ

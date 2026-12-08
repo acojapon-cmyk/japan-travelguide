@@ -6,6 +6,7 @@ yomi: りつりんこうえん
 region: kagawa
 order: 3
 kids: 
+公式サイト: https://www.my-kagawa.jp/ritsuringarden/
 ---
 
 ## 主な見どころ

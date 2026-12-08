@@ -6,6 +6,7 @@ yomi: あべのはるかす
 region: osaka
 order: 7
 kids: 
+公式サイト: https://www.abenoharukas-300.jp/
 ---
 
 ## 主な見どころ

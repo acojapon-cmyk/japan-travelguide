@@ -7,6 +7,7 @@ region: kagoshima
 order: 4
 kids: 
 island: はい
+公式サイト: https://yakukan.jp/
 ---
 
 ## 主な見どころ

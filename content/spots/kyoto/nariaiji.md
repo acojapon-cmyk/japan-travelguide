@@ -6,6 +6,7 @@ yomi: なりあいじ
 region: kyoto
 order: 49
 kids: 
+公式サイト: https://www.nariaiji.jp/
 ---
 
 ## 主な見どころ

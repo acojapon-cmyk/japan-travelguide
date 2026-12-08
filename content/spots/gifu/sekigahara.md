@@ -6,6 +6,7 @@ yomi: せきがはら
 region: gifu
 order: 11
 kids: 
+公式サイト: https://sekigahara.pref.gifu.lg.jp/
 ---
 
 ## 主な見どころ

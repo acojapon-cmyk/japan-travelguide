@@ -6,6 +6,7 @@ yomi: おはらいまち
 region: mie
 order: 7
 kids: 家族
+公式サイト: https://okageyokocho.com/
 ---
 
 ## 主な見どころ

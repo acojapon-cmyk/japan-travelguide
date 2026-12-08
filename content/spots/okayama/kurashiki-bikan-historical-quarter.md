@@ -6,6 +6,7 @@ yomi: くらしきびかんちく
 region: okayama
 order: 4
 kids: 
+公式サイト: https://www.kurashiki-tabi.jp/
 ---
 
 ## 主な見どころ

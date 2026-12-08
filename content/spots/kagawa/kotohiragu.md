@@ -6,6 +6,7 @@ yomi: ことひらぐう
 region: kagawa
 order: 2
 kids: 
+公式サイト: https://www.konpira.or.jp/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 14
 kids: 
+公式サイト: https://www.engakuji.or.jp/
 ---
 
 ## 主な見どころ

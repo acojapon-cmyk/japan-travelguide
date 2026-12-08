@@ -6,6 +6,7 @@ yomi: かしまじんぐう
 region: ibaraki
 order: 3
 kids: 
+公式サイト: https://kashimajingu.jp/
 ---
 
 ## 主な見どころ

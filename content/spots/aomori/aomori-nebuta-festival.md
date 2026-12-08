@@ -6,6 +6,7 @@ yomi: あおもりねぶたまつり
 region: aomori
 order: 3
 kids: 
+公式サイト: https://www.nebuta.jp/
 ---
 
 ## 主な見どころ

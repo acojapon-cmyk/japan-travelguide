@@ -6,6 +6,7 @@ yomi: ゆうとくいなりじんじゃ
 region: saga
 order: 5
 kids: 
+公式サイト: https://www.yutokusan.jp/
 ---
 
 ## 主な見どころ

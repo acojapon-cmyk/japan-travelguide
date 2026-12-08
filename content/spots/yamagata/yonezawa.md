@@ -6,6 +6,7 @@ yomi: よねざわ
 region: yamagata
 order: 6
 kids: 
+公式サイト: https://www.yonezawa-kankou-navi.com/
 ---
 
 ## 主な見どころ

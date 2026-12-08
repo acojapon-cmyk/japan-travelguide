@@ -6,6 +6,7 @@ yomi: ぎんかくじ
 region: kyoto
 order: 4
 kids: 
+公式サイト: https://www.shokoku-ji.jp/ginkakuji/
 ---
 
 ## 主な見どころ

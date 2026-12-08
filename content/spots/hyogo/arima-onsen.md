@@ -6,6 +6,7 @@ yomi: ありまおんせん
 region: hyogo
 order: 3
 kids: 
+公式サイト: https://www.arima-onsen.com/
 ---
 
 ## 主な見どころ

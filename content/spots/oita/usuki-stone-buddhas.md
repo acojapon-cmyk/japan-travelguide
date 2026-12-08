@@ -6,6 +6,7 @@ yomi: うすきせきぶつ
 region: oita
 order: 4
 kids: 
+公式サイト: https://usuki-kanko.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: しらかみさんち
 region: aomori
 order: 10
 kids: 
+公式サイト: https://www.shirakami-visitor.jp/
 ---
 
 ## 主な見どころ

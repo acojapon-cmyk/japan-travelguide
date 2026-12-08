@@ -6,6 +6,7 @@ yomi: あちむらのほしぞら
 region: nagano
 order: 16
 kids: 若者・家族
+公式サイト: https://sva.jp/
 ---
 
 ## 主な見どころ

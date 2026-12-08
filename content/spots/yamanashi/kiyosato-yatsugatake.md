@@ -6,6 +6,7 @@ yomi: きよさと
 region: yamanashi
 order: 9
 kids: 家族
+公式サイト: https://www.kiyosatokankou.com/
 ---
 
 ## 主な見どころ

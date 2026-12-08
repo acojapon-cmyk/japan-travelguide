@@ -6,6 +6,7 @@ yomi: しまおんせん
 region: gunma
 order: 4
 kids: 
+公式サイト: https://www.shimaonsen.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: こくりつこうげいかん
 region: ishikawa
 order: 13
 kids: 
+公式サイト: https://www.momat.go.jp/craft-museum
 ---
 
 ## 主な見どころ

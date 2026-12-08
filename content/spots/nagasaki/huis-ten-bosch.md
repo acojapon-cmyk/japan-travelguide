@@ -6,6 +6,7 @@ yomi: はうすてんぼす
 region: nagasaki
 order: 8
 kids: 子ども・若者
+公式サイト: https://www.huistenbosch.co.jp/
 ---
 
 ## 主な見どころ

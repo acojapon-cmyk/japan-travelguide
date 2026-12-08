@@ -6,6 +6,7 @@ yomi: ほったらかしおんせん
 region: yamanashi
 order: 10
 kids: 家族
+公式サイト: https://www.hottarakashi-onsen.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: はこねちょうこくのもりびじゅつかん
 region: hakone-izu
 order: 6
 kids: 子ども・若者
+公式サイト: https://www.hakone-oam.or.jp/
 ---
 
 ## 主な見どころ

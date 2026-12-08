@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 13
 kids: 
+公式サイト: https://www.kenchoji.com/
 ---
 
 ## 主な見どころ

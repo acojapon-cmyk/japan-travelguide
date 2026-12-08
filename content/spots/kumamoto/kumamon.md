@@ -6,6 +6,7 @@ yomi: くまもん
 region: kumamoto
 order: 10
 kids: 子ども・若者
+公式サイト: https://kumamon-land.jp/
 ---
 
 ## 主な見どころ

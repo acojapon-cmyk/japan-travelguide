@@ -6,6 +6,7 @@ yomi: ぎんざんおんせん
 region: yamagata
 order: 3
 kids: 
+公式サイト: https://www.ginzanonsen.jp/
 ---
 
 ## 主な見どころ

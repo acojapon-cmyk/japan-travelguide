@@ -6,6 +6,7 @@ yomi: こくらじょう・さらくらやま
 region: fukuoka
 order: 9
 kids: 
+公式サイト: https://www.kokura-castle.jp/
 ---
 
 ## 主な見どころ

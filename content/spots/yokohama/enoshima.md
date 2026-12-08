@@ -8,6 +8,7 @@ region: yokohama
 order: 9
 kids: 子ども・若者
 island: はい
+公式サイト: https://www.fujisawa-kanko.jp/
 ---
 
 ## 主な見どころ

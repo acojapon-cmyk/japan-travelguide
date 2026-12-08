@@ -6,6 +6,7 @@ yomi: つくばさん
 region: ibaraki
 order: 5
 kids: 家族
+公式サイト: https://www.mt-tsukuba.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: なごやじょう
 region: aichi
 order: 1
 kids: 
+公式サイト: https://www.nagoyajo.city.nagoya.jp/
 ---
 
 ## 主な見どころ

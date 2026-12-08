@@ -6,6 +6,7 @@ yomi: はんしんこうしえんきゅうじょう
 region: hyogo
 order: 8
 kids: 若者
+公式サイト: https://koshien.hanshin.co.jp/
 ---
 
 ## 主な見どころ

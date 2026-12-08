@@ -6,6 +6,7 @@ yomi: すぱりぞーとはわいあんず
 region: fukushima
 order: 3
 kids: 子ども・若者
+公式サイト: https://www.hawaiians.co.jp/
 ---
 
 ## 主な見どころ

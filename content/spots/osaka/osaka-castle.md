@@ -6,6 +6,7 @@ yomi: おおさかじょう
 region: osaka
 order: 1
 kids: 
+公式サイト: https://www.osakacastle.net/
 ---
 
 ## 主な見どころ

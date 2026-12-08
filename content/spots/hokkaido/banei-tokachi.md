@@ -6,6 +6,7 @@ yomi: ばんえいとかち
 region: hokkaido
 order: 19
 kids: 子ども・家族
+公式サイト: https://www.banei-keiba.or.jp/
 ---
 
 ## 主な見どころ

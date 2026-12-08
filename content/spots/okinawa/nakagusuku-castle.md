@@ -6,6 +6,7 @@ yomi: なかぐすくじょうあと
 region: okinawa
 order: 14
 kids: 
+公式サイト: https://www.nakagusuku-jo.jp/
 ---
 
 ## 主な見どころ

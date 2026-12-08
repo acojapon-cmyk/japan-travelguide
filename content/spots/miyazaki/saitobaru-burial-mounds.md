@@ -6,6 +6,7 @@ yomi: さいとはらこふんぐん
 region: miyazaki
 order: 10
 kids: 家族
+公式サイト: https://saito-muse.pref.miyazaki.jp/
 ---
 
 ## 主な見どころ

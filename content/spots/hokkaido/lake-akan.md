@@ -6,6 +6,7 @@ yomi: あかんこ
 region: hokkaido
 order: 22
 kids: 家族
+公式サイト: https://www.lake-akan.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: むなかたたいしゃ・おきのしま
 region: fukuoka
 order: 7
 kids: 
+公式サイト: https://munakata-taisha.or.jp/
 ---
 
 ## 主な見どころ

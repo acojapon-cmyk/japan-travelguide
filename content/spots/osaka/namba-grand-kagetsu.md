@@ -6,6 +6,7 @@ yomi: なんば・ぐらんどかげつ
 region: osaka
 order: 13
 kids: 
+公式サイト: https://ngk.yoshimoto.co.jp/
 ---
 
 ## 主な見どころ

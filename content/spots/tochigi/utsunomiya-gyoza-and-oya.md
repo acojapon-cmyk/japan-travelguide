@@ -6,6 +6,7 @@ yomi: うつのみや
 region: tochigi
 order: 8
 kids: 
+公式サイト: https://www.oya909.co.jp/
 ---
 
 ## 主な見どころ

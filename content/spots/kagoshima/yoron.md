@@ -7,6 +7,7 @@ region: kagoshima
 order: 13
 kids: 若者・家族
 island: はい
+公式サイト: https://www.yorontou.info/
 ---
 
 ## 主な見どころ

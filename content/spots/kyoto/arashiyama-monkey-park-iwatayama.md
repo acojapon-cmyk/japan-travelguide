@@ -6,6 +6,7 @@ yomi: あらしやまもんきーぱーくいわたやま
 region: kyoto
 order: 22
 kids: 家族
+公式サイト: https://www.monkeypark.jp/
 ---
 
 ## 主な見どころ

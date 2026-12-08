@@ -6,6 +6,7 @@ yomi: やまぐちさびえるきねんせいどう
 region: yamaguchi
 order: 4
 kids: 
+公式サイト: https://www.xavier.jp/
 ---
 
 ## 主な見どころ

@@ -4,6 +4,7 @@ name_en: Lake Tōya Onsen (Hokkaido)
 name_es: Onsen del lago Tōya (Hokkaido)
 prefectures: 北海道
 order: 2
+公式サイト: https://www.laketoya.com/
 ---
 
 ## 主な見どころ

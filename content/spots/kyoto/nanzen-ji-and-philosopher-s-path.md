@@ -7,6 +7,7 @@ region: kyoto
 おすすめ: はい
 order: 14
 kids: 
+公式サイト: https://nanzenji.or.jp/
 ---
 
 ## 主な見どころ

@@ -4,6 +4,7 @@ name_en: Nagato-Yumoto Onsen (Yamaguchi)
 name_es: Onsen de Nagato-Yumoto (Yamaguchi)
 prefectures: 山口県
 order: 27.6
+公式サイト: https://yumotoonsen.com/
 ---
 
 ## 主な見どころ

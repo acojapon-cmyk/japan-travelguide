@@ -6,6 +6,7 @@ yomi: かわづ
 region: hakone-izu
 order: 11
 kids: 
+公式サイト: https://www.kawazu-onsen.com/
 ---
 
 ## 主な見どころ

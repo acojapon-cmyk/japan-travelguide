@@ -7,6 +7,7 @@ region: kagawa
 order: 5
 kids: 家族
 island: はい
+公式サイト: https://shodoshima.or.jp/
 ---
 
 ## 主な見どころ

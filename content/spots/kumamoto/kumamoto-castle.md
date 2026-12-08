@@ -6,6 +6,7 @@ yomi: くまもとじょう
 region: kumamoto
 order: 3
 kids: 
+公式サイト: https://castle.kumamoto-guide.jp/
 ---
 
 ## 主な見どころ

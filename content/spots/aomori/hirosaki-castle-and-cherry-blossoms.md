@@ -6,6 +6,7 @@ yomi: ひろさきじょうとさくら
 region: aomori
 order: 2
 kids: 
+公式サイト: https://www.hirosakipark.jp/
 ---
 
 ## 主な見どころ

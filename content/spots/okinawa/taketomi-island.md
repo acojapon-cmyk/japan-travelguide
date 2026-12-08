@@ -7,6 +7,7 @@ region: okinawa
 order: 6
 kids: 
 island: はい
+公式サイト: https://www.taketomijima.jp/
 ---
 
 ## 主な見どころ

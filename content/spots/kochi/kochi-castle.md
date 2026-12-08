@@ -6,6 +6,7 @@ yomi: こうちじょう
 region: kochi
 order: 1
 kids: 
+公式サイト: https://kochipark.jp/kochijyo/
 ---
 
 ## 主な見どころ

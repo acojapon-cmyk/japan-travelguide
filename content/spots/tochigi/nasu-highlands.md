@@ -6,6 +6,7 @@ yomi: なすこうげん
 region: tochigi
 order: 7
 kids: 子ども・家族
+公式サイト: https://www.nasukogen.org/
 ---
 
 ## 主な見どころ

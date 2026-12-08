@@ -4,6 +4,7 @@ name_en: Wakura Onsen (Ishikawa)
 name_es: Onsen de Wakura (Ishikawa)
 prefectures: 石川県
 order: 17
+公式サイト: https://www.wakura.or.jp/
 ---
 
 ## 主な見どころ

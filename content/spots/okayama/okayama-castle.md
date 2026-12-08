@@ -6,6 +6,7 @@ yomi: おかやまじょう
 region: okayama
 order: 2
 kids: 家族
+公式サイト: https://okayama-castle.jp/
 ---
 
 ## 主な見どころ

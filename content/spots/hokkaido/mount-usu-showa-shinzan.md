@@ -6,6 +6,7 @@ yomi: うすざん
 region: hokkaido
 order: 13
 kids: 家族
+公式サイト: https://usuzan.hokkaido.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: はくぶつかんあばしりかんごく
 region: hokkaido
 order: 14
 kids: 家族
+公式サイト: https://www.kangoku.jp/
 ---
 
 ## 主な見どころ

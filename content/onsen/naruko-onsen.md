@@ -4,6 +4,7 @@ name_en: Naruko Onsen (Miyagi)
 name_es: Onsen de Naruko (Miyagi)
 prefectures: 宮城県
 order: 5
+公式サイト: https://www.naruko.gr.jp/
 ---
 
 ## 主な見どころ

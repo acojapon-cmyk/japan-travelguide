@@ -7,6 +7,7 @@ region: niigata
 order: 1
 kids: 
 island: はい
+公式サイト: https://www.visitsado.com/
 ---
 
 ## 主な見どころ

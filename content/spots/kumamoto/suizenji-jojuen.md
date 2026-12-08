@@ -6,6 +6,7 @@ yomi: すいぜんじじょうじゅえん
 region: kumamoto
 order: 5
 kids: 
+公式サイト: https://www.suizenji.or.jp/
 ---
 
 ## 主な見どころ

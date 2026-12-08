@@ -6,6 +6,7 @@ yomi: れごらんどじゃぱん
 region: aichi
 order: 16
 kids: 子ども・家族
+公式サイト: https://www.legoland.jp/
 ---
 
 ## 主な見どころ

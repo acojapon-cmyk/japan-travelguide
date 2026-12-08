@@ -6,6 +6,7 @@ yomi: ぎふじょう・ながらがわうかい
 region: gifu
 order: 10
 kids: 
+公式サイト: https://www.ukai-gifucity.jp/
 ---
 
 ## 主な見どころ

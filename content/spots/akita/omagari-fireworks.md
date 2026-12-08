@@ -6,6 +6,7 @@ yomi: おおまがりのはなび
 region: akita
 order: 12
 kids: 若者・家族
+公式サイト: https://www.omagari-hanabi.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: とよかわいなり
 region: aichi
 order: 14
 kids: 家族
+公式サイト: https://toyokawainari.jp/
 ---
 
 ## 主な見どころ

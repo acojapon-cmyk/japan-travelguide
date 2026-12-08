@@ -6,6 +6,7 @@ yomi: てつどうはくぶつかん
 region: saitama
 order: 4
 kids: 子ども
+公式サイト: https://www.railway-museum.jp/
 ---
 
 ## 主な見どころ

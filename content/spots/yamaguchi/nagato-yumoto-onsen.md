@@ -6,6 +6,7 @@ yomi: ながとゆもとおんせん
 region: yamaguchi
 order: 12
 kids: 若者・家族
+公式サイト: https://yumotoonsen.com/
 ---
 
 ## 主な見どころ

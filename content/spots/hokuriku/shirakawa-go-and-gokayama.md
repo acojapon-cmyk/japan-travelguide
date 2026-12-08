@@ -6,6 +6,7 @@ yomi: しらかわごう・ごかやま
 region: hokuriku
 order: 2
 kids: 
+公式サイト: https://shirakawa-go.gr.jp/
 ---
 
 ## 主な見どころ

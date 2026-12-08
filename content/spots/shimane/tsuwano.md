@@ -6,6 +6,7 @@ yomi: つわの
 region: shimane
 order: 8
 kids: 家族
+公式サイト: https://tsuwano-kanko.net/
 ---
 
 ## 主な見どころ

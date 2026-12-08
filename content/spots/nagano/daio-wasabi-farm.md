@@ -6,6 +6,7 @@ yomi: だいおうわさびのうじょう
 region: nagano
 order: 8
 kids: 家族
+公式サイト: https://www.daiowasabi.co.jp/
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: kyoto
 おすすめ: はい
 order: 26
 kids: 
+公式サイト: https://www.chion-in.or.jp/
 ---
 
 ## 主な見どころ

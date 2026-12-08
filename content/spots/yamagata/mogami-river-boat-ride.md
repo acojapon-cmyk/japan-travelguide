@@ -6,6 +6,7 @@ yomi: もがみがわふなくだり
 region: yamagata
 order: 5
 kids: 
+公式サイト: https://www.blf.co.jp/
 ---
 
 ## 主な見どころ

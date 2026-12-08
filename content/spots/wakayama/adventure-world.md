@@ -6,6 +6,7 @@ yomi: あどべんちゃーわーるど
 region: wakayama
 order: 5
 kids: 子ども・家族
+公式サイト: https://www.aws-s.com/
 ---
 
 ## 主な見どころ

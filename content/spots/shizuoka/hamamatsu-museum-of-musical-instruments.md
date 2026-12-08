@@ -6,6 +6,7 @@ yomi: はままつしがっきはくぶつかん
 region: shizuoka
 order: 16
 kids: 子ども・家族
+公式サイト: https://www.gakkihaku.jp/
 ---
 
 ## 主な見どころ

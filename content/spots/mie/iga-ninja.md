@@ -6,6 +6,7 @@ yomi: いがのにんじゃ
 region: mie
 order: 16
 kids: 子ども・若者
+公式サイト: https://www.iganinja.jp/
 ---
 
 ## 主な見どころ

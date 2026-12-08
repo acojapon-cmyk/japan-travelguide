@@ -6,6 +6,7 @@ yomi: あたみおんせん
 region: hakone-izu
 order: 7
 kids: 
+公式サイト: https://www.ataminews.gr.jp/
 ---
 
 ## 主な見どころ

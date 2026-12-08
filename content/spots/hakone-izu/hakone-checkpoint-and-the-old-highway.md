@@ -6,6 +6,7 @@ yomi: はこねせきしょときゅうかいどう
 region: hakone-izu
 order: 4
 kids: 
+公式サイト: https://www.hakonesekisyo.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: おおだて・はちこうゆかりのち
 region: akita
 order: 3
 kids: 
+公式サイト: https://akitainunosato.jp/
 ---
 
 ## 主な見どころ

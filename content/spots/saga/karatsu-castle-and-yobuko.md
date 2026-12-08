@@ -6,6 +6,7 @@ yomi: からつじょうとよぶこのいか
 region: saga
 order: 3
 kids: 
+公式サイト: https://karatsu-kankou.jp/
 ---
 
 ## 主な見どころ

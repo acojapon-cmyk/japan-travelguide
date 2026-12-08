@@ -6,6 +6,7 @@ yomi: まつやまじょう
 region: ehime
 order: 2
 kids: 
+公式サイト: https://www.matsuyamajo.jp/
 ---
 
 ## 主な見どころ

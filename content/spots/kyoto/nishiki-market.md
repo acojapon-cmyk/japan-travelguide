@@ -6,6 +6,7 @@ yomi: にしきいちば
 region: kyoto
 order: 15
 kids: 
+公式サイト: https://www.kyoto-nishiki.or.jp/
 ---
 
 ## 主な見どころ

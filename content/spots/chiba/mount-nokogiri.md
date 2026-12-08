@@ -6,6 +6,7 @@ yomi: のこぎりやま・にほんじ
 region: chiba
 order: 4
 kids: 
+公式サイト: https://www.nihonji.jp/
 ---
 
 ## 主な見どころ
