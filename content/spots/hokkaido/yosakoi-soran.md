@@ -7,7 +7,7 @@ region: hokkaido
 order: 32
 kids: 若者・家族
 公式サイト: https://www.yosakoi-soran.jp/
-関連: kochi/yosakoi, hokkaido/sapporo
+関連: kochi/yosakoi, hokkaido/sapporo, hokkaido/sapporo-snow-festival
 ---
 
 ## 主な見どころ

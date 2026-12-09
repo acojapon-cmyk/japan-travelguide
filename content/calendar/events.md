@@ -63,7 +63,7 @@ title_es: Calendario de costumbres anuales y festivales
 - 日本語: 大通公園などに巨大な雪像や氷像が並ぶ、冬の日本を代表する祭り。夜はライトアップされます。
 - English: Japan's signature winter festival, with giant snow and ice sculptures in Ōdōri Park and elsewhere, lit up at night.
 - Español: El gran festival de invierno de Japón, con enormes esculturas de nieve y hielo en el parque Ōdōri y otros lugares, iluminadas de noche.
-- リンク: hokkaido/sapporo
+- リンク: hokkaido/sapporo-snow-festival, hokkaido/sapporo
 
 ### バレンタインデー / Valentine's Day / San Valentín
 - 日付: 2月14日 / 14 February / 14 de febrero
