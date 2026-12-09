@@ -290,6 +290,7 @@ title_es: Calendario de costumbres anuales y festivales
 - 日本語: 「踊る阿呆に見る阿呆、同じ阿呆なら踊らにゃ損々」のはやし言葉で知られる盆踊り。400年以上の歴史があり、観光客も踊りに参加できます。
 - English: A Bon dance famous for its chant "The dancers are fools, the watchers are fools; if we're all fools, we might as well dance!" With over 400 years of history, visitors can join in too.
 - Español: Un baile de Obon famoso por su canto "Los que bailan son tontos, los que miran son tontos; si todos somos tontos, ¡mejor bailar!". Con más de 400 años de historia, los visitantes también pueden bailar.
+- リンク: tokushima/awa-odori
 
 ### お盆 / Obon / Obon
 - 日付: 8月13日〜16日ごろ（地域により7月） / around 13–16 August (July in some areas) / del 13 al 16 de agosto aprox. (julio en algunas zonas)
