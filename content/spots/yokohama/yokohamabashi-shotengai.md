@@ -5,28 +5,28 @@ name_es: Calle comercial de Yokohamabashi
 yomi: よこはまばしどおりしょうてんがい
 region: yokohama
 エリア: 横浜
-公式サイト: https://www.yokohamabashi.jp/
+公式サイト: https://yokohama-bashi.com/
 order: 35
 kids: 
 ---
 
 ## 主な見どころ
 
-- 約350mのアーケード：雨の日でも歩ける屋根付きの商店街に、約130の店が並ぶ。
+- 約350mのアーケード：雨の日でも歩ける屋根付きの商店街に、約110の店が並ぶ。
 - 「横浜の台所」：鮮魚・精肉・青果・惣菜の店が多く、地元の人の毎日の買い物でにぎわう。
 - 食べ歩き：コロッケや焼き鳥、たい焼きなど、安くて気軽に買える食べ物が多い。
 - 多国籍な店：キムチなどの韓国食材、中国や東南アジアの食材を扱う店もあり、今の横浜の多様さを感じられる。
 
 ## Highlights
 
-- A covered arcade about 350 m long with around 130 shops, so you can stroll even on rainy days.
+- A covered arcade about 350 m long with around 110 shops, so you can stroll even on rainy days.
 - "Yokohama's kitchen": fishmongers, butchers, greengrocers and delis, busy with locals doing their daily shopping.
 - Street food: cheap and easy snacks such as croquettes, yakitori and taiyaki.
 - International shops: stores selling kimchi and other Korean foods, plus Chinese and Southeast Asian groceries, showing the diversity of today's Yokohama.
 
 ## Lugares destacados
 
-- Una galería cubierta de unos 350 m con cerca de 130 tiendas, ideal incluso los días de lluvia.
+- Una galería cubierta de unos 350 m con cerca de 110 tiendas, ideal incluso los días de lluvia.
 - «La cocina de Yokohama»: pescaderías, carnicerías, fruterías y tiendas de comida preparada, llenas de vecinos que hacen la compra diaria.
 - Comida callejera: tentempiés baratos como croquetas, yakitori y taiyaki.
 - Tiendas internacionales: kimchi y otros productos coreanos, además de alimentos chinos y del sudeste asiático, reflejo de la diversidad actual de Yokohama.
