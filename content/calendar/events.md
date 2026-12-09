@@ -154,6 +154,15 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Uno de los mayores festivales de la Golden Week, con desfiles de vecinos que golpean cucharones de arroz.
 - リンク: fukuoka/hakata-yatai-and-kushida-shrine
 
+### 横浜トライアスロン / Yokohama Triathlon / Triatlón de Yokohama
+- 日付: 例年5月中旬の土・日曜 / a Saturday and Sunday in mid-May / un sábado y domingo de mediados de mayo
+- 種類: 行事
+- 場所: 神奈川県横浜市 山下公園周辺 / Yamashita Park, Yokohama / Parque Yamashita, Yokohama
+- 日本語: 世界のトップ選手が横浜港で泳ぎ、赤レンガ倉庫など港の街なかを自転車と走りで競う国際大会。観戦は無料で、2日目は一般参加のレースも。
+- English: An international race where the world's top athletes swim in Yokohama Port, then cycle and run past landmarks such as the Red Brick Warehouse. Free to watch; amateur races on day 2.
+- Español: Una carrera internacional en la que los mejores atletas del mundo nadan en el puerto de Yokohama y luego pedalean y corren junto a lugares como el Almacén de Ladrillo Rojo. Gratis para el público; el día 2 corren aficionados.
+- リンク: yokohama/yokohama-triathlon
+
 ### 葵祭 / Aoi Festival / Festival Aoi
 - 日付: 5月15日 / 15 May / 15 de mayo
 - 種類: 祭り
