@@ -191,6 +191,15 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Un festival de unos 300 años en el que equipos a ambos lados de un río enredan cometas gigantes y tiran hasta que se rompe una cuerda.
 - リンク: niigata/shirone-kite-battle
 
+### YOSAKOIソーラン祭り / YOSAKOI Soran Festival / Festival YOSAKOI Soran
+- 日付: 例年6月上旬〜中旬の5日間 / five days in early to mid-June / cinco días entre principios y mediados de junio
+- 種類: 祭り
+- 場所: 北海道札幌市 / Sapporo, Hokkaidō / Sapporo, Hokkaidō
+- 日本語: 高知のよさこいに北海道の「ソーラン節」を組み合わせた踊りの祭り。大通公園を中心に国内外の大勢のチームが踊ります。
+- English: A dance festival combining Kōchi's yosakoi with Hokkaidō's "Soran-bushi" folk song. Many teams from Japan and abroad dance around Odori Park.
+- Español: Un festival de baile que combina el yosakoi de Kōchi con la canción popular "Soran-bushi" de Hokkaidō. Muchos equipos de Japón y del extranjero bailan en torno al parque Odori.
+- リンク: hokkaido/yosakoi-soran, kochi/yosakoi
+
 ## 7月 / July / Julio
 
 ### 七夕 / Tanabata (Star Festival) / Tanabata (Festival de las Estrellas)
@@ -282,6 +291,7 @@ title_es: Calendario de costumbres anuales y festivales
 - 日本語: 鳴子を手に、チームごとに自由な振り付けと衣装で踊る祭り。全国に広がった「よさこい」の発祥地です。
 - English: Teams dance with wooden naruko clappers in their own costumes and choreography. Kōchi is the birthplace of the yosakoi dance now found across Japan.
 - Español: Equipos bailan con castañuelas naruko y sus propios trajes y coreografías. Kōchi es la cuna del yosakoi, hoy extendido por todo Japón.
+- リンク: kochi/yosakoi, hokkaido/yosakoi-soran
 
 ### 阿波おどり / Awa Odori / Awa Odori
 - 日付: 8月12日〜15日 / 12–15 August / del 12 al 15 de agosto

@@ -773,6 +773,14 @@ ${extraSections(r.extra)}`;
 }
 
 // スポットページ
+// 関連スポット: front matter に「関連: kochi/yosakoi」（複数はカンマ区切り）で、ページの下に「関連スポット」のリンクを出す
+const spotByKey = Object.fromEntries(regions.flatMap(r => r.spots.map(s => [`${r.key}/${s.slug}`, s])));
+function relatedSpots(s, r, up) {
+  const keys = String(s.meta['関連'] || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean);
+  const list = keys.map(k => { const t = spotByKey[k]; if (!t) errors.push(`content/spots/${r.key}/${s.slug}.md: 関連のリンク先「${k}」の観光スポットが見つかりません（「地域の記号/ファイル名」で書いてください）。`); return t; }).filter(Boolean);
+  if (!list.length) return '';
+  return `<section><h2>${t3({ ja: '関連スポット', en: 'Related spots', es: 'Lugares relacionados' })}</h2><ul class="spots">${list.map(t => spotItem(t, up)).join('')}</ul></section>`;
+}
 for (const r of regions) {
   r.spots.forEach((s, i) => {
     const up = '../../../';
@@ -787,6 +795,7 @@ ${topicSection(T.sights, s.topics.sights)}
 ${topicSection(T.hist, s.topics.hist)}
 ${topicSection(T.pts, s.topics.pts)}
 ${extraSections(s.extra)}
+${relatedSpots(s, r, up)}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>`;
     write(`spots/${r.key}/${s.slug}/index.html`, layout({ depth: 3, title: `${s.name.ja} | ${s.name.en} | ${s.name.es}`, body, desc: plain(s.topics.hist?.en || '').slice(0, 150) }));
   });
