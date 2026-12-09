@@ -342,7 +342,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 日本語: 不良少年・桜木花道がバスケットボールに打ち込む青春スポーツ作品。日本とアジアでバスケブームを起こしました。オープニングに似た湘南の踏切は世界中のファンが訪れる場所です。
 - English: Delinquent Sakuragi Hanamichi throws himself into basketball in this youth sports story, which sparked a basketball boom in Japan and Asia. A Shōnan railway crossing resembling its opening attracts fans from around the world.
 - Español: El rebelde Sakuragi Hanamichi se entrega al baloncesto en esta historia juvenil, que desató una fiebre del baloncesto en Japón y Asia. Un paso a nivel de Shōnan parecido a su cabecera atrae a fans de todo el mundo.
-- リンク: yokohama/enoden-shichirigahama
+- リンク: yokohama/enoden-shichirigahama, yokohama/kamakura-anime-pilgrimage
 
 ### 新世紀エヴァンゲリオン / Neon Genesis Evangelion / Neon Genesis Evangelion
 - 年: 1995
@@ -600,7 +600,7 @@ note_es: "Para chicos / Para chicas / Para todos" indica a quién iba dirigida o
 - 日本語: 原作者自らが監督した『スラムダンク』の映画。3DCGを生かした試合の迫力が話題となり、韓国や中国でも大ヒットしました。
 - English: The Slam Dunk film directed by the original author himself. Its 3DCG game scenes impressed audiences, and it was also a big hit in South Korea and China.
 - Español: La película de Slam Dunk dirigida por el propio autor. Sus partidos en 3DCG impresionaron, y fue un gran éxito también en Corea del Sur y China.
-- リンク: yokohama/enoden-shichirigahama
+- リンク: yokohama/enoden-shichirigahama, yokohama/kamakura-anime-pilgrimage
 
 ### 君たちはどう生きるか / The Boy and the Heron / El chico y la garza
 - 年: 2023
