@@ -5,25 +5,26 @@ name_es: Calle comercial Nakamise-dori de Kawasaki
 yomi: かわさきえきまえなかみせどおりしょうてんがい
 region: yokohama
 エリア: 川崎
+公式サイト: https://www.kawasaki-nakamise.jp/
 order: 38
 kids: 若者
 ---
 
 ## 主な見どころ
 
-- JR川崎駅東口のすぐ前から延びる、約400mの飲食店街。約120の店が並ぶ。
+- JR川崎駅東口のすぐ前から延びる、約400mの飲食店街。大小150以上の店が並ぶ。
 - 居酒屋、焼き鳥、立ち飲み、バー、アジア料理など、気軽に入れる店が多く、夜になると特ににぎわう。
 - 年に数回の飲み歩きイベント「仲見世ハシゴしナイト」（チケットでドリンク1杯と料理1品）や、秋の「いいじゃんかわさき」などのお祭りも開かれる。
 
 ## Highlights
 
-- A lively street of eateries about 400 m long, starting right in front of the East Exit of JR Kawasaki Station, with around 120 shops.
+- A lively street of eateries about 400 m long, starting right in front of the East Exit of JR Kawasaki Station, with more than 150 shops large and small.
 - Izakaya pubs, yakitori, standing bars, bars and Asian restaurants — many casual places that get especially busy in the evening.
 - Bar-hopping events such as "Nakamise Hashigo Shi-Night" (each ticket gets you one drink and one dish) and local festivals like "Iijan Kawasaki" are held during the year.
 
 ## Lugares destacados
 
-- Una animada calle de bares y restaurantes de unos 400 m, justo delante de la salida este de la estación JR de Kawasaki, con unos 120 locales.
+- Una animada calle de bares y restaurantes de unos 400 m, justo delante de la salida este de la estación JR de Kawasaki, con más de 150 locales grandes y pequeños.
 - Izakaya, yakitori, bares de pie, bares y restaurantes asiáticos: muchos sitios informales que se llenan sobre todo por la noche.
 - Durante el año se celebran rutas de bares como «Nakamise Hashigo Shi-Night» (cada ticket incluye una bebida y un plato) y fiestas locales como «Iijan Kawasaki».
 
