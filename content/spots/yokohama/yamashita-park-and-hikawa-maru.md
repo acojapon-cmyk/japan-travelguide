@@ -8,6 +8,7 @@ region: yokohama
 order: 2
 kids: 
 公式サイト: https://hikawamaru.nyk.com/
+関連: yokohama/yokohama-triathlon
 ---
 
 ## 主な見どころ
