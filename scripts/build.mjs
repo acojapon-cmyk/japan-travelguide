@@ -168,7 +168,7 @@ for (const r of regions) {
     s.areaIdx = i < 0 ? r.spotAreas.length : i;
     s.area = r.spotAreas[i] || null;
     s.baseJa = s.name.ja;
-    if (!s.area) continue;
+    if (!s.area || /^(いいえ|no|false|×)$/i.test(String(r.meta['エリアを名前に付ける'] || '').trim())) continue;
     for (const [k, open, close] of [['ja', '（', '）'], ['en', ' (', ')'], ['es', ' (', ')']]) {
       const n = s.name[k] || '';
       if (!n) continue;

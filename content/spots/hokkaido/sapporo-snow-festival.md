@@ -4,6 +4,7 @@ name_en: Sapporo Snow Festival
 name_es: Festival de la Nieve de Sapporo
 yomi: さっぽろゆきまつり
 region: hokkaido
+エリア: 道央
 order: 33
 kids: 子ども・家族
 公式サイト: https://www.snowfes.com/

@@ -4,6 +4,7 @@ name_en: Kushiro: Washō Market & Nusamai Bridge
 name_es: Kushiro: mercado Washō y puente Nusamai
 yomi: くしろのわしょういちば
 region: hokkaido
+エリア: 道東
 order: 30
 kids: 家族
 公式サイト: https://www.washoichiba.com/

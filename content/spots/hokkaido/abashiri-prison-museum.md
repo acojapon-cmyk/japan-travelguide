@@ -4,6 +4,7 @@ name_en: Abashiri Prison Museum
 name_es: Museo de la Prisión de Abashiri
 yomi: はくぶつかんあばしりかんごく
 region: hokkaido
+エリア: 道東
 order: 14
 kids: 家族
 公式サイト: https://www.kangoku.jp/

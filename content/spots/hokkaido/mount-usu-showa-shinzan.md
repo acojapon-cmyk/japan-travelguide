@@ -4,6 +4,7 @@ name_en: Mount Usu & Shōwa-shinzan
 name_es: Monte Usu y Shōwa-shinzan
 yomi: うすざん
 region: hokkaido
+エリア: 道央
 order: 13
 kids: 家族
 公式サイト: https://usuzan.hokkaido.jp/

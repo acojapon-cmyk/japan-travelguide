@@ -4,6 +4,7 @@ name_en: Lake Akan (Akan-Mashū National Park)
 name_es: Lago Akan (Parque Nacional Akan-Mashū)
 yomi: あかんこ
 region: hokkaido
+エリア: 道東
 order: 22
 kids: 家族
 公式サイト: https://www.lake-akan.com/

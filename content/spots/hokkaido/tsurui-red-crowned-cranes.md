@@ -4,6 +4,7 @@ name_en: Red-crowned Crane Sanctuaries (Tsurui & Akan International Crane Center
 name_es: Santuarios de la grulla de Manchuria (Tsurui y Centro Internacional de Grullas de Akan)
 yomi: たんちょうのさと
 region: hokkaido
+エリア: 道東
 order: 31
 kids: 子ども・家族
 ---

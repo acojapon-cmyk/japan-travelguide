@@ -4,6 +4,7 @@ name_en: Ban'ei Tokachi (Obihiro Racecourse)
 name_es: Ban'ei Tokachi (hipódromo de Obihiro)
 yomi: ばんえいとかち
 region: hokkaido
+エリア: 道東
 order: 19
 kids: 子ども・家族
 公式サイト: https://www.banei-keiba.or.jp/

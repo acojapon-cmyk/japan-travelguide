@@ -4,6 +4,7 @@ name_en: Asahikawa (Daisetsuzan & Mt. Asahi)
 name_es: Asahikawa (Daisetsuzan y monte Asahi)
 yomi: あさひかわ
 region: hokkaido
+エリア: 道北
 order: 8
 kids: 
 ---

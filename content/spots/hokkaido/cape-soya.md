@@ -4,6 +4,7 @@ name_en: Cape Sōya (Wakkanai)
 name_es: Cabo Sōya (Wakkanai)
 yomi: そうやみさき
 region: hokkaido
+エリア: 道北
 order: 26
 kids: 家族
 ---

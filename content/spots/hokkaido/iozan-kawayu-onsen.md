@@ -4,6 +4,7 @@ name_en: Mount Iō (Atosanupuri) & Kawayu Onsen
 name_es: Monte Iō (Atosanupuri) y Kawayu Onsen
 yomi: いおうざん
 region: hokkaido
+エリア: 道東
 order: 25
 kids: 家族
 公式サイト: https://www.kawayu-onsen.com/

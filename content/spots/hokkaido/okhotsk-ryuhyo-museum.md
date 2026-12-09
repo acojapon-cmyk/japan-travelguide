@@ -4,6 +4,7 @@ name_en: Okhotsk Ryūhyō Museum (Mount Tento)
 name_es: Museo del Hielo de Ojotsk (monte Tento)
 yomi: おほーつくりゅうひょうかん
 region: hokkaido
+エリア: 道東
 order: 15
 kids: 子ども・家族
 公式サイト: https://www.ryuhyokan.com/

@@ -4,6 +4,7 @@ name_en: Lake Tōya (Tōyako & Sōbetsu)
 name_es: Lago Tōya (Tōyako y Sōbetsu)
 yomi: とうやこ
 region: hokkaido
+エリア: 道央
 order: 12
 kids: 家族
 公式サイト: https://www.laketoya.com/

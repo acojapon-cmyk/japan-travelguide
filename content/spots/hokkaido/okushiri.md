@@ -4,6 +4,7 @@ name_en: Okushiri Island
 name_es: Isla Okushiri
 yomi: おくしりとう
 region: hokkaido
+エリア: 道南
 order: 11
 kids: 家族
 island: はい

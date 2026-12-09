@@ -4,6 +4,7 @@ name_en: Ainu Culture & Upopoy (Shiraoi)
 name_es: Cultura ainu y Upopoy (Shiraoi)
 yomi: あいぬぶんか・うぽぽい
 region: hokkaido
+エリア: 道央
 order: 1
 kids: 
 公式サイト: https://ainu-upopoy.jp/

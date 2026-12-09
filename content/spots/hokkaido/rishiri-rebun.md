@@ -4,6 +4,7 @@ name_en: Rishiri & Rebun Islands
 name_es: Islas Rishiri y Rebun
 yomi: りしりとう・れぶんとう
 region: hokkaido
+エリア: 道北
 order: 10
 kids: 若者・家族
 island: はい

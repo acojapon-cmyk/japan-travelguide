@@ -4,6 +4,7 @@ name_en: Lake Mashū
 name_es: Lago Mashū
 yomi: ましゅうこ
 region: hokkaido
+エリア: 道東
 order: 23
 kids: 家族
 ---
