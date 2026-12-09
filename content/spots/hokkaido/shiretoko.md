@@ -4,6 +4,7 @@ name_en: Shiretoko
 name_es: Shiretoko
 yomi: しれとこ
 region: hokkaido
+エリア: 道東
 order: 5
 kids: 
 公式サイト: https://www.shiretoko.asia/

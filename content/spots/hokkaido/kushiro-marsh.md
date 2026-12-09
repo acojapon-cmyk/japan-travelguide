@@ -4,6 +4,7 @@ name_en: Kushiro Marsh National Park
 name_es: Parque Nacional del Humedal de Kushiro
 yomi: くしろしつげん
 region: hokkaido
+エリア: 道東
 order: 29
 kids: 家族
 公式サイト: https://www.env.go.jp/park/kushiro/

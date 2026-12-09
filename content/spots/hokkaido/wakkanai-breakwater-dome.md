@@ -4,6 +4,7 @@ name_en: Wakkanai Port North Breakwater Dome
 name_es: Cúpula del rompeolas norte del puerto de Wakkanai
 yomi: わっかないこうきたぼうはていどーむ
 region: hokkaido
+エリア: 道北
 order: 27
 kids: 
 ---

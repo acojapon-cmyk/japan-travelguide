@@ -4,6 +4,7 @@ name_en: Lake Kussharo
 name_es: Lago Kussharo
 yomi: くっしゃろこ
 region: hokkaido
+エリア: 道東
 order: 24
 kids: 子ども・家族
 ---

@@ -4,6 +4,7 @@ name_en: Wakkanai Park & Cape Noshappu
 name_es: Parque de Wakkanai y cabo Noshappu
 yomi: わっかないこうえん
 region: hokkaido
+エリア: 道北
 order: 28
 kids: 家族
 ---

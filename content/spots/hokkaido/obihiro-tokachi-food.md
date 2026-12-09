@@ -4,6 +4,7 @@ name_en: Obihiro (butadon, sweets & food stalls)
 name_es: Obihiro (butadon, dulces y puestos de comida)
 yomi: おびひろ
 region: hokkaido
+エリア: 道東
 order: 18
 kids: 家族
 ---

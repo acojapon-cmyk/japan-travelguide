@@ -4,6 +4,7 @@ name_en: Aurora Drift-Ice Sightseeing Icebreaker (Abashiri)
 name_es: Rompehielos turístico Aurora (Abashiri)
 yomi: りゅうひょうかんこうさいひょうせんおーろら
 region: hokkaido
+エリア: 道東
 order: 16
 kids: 子ども・家族
 公式サイト: https://www.ms-aurora.com/abashiri/

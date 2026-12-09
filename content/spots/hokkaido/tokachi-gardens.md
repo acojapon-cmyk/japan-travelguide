@@ -4,6 +4,7 @@ name_en: Tokachi Gardens (Tokachi Millennium Forest, Manabe Garden and more)
 name_es: Jardines de Tokachi (Bosque del Milenio de Tokachi, Jardín Manabe y otros)
 yomi: とかちのていえんめぐり
 region: hokkaido
+エリア: 道東
 order: 20
 kids: 家族
 公式サイト: https://www.tmf.jp/, https://www.manabegarden.jp/

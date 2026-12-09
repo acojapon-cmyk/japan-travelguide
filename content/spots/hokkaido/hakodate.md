@@ -4,6 +4,7 @@ name_en: Hakodate
 name_es: Hakodate
 yomi: はこだて
 region: hokkaido
+エリア: 道南
 order: 4
 kids: 
 公式サイト: https://www.hakobura.jp/

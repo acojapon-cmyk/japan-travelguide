@@ -4,6 +4,7 @@ name_en: Hokkaido Museum of Northern Peoples (Abashiri)
 name_es: Museo de los Pueblos del Norte de Hokkaidō (Abashiri)
 yomi: ほっかいどうりつほっぽうみんぞくはくぶつかん
 region: hokkaido
+エリア: 道東
 order: 17
 kids: 
 公式サイト: https://hoppohm.org/

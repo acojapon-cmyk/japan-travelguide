@@ -4,6 +4,7 @@ name_en: Sapporo
 name_es: Sapporo
 yomi: さっぽろ
 region: hokkaido
+エリア: 道央
 order: 2
 kids: 
 公式サイト: https://www.sapporo.travel/

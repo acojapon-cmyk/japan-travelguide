@@ -4,6 +4,7 @@ name_en: Otaru
 name_es: Otaru
 yomi: おたる
 region: hokkaido
+エリア: 道央
 order: 3
 kids: 
 公式サイト: https://otaru.gr.jp/

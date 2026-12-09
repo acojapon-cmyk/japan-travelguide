@@ -4,6 +4,7 @@ name_en: YOSAKOI Soran Festival (Sapporo)
 name_es: Festival YOSAKOI Soran (Sapporo)
 yomi: よさこいそーらんまつり
 region: hokkaido
+エリア: 道央
 order: 32
 kids: 若者・家族
 公式サイト: https://www.yosakoi-soran.jp/

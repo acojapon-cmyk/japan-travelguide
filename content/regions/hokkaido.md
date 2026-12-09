@@ -5,6 +5,8 @@ name_es: Hokkaido
 order: 1
 area: hokkaido-tohoku
 prefectures: 北海道
+エリア: 道央 / Central Hokkaido / Centro de Hokkaido, 道南 / Southern Hokkaido / Sur de Hokkaido, 道北 / Northern Hokkaido / Norte de Hokkaido, 道東 / Eastern Hokkaido / Este de Hokkaido
+エリアを名前に付ける: いいえ
 ---
 
 ## テーマ

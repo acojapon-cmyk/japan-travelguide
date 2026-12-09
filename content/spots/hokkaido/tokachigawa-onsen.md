@@ -4,6 +4,7 @@ name_en: Tokachigawa Onsen (Otofuke)
 name_es: Onsen de Tokachigawa (Otofuke)
 yomi: とかちがわおんせん
 region: hokkaido
+エリア: 道東
 order: 21
 kids: 家族
 公式サイト: https://www.tokachigawa.net/

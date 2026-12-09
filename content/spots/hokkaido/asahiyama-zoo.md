@@ -4,6 +4,7 @@ name_en: Asahiyama Zoo (Asahikawa)
 name_es: Zoo de Asahiyama (Asahikawa)
 yomi: あさひやまどうぶつえん
 region: hokkaido
+エリア: 道北
 order: 6
 kids: 子ども・若者
 公式サイト: https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/

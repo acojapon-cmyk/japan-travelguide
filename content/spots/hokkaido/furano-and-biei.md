@@ -4,6 +4,7 @@ name_en: Furano & Biei
 name_es: Furano y Biei
 yomi: ふらの・びえい
 region: hokkaido
+エリア: 道北
 order: 9
 kids: 
 ---
