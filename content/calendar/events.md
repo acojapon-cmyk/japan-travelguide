@@ -345,6 +345,15 @@ title_es: Calendario de costumbres anuales y festivales
 - English: A thrilling festival where teams haul four-tonne wooden danjiri floats at full speed and swing them round street corners ("yarimawashi").
 - Español: Un festival vibrante en el que se arrastran a toda velocidad carrozas de madera de cuatro toneladas y se giran en las esquinas ("yarimawashi").
 
+### 日本一の芋煮会フェスティバル / Japan's No.1 Imonikai Festival / Festival Imonikai "Número 1 de Japón"
+- 日付: 例年9月中旬〜下旬の日曜日 / a Sunday in mid-to-late September / un domingo de mediados o finales de septiembre
+- 種類: 祭り
+- 場所: 山形県山形市 / Yamagata City, Yamagata / ciudad de Yamagata, Yamagata
+- 日本語: 直径6.5mの大鍋と重機で、山形名物の芋煮を約3万食いっぺんに作る秋の大イベント。
+- English: A big autumn event where about 30,000 servings of Yamagata's taro stew (imoni) are cooked at once in a 6.5 m pot, stirred with heavy machinery.
+- Español: Gran evento otoñal en el que se cocinan de una vez unas 30.000 raciones de imoni (guiso de taro típico de Yamagata) en una olla de 6,5 m, removida con maquinaria pesada.
+- リンク: yamagata/imonikai-festival
+
 ### お月見（十五夜） / Tsukimi (moon viewing) / Tsukimi (contemplar la luna)
 - 日付: 9月中旬〜10月上旬ごろ（旧暦8月15日） / mid-September to early October (15th day of the 8th lunar month) / de mediados de septiembre a principios de octubre (día 15 del 8.º mes lunar)
 - 種類: 行事
