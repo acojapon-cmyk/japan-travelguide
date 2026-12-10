@@ -6,6 +6,8 @@ yomi: みかたごこ
 region: fukui
 order: 7
 kids: 家族
+公式サイト: https://mikatagoko.com/
+関連: fukui/obama
 ---
 
 ## 主な見どころ
