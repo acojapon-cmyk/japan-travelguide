@@ -8,6 +8,7 @@ region: hokkaido
 order: 3
 kids: 
 公式サイト: https://otaru.gr.jp/
+関連: hokkaido/yoichi, hokkaido/nikka-yoichi-distillery
 ---
 
 ## 主な見どころ

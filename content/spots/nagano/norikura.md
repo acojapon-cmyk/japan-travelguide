@@ -6,6 +6,7 @@ yomi: のりくら
 region: nagano
 order: 18
 kids: 家族
+関連: nagano/kamikochi, nagano/kappa-bashi
 ---
 
 ## 主な見どころ

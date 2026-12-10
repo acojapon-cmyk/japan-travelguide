@@ -7,6 +7,7 @@ region: nagano
 order: 2
 kids: 
 公式サイト: https://www.matsumoto-castle.jp/
+関連: nagano/kamikochi, nagano/kappa-bashi
 ---
 
 ## 主な見どころ

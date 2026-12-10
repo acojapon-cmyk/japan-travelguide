@@ -7,6 +7,7 @@ region: hokkaido
 エリア: 道央
 order: 7
 kids: 若者
+関連: hokkaido/yoichi
 ---
 
 ## 主な見どころ
