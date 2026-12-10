@@ -8,6 +8,7 @@ region: yokohama
 order: 3
 kids: 
 公式サイト: https://www.yokohama-akarenga.jp/
+関連: yokohama/yokohama-hammerhead
 ---
 
 ## 主な見どころ
