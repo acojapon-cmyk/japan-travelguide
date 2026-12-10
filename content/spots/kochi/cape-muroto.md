@@ -7,7 +7,7 @@ region: kochi
 order: 9
 kids: 
 公式サイト: https://www.muroto-geo.jp/
-関連: shikoku/ohenro-pilgrimage
+関連: shikoku/ohenro-pilgrimage, kochi/cape-ashizuri
 ---
 
 ## 主な見どころ
