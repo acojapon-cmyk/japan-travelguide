@@ -65,6 +65,15 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: El gran festival de invierno de Japón, con enormes esculturas de nieve y hielo en el parque Ōdōri y otros lugares, iluminadas de noche.
 - リンク: hokkaido/sapporo-snow-festival, hokkaido/sapporo
 
+### 長崎ランタンフェスティバル / Nagasaki Lantern Festival / Festival de las Linternas de Nagasaki
+- 日付: 旧正月（春節）から約2週間（例年1月下旬〜2月） / About two weeks from Lunar New Year (late Jan–Feb) / Unas dos semanas desde el Año Nuevo lunar (finales de enero–febrero)
+- 種類: 祭り
+- 場所: 長崎県長崎市 / Nagasaki / Nagasaki
+- 日本語: 新地中華街の華僑が祝った春節祭が始まり。約15,000個の中国提灯が街を彩り、龍踊りや皇帝パレードも行われます。
+- English: It began as the Chinese New Year celebration of Shinchi Chinatown's Chinese community. About 15,000 Chinese lanterns light the city, with dragon dances and an Emperor's Parade.
+- Español: Nació como la celebración del Año Nuevo chino de la comunidad del barrio chino de Shinchi. Unas 15.000 linternas chinas iluminan la ciudad, con danzas del dragón y el Desfile del Emperador.
+- リンク: nagasaki/shinchi-chinatown
+
 ### バレンタインデー / Valentine's Day / San Valentín
 - 日付: 2月14日 / 14 February / 14 de febrero
 - 種類: 行事
