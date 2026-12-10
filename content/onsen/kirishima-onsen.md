@@ -4,6 +4,7 @@ name_en: Kirishima Onsen area (Kagoshima)
 name_es: Zona termal de Kirishima (Kagoshima)
 prefectures: 鹿児島県
 order: 33.5
+関連: kagoshima/kirishima, kagoshima/kirishima-jingu, kagoshima/kirishima-onsen
 ---
 
 ## 主な見どころ

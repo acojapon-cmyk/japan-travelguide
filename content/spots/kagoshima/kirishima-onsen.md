@@ -6,6 +6,7 @@ yomi: きりしまおんせんきょう
 region: kagoshima
 order: 9
 kids: 
+関連: kagoshima/kirishima, kagoshima/kirishima-jingu, onsen/kirishima-onsen
 ---
 
 ## 主な見どころ
