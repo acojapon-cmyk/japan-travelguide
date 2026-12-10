@@ -7,7 +7,7 @@ region: shikoku
 order: 1
 kids: 
 公式サイト: https://www.88shikokuhenro.jp/
-関連: kochi/cape-muroto
+関連: kochi/cape-muroto, kochi/cape-ashizuri
 ---
 
 ## 主な見どころ

@@ -8,6 +8,7 @@ order: 7
 kids: 若者・家族
 island: はい
 公式サイト: https://www.otsuki-kanko.jp/
+関連: kochi/cape-ashizuri
 ---
 
 ## 主な見どころ

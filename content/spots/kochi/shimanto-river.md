@@ -7,6 +7,7 @@ region: kochi
 order: 5
 kids: 子ども・若者
 公式サイト: https://www.shimanto-kankou.com/
+関連: kochi/cape-ashizuri
 ---
 
 ## 主な見どころ

@@ -9,6 +9,7 @@ order: 9
 kids: 子ども・若者
 island: はい
 公式サイト: https://www.fujisawa-kanko.jp/
+関連: yokohama/jogashima
 ---
 
 ## 主な見どころ
