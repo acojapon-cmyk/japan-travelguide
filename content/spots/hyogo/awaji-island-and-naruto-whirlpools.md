@@ -8,6 +8,7 @@ order: 6
 kids: 家族
 island: はい
 公式サイト: https://www.awajishima-kanko.jp/
+関連: tokushima/onaruto-bridge, tokushima/naruto-whirlpools
 ---
 
 ## 主な見どころ

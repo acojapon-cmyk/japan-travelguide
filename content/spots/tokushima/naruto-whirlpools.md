@@ -6,6 +6,7 @@ yomi: なるとのうずしお
 region: tokushima
 order: 6
 kids: 子ども・若者
+関連: tokushima/onaruto-bridge, hyogo/awaji-island-and-naruto-whirlpools
 ---
 
 ## 主な見どころ

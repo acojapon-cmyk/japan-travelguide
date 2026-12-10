@@ -6,6 +6,7 @@ yomi: しものせき
 region: yamaguchi
 order: 8
 kids: 
+関連: fukuoka/kanmon-bridge, fukuoka/mojiko-retro
 ---
 
 ## 主な見どころ
