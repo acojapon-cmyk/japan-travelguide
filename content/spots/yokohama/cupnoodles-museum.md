@@ -8,6 +8,7 @@ region: yokohama
 公式サイト: https://www.cupnoodles-museum.jp/ja/yokohama/
 order: 8
 kids: 子ども・若者
+関連: yokohama/yokohama-hammerhead
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: yokohama
 エリア: 横浜
 公式サイト: https://osanbashi.jp/
 kids: 家族
+関連: yokohama/yokohama-hammerhead
 ---
 
 ## 主な見どころ

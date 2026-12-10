@@ -8,6 +8,7 @@ region: yokohama
 order: 6
 kids: 
 公式サイト: https://www.minatomirai21.com/
+関連: yokohama/yokohama-hammerhead
 ---
 
 ## 主な見どころ

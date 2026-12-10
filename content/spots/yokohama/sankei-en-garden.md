@@ -8,6 +8,7 @@ region: yokohama
 order: 7
 kids: 
 公式サイト: https://www.sankeien.or.jp/
+関連: yokohama/negishi-forest-park
 ---
 
 ## 主な見どころ

@@ -8,6 +8,7 @@ region: yokohama
 order: 5
 kids: 
 公式サイト: https://www.hama-midorinokyokai.or.jp/yamate-seiyoukan/
+関連: yokohama/negishi-forest-park
 ---
 
 ## 主な見どころ
