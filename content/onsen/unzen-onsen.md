@@ -5,6 +5,7 @@ name_es: Onsen de Unzen (Nagasaki)
 prefectures: 長崎県
 order: 30
 公式サイト: https://www.unzen.org/
+関連: nagasaki/unzen-jigoku, nagasaki/nita-pass, nagasaki/mount-fugen, nagasaki/unzen, nagasaki/unzen-disaster-memorial, nagasaki/shimabara
 ---
 
 ## 主な見どころ

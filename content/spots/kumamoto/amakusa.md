@@ -8,6 +8,7 @@ order: 4
 kids: 
 island: はい
 公式サイト: https://www.t-island.jp/
+関連: nagasaki/hara-castle
 ---
 
 ## 主な見どころ

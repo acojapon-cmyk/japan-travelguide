@@ -7,6 +7,7 @@ region: nagasaki
 order: 4
 kids: 
 公式サイト: https://www.unzen.org/
+関連: nagasaki/unzen-jigoku, nagasaki/nita-pass, nagasaki/mount-fugen, onsen/unzen-onsen, nagasaki/unzen-disaster-memorial, nagasaki/shimabara
 ---
 
 ## 主な見どころ

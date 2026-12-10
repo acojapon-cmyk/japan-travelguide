@@ -774,12 +774,21 @@ ${extraSections(r.extra)}`;
 
 // スポットページ
 // 関連スポット: front matter に「関連: kochi/yosakoi」（複数はカンマ区切り）で、ページの下に「関連スポット」のリンクを出す
+// 温泉ページは「onsen/unzen-onsen」のように onsen/ で始めて書く。温泉ページの front matter にも「関連:」を書ける
 const spotByKey = Object.fromEntries(regions.flatMap(r => r.spots.map(s => [`${r.key}/${s.slug}`, s])));
-function relatedSpots(s, r, up) {
+const onsenByKey = Object.fromEntries(onsen.map(o => [`onsen/${o.slug}`, o]));
+function relatedSpots(s, file, up) {
   const keys = String(s.meta['関連'] || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean);
-  const list = keys.map(k => { const t = spotByKey[k]; if (!t) errors.push(`content/spots/${r.key}/${s.slug}.md: 関連のリンク先「${k}」の観光スポットが見つかりません（「地域の記号/ファイル名」で書いてください）。`); return t; }).filter(Boolean);
+  const list = keys.map(k => {
+    const t = spotByKey[k];
+    if (t) return spotItem(t, up);
+    const o = onsenByKey[k];
+    if (o) return `<li><a href="${up}${k}/"><span class="nm">♨ ${t3(o.name)}</span></a></li>`;
+    errors.push(`${file}: 関連のリンク先「${k}」の観光スポット・温泉が見つかりません（「地域の記号/ファイル名」または「onsen/ファイル名」で書いてください）。`);
+    return '';
+  }).filter(Boolean);
   if (!list.length) return '';
-  return `<section><h2>${t3({ ja: '関連スポット', en: 'Related spots', es: 'Lugares relacionados' })}</h2><ul class="spots">${list.map(t => spotItem(t, up)).join('')}</ul></section>`;
+  return `<section><h2>${t3({ ja: '関連スポット', en: 'Related spots', es: 'Lugares relacionados' })}</h2><ul class="spots">${list.join('')}</ul></section>`;
 }
 for (const r of regions) {
   r.spots.forEach((s, i) => {
@@ -795,7 +804,7 @@ ${topicSection(T.sights, s.topics.sights)}
 ${topicSection(T.hist, s.topics.hist)}
 ${topicSection(T.pts, s.topics.pts)}
 ${extraSections(s.extra)}
-${relatedSpots(s, r, up)}
+${relatedSpots(s, `content/spots/${r.key}/${s.slug}.md`, up)}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>`;
     write(`spots/${r.key}/${s.slug}/index.html`, layout({ depth: 3, title: `${s.name.ja} | ${s.name.en} | ${s.name.es}`, body, desc: plain(s.topics.hist?.en || '').slice(0, 150) }));
   });
@@ -836,6 +845,7 @@ ${onsenGroups.map(g => `<section><h2 class="withmap"><img src="../assets/maps/fo
 <div class="head"><img class="minimap" src="../../assets/maps/zoom-onsen-${o.slug}.svg" alt="" width="120" height="120"><h1>${t3(o.name)}</h1></div>
 ${officialLinks(o)}
 ${topicSection(T.sights, o.topics.sights)}${topicSection(T.hist, o.topics.hist)}${topicSection(T.pts, o.topics.pts)}${extraSections(o.extra)}
+${relatedSpots(o, `content/onsen/${o.slug}.md`, '../../')}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>` }));
   });
 }
