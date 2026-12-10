@@ -7,6 +7,7 @@ region: nagano
 order: 3
 kids: 
 公式サイト: https://www.kamikochi.or.jp/
+関連: nagano/kappa-bashi, nagano/taisho-ike, nagano/myojin-ike, nagano/norikura, nagano/matsumoto-castle, gifu/okuhida-onsen-shinhotaka-ropeway
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: gifu
 order: 6
 kids: 家族
 公式サイト: https://shinhotaka-ropeway.jp/
+関連: nagano/kamikochi
 ---
 
 ## 主な見どころ
