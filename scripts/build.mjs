@@ -925,19 +925,35 @@ if (calendar) {
   const TYPE = { '行事': { key: 'gyoji', ja: '行事', en: 'Custom', es: 'Costumbre' }, '祭り': { key: 'matsuri', ja: '祭り', en: 'Festival', es: 'Festival' } };
   const MCOL = ['#d23c2f', '#c2185b', '#ec407a', '#e91e63', '#43a047', '#5c6bc0', '#1e88e5', '#00897b', '#f9a825', '#ef6c00', '#8d6e63', '#3949ab'];
   const nav = calendar.months.map((mo, i) => `<a href="#m${i + 1}" style="--c:${MCOL[i % 12]}">${esc(mo.name.ja)}</a>`).join('');
+  // 地域ボタン: 「場所」の日本語に「全国」があれば全国、なければ都道府県名から data/site.json の foodAreas の地域を自動判定
+  const AREA_COLOR = { hokkaido: 'hokkaido-tohoku', tohoku: 'hokkaido-tohoku', kanto: 'kanto', koshinetsu: 'koshinetsu', hokuriku: 'hokuriku', tokai: 'tokai', kinki: 'kansai', chugoku: 'chugoku-shikoku', shikoku: 'chugoku-shikoku', kyushu: 'kyushu', okinawa: 'kyushu' };
+  const calAreas = site.foodAreas.map(f => ({ key: f.key, ja: f.ja.replace(/（.*$/, '').replace(/地方$/, ''), en: f.en.replace(/\s*\(.*$/, '').replace(/ Region$/, ''), es: f.es.replace(/\s*\(.*$/, '').replace(/^Región de /, ''), prefs: f.prefectures, color: (site.areas.find(a => a.key === AREA_COLOR[f.key]) || {}).color || '#777' }));
+  const areaOf = e => {
+    const pl = e.place?.ja || '';
+    if (!pl || pl.startsWith('全国')) return 'zenkoku';
+    const hit = calAreas.find(a => a.prefs.some(pf => pl.includes(pf))) || calAreas.find(a => a.prefs.some(pf => pl.includes(pf.replace(/[都府県]$/, ''))));
+    if (!hit) errors.push(`content/calendar/events.md: 「${e.name.ja}」の場所「${pl}」から地域がわかりません。都道府県名（例 京都府京都市）か「全国」で書いてください。`);
+    return hit ? hit.key : 'zenkoku';
+  };
+  const allEv = calendar.months.flatMap(mo => mo.events);
+  const cnt = k => allEv.filter(e => areaOf(e) === k).length;
+  const rbtn = (k, name, color) => { const n = k === 'all' ? allEv.length : cnt(k); return `<button type="button" data-r="${k}" style="--c:${color}"${n ? '' : ' disabled'}${k === 'all' ? ' aria-pressed="true"' : ' aria-pressed="false"'}><b>${esc(name.ja)}</b><small>${esc(name.en)}${name.es !== name.en ? ' / ' + esc(name.es) : ''}</small><i>${n}</i></button>`; };
+  const regionNav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${rbtn('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555')}${rbtn('zenkoku', { ja: '全国', en: 'Nationwide', es: 'Todo Japón' }, '#2f5d8a')}${calAreas.map(a => rbtn(a.key, a, a.color)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: 'この地域の行事・祭りはまだ登録されていません。', en: 'No events registered for this region yet.', es: 'Aún no hay eventos registrados para esta región.' })}</p></div>`;
   const nameWithPlace = e => LANGS.map(l => `<span class="l-${l}" lang="${l}">${esc(e.name[l])}${e.place ? `<small class="place">（${esc(e.place[l])}）</small>` : ''}</span>`).join('');
   const months = calendar.months.map((mo, i) => `<section class="era month" id="m${i + 1}" style="--c:${MCOL[i % 12]}"><div class="erahead"><h2>${t3(mo.name)}</h2></div>
 <div class="events">${mo.events.map(e => {
     const ty = TYPE[e.type];
     const links = e.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/calendar/events.md: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
-    return `<article class="ev${ty ? ' t-' + ty.key : ''}"><h3>${nameWithPlace(e)}${ty ? `<em class="tag" title="${esc(ty.en + ' / ' + ty.es)}">${esc(ty.ja)}</em>` : ''}</h3>${e.date ? `<p class="date">${t3(e.date)}</p>` : ''}<div class="evd">${LANGS.filter(l => e.desc[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(e.desc[l])}</p>`).join('')}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+    return `<article class="ev${ty ? ' t-' + ty.key : ''}" data-r="${areaOf(e)}"><h3>${nameWithPlace(e)}${ty ? `<em class="tag" title="${esc(ty.en + ' / ' + ty.es)}">${esc(ty.ja)}</em>` : ''}</h3>${e.date ? `<p class="date">${t3(e.date)}</p>` : ''}<div class="evd">${LANGS.filter(l => e.desc[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(e.desc[l])}</p>`).join('')}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
   }).join('')}</div></section>`).join('');
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
   write('calendar/index.html', layout({ depth: 1, title: `${calendar.title.ja} | ${calendar.title.en} | ${calendar.title.es}`, desc: calendar.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(calendar.title)}</h1>
 <p class="small legend"><em class="tag t-gyoji">${esc(TYPE['行事'].ja)}</em> ${t3({ ja: '全国の年中行事・祝日', en: 'Nationwide customs & holidays', es: 'Costumbres y festivos nacionales' })}　<em class="tag t-matsuri">${esc(TYPE['祭り'].ja)}</em> ${t3({ ja: '各地のお祭り・花火大会', en: 'Local festivals & fireworks', es: 'Festivales locales y fuegos artificiales' })}</p>
+${regionNav}
 <nav class="eranav">${nav}</nav>
-${months}` }));
+${months}
+<script>(function(){var bs=document.querySelectorAll('.regnav button'),none=document.querySelector('.cfnone');function go(r,push){var any=false;bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('section.month').forEach(function(sec){var n=0;sec.querySelectorAll('article.ev').forEach(function(a){var ok=r==='all'||a.dataset.r===r;a.hidden=!ok;if(ok)n++;});sec.hidden=!n;var l=document.querySelector('.eranav a[href="#'+sec.id+'"]');if(l)l.classList.toggle('off',!n);if(n)any=true;});none.hidden=any;if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);history.replaceState(null,'',u);}}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);});});var r0=new URLSearchParams(location.search).get('r');if(r0&&document.querySelector('.regnav button[data-r="'+r0+'"]'))go(r0,false);})();</script>` }));
 }
 
 // 日本の宗教ページ

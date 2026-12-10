@@ -232,3 +232,19 @@ p.tags .tag { margin: 0; }
 .bwdl dd .l-en, .bwdl dd .l-es { color: var(--sub); }
 .bwsearch input { width: 100%; box-sizing: border-box; font-size: 1em; padding: .55em .8em; border: 1px solid #ccc; border-radius: .6em; }
 .relg[hidden], .relg .rtoc[hidden], .relg .evd[hidden], article.bw[hidden] { display: none !important; }
+
+/* 年中行事カレンダー: 地域ボタン */
+.calfilter{margin:10px 0 4px}
+.calfilter .cfh{margin:0 0 6px;font-size:.85rem;font-weight:700;color:#444}
+.calfilter .cfh span{display:inline;margin-right:.5em}.calfilter .cfh .l-en,.calfilter .cfh .l-es{font-weight:400;color:#777;font-size:.78rem}
+.regnav{display:flex;flex-wrap:wrap;gap:6px}
+.regnav button{display:inline-flex;flex-direction:column;align-items:center;min-width:64px;padding:5px 10px 4px;border:2px solid var(--c);border-radius:12px;background:#fff;color:var(--c);font:inherit;cursor:pointer;position:relative;line-height:1.15}
+.regnav button b{font-size:.88rem}
+.regnav button small{font-size:.62rem;color:#666;font-weight:400}
+.regnav button i{position:absolute;top:-7px;right:-6px;font-style:normal;font-size:.62rem;font-weight:700;background:var(--c);color:#fff;border-radius:999px;padding:1px 5px;min-width:1.2em;text-align:center}
+.regnav button[aria-pressed="true"]{background:var(--c);color:#fff}
+.regnav button[aria-pressed="true"] small{color:#fff}
+.regnav button[aria-pressed="true"] i{background:#fff;color:var(--c);box-shadow:0 0 0 1px var(--c)}
+.regnav button:disabled{opacity:.35;cursor:default}
+.calfilter .cfnone{color:#a33}
+.eranav a.off{opacity:.3;pointer-events:none}
