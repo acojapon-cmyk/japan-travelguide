@@ -6,6 +6,7 @@ yomi: ふくおかじょうあと・おおほりこうえん
 region: fukuoka
 order: 5
 kids: 
+関連: fukuoka/ohori-park, fukuoka/tenjin
 ---
 
 ## 主な見どころ

@@ -7,6 +7,7 @@ region: okayama
 order: 4
 kids: 
 公式サイト: https://www.kurashiki-tabi.jp/
+関連: kagawa/seto-ohashi
 ---
 
 ## 主な見どころ

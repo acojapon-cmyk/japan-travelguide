@@ -7,6 +7,7 @@ region: fukuoka
 order: 4
 kids: 
 公式サイト: https://www.mojiko.info/
+関連: fukuoka/kanmon-bridge, yamaguchi/shimonoseki
 ---
 
 ## 主な見どころ

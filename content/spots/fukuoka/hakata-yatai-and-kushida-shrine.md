@@ -6,6 +6,7 @@ yomi: はかたのやたい・くしたじんじゃ
 region: fukuoka
 order: 2
 kids: 
+関連: fukuoka/tenjin
 ---
 
 ## 主な見どころ
