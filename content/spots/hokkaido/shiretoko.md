@@ -8,6 +8,7 @@ region: hokkaido
 order: 5
 kids: 
 公式サイト: https://www.shiretoko.asia/
+関連: hokkaido/rausu
 ---
 
 ## 主な見どころ

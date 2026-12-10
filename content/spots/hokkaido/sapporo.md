@@ -8,7 +8,7 @@ region: hokkaido
 order: 2
 kids: 
 公式サイト: https://www.sapporo.travel/
-関連: hokkaido/sapporo-snow-festival, hokkaido/yosakoi-soran
+関連: hokkaido/sapporo-snow-festival, hokkaido/yosakoi-soran, hokkaido/shiroi-koibito-park
 ---
 
 ## 主な見どころ
