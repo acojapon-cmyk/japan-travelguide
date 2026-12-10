@@ -7,6 +7,7 @@ region: mie
 order: 12
 kids: 子ども・家族
 公式サイト: https://www.nagashima-onsen.co.jp/
+関連: mie/nagashima-spa-land
 ---
 
 ## 主な見どころ

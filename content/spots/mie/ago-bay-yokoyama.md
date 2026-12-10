@@ -6,6 +6,7 @@ yomi: あごわん
 region: mie
 order: 9
 kids: 家族
+関連: mie/shima-spain-village, mie/shima-chichukaimura
 ---
 
 ## 主な見どころ

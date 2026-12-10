@@ -6,6 +6,7 @@ yomi: ふたみがうら・めおといわ
 region: mie
 order: 13
 kids: 
+関連: mie/futami-okitama-shrine
 ---
 
 ## 主な見どころ
