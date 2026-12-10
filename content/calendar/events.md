@@ -482,6 +482,15 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Más que una fiesta religiosa, es una ocasión para familias y parejas; es costumbre comer pollo frito y pastel de Navidad. Las ciudades se iluminan.
 - リンク: miyagi/sendai-tanabata-and-pageant-of-starlight, mie/nabana-no-sato-nagashima
 
+### 赤穂義士祭 / Akō Gishi Festival (47 Rōnin) / Festival Gishi de Akō (47 Rōnin)
+- 日付: 12月14日 / 14 December / 14 de diciembre
+- 種類: 祭り
+- 場所: 兵庫県赤穂市 / Akō, Hyōgo / Akō, Hyōgo
+- 日本語: 討ち入りの日に合わせ、赤穂城跡の大手門から四十七士にふんした行列や忠臣蔵の山車が町を練り歩きます。大石神社や花岳寺では法要・祭典が行われます。
+- English: On the anniversary of the raid, a procession of performers dressed as the 47 rōnin and Chūshingura floats parades from the Ōte Gate of Akō Castle. Ceremonies are held at Ōishi Shrine and Kagakuji Temple.
+- Español: En el aniversario del asalto, un desfile de personas vestidas como los 47 rōnin y carrozas de Chūshingura sale de la puerta Ōte del castillo de Akō. Hay ceremonias en el santuario Ōishi y el templo Kagakuji.
+- リンク: hyogo/ako
+
 ### 冬至 / Winter solstice (Tōji) / Solsticio de invierno (Tōji)
 - 日付: 12月22日ごろ / around 22 December / hacia el 22 de diciembre
 - 種類: 行事

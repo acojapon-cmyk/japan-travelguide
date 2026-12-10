@@ -7,6 +7,7 @@ region: hyogo
 order: 1
 kids: 
 公式サイト: https://www.himejicastle.jp/
+関連: hyogo/ako
 ---
 
 ## 主な見どころ
