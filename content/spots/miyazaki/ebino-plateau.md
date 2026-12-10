@@ -6,6 +6,7 @@ yomi: えびのこうげん
 region: miyazaki
 order: 6
 kids: 
+関連: kagoshima/kirishima
 ---
 
 ## 主な見どころ

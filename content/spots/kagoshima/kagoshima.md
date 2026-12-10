@@ -7,6 +7,7 @@ region: kagoshima
 order: 6
 kids: 
 公式サイト: https://www.senganen.jp/
+関連: kagoshima/sengan-en, kagoshima/tenmonkan
 ---
 
 ## 主な見どころ

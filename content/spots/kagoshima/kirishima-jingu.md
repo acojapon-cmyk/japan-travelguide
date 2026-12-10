@@ -7,6 +7,7 @@ region: kagoshima
 order: 6
 kids: 
 公式サイト: https://www.kirishimajingu.or.jp/
+関連: kagoshima/kirishima, kagoshima/kirishima-onsen, onsen/kirishima-onsen
 ---
 
 ## 主な見どころ
