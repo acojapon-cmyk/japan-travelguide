@@ -154,6 +154,15 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Uno de los mayores festivales de la Golden Week, con desfiles de vecinos que golpean cucharones de arroz.
 - リンク: fukuoka/hakata-yatai-and-kushida-shrine
 
+### 長良川鵜飼 開幕 / Nagara River Cormorant Fishing season opens / Apertura de la pesca con cormoranes del río Nagara
+- 日付: 5月11日〜10月15日 / 11 May to 15 October / del 11 de mayo al 15 de octubre
+- 種類: 行事
+- 場所: 岐阜県岐阜市 長良川 / Nagara River, Gifu / Río Nagara, Gifu
+- 日本語: 宮内庁式部職鵜匠が、かがり火の下で鵜を操って鮎を捕る約1,300年の伝統漁。夕方に観覧船に乗り、間近で見物します。10月15日まで毎晩（中秋の名月の日と増水時は休み）。
+- English: A tradition of about 1,300 years: imperial cormorant masters handle cormorants by firelight to catch sweetfish. Watch up close from viewing boats every night until 15 October (except the harvest-moon night and high water).
+- Español: Una tradición de unos 1.300 años: maestros imperiales manejan cormoranes a la luz del fuego para pescar ayu. Se ve de cerca desde barcas todas las noches hasta el 15 de octubre (salvo la noche de luna de otoño y con el río crecido).
+- リンク: gifu/nagara-river-ukai
+
 ### 横浜トライアスロン / Yokohama Triathlon / Triatlón de Yokohama
 - 日付: 例年5月中旬の土・日曜 / a Saturday and Sunday in mid-May / un sábado y domingo de mediados de mayo
 - 種類: 行事

@@ -7,7 +7,7 @@ region: gifu
 order: 14
 kids: 家族
 公式サイト: https://www.nagatetsu.co.jp/nagara/
-関連: gifu/gujo-hachiman, gifu/mino-udatsu-washi, gifu/seki-cutlery, gifu/gifu-castle-and-nagara-river-cormorant-fishing
+関連: gifu/gujo-hachiman, gifu/mino-udatsu-washi, gifu/seki-cutlery, gifu/nagara-river-ukai
 ---
 
 ## 主な見どころ

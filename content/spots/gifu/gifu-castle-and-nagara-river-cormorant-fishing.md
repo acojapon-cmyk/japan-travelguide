@@ -7,6 +7,7 @@ region: gifu
 order: 10
 kids: 
 公式サイト: https://www.ukai-gifucity.jp/
+関連: gifu/nagara-river-ukai
 ---
 
 ## 主な見どころ
