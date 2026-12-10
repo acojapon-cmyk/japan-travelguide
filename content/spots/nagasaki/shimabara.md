@@ -7,6 +7,7 @@ region: nagasaki
 order: 9
 kids: 
 公式サイト: https://shimabarajou.com/
+関連: nagasaki/shimabara-castle, nagasaki/shimabara-samurai-houses, nagasaki/shimabara-spring-water, nagasaki/unzen-disaster-memorial, nagasaki/hara-castle, nagasaki/unzen
 ---
 
 ## 主な見どころ
