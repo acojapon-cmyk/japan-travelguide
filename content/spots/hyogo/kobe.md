@@ -7,6 +7,7 @@ region: hyogo
 order: 2
 kids: 
 公式サイト: https://www.feel-kobe.jp/
+関連: hyogo/kobe-port-tower, hyogo/rokko-island
 ---
 
 ## 主な見どころ
