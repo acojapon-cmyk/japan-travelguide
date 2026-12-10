@@ -7,6 +7,7 @@ region: nagasaki
 order: 2
 kids: 
 公式サイト: https://www.at-nagasaki.jp/
+関連: nagasaki/glover-garden, nagasaki/oura-church, nagasaki/oranda-zaka, nagasaki/meganebashi, nagasaki/shinchi-chinatown
 ---
 
 ## 主な見どころ
