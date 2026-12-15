@@ -855,6 +855,11 @@ ${relatedSpots(o, `content/onsen/${o.slug}.md`, '../../')}
   });
 }
 
+// 地域ボタン（カレンダー・名物料理で共通）: data/site.json の foodAreas を短い名前と地方の色で
+const AREA_COLOR = { hokkaido: 'hokkaido-tohoku', tohoku: 'hokkaido-tohoku', kanto: 'kanto', koshinetsu: 'koshinetsu', hokuriku: 'hokuriku', tokai: 'tokai', kinki: 'kansai', chugoku: 'chugoku-shikoku', shikoku: 'chugoku-shikoku', kyushu: 'kyushu', okinawa: 'kyushu' };
+const btnAreas = (site.foodAreas || []).map(f => ({ key: f.key, ja: f.ja.replace(/（.*$/, '').replace(/地方$/, ''), en: f.en.replace(/\s*\(.*$/, '').replace(/ Region$/, ''), es: (f.es || f.en).replace(/\s*\(.*$/, '').replace(/^Región de /, ''), prefs: f.prefectures, color: (site.areas.find(a => a.key === AREA_COLOR[f.key]) || {}).color || '#777' }));
+const regionButton = (k, name, color, n, pressed) => `<button type="button" data-r="${k}" style="--c:${color}"${n ? '' : ' disabled'} aria-pressed="${pressed ? 'true' : 'false'}"><b>${esc(name.ja)}</b><small>${esc(name.en)}${name.es !== name.en ? ' / ' + esc(name.es) : ''}</small><i>${n}</i></button>`;
+
 // 名物料理ページ
 {
   const intro = readIntro('content/food/_intro.md');
@@ -862,10 +867,14 @@ ${relatedSpots(o, `content/onsen/${o.slug}.md`, '../../')}
   const title = intro?.title || { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' };
   write('assets/maps/food.svg', mapSvg([], { title: 'Food', fillAll: true }));
   for (const a of foodAreas) write(`assets/maps/food-${a.key}.svg`, mapSvg(a.prefs, { title: a.en }));
+  const foodTotal = foodAreas.reduce((n, a) => n + a.items.length, 0);
+  const foodNav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', foodTotal, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, (foodAreas.find(a => a.key === b.key) || { items: [] }).items.length, false)).join('')}</div></div>`;
   write('food/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(title)}</h1>
+${foodNav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
-${foodAreas.filter(a => a.items.length).map(a => `<section><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2><ul class="spots">${a.items.map(f => `<li><a href="${a.key}/${f.slug}/"><span class="nm">${t3(f.name)}</span></a></li>`).join('')}</ul></section>`).join('')}` }));
+<div class="foodlist">${foodAreas.filter(a => a.items.length).map(a => `<section data-r="${a.key}"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2><ul class="spots">${a.items.map(f => `<li><a href="${a.key}/${f.slug}/"><span class="nm">${t3(f.name)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>
+<script>(function(){var bs=document.querySelectorAll('.regnav button');function go(r,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('.foodlist section').forEach(function(sec){sec.hidden=!(r==='all'||sec.dataset.r===r);});if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.foodlist section:not([hidden])');if(s)s.scrollIntoView({behavior:'smooth',block:'start'});}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);if(b.dataset.r!=='all')jump();});});var r0=new URLSearchParams(location.search).get('r');if(r0&&document.querySelector('.regnav button[data-r="'+r0+'"]'))go(r0,false);})();</script>` }));
   for (const a of foodAreas) a.items.forEach((f, i) => {
     const prev = a.items[i - 1], next = a.items[i + 1];
     write(`food/${a.key}/${f.slug}/index.html`, layout({ depth: 3, title: `${f.name.ja} | ${f.name.en} | ${f.name.es}`, desc: plain(f.topics.origin?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../../">${home}</a> › <a href="../../">${esc(title.ja)}</a> › ${esc(a.ja)}</nav>
@@ -941,8 +950,7 @@ if (calendar) {
   const MCOL = ['#d23c2f', '#c2185b', '#ec407a', '#e91e63', '#43a047', '#5c6bc0', '#1e88e5', '#00897b', '#f9a825', '#ef6c00', '#8d6e63', '#3949ab'];
   const nav = calendar.months.map((mo, i) => `<a href="#m${i + 1}" style="--c:${MCOL[i % 12]}">${esc(mo.name.ja)}</a>`).join('');
   // 地域ボタン: 「場所」の日本語に「全国」があれば全国、なければ都道府県名から data/site.json の foodAreas の地域を自動判定
-  const AREA_COLOR = { hokkaido: 'hokkaido-tohoku', tohoku: 'hokkaido-tohoku', kanto: 'kanto', koshinetsu: 'koshinetsu', hokuriku: 'hokuriku', tokai: 'tokai', kinki: 'kansai', chugoku: 'chugoku-shikoku', shikoku: 'chugoku-shikoku', kyushu: 'kyushu', okinawa: 'kyushu' };
-  const calAreas = site.foodAreas.map(f => ({ key: f.key, ja: f.ja.replace(/（.*$/, '').replace(/地方$/, ''), en: f.en.replace(/\s*\(.*$/, '').replace(/ Region$/, ''), es: f.es.replace(/\s*\(.*$/, '').replace(/^Región de /, ''), prefs: f.prefectures, color: (site.areas.find(a => a.key === AREA_COLOR[f.key]) || {}).color || '#777' }));
+  const calAreas = btnAreas;
   const areaOf = e => {
     const pl = e.place?.ja || '';
     if (!pl || pl.startsWith('全国')) return 'zenkoku';
@@ -952,7 +960,7 @@ if (calendar) {
   };
   const allEv = calendar.months.flatMap(mo => mo.events);
   const cnt = k => allEv.filter(e => areaOf(e) === k).length;
-  const rbtn = (k, name, color) => { const n = k === 'all' ? allEv.length : cnt(k); return `<button type="button" data-r="${k}" style="--c:${color}"${n ? '' : ' disabled'}${k === 'all' ? ' aria-pressed="true"' : ' aria-pressed="false"'}><b>${esc(name.ja)}</b><small>${esc(name.en)}${name.es !== name.en ? ' / ' + esc(name.es) : ''}</small><i>${n}</i></button>`; };
+  const rbtn = (k, name, color) => regionButton(k, name, color, k === 'all' ? allEv.length : cnt(k), k === 'all');
   const regionNav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${rbtn('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555')}${rbtn('zenkoku', { ja: '全国', en: 'Nationwide', es: 'Todo Japón' }, '#2f5d8a')}${calAreas.map(a => rbtn(a.key, a, a.color)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: 'この地域の行事・祭りはまだ登録されていません。', en: 'No events registered for this region yet.', es: 'Aún no hay eventos registrados para esta región.' })}</p></div>`;
   const nameWithPlace = e => LANGS.map(l => `<span class="l-${l}" lang="${l}">${esc(e.name[l])}${e.place ? `<small class="place">（${esc(e.place[l])}）</small>` : ''}</span>`).join('');
   const months = calendar.months.map((mo, i) => `<section class="era month" id="m${i + 1}" style="--c:${MCOL[i % 12]}"><div class="erahead"><h2>${t3(mo.name)}</h2></div>
