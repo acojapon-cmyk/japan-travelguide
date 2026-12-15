@@ -930,7 +930,7 @@ ${miyazaki ? `<li><a href="anime/miyazaki/"><img src="assets/maps/ghibli.svg" al
 ${pilgrimage ? `<li><a href="anime/pilgrimage/"><img src="assets/maps/pilgrimage.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(pilgrimage.title)}</span><span class="cnt">${pilgrimage.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(film.title)}</span><span class="cnt">${film.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${thaiParks && thaiParks.items.length ? `<li><a href="thailand/"><img src="assets/maps/thai-parks.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/thailand/_intro.md')?.title || thaiParks.title)}</span><span class="cnt">${thaiParks.items.length}</span></a></li>` : ''}
-${chepe && chepe.secs.length ? `<li><a href="mexico/chepe/"><img src="assets/maps/chepe.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(chepe.title)}</span><span class="cnt">${chepe.stations.length}</span></a></li>` : ''}
+${chepe && chepe.secs.length ? `<li><a href="mexico/"><img src="assets/maps/mexico.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/mexico/_intro.md')?.title || { ja: 'メキシコ', en: 'Mexico', es: 'México' })}</span><span class="cnt">1</span></a></li>` : ''}
 </ul></section>
 </div>
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
@@ -952,6 +952,8 @@ ${chepe && chepe.secs.length ? `<li><a href="mexico/chepe/"><img src="assets/map
     t: [c.name.ja, c.name.en, c.name.es, c.alias?.ja || '', c.alias?.en || '', c.pref, '城 castle castillo', ...Object.values(c.desc)].map(plain).join(' ') });
   if (thaiParks) for (const c of thaiParks.items) index.push({ u: `thailand/#${c.id}`, n: c.name, k: 0, r: { ja: 'タイの国立公園', en: 'Thailand · National park', es: 'Tailandia · Parque nacional' },
     t: [c.name.ja, c.name.en, c.name.es, c.prov?.ja || '', c.prov?.en || '', 'タイ 国立公園 Thailand national park Tailandia parque nacional', ...Object.values(c.desc)].map(plain).join(' ') });
+  if (chepe) index.push({ u: 'mexico/', n: { ja: 'メキシコ', en: 'Mexico', es: 'México' }, k: 0, r: { ja: '海外', en: 'Abroad', es: 'Extranjero' },
+    t: ['メキシコ Mexico México', chepe.title.ja, chepe.title.en, chepe.title.es, 'チェペ エクスプレス 列車 鉄道 銅峡谷 Chepe Express train Copper Canyon tren Barrancas del Cobre'].map(plain).join(' ') });
   if (chepe) for (const c of chepe.stations) index.push({ u: `mexico/chepe/#${c.id}`, n: c.name, k: 0, r: { ja: 'メキシコ・チェペ', en: 'Mexico · Chepe Express', es: 'México · Chepe Express' },
     t: [c.name.ja, c.name.en, c.name.es, c.state?.ja || '', 'メキシコ チェペ 鉄道 列車 銅峡谷 Mexico Chepe train Copper Canyon México tren Barrancas del Cobre', ...Object.values(c.desc)].map(plain).join(' ') });
   write('assets/search-index.json', JSON.stringify(index));
@@ -1155,6 +1157,14 @@ if (chepe && chepe.secs.length) {
   write('assets/maps/chepe.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="6" y="8" width="17" height="22" fill="#006847"/><rect x="23" y="8" width="18" height="22" fill="#f4f5f8"/><rect x="41" y="8" width="17" height="22" fill="#ce1126"/><circle cx="32" cy="19" r="4" fill="#8d6e63"/><path d="M4 58 L18 36 L26 46 L36 32 L60 58z" fill="#b5653a"/><rect x="14" y="44" width="34" height="10" rx="3" fill="#c62828" stroke="#fff" stroke-width="1.5"/><rect x="18" y="46" width="6" height="4" fill="#fff"/><rect x="28" y="46" width="6" height="4" fill="#fff"/><rect x="38" y="46" width="6" height="4" fill="#fff"/></svg>');
   const title = chepe.title;
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  // メキシコのまとめページ（content/mexico/_intro.md の文と、メキシコのページの一覧）
+  const mxIntro = readIntro('content/mexico/_intro.md');
+  const mxTitle = mxIntro?.title || { ja: 'メキシコ', en: 'Mexico', es: 'México' };
+  write('assets/maps/mexico.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="6" y="14" width="17" height="36" fill="#006847"/><rect x="23" y="14" width="18" height="36" fill="#f4f5f8"/><rect x="41" y="14" width="17" height="36" fill="#ce1126"/><circle cx="32" cy="32" r="6" fill="#8d6e63"/><path d="M27 33 Q32 40 37 33" fill="none" stroke="#2e7d32" stroke-width="2"/></svg>');
+  write('mexico/index.html', layout({ depth: 1, title: `${mxTitle.ja} | ${mxTitle.en} | ${mxTitle.es}`, desc: mxTitle.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/mexico.svg" alt="" width="120" height="120"><h1>${t3(mxTitle)}</h1></div>
+${mxIntro ? `<section class="topic">${langBlocks(mxIntro.body)}</section>` : ''}
+<section><ul class="regions themes"><li><a href="chepe/"><img src="../assets/maps/chepe.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(title)}</span><span class="cnt">${chepe.stations.length}</span></a></li></ul></section>` }));
   const colors = ['#b5653a', '#c62828', '#2e7d32', '#00695c', '#1565c0', '#6a1b9a', '#555'];
   const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
   const off = us => us.length ? `<p class="offsite">${us.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : '';
@@ -1165,7 +1175,7 @@ if (chepe && chepe.secs.length) {
     return `<section class="era month relg" id="${s.id}" style="--c:${colors[i % colors.length]}"><div class="erahead"><h2>${t3(s.name)}</h2></div>
 <div class="events">${txt ? `<div class="topic">${txt}</div>` : ''}${sts ? `<div class="route">${sts}</div>` : ''}${off(s.urls)}</div></section>`;
   }).join('');
-  write('mexico/chepe/index.html', layout({ depth: 2, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../../">${home}</a></nav>
+  write('mexico/chepe/index.html', layout({ depth: 2, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../">${t3(mxTitle)}</a></nav>
 <div class="head"><img class="minimap" src="../../assets/maps/chepe.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${toc}
 ${secs}` }));
