@@ -20,12 +20,12 @@ Niigata es una de las prefecturas con mayor producción de arroz de Japón, y el
 
 ## 外国人向けの説明・注意点
 
-炊きたてのご飯やおにぎり、駅弁でシンプルに味わうのがおすすめ。米で造る新潟の日本酒は「全国の地酒」のページで紹介している。
+炊きたてのご飯やおにぎり、駅弁でシンプルに味わうのがおすすめ。米で造る新潟の日本酒は「全国の銘酒」のページで紹介している。
 
 ## Explanation & cautions for foreign guests
 
-Enjoy it simply as freshly cooked rice, onigiri or a station bento. Niigata's sake, made from this rice, is introduced on the "Local Sake & Drinks of Japan" page.
+Enjoy it simply as freshly cooked rice, onigiri or a station bento. Niigata's sake, made from this rice, is introduced on the "Renowned Sake & Drinks of Japan" page.
 
 ## Explicación y precauciones para invitados extranjeros
 
-Disfrútelo de forma sencilla: arroz recién hecho, onigiri o un bento de estación. El sake de Niigata, elaborado con este arroz, se presenta en la página "Sake y bebidas locales de Japón".
+Disfrútelo de forma sencilla: arroz recién hecho, onigiri o un bento de estación. El sake de Niigata, elaborado con este arroz, se presenta en la página "Sake y bebidas célebres de Japón".
