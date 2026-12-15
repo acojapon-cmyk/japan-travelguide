@@ -18,6 +18,7 @@ title_es: Santuarios y templos de Japón
   - リンク: 観光スポットのフォルダ名/ファイル名（カンマ区切り。スポットの公式サイトもボタンで出ます）
   - 公式サイト: URL（リンク先スポットが無いときだけ）
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください（言語の区切りに使うため）。
+  - エリア: 鎌倉 / Kamakura / Kamakura（省略可。同じエリアは小見出しの下にまとまります）
 ・並び順は 地方 → 県（北から）→ このファイルに書いた順。
 -->
 
@@ -226,6 +227,7 @@ title_es: Santuarios y templos de Japón
 - リンク: yokohama/kawasaki-daishi
 
 ### 鶴岡八幡宮（鎌倉） / Tsurugaoka Hachimangū (Kamakura) / Tsurugaoka Hachimangū (Kamakura)
+- エリア: 鎌倉 / Kamakura / Kamakura
 - 種類: 神社
 - 県: 神奈川
 - 日本語: 1063年に源頼義が八幡神を由比ヶ浜近くにまつったのが始まりで、1180年に源頼朝が今の場所に移しました。鎌倉の町はこの神社から海へまっすぐ延びる若宮大路を軸に造られています。
@@ -234,6 +236,7 @@ title_es: Santuarios y templos de Japón
 - リンク: yokohama/tsurugaoka-hachimangu
 
 ### 鎌倉大仏（高徳院） / Great Buddha of Kamakura (Kōtoku-in) / Gran Buda de Kamakura (Kōtoku-in)
+- エリア: 鎌倉 / Kamakura / Kamakura
 - 種類: 寺
 - 県: 神奈川
 - まつる: 阿弥陀如来 / Amida Buddha / Buda Amida
@@ -243,6 +246,7 @@ title_es: Santuarios y templos de Japón
 - リンク: yokohama/kotokuin-great-buddha
 
 ### 建長寺（鎌倉） / Kenchō-ji (Kamakura) / Kenchō-ji (Kamakura)
+- エリア: 鎌倉 / Kamakura / Kamakura
 - 種類: 寺
 - 県: 神奈川
 - 日本語: 1253年、執権北条時頼が中国（宋）の禅僧・蘭渓道隆を招いて開いた、日本で最初の本格的な禅寺の一つ。鎌倉五山の第一位です。
@@ -374,6 +378,7 @@ title_es: Santuarios y templos de Japón
 - リンク: shiga/enryakuji
 
 ### 伏見稲荷大社 / Fushimi Inari Taisha / Fushimi Inari Taisha
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 神社
 - 県: 京都
 - 日本語: 711年の創建と伝わる、全国の稲荷神社の総本宮。商売繁盛の神として信仰され、奉納された赤い鳥居が山の参道に連なる「千本鳥居」は外国人旅行者にも大人気です。
@@ -382,6 +387,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/fushimi-inari-taisha
 
 ### 清水寺 / Kiyomizu-dera / Kiyomizu-dera
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 寺
 - 県: 京都
 - 日本語: 778年の創建と伝わる寺。今の本堂は1633年に徳川家光が再建したもので、崖に張り出す「清水の舞台」が有名です。「古都京都の文化財」として世界遺産。
@@ -390,6 +396,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/kiyomizu-dera
 
 ### 金閣寺（鹿苑寺） / Kinkaku-ji (Rokuon-ji) / Kinkaku-ji (Rokuon-ji)
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 寺
 - 県: 京都
 - 日本語: 1397年に足利義満が山荘として造り、没後に禅寺となりました。金箔の舎利殿は1950年に放火で焼失し、1955年に再建されたものです。
@@ -398,6 +405,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/kinkaku-ji
 
 ### 銀閣寺（慈照寺） / Ginkaku-ji (Jishō-ji) / Ginkaku-ji (Jishō-ji)
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 寺
 - 県: 京都
 - 日本語: 1482年に足利義政が山荘の造営を始め、没後に寺となりました。銀箔は貼られていませんが、簡素で落ち着いた東山文化を代表する建物と庭です。
@@ -406,6 +414,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/ginkaku-ji
 
 ### 東寺（教王護国寺） / Tō-ji / Tō-ji
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 寺
 - 県: 京都
 - 日本語: 794年の平安遷都のときに都を守る官立の寺として造営が始まり、のち空海に与えられて真言密教の寺になりました。五重塔は高さ約55mで、木造の塔として日本一の高さです。
@@ -414,6 +423,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/to-ji
 
 ### 八坂神社 / Yasaka Shrine / Santuario Yasaka
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 神社
 - 県: 京都
 - 日本語: 祇園の入口にある「祇園さん」。7月に1か月続く祇園祭は、869年に疫病を鎮めるために始まったと伝わり、日本三大祭の一つです。
@@ -422,6 +432,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/yasaka-shrine-and-gion-festival
 
 ### 下鴨神社（賀茂御祖神社） / Shimogamo Shrine / Santuario Shimogamo
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 神社
 - 県: 京都
 - 日本語: 平安京ができる前から賀茂氏がまつってきた、京都で最も古い神社の一つ。5月15日の葵祭は京都三大祭の一つで、糺の森とともに世界遺産です。
@@ -430,6 +441,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/shimogamo-tadasu-no-mori
 
 ### 龍安寺 / Ryōan-ji / Ryōan-ji
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 寺
 - 県: 京都
 - 日本語: 1450年に細川勝元が創建した禅寺。白砂に15個の石を配した枯山水の石庭は、どこから見ても全部の石が一度に見えないといわれます。世界遺産。
@@ -438,6 +450,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/ryoan-ji
 
 ### 天龍寺（嵐山） / Tenryū-ji (Arashiyama) / Tenryū-ji (Arashiyama)
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 寺
 - 県: 京都
 - 日本語: 1339年に足利尊氏が後醍醐天皇を弔うために創建を決めた禅寺。嵐山を背景にした曹源池庭園は世界遺産の一部で、竹林の小径もすぐそばです。
@@ -446,6 +459,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/arashiyama
 
 ### 平等院（宇治） / Byōdō-in (Uji) / Byōdō-in (Uji)
+- エリア: 京都 / Kyoto / Kioto
 - 種類: 寺
 - 県: 京都
 - まつる: 阿弥陀如来 / Amida Buddha / Buda Amida
@@ -471,6 +485,7 @@ title_es: Santuarios y templos de Japón
 - リンク: osaka/shitenno-ji
 
 ### 東大寺 / Tōdai-ji / Tōdai-ji
+- エリア: 奈良 / Nara / Nara
 - 種類: 寺
 - 県: 奈良
 - まつる: 盧舎那仏（奈良の大仏） / Vairocana Buddha (Great Buddha of Nara) / Buda Vairocana (Gran Buda de Nara)
@@ -480,6 +495,7 @@ title_es: Santuarios y templos de Japón
 - リンク: nara/todai-ji
 
 ### 春日大社 / Kasuga Taisha / Kasuga Taisha
+- エリア: 奈良 / Nara / Nara
 - 種類: 神社
 - 県: 奈良
 - 日本語: 768年の創建と伝わる藤原氏の氏神の神社で、全国の春日神社の総本社。約3000基の灯籠が並び、奈良公園の鹿は神の使いとされてきました。
@@ -488,6 +504,7 @@ title_es: Santuarios y templos de Japón
 - リンク: nara/nara-park-and-kasuga-taisha
 
 ### 興福寺 / Kōfuku-ji / Kōfuku-ji
+- エリア: 奈良 / Nara / Nara
 - 種類: 寺
 - 県: 奈良
 - 日本語: 藤原氏の氏寺で、710年の平城京遷都のころ今の地に移されました。1426年ごろ再建の五重塔と、国宝の阿修羅像で知られます。
@@ -496,6 +513,7 @@ title_es: Santuarios y templos de Japón
 - リンク: nara/kofuku-ji
 
 ### 法隆寺 / Hōryū-ji / Hōryū-ji
+- エリア: 奈良 / Nara / Nara
 - 種類: 寺
 - 県: 奈良
 - 日本語: 607年に聖徳太子が創建したと伝わる寺で、現存する世界最古級の木造建築群があります。1993年に日本初の世界遺産（文化遺産）に登録されました。
@@ -504,6 +522,7 @@ title_es: Santuarios y templos de Japón
 - リンク: nara/horyu-ji
 
 ### 高野山（金剛峯寺・奥之院） / Mt Kōya (Kongōbu-ji, Okunoin) / Monte Kōya (Kongōbu-ji, Okunoin)
+- エリア: 和歌山 / Wakayama / Wakayama
 - 種類: 寺
 - 県: 和歌山
 - 日本語: 816年に空海（弘法大師）が真言宗の修行の場として開いた山上の宗教都市。約20万基の墓碑が並ぶ奥之院や宿坊での精進料理・朝のお勤めが体験できます。世界遺産。
@@ -512,6 +531,7 @@ title_es: Santuarios y templos de Japón
 - リンク: wakayama/mt-koya
 
 ### 熊野三山 / Kumano Sanzan / Kumano Sanzan
+- エリア: 和歌山 / Wakayama / Wakayama
 - 種類: 神社
 - 県: 和歌山
 - 日本語: 熊野本宮大社・熊野速玉大社・熊野那智大社の総称で、古くから貴族や庶民が熊野古道を歩いて参詣しました。那智大社の隣の青岸渡寺の三重塔と那智の滝を一緒に望む景色は、神仏習合の姿をよく伝えます。世界遺産。
@@ -689,3 +709,446 @@ title_es: Santuarios y templos de Japón
 - English: On a cliff facing the sea in Naha, it was one of the "eight shrines of Ryūkyū" given special status by the royal government. It is said to have been a sacred place for praying toward Nirai Kanai, the paradise beyond the sea. Its buildings burned in the Battle of Okinawa; the present halls were rebuilt in 1993. Naminoue Beach lies below the cliff.
 - Español: Sobre un acantilado frente al mar en Naha, fue uno de los "ocho santuarios de Ryūkyū" con estatus especial del gobierno real. Se dice que era un lugar sagrado para rezar hacia Nirai Kanai, el paraíso más allá del mar. Ardió en la Batalla de Okinawa; los pabellones actuales se reconstruyeron en 1993. Bajo el acantilado está la playa de Naminoue.
 - 公式サイト: https://naminouegu.jp/
+
+### 白鬚神社 / Shirahige Shrine / Santuario Shirahige
+- 種類: 神社
+- 県: 滋賀
+- まつる: 猿田彦命 / Sarutahiko / Sarutahiko
+- 日本語: 近江で最も古いと伝わる、長寿の神をまつる神社。琵琶湖の中に立つ朱色の大鳥居から「近江の厳島」と呼ばれ、本殿は豊臣秀頼が寄進した重要文化財です。
+- English: Said to be the oldest shrine in Ōmi, dedicated to a kami of long life. Its red torii standing in Lake Biwa earned it the name "Itsukushima of Ōmi", and its main hall, donated by Toyotomi Hideyori, is an Important Cultural Property.
+- Español: Considerado el santuario más antiguo de Ōmi, dedicado a un kami de la longevidad. Su torii rojo dentro del lago Biwa le da el nombre de "Itsukushima de Ōmi", y su pabellón, donado por Toyotomi Hideyori, es Bien Cultural Importante.
+- リンク: shiga/shirahige-shrine
+
+### 竹生島（宝厳寺・都久夫須麻神社） / Chikubushima (Hōgon-ji & Tsukubusuma Shrine) / Chikubushima (Hōgon-ji y santuario Tsukubusuma)
+- 種類: 寺
+- 県: 滋賀
+- 日本語: 琵琶湖に浮かぶ「神の住む島」。奈良時代に行基が開いたと伝わり、日本三大弁才天の一つ宝厳寺と、国宝の本殿をもつ都久夫須麻神社があります。願いを書いた土器を鳥居に向けて投げる「かわらけ投げ」が名物です。
+- English: An island in Lake Biwa long called the "island where gods live". Said to have been opened by Gyōki in the Nara period, it has Hōgon-ji, one of Japan's three great Benzaiten temples, and Tsukubusuma Shrine with its National Treasure main hall. Throwing clay discs with a wish toward a torii (kawarake-nage) is a local custom.
+- Español: Isla del lago Biwa llamada desde antiguo "la isla donde viven los dioses". Según la tradición la abrió Gyōki en el periodo Nara; tiene Hōgon-ji, uno de los tres grandes templos de Benzaiten, y el santuario Tsukubusuma con su pabellón Tesoro Nacional. Es típico lanzar discos de barro con un deseo hacia un torii (kawarake-nage).
+- リンク: shiga/chikubushima
+
+### 日吉大社 / Hiyoshi Taisha / Hiyoshi Taisha
+- 種類: 神社
+- 県: 滋賀
+- 日本語: 比叡山のふもとにある、全国約3800の日吉・日枝・山王神社の総本宮。延暦寺の守り神として信仰され、西本宮本殿などは国宝です。猿は「神猿（まさる）」と呼ばれ、神の使いとされます。紅葉の名所でもあります。
+- English: At the foot of Mt Hiei, head of some 3,800 Hiyoshi, Hie and Sannō shrines. Worshipped as protector of Enryaku-ji, it has National Treasure halls including the main hall of the West Shrine. Monkeys, called "masaru", are regarded as the kami's messengers. It is also famous for autumn leaves.
+- Español: Al pie del monte Hiei, cabeza de unos 3.800 santuarios Hiyoshi, Hie y Sannō. Venerado como protector de Enryaku-ji, tiene pabellones Tesoro Nacional, como el principal del santuario Oeste. Los monos, llamados "masaru", se consideran mensajeros del kami. También es famoso por el otoño.
+- 公式サイト: https://hiyoshitaisha.jp/
+
+### 石山寺 / Ishiyama-dera / Ishiyama-dera
+- 種類: 寺
+- 県: 滋賀
+- 日本語: 西国三十三所の第13番札所。紫式部がここにこもって『源氏物語』の着想を得たと伝わります。寺の名の由来になった天然記念物の珪灰石の岩の上に、国宝の本堂と多宝塔が建ちます。
+- English: Temple no. 13 of the Saigoku 33 Kannon pilgrimage. Murasaki Shikibu is said to have found the idea for "The Tale of Genji" during a retreat here. Its National Treasure main hall and tahōtō pagoda stand above the wollastonite rocks, a natural monument that gave the temple its name ("stone mountain").
+- Español: Templo n.º 13 de la peregrinación Saigoku de 33 Kannon. Se dice que Murasaki Shikibu tuvo aquí la idea de "La historia de Genji" durante un retiro. Su salón principal y su pagoda tahōtō, Tesoros Nacionales, se alzan sobre rocas de wollastonita, monumento natural que da nombre al templo ("montaña de piedra").
+- 公式サイト: https://www.ishiyamadera.or.jp/
+
+### 三井寺（園城寺） / Mii-dera (Onjō-ji) / Mii-dera (Onjō-ji)
+- 種類: 寺
+- 県: 滋賀
+- 日本語: 大津にある天台寺門宗の総本山。延暦寺と並ぶ大寺院で、近江八景の一つ「三井の晩鐘」の鐘で知られます。境内からは琵琶湖が見え、桜の名所です。
+- English: Head temple of the Tendai Jimon school in Ōtsu, a great temple that rivalled Enryaku-ji. It is known for its evening bell, one of the Eight Views of Ōmi, and its grounds overlooking Lake Biwa are famous for cherry blossoms.
+- Español: Templo principal de la escuela Tendai Jimon en Ōtsu, gran templo que rivalizó con Enryaku-ji. Es conocido por su campana vespertina, una de las Ocho Vistas de Ōmi, y su recinto con vista al lago Biwa es famoso por los cerezos.
+- 公式サイト: https://miidera1200.jp/
+
+### 多賀大社 / Taga Taisha / Taga Taisha
+- 種類: 神社
+- 県: 滋賀
+- まつる: 伊邪那岐命・伊邪那美命 / Izanagi and Izanami / Izanagi e Izanami
+- 日本語: 日本の国を生んだとされる夫婦の神、イザナギ・イザナミをまつる神社。延命長寿の神として「お伊勢参らばお多賀へ参れ」と歌われ、地元では「お多賀さん」と親しまれています。
+- English: Dedicated to Izanagi and Izanami, the couple of kami said to have given birth to the islands of Japan. Worshipped for long life, it was sung of as "if you visit Ise, visit Taga too", and locals call it "O-Taga-san".
+- Español: Dedicado a Izanagi e Izanami, la pareja de kami que según el mito dio a luz las islas de Japón. Venerado por la longevidad, se cantaba "si vas a Ise, visita también Taga", y los vecinos lo llaman "O-Taga-san".
+
+### 知恩院 / Chion-in / Chion-in
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 法然が念仏を広めた地に建つ浄土宗の総本山。江戸時代に徳川家が大きな寺に整えました。日本最大級の木造の門「三門」と御影堂は国宝で、大みそかには17人の僧が約70トンの大鐘を撞きます。
+- English: Head temple of the Jōdo school, on the site where Hōnen spread nembutsu. The Tokugawa shōguns enlarged it in the Edo period. Its Sanmon, one of Japan's largest wooden gates, and Founder's Hall are National Treasures, and on New Year's Eve 17 monks ring its bell of about 70 tonnes.
+- Español: Templo principal de la escuela Jōdo, donde Hōnen difundió el nembutsu. Los shōgun Tokugawa lo ampliaron en la era Edo. Su Sanmon, una de las mayores puertas de madera de Japón, y el Salón del Fundador son Tesoros Nacionales, y en Nochevieja 17 monjes tocan su campana de unas 70 toneladas.
+- リンク: kyoto/chionin
+
+### 南禅寺 / Nanzen-ji / Nanzen-ji
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 1291年に亀山法皇が離宮を禅寺にしたのが始まり。石川五右衛門の「絶景かな」で知られる三門や、境内を通る明治のれんが造りの水路閣が見どころで、哲学の道の南の起点です。
+- English: Begun in 1291 when the retired emperor Kameyama turned his villa into a Zen temple. Highlights are the Sanmon gate of kabuki fame and the Meiji-era brick aqueduct (Suirokaku) crossing the grounds; it is the southern start of the Philosopher's Path.
+- Español: Comenzó en 1291 cuando el emperador retirado Kameyama convirtió su villa en templo zen. Destacan la puerta Sanmon, famosa por el kabuki, y el acueducto de ladrillo de la era Meiji (Suirokaku); es el inicio sur del Camino del Filósofo.
+- リンク: kyoto/nanzen-ji-and-philosopher-s-path
+
+### 永観堂（禅林寺） / Eikandō (Zenrin-ji) / Eikandō (Zenrin-ji)
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 853年に開かれた寺で、「もみじの永観堂」と呼ばれる約3000本の紅葉の名所。後ろを振り返る珍しい姿の阿弥陀如来像「みかえり阿弥陀」が本尊です。
+- English: Founded in 853 and called "Eikandō of the maples" for its some 3,000 maple trees. Its main image is the rare "Mikaeri Amida", a Buddha looking back over his shoulder.
+- Español: Fundado en 853 y llamado "Eikandō de los arces" por sus unos 3.000 arces. Su imagen principal es el raro "Mikaeri Amida", un Buda que mira hacia atrás por encima del hombro.
+- リンク: kyoto/eikando
+
+### 三十三間堂（蓮華王院） / Sanjūsangen-dō / Sanjūsangen-dō
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- まつる: 千手観音 / Thousand-armed Kannon / Kannon de mil brazos
+- 日本語: 1164年に後白河上皇の命で創建。今の本堂は1266年の再建で、長さ約120mのお堂に1001体の千手観音像が並びます。風神・雷神像などの国宝の仏像群も見られます。
+- English: Founded in 1164 by order of the retired emperor Go-Shirakawa. The present hall of 1266, about 120 m long, holds 1,001 statues of the Thousand-armed Kannon, along with National Treasure statues such as the Wind and Thunder Gods.
+- Español: Fundado en 1164 por orden del emperador retirado Go-Shirakawa. El salón actual de 1266, de unos 120 m, guarda 1.001 estatuas de Kannon de mil brazos, junto a estatuas Tesoro Nacional como los dioses del Viento y del Trueno.
+- リンク: kyoto/sanjusangen-do
+
+### 平安神宮 / Heian Jingū / Heian Jingū
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 神社
+- 県: 京都
+- 日本語: 1895年、平安遷都1100年を記念して創建された神社。平安京の大極殿を模した朱色の社殿と高さ約24mの大鳥居が特徴で、10月の時代祭はこの神社の祭りです。
+- English: Founded in 1895 to mark 1,100 years since the capital moved to Heian-kyō. Its red halls modelled on the palace's Great Hall of State and its torii about 24 m tall are its hallmarks, and the Jidai Festival in October is its festival.
+- Español: Fundado en 1895 para celebrar los 1.100 años del traslado de la capital a Heian-kyō. Lo caracterizan sus pabellones rojos inspirados en el Gran Salón del palacio y su torii de unos 24 m, y el Festival Jidai de octubre es su fiesta.
+- リンク: kyoto/heian-jingu-and-okazaki-area
+
+### 東福寺 / Tōfuku-ji / Tōfuku-ji
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 1236年に九条道家が東大寺と興福寺から一字ずつとって名づけた、京都五山の一つ。谷にかかる通天橋から見る紅葉と、日本最古の禅寺の三門（国宝）、市松模様の苔の庭で知られます。
+- English: One of Kyoto's Five Mountains, named in 1236 by Kujō Michiie after Tōdai-ji and Kōfuku-ji. It is known for autumn leaves seen from the Tsūten bridge over a valley, Japan's oldest Zen temple gate (National Treasure) and a checkerboard moss garden.
+- Español: Uno de los Cinco Montes de Kioto, nombrado en 1236 por Kujō Michiie a partir de Tōdai-ji y Kōfuku-ji. Es conocido por el otoño visto desde el puente Tsūten sobre un valle, la puerta zen más antigua de Japón (Tesoro Nacional) y un jardín de musgo ajedrezado.
+- リンク: kyoto/tofukuji, kyoto/tofukuji-komyoin
+
+### 高台寺 / Kōdai-ji / Kōdai-ji
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 1606年、豊臣秀吉の妻ねね（北政所）が夫を弔うために開いた寺。霊屋の金蒔絵「高台寺蒔絵」と枯山水の庭、季節の夜のライトアップが人気です。
+- English: Founded in 1606 by Nene (Kita-no-Mandokoro), wife of Toyotomi Hideyoshi, to pray for him. The gold lacquer work of its mausoleum, its dry garden and seasonal night illuminations are popular.
+- Español: Fundado en 1606 por Nene (Kita-no-Mandokoro), esposa de Toyotomi Hideyoshi, para rezar por él. Son populares la laca dorada de su mausoleo, su jardín seco y las iluminaciones nocturnas de temporada.
+- リンク: kyoto/kodaiji
+
+### 建仁寺 / Kennin-ji / Kennin-ji
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 1202年、日本に臨済宗と茶を伝えた栄西が開いた、京都で最も古い禅寺。俵屋宗達の「風神雷神図屛風」（国宝、寺では複製を展示）と法堂の天井の「双龍図」で知られ、祇園のすぐ南にあります。
+- English: Kyoto's oldest Zen temple, founded in 1202 by Eisai, who brought Rinzai Zen and tea to Japan. It is known for Tawaraya Sōtatsu's "Wind God and Thunder God" screens (National Treasure; a replica is shown) and the twin dragons on the lecture-hall ceiling, just south of Gion.
+- Español: El templo zen más antiguo de Kioto, fundado en 1202 por Eisai, que trajo el zen Rinzai y el té a Japón. Es conocido por los biombos "Dios del Viento y Dios del Trueno" de Tawaraya Sōtatsu (Tesoro Nacional; se expone una réplica) y los dos dragones del techo, justo al sur de Gion.
+- リンク: kyoto/kenninji
+
+### 法観寺（八坂の塔） / Hōkan-ji (Yasaka Pagoda) / Hōkan-ji (pagoda de Yasaka)
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 聖徳太子が建てたと伝わる古い寺で、東山の町並みにそびえる高さ約46mの五重塔は1440年に足利義教が再建したもの。石畳の八坂通から見上げる、京都らしい景色です。
+- English: An old temple said to have been founded by Prince Shōtoku. Its five-storey pagoda, about 46 m tall above the Higashiyama streets, was rebuilt by Ashikaga Yoshinori in 1440, a classic Kyoto view from the stone-paved Yasaka-dōri.
+- Español: Templo antiguo fundado, según la tradición, por el príncipe Shōtoku. Su pagoda de cinco pisos, de unos 46 m sobre las calles de Higashiyama, la reconstruyó Ashikaga Yoshinori en 1440; es una vista clásica de Kioto desde la calle empedrada Yasaka-dōri.
+- リンク: kyoto/hokanji-yasaka-pagoda
+
+### 青蓮院門跡 / Shōren-in / Shōren-in
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 皇族が住職を務めた天台宗の門跡寺院で、天明の大火のときには仮の御所になりました。親鸞が9歳で出家した寺で、入口の大クスノキと夜に青く光る庭が見どころです。
+- English: A Tendai temple once headed by imperial princes (monzeki), used as a temporary palace after the Great Tenmei Fire. Shinran became a monk here at the age of nine. Highlights are the huge camphor trees at the entrance and the garden lit in blue at night.
+- Español: Templo Tendai dirigido antes por príncipes imperiales (monzeki), usado como palacio provisional tras el gran incendio de Tenmei. Shinran se hizo monje aquí a los nueve años. Destacan los enormes alcanforeros de la entrada y el jardín iluminado de azul por la noche.
+- リンク: kyoto/shorenin
+
+### 北野天満宮 / Kitano Tenmangū / Kitano Tenmangū
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 神社
+- 県: 京都
+- まつる: 菅原道真 / Sugawara no Michizane / Sugawara no Michizane
+- 日本語: 学問の神・菅原道真をまつる、全国約1万2000の天満宮・天神社の総本社。平安時代の947年に創建されました。約1500本の梅で知られ、毎月25日の縁日「天神さん」には露店が並びます。
+- English: Head of about 12,000 Tenmangū and Tenjin shrines, dedicated to Sugawara no Michizane, god of learning, and founded in 947. It is known for some 1,500 plum trees, and on the 25th of every month the "Tenjin-san" fair fills it with stalls.
+- Español: Cabeza de unos 12.000 santuarios Tenmangū y Tenjin, dedicado a Sugawara no Michizane, dios del estudio, y fundado en 947. Es conocido por sus unos 1.500 ciruelos, y el día 25 de cada mes la feria "Tenjin-san" lo llena de puestos.
+- 公式サイト: https://kitanotenmangu.or.jp/
+
+### 上賀茂神社（賀茂別雷神社） / Kamigamo Shrine / Santuario Kamigamo
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 神社
+- 県: 京都
+- 日本語: 下鴨神社とともに賀茂氏がまつってきた山城国の一宮で、雷の神をまつる京都最古級の神社。円すい形の砂の山「立砂」が有名です。5月15日の葵祭（賀茂祭）は下鴨神社と合わせて行われます。世界遺産。
+- English: With Shimogamo Shrine, the first shrine of Yamashiro Province worshipped by the Kamo clan, and one of Kyoto's oldest, dedicated to a kami of thunder. Its cone-shaped sand mounds (tatesuna) are famous, and the Aoi Festival on 15 May is held with Shimogamo. World Heritage Site.
+- Español: Junto con Shimogamo, primer santuario de la provincia de Yamashiro venerado por el clan Kamo y uno de los más antiguos de Kioto, dedicado a un kami del trueno. Son famosos sus conos de arena (tatesuna), y el Festival Aoi del 15 de mayo se celebra con Shimogamo. Patrimonio Mundial.
+- 公式サイト: https://www.kamigamojinja.jp/
+
+### 貴船神社・鞍馬寺 / Kifune Shrine & Kurama-dera / Santuario Kifune y Kurama-dera
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 神社
+- 県: 京都
+- 日本語: 京都の北の山あいにあります。貴船神社は水の神をまつり、朱色の灯籠が並ぶ石段と、水に浮かべると文字が出る「水占みくじ」が人気。山を越えた鞍馬寺は、少年時代の源義経（牛若丸）が修行したと伝わる天狗伝説の寺です。
+- English: In the mountains north of Kyoto. Kifune Shrine honours the kami of water and is popular for its stone steps lined with red lanterns and "water fortunes" whose words appear when floated. Over the hill, Kurama-dera is a temple of tengu legends where the young Minamoto no Yoshitsune is said to have trained.
+- Español: En las montañas al norte de Kioto. El santuario Kifune venera al kami del agua y es popular por su escalinata con farolillos rojos y los "oráculos de agua" cuyo texto aparece al flotar. Tras la montaña, Kurama-dera es un templo de leyendas de tengu donde, se dice, entrenó el joven Minamoto no Yoshitsune.
+- リンク: kyoto/kibune-and-kurama
+
+### 仁和寺 / Ninna-ji / Ninna-ji
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 888年に宇多天皇が完成させた寺で、明治時代まで皇族が住職を務めた門跡寺院の筆頭として「御室御所」と呼ばれました。背が低く4月中旬に遅れて咲く「御室桜」で有名です。世界遺産。
+- English: Completed by Emperor Uda in 888 and, until the Meiji era, the foremost temple headed by imperial princes, called the "Omuro Palace". It is famous for the short Omuro cherry trees that bloom late, in mid-April. World Heritage Site.
+- Español: Terminado por el emperador Uda en 888 y, hasta la era Meiji, el principal templo dirigido por príncipes imperiales, llamado "Palacio de Omuro". Es famoso por sus cerezos Omuro, bajos y de floración tardía a mediados de abril. Patrimonio Mundial.
+- リンク: kyoto/ninnaji
+
+### 西本願寺 / Nishi Hongan-ji / Nishi Hongan-ji
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 浄土真宗本願寺派の本山で「お西さん」と呼ばれます。京都駅から歩いて行ける場所にあり、親鸞をまつる御影堂と阿弥陀堂は国宝の巨大な木造建築です。世界遺産。
+- English: Head temple of the Honganji branch of Jōdo Shinshū, known as "O-Nishi-san". Within walking distance of Kyoto Station, its huge wooden Founder's Hall, dedicated to Shinran, and Amida Hall are National Treasures. World Heritage Site.
+- Español: Templo principal de la rama Honganji del Jōdo Shinshū, llamado "O-Nishi-san". A poca distancia a pie de la estación de Kioto, su enorme Salón del Fundador, dedicado a Shinran, y su Salón de Amida son Tesoros Nacionales. Patrimonio Mundial.
+- 公式サイト: https://www.hongwanji.kyoto/
+
+### 醍醐寺 / Daigo-ji / Daigo-ji
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 874年に聖宝（理源大師）が開いた真言宗醍醐派の総本山。951年に完成した国宝の五重塔は京都で最も古い建物とされ、1598年に豊臣秀吉が「醍醐の花見」を開いた桜の名所です。世界遺産。
+- English: Head temple of the Shingon Daigo school, founded in 874 by Shōbō (Rigen Daishi). Its National Treasure five-storey pagoda, completed in 951, is regarded as Kyoto's oldest building, and it is a cherry-blossom spot where Toyotomi Hideyoshi held his famous "Daigo flower-viewing" in 1598. World Heritage Site.
+- Español: Templo principal de la escuela Shingon Daigo, fundado en 874 por Shōbō (Rigen Daishi). Su pagoda de cinco pisos, Tesoro Nacional terminado en 951, se considera el edificio más antiguo de Kioto, y es un lugar de cerezos donde Toyotomi Hideyoshi celebró en 1598 su famosa "contemplación de flores de Daigo". Patrimonio Mundial.
+- 公式サイト: https://www.daigoji.or.jp/
+
+### 三千院（大原） / Sanzen-in (Ōhara) / Sanzen-in (Ōhara)
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 京都の北の里・大原にある天台宗の寺。苔の庭に建つ往生極楽院には国宝の阿弥陀三尊像がまつられ、青もみじと苔、秋の紅葉が美しい寺です。近くには宝泉院もあります。
+- English: A Tendai temple in Ōhara, a village north of Kyoto. The Ōjō Gokuraku-in hall in its moss garden enshrines a National Treasure Amida triad, and the temple is lovely with green maples and moss, and with autumn colours. Hōsen-in is nearby.
+- Español: Templo Tendai en Ōhara, pueblo al norte de Kioto. El salón Ōjō Gokuraku-in, en su jardín de musgo, guarda una tríada de Amida Tesoro Nacional, y el templo es precioso con los arces verdes y el musgo, y en otoño. Cerca está Hōsen-in.
+- リンク: kyoto/hosenin-ohara
+- 公式サイト: https://www.sanzenin.or.jp/
+
+### 石清水八幡宮 / Iwashimizu Hachimangū / Iwashimizu Hachimangū
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 神社
+- 県: 京都
+- 日本語: 860年に宇佐神宮から八幡神を迎えて創建された、京都の南・八幡市の男山にある神社。朝廷や武士から篤く信仰され、本殿などは2016年に国宝に指定されました。
+- English: On Mt Otokoyama in Yawata, south of Kyoto, founded in 860 by bringing the kami Hachiman from Usa Jingū. Deeply revered by the court and the samurai, its main buildings were designated National Treasures in 2016.
+- Español: En el monte Otokoyama de Yawata, al sur de Kioto, fundado en 860 trayendo al kami Hachiman desde Usa Jingū. Muy venerado por la corte y los samuráis, sus edificios principales son Tesoro Nacional desde 2016.
+- 公式サイト: https://iwashimizu.or.jp/
+
+### 成相寺（丹後） / Nariai-ji (Tango) / Nariai-ji (Tango)
+- エリア: 京都 / Kyoto / Kioto
+- 種類: 寺
+- 県: 京都
+- 日本語: 704年に開かれたと伝わる山寺で、西国三十三所の第28番札所。「願いがかなう（成り合う）寺」として信仰され、山の上から天橋立を見下ろす展望所があります。
+- English: A mountain temple said to date from 704, no. 28 of the Saigoku 33 Kannon pilgrimage. Worshipped as a temple where wishes come true, it has a lookout high above Amanohashidate.
+- Español: Templo de montaña fundado según la tradición en 704, n.º 28 de la peregrinación Saigoku. Venerado como templo donde se cumplen los deseos, tiene un mirador muy por encima de Amanohashidate.
+- リンク: kyoto/nariaiji
+
+### 大阪天満宮 / Osaka Tenmangū / Osaka Tenmangū
+- 種類: 神社
+- 県: 大阪
+- まつる: 菅原道真 / Sugawara no Michizane / Sugawara no Michizane
+- 日本語: 10世紀半ばの創建と伝わる「天満の天神さん」。7月24・25日の天神祭は約1000年の歴史がある日本三大祭の一つで、船渡御と花火が見ものです。日本一長いとされる天神橋筋商店街の近くにあります。
+- English: "Tenma Tenjin-san", said to date from the mid-10th century. Its Tenjin Festival on 24–25 July, about 1,000 years old, is one of Japan's three great festivals, with a river procession of boats and fireworks. It is near Tenjinbashi-suji, said to be Japan's longest shopping street.
+- Español: "Tenma Tenjin-san", fundado según la tradición a mediados del siglo X. Su Festival Tenjin del 24 y 25 de julio, de unos 1.000 años, es uno de los tres grandes de Japón, con procesión de barcos y fuegos artificiales. Está cerca de Tenjinbashi-suji, considerada la calle comercial más larga de Japón.
+- リンク: osaka/osaka-tenmangu-and-tenjin-matsuri
+
+### 勝尾寺（箕面） / Katsuō-ji (Minoh) / Katsuō-ji (Minoh)
+- 種類: 寺
+- 県: 大阪
+- 日本語: 大阪北部・箕面の山の中にある、西国三十三所の第23番札所。「勝ち運」の寺として知られ、境内のあちこちに願いがかなった人が奉納した小さな「勝ちダルマ」が置かれています。
+- English: In the hills of Minoh, north Osaka, temple no. 23 of the Saigoku 33 Kannon pilgrimage. Known as a temple of winning luck, it has countless small "victory daruma" dolls left all over the grounds by people whose wishes came true.
+- Español: En las colinas de Minoh, al norte de Osaka, templo n.º 23 de la peregrinación Saigoku. Conocido como templo de la suerte para ganar, tiene innumerables pequeños "daruma de la victoria" dejados por todo el recinto por quienes vieron cumplido su deseo.
+
+### 生田神社（神戸） / Ikuta Shrine (Kobe) / Santuario Ikuta (Kobe)
+- 種類: 神社
+- 県: 兵庫
+- まつる: 稚日女尊 / Wakahirume / Wakahirume
+- 日本語: 三宮の繁華街にある古社で、「神戸」という地名は、この神社に仕えた家々「神戸（かんべ）」に由来するといわれます。縁結びの神社としても人気です。
+- English: An ancient shrine in the busy Sannomiya district. The city's name, Kobe, is said to come from "kanbe", the households that served this shrine. It is also popular for matchmaking.
+- Español: Antiguo santuario en el animado barrio de Sannomiya. Se dice que el nombre de la ciudad, Kobe, viene de "kanbe", las familias que servían a este santuario. También es popular para encontrar pareja.
+- 公式サイト: https://www.ikutajinja.or.jp/
+
+### 書写山圓教寺（姫路） / Shoshazan Engyō-ji (Himeji) / Shoshazan Engyō-ji (Himeji)
+- 種類: 寺
+- 県: 兵庫
+- 日本語: 平安時代に性空上人が開いた天台宗の大寺院で、西国三十三所の第27番札所。姫路の書写山の上にあり、ロープウェイで登ります（2027年2月5日〜10月28日は改修で運休予定）。森の中に大きなお堂が並ぶ姿は「西の比叡山」と呼ばれます。
+- English: A great Tendai temple founded by the monk Shōkū in the Heian period, no. 27 of the Saigoku 33 Kannon pilgrimage. It sits on Mt Shosha in Himeji, reached by ropeway (closed for renovation from 5 February to 28 October 2027). Its large halls in the forest earned it the name "Mt Hiei of the West".
+- Español: Gran templo Tendai fundado por el monje Shōkū en el periodo Heian, n.º 27 de la peregrinación Saigoku. Está en el monte Shosha de Himeji y se sube en teleférico (cerrado por obras del 5 de febrero al 28 de octubre de 2027). Sus grandes salones en el bosque le dan el nombre de "monte Hiei del Oeste".
+- 公式サイト: https://www.shosha.or.jp/
+
+### 大石神社（赤穂） / Ōishi Shrine (Akō) / Santuario Ōishi (Akō)
+- 種類: 神社
+- 県: 兵庫
+- 日本語: 赤穂城跡の中にあり、1702年に主君の仇を討った大石内蔵助ら赤穂四十七士をまつる神社。「忠臣蔵」の物語で知られ、12月14日の赤穂義士祭の中心です。
+- English: Inside the ruins of Akō Castle, it honours Ōishi Kuranosuke and the 47 rōnin of Akō, who avenged their lord in 1702. Known from the Chūshingura story, it is the centre of the Akō Gishi Festival on 14 December.
+- Español: Dentro de las ruinas del castillo de Akō, honra a Ōishi Kuranosuke y a los 47 rōnin de Akō, que vengaron a su señor en 1702. Conocido por la historia de Chūshingura, es el centro del Festival Gishi de Akō el 14 de diciembre.
+- リンク: hyogo/ako
+
+### 薬師寺 / Yakushi-ji / Yakushi-ji
+- エリア: 奈良 / Nara / Nara
+- 種類: 寺
+- 県: 奈良
+- 日本語: 天武天皇が皇后の病気回復を願って建立を発願した法相宗の大本山。奈良時代から残る国宝の東塔は、屋根の間に小さなひさしが付いて六重に見える美しい塔です。世界遺産「古都奈良の文化財」の一つ。
+- English: Head temple of the Hossō school, vowed by Emperor Tenmu to pray for the empress's recovery. Its National Treasure East Pagoda, surviving from the Nara period, looks six-storeyed because of small roofs between the main ones. Part of the "Historic Monuments of Ancient Nara" World Heritage Site.
+- Español: Templo principal de la escuela Hossō, prometido por el emperador Tenmu para pedir la curación de la emperatriz. Su pagoda Este, Tesoro Nacional del periodo Nara, parece de seis pisos por los pequeños tejados entre los principales. Forma parte del Patrimonio Mundial "Monumentos históricos de la antigua Nara".
+- 公式サイト: https://www.nara-yakushiji.com/
+
+### 唐招提寺 / Tōshōdai-ji / Tōshōdai-ji
+- エリア: 奈良 / Nara / Nara
+- 種類: 寺
+- 県: 奈良
+- 日本語: 759年、中国（唐）から何度も渡航に失敗しながら来日した高僧・鑑真が、戒律を学ぶ道場として開いた寺。奈良時代の金堂が今も残ります。世界遺産。
+- English: Founded in 759 by Jianzhen (Ganjin), the Chinese Tang monk who reached Japan after several failed voyages, as a hall for studying the monastic precepts. Its Golden Hall from the Nara period still stands. World Heritage Site.
+- Español: Fundado en 759 por Jianzhen (Ganjin), el monje chino Tang que llegó a Japón tras varios viajes fallidos, como salón para estudiar los preceptos monásticos. Su Salón Dorado del periodo Nara sigue en pie. Patrimonio Mundial.
+- 公式サイト: https://toshodaiji.jp/
+
+### 大神神社 / Ōmiwa Shrine / Santuario Ōmiwa
+- エリア: 奈良 / Nara / Nara
+- 種類: 神社
+- 県: 奈良
+- 日本語: 日本最古の神社の一つとされます。本殿を持たず、背後の三輪山そのものを神としてまつり、拝殿の奥の「三ツ鳥居」を通して山を拝む、古い信仰の形を伝えています。
+- English: Regarded as one of Japan's oldest shrines. It has no main hall: Mt Miwa behind it is itself worshipped as the kami, through the triple torii (Mitsu-torii) behind the worship hall, an ancient form of worship.
+- Español: Se considera uno de los santuarios más antiguos de Japón. No tiene pabellón principal: se venera como kami al propio monte Miwa, a través del triple torii (Mitsu-torii) tras el salón de oración, una forma antigua de culto.
+- 公式サイト: https://oomiwa.or.jp/
+
+### 長谷寺（奈良） / Hase-dera (Nara) / Hase-dera (Nara)
+- エリア: 奈良 / Nara / Nara
+- 種類: 寺
+- 県: 奈良
+- 日本語: 桜井市の山あいにある真言宗豊山派の総本山で、「花の御寺」と呼ばれます。屋根付きの長い石段「登廊」を登った本堂には、日本最大級の木造の十一面観音像がまつられ、春のぼたんが有名です。
+- English: Head temple of the Shingon Buzan school in the hills of Sakurai, called the "temple of flowers". A long covered staircase (noborirō) leads to the main hall, which houses one of Japan's largest wooden statues of the Eleven-headed Kannon, and its spring peonies are famous.
+- Español: Templo principal de la escuela Shingon Buzan en las colinas de Sakurai, llamado "templo de las flores". Una larga escalera cubierta (noborirō) lleva al salón con una de las mayores estatuas de madera de Kannon de once cabezas de Japón, y sus peonías de primavera son famosas.
+- 公式サイト: https://www.hasedera.or.jp/
+
+### 吉野山・金峯山寺 / Mt Yoshino & Kinpusen-ji / Monte Yoshino y Kinpusen-ji
+- エリア: 奈良 / Nara / Nara
+- 種類: 寺
+- 県: 奈良
+- まつる: 金剛蔵王大権現 / Zaō Gongen / Zaō Gongen
+- 日本語: 修験道の中心とされる金峯山修験本宗の総本山。国宝の蔵王堂は日本有数の大きな木造建築で、山を埋める約3万本の桜で知られる吉野山にあります。世界遺産「紀伊山地の霊場と参詣道」の一つ。
+- English: Head temple of the Kinpusen Shugen school, the centre of Shugendō. Its National Treasure Zaōdō hall is one of Japan's largest wooden buildings, on Mt Yoshino, famous for some 30,000 cherry trees covering the slopes. Part of the "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range" World Heritage Site.
+- Español: Templo principal de la escuela Kinpusen Shugen, centro del Shugendō. Su salón Zaōdō, Tesoro Nacional, es uno de los mayores edificios de madera de Japón, en el monte Yoshino, famoso por sus unos 30.000 cerezos. Forma parte del Patrimonio Mundial "Sitios sagrados y rutas de peregrinación de los montes Kii".
+- 公式サイト: https://www.kinpusen.or.jp/
+
+### 円覚寺（北鎌倉） / Engaku-ji (Kita-Kamakura) / Engaku-ji (Kita-Kamakura)
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- 日本語: 1282年、執権北条時宗が中国の禅僧・無学祖元を招いて開いた鎌倉五山第二位の禅寺。元寇で亡くなった両軍の兵士を弔う目的もあったとされます。舎利殿は神奈川県唯一の国宝建築で、夏目漱石が参禅したことでも知られます。
+- English: Second of Kamakura's Five Mountains, founded in 1282 by the regent Hōjō Tokimune, who invited the Chinese Zen master Wuxue Zuyuan; it also mourned soldiers of both sides who died in the Mongol invasions. Its Relic Hall is Kanagawa's only National Treasure building, and Natsume Sōseki practised Zen here.
+- Español: Segundo de las Cinco Montañas de Kamakura, fundado en 1282 por el regente Hōjō Tokimune, que invitó al maestro zen chino Wuxue Zuyuan; también honraba a los soldados de ambos bandos muertos en las invasiones mongolas. Su Salón de Reliquias es el único edificio Tesoro Nacional de Kanagawa, y Natsume Sōseki practicó zen aquí.
+- リンク: yokohama/engakuji
+
+### 東慶寺（縁切寺） / Tōkei-ji / Tōkei-ji
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- 日本語: 1285年に北条時宗の妻・覚山尼が開いた寺。江戸時代まで、夫と別れたい女性が駆け込めば離婚できる「駆け込み寺（縁切寺）」でした。梅や花菖蒲など四季の花が咲く静かな寺です。
+- English: Founded in 1285 by Kakusan-ni, widow of Hōjō Tokimune. Until the Edo period it was a "divorce temple" where a woman who fled here could obtain a divorce from her husband. A quiet temple with flowers in every season, such as plum and iris.
+- Español: Fundado en 1285 por Kakusan-ni, viuda de Hōjō Tokimune. Hasta la era Edo fue un "templo del divorcio": la mujer que se refugiaba aquí podía divorciarse de su marido. Templo tranquilo con flores en cada estación, como ciruelos e iris.
+- リンク: yokohama/tokeiji
+
+### 浄智寺 / Jōchi-ji / Jōchi-ji
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- 日本語: 1283年ごろ北条一族が開いた鎌倉五山第四位の禅寺。中国風の鐘楼門（1990年再建）と苔むした石段、緑に包まれた静かな境内が魅力です。
+- English: Fourth of Kamakura's Five Mountains, founded around 1283 by the Hōjō family. Its Chinese-style bell-tower gate (rebuilt in 1990), mossy stone steps and quiet, green grounds are its charm.
+- Español: Cuarto de las Cinco Montañas de Kamakura, fundado hacia 1283 por la familia Hōjō. Su puerta-campanario de estilo chino (reconstruida en 1990), sus escalones con musgo y su recinto verde y tranquilo son su encanto.
+- リンク: yokohama/jochiji
+
+### 明月院（あじさい寺） / Meigetsu-in (Hydrangea Temple) / Meigetsu-in (templo de las hortensias)
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- 日本語: 北条時頼ゆかりの寺。6月に境内を埋める青い「明月院ブルー」のあじさいで「あじさい寺」と呼ばれ、本堂の丸窓「悟りの窓」から見る奥の庭も人気です。
+- English: A temple linked with Hōjō Tokiyori, called the "Hydrangea Temple" for the blue "Meigetsu-in blue" hydrangeas that fill it in June. The view of the rear garden through the round "Window of Enlightenment" is also popular.
+- Español: Templo vinculado a Hōjō Tokiyori, llamado "templo de las hortensias" por las hortensias azules ("azul Meigetsu-in") que lo llenan en junio. También es popular la vista del jardín trasero por la ventana redonda "de la Iluminación".
+- リンク: yokohama/meigetsuin
+
+### 銭洗弁財天宇賀福神社 / Zeniarai Benzaiten / Zeniarai Benzaiten
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 神社
+- 県: 神奈川
+- 日本語: 1185年に源頼朝が夢のお告げで見つけた湧き水をまつったのが始まりと伝わる神社。岩のトンネルを抜けた洞窟の湧き水でお金を洗うと増えるといわれ、金運祈願に訪れる人が多い所です。
+- English: Said to have begun in 1185 when Minamoto no Yoritomo, guided by a dream, enshrined a spring here. Reached through a rock tunnel, it is popular for washing money in the cave spring, which is said to make it multiply.
+- Español: Según la tradición comenzó en 1185, cuando Minamoto no Yoritomo, guiado por un sueño, veneró aquí un manantial. Se llega por un túnel en la roca, y es popular lavar dinero en el manantial de la cueva, que se dice lo multiplica.
+- リンク: yokohama/zeniarai-benzaiten
+
+### 長谷寺（鎌倉） / Hase-dera (Kamakura) / Hase-dera (Kamakura)
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- まつる: 十一面観音 / Eleven-headed Kannon / Kannon de once cabezas
+- 日本語: 奈良時代の創建と伝わる寺。高さ約9mの木造の十一面観音像は、奈良の長谷寺の観音と同じクスノキから彫られ、海を流れて鎌倉に着いたと伝わります。相模湾を見渡す見晴台と6月のあじさいが人気です。
+- English: Said to date from the Nara period. Its wooden Eleven-headed Kannon, about 9 m tall, is said to have been carved from the same camphor tree as the Kannon of Hase-dera in Nara and to have drifted by sea to Kamakura. The lookout over Sagami Bay and June hydrangeas are popular.
+- Español: Fundado según la tradición en el periodo Nara. Su Kannon de once cabezas de madera, de unos 9 m, se habría tallado del mismo alcanforero que el de Hase-dera de Nara y llegado a Kamakura por el mar. Son populares el mirador sobre la bahía de Sagami y las hortensias de junio.
+- リンク: yokohama/hasedera-kamakura
+
+### 杉本寺 / Sugimoto-dera / Sugimoto-dera
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- 日本語: 734年に開かれたと伝わる鎌倉最古の寺で、坂東三十三観音霊場の第一番札所。苔に覆われた古い石段と茅葺き屋根の本堂が残ります。
+- English: Said to date from 734, Kamakura's oldest temple and no. 1 of the Bandō 33 Kannon pilgrimage. Its old moss-covered stone steps and thatched main hall remain.
+- Español: Fundado según la tradición en 734, es el templo más antiguo de Kamakura y el n.º 1 de la peregrinación Bandō de 33 Kannon. Conserva sus viejos escalones cubiertos de musgo y su salón de techo de paja.
+- リンク: yokohama/sugimotodera
+
+### 報国寺（竹寺） / Hōkoku-ji (Bamboo Temple) / Hōkoku-ji (templo del bambú)
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- 日本語: 1334年に開かれた臨済宗の禅寺で、約2000本の孟宗竹が茂る竹の庭から「竹寺」と呼ばれます。竹林を眺めながら抹茶をいただけます。
+- English: A Rinzai Zen temple founded in 1334, called the "Bamboo Temple" for its garden of about 2,000 moso bamboo. You can enjoy matcha while looking at the grove.
+- Español: Templo zen Rinzai fundado en 1334, llamado "templo del bambú" por su jardín de unos 2.000 bambúes moso. Se puede tomar matcha contemplando el bosque.
+- リンク: yokohama/hokokuji
+
+### 鎌倉宮 / Kamakura-gū / Kamakura-gū
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 神社
+- 県: 神奈川
+- 日本語: 1869年に明治天皇の命で建てられた神社で、後醍醐天皇の皇子・護良親王をまつります。親王が閉じ込められたと伝わる土牢や、素焼きの皿を投げて割る「厄割り石」があります。
+- English: Built in 1869 by order of Emperor Meiji, it honours Prince Morinaga, son of Emperor Go-Daigo. It has the cave prison where he is said to have been held and a "bad-luck breaking stone" at which you throw a clay plate.
+- Español: Construido en 1869 por orden del emperador Meiji, honra al príncipe Morinaga, hijo del emperador Go-Daigo. Tiene la cueva-prisión donde, se dice, estuvo encerrado y una "piedra para romper la mala suerte" contra la que se lanza un plato de barro.
+- リンク: yokohama/kamakuragu
+
+### 江島神社（江の島） / Enoshima Shrine / Santuario de Enoshima
+- 種類: 神社
+- 県: 神奈川
+- 日本語: 鎌倉の西、藤沢市の江の島にある、日本三大弁財天の一つ。芸能や金運の神さまとして鎌倉時代から信仰を集め、江戸時代には「江の島詣で」が流行しました。
+- English: On Enoshima island in Fujisawa, west of Kamakura, one of Japan's three great Benzaiten shrines. Worshipped since the Kamakura period for the arts and money luck, it became a popular outing for Edo people ("Enoshima-mōde").
+- Español: En la isla de Enoshima (Fujisawa), al oeste de Kamakura, uno de los tres grandes santuarios de Benzaiten. Venerado desde el periodo Kamakura por las artes y la fortuna, fue una excursión popular para la gente de Edo ("Enoshima-mōde").
+- リンク: yokohama/enoshima
+
+### 箱根神社 / Hakone Shrine / Santuario de Hakone
+- 種類: 神社
+- 県: 神奈川
+- 日本語: 奈良時代の創建と伝わる、芦ノ湖のほとりの神社。杉木立の中の石段を登った先に社殿があり、湖の中に立つ「平和の鳥居」は写真の名所です。
+- English: Said to date from the Nara period, on the shore of Lake Ashi. Stone steps through tall cedars lead to the halls, and the "Peace Torii" standing in the lake is a famous photo spot.
+- Español: Fundado según la tradición en el periodo Nara, a orillas del lago Ashi. Escalones entre altos cedros llevan a los pabellones, y el "Torii de la Paz" dentro del lago es un lugar famoso para fotos.
+- リンク: hakone-izu/lake-ashi-and-hakone-shrine
+
+### 日枝神社（高山） / Hie Shrine (Takayama) / Santuario Hie (Takayama)
+- エリア: 飛騨高山 / Hida-Takayama / Hida-Takayama
+- 種類: 神社
+- 県: 岐阜
+- 日本語: 高山の古い町の南側の氏神で、4月14・15日の春の高山祭「山王祭」はこの神社の祭りです。豪華な屋台が町を巡る高山祭は、ユネスコ無形文化遺産「山・鉾・屋台行事」の一つです。
+- English: Guardian shrine of the southern part of Takayama's old town. The spring Takayama Festival (Sannō Festival) on 14–15 April is its festival; the Takayama Festival, with ornate floats through the streets, is part of UNESCO's Intangible Cultural Heritage "Yama, Hoko, Yatai float festivals".
+- Español: Santuario protector del sur del casco antiguo de Takayama. El Festival de Takayama de primavera (Sannō), el 14 y 15 de abril, es su fiesta; el Festival de Takayama, con lujosas carrozas por las calles, forma parte del Patrimonio Inmaterial de la UNESCO "Fiestas de carrozas yama, hoko y yatai".
+- リンク: gifu/takayama
+
+### 桜山八幡宮（高山） / Sakurayama Hachimangū (Takayama) / Sakurayama Hachimangū (Takayama)
+- エリア: 飛騨高山 / Hida-Takayama / Hida-Takayama
+- 種類: 神社
+- 県: 岐阜
+- 日本語: 高山の古い町の北側の氏神「八幡さま」で、10月9・10日の秋の高山祭「八幡祭」の舞台です。境内の高山祭屋台会館では、祭りで使う11台の屋台のうち4台を入れ替えながら一年中展示しています。
+- English: "Hachiman-sama", guardian shrine of the northern old town of Takayama and stage of the autumn Takayama Festival (Hachiman Festival) on 9–10 October. Its Takayama Festival Float Exhibition Hall shows four of the festival's 11 floats all year, in rotation.
+- Español: "Hachiman-sama", santuario protector del norte del casco antiguo de Takayama y escenario del Festival de Takayama de otoño (Hachiman), el 9 y 10 de octubre. Su Sala de Carrozas expone todo el año, por turnos, cuatro de las 11 carrozas del festival.
+- リンク: gifu/takayama
+
+### 飛騨国分寺 / Hida Kokubun-ji / Hida Kokubun-ji
+- エリア: 飛騨高山 / Hida-Takayama / Hida-Takayama
+- 種類: 寺
+- 県: 岐阜
+- 日本語: 聖武天皇の国分寺建立の詔を受けて746年に創建されたと伝わる寺で、高山駅から歩いて約5分。1821年に再建された三重塔は飛騨地方で唯一の塔で、樹齢1200年を超えるとされる大イチョウが秋に黄金色に輝きます。
+- English: Said to have been founded in 746 under Emperor Shōmu's edict to build provincial temples, about 5 minutes' walk from Takayama Station. Its three-storey pagoda, rebuilt in 1821, is the only pagoda in the Hida region, and a giant ginkgo said to be over 1,200 years old turns gold in autumn.
+- Español: Fundado según la tradición en 746 por el edicto del emperador Shōmu para construir templos provinciales, a unos 5 minutos a pie de la estación de Takayama. Su pagoda de tres pisos, reconstruida en 1821, es la única de la región de Hida, y un gran ginkgo de más de 1.200 años, según se dice, se vuelve dorado en otoño.
+
+### 飛騨一宮水無神社 / Hida Ichinomiya Minashi Shrine / Santuario Minashi de Hida Ichinomiya
+- エリア: 飛騨高山 / Hida-Takayama / Hida-Takayama
+- 種類: 神社
+- 県: 岐阜
+- 日本語: 高山市一之宮町にある飛騨国の一宮で、古くから飛騨の人々の心のよりどころとされてきました。奥宮は位山にあり、春を告げる「飛騨生きびな祭り」で知られます。
+- English: The first shrine of Hida Province, in Ichinomiya, Takayama, long the spiritual heart of the people of Hida. Its inner shrine is on Mt Kurai, and it is known for the Hida Ikibina Festival, which heralds spring.
+- Español: Primer santuario de la provincia de Hida, en Ichinomiya (Takayama), desde antiguo el corazón espiritual de la gente de Hida. Su santuario interior está en el monte Kurai, y es conocido por el festival Hida Ikibina, que anuncia la primavera.
+- 公式サイト: http://minashijinjya.or.jp/

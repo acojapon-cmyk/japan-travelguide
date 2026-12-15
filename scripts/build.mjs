@@ -393,6 +393,7 @@ function readShrines(file) {
       else if (it && k === '種類') { it.kind = KIND[v]; if (!it.kind) errors.push(`${rel(file)} ${n + 1}行目: 種類「${v}」は 神社 / 寺 / 聖地 のどれかにしてください。`); }
       else if (it && k === '県') { it.prefNames = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean); it.prefs = prefIds(file, it.prefNames); }
       else if (it && k === 'まつる') it.deity = tri(v);
+      else if (it && k === 'エリア') it.area = tri(v);
       else if (it && /^(リンク|Link|Enlace)$/i.test(k)) it.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
       else if (it && k === '公式サイト') { it.official = v; if (!/^https?:\/\/[^\s]+$/.test(v)) errors.push(`${rel(file)} ${n + 1}行目: 公式サイトのURLは http:// か https:// で始めてください。`); }
       else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（説明: 日本語/English/Español、神社・寺: 種類/県/まつる/日本語/English/Español/リンク/公式サイト）。`);
@@ -1179,12 +1180,20 @@ if (shrines) {
     const name = spots.length ? `<a href="../spots/${spots[0].region.key}/${spots[0].slug}/">${t3(it.name)}</a>` : t3(it.name);
     return `<article class="ev rel shr k-${it.kind}" data-k="${it.kind}"><h3><em class="tag t-${it.kind}">${k.i} ${esc(k.ja)} · ${esc(k.en)}</em>${name}</h3>${pl}${dl ? `<dl class="rdl">${dl}</dl>` : ''}<div class="evd">${para(it.desc)}</div>${spots.length ? `<p class="evlinks">→ ${spots.map(s => `<a href="../spots/${s.region.key}/${s.slug}/">${esc(s.name.ja)}</a>`).join(' / ')}</p>` : ''}${urls.length ? `<p class="evlinks">${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3(OFFICIAL_T)} ↗</a>`).join(' ')}</p>` : ''}</article>`;
   };
+  // 同じ「エリア」（例 鎌倉）の寺社は、最初に出てくる位置に小見出し付きでまとめる
+  const blocks = items => { const seen = new Set(); return items.map(it => {
+    if (!it.area) return card(it);
+    if (seen.has(it.area.ja)) return '';
+    seen.add(it.area.ja);
+    const grp = items.filter(x => x.area?.ja === it.area.ja);
+    return `<div class="sharea"><p class="sharea-h">${t3(it.area)}<span class="n">${grp.length}</span></p>${grp.map(card).join('')}</div>`;
+  }).join(''); };
   const guideHtml = shrines.guide.map((g, i) => {
     const blk = l => { const a = g.lines[l]; if (!a.length) return ''; return a.length > 1 ? `<ul class="l-${l}" lang="${l}">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p class="l-${l}" lang="${l}">${esc(a[0])}</p>`; };
     return i ? `<details class="topic shg"><summary><h2>${t3(g.name)}</h2></summary>${LANGS.map(blk).join('')}</details>` : `<section class="topic shg first"><h2>${t3(g.name)}</h2>${LANGS.map(blk).join('')}</section>`;
   }).join('');
   const kindBtns = `<div class="calfilter"><p class="cfh">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav knav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', shrines.items.length, true)}${Object.entries(KT).map(([key, k]) => regionButton(key, k, key === 'jinja' ? '#d23c2f' : key === 'tera' ? '#7b5e3b' : '#00897b', shrines.items.filter(x => x.kind === key).length, false)).join('')}</div></div>`;
-  const sections = groups.filter(g => g.items.length).map(g => `<section data-r="${g.key}"><h2 class="withmap">${g.key !== 'other' ? `<img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">` : ''}${t3(g)}</h2><div class="events">${g.items.map(card).join('')}</div></section>`).join('');
+  const sections = groups.filter(g => g.items.length).map(g => `<section data-r="${g.key}"><h2 class="withmap">${g.key !== 'other' ? `<img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">` : ''}${t3(g)}</h2><div class="events">${blocks(g.items)}</div></section>`).join('');
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
   write('shrines/index.html', layout({ depth: 1, title: `${shrines.title.ja} | ${shrines.title.en} | ${shrines.title.es}`, desc: shrines.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/shrines.svg" alt="" width="120" height="120"><h1>${t3(shrines.title)}</h1></div>
