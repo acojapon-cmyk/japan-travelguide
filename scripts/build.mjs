@@ -511,6 +511,57 @@ function readRestaurants(dir) {
 const restaurants = readRestaurants(path.join(ROOT, 'content/restaurants'));
 const restBy = Object.fromEntries(restaurants.map(c => [c.key, c]));
 
+const PREF_ROMA = 'Hokkaido,Aomori,Iwate,Miyagi,Akita,Yamagata,Fukushima,Ibaraki,Tochigi,Gunma,Saitama,Chiba,Tokyo,Kanagawa,Niigata,Toyama,Ishikawa,Fukui,Yamanashi,Nagano,Gifu,Shizuoka,Aichi,Mie,Shiga,Kyoto,Osaka,Hyogo,Nara,Wakayama,Tottori,Shimane,Okayama,Hiroshima,Yamaguchi,Tokushima,Kagawa,Ehime,Kochi,Fukuoka,Saga,Nagasaki,Kumamoto,Oita,Miyazaki,Kagoshima,Okinawa'.split(',');
+
+// ---------- 日本の城 ----------
+// content/castles/castles.md（書き方はファイル先頭の説明を参照）。地域は「県」から自動（data/site.json の foodAreas）
+const CASTLE_TAGS = [
+  { k: 'kokuho', ja: '国宝', en: 'National Treasure', es: 'Tesoro Nacional', color: '#c62828' },
+  { k: 'genson', ja: '現存天守', en: 'Original keep', es: 'Torre original', color: '#6d4c41' },
+  { k: 'sekai', ja: '世界遺産', en: 'World Heritage', es: 'Patrimonio Mundial', color: '#1565c0' },
+  { k: 'meijo', ja: '日本100名城', en: 'Top 100 Castles', es: '100 castillos', color: '#2e7d32' },
+  { k: 'zoku', ja: '続日本100名城', en: 'Continued Top 100', es: '100 castillos (2.ª lista)', color: '#00897b' },
+];
+function readCastles(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+  const items = []; let it = null;
+  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+  body.split('\n').forEach((line, n) => {
+    let x;
+    const where = `${rel(file)} ${n + 1}行目`;
+    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], line: n + 1 }; items.push(it); }
+    else if (/^##\s/.test(line)) errors.push(`${where}: 城は「### 城の名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
+    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
+      if (!it) { errors.push(`${where}: 「### 城の名前」より前に項目があります。`); return; }
+      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+      if (lk) it.desc[lk] = v;
+      else if (k === '県') { it.pref = v; it.prefs = prefIds(file, v); }
+      else if (k === '別名') it.alias = tri(v);
+      else if (k === '築城') it.built = tri(v);
+      else if (k === '天守') it.keep = tri(v);
+      else if (k === '分類') it.tags = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean).map(s => { const t = CASTLE_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 分類「${s}」は使えません（${CASTLE_TAGS.map(t => t.ja).join('/')}）。`); return t?.k; }).filter(Boolean);
+      else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/別名/築城/天守/分類/日本語/English/Español/公式サイト/リンク）。`);
+    }
+  });
+  for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
+  return { title: { ja: meta.title_ja || '日本の城', en: meta.title_en || 'Castles of Japan', es: meta.title_es || 'Castillos de Japón' }, items };
+}
+const castles = readCastles(path.join(ROOT, 'content/castles/castles.md'));
+const castleAreas = castles ? (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: [] })) : [];
+if (castles) {
+  for (const c of castles.items) { const a = castleAreas.find(a => a.prefs.includes((c.prefs || [])[0])); c.area = a?.key; if (a) a.items.push(c); }
+  for (const a of castleAreas) a.items.sort((p, q) => (Number(p.prefs[0]) || 99) - (Number(q.prefs[0]) || 99));
+  castles.items.forEach(c => { c.id = 'c' + (castles.items.indexOf(c) + 1); });
+}
+
 // ---------- 日本のアニメ史 ----------
 // content/anime/history.md を読み込む（書き方はファイル先頭の説明を参照）
 function readAnime(file, def) {
@@ -773,6 +824,7 @@ ${areaHtml}
 <li><a href="onsen/"><img src="assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
 <li><a href="food/"><img src="assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '地域の名物料理', en: 'Regional specialty foods', es: 'Gastronomía regional' })}</span><span class="cnt">${foodAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
 ${sakeAreas.some(a => a.items.length) ? `<li><a href="sake/"><img src="assets/maps/sake.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/sake/_intro.md')?.title || SAKE_TITLE)}</span><span class="cnt">${sakeAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>` : ''}
+${castles && castles.items.length ? `<li><a href="castles/"><img src="assets/maps/castles.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/castles/_intro.md')?.title || castles.title)}</span><span class="cnt">${castles.items.length}</span></a></li>` : ''}
 <li><a href="islands/"><img src="assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
 ${calendar ? `<li><a href="calendar/"><img src="assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
@@ -800,6 +852,8 @@ ${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" 
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '料理 food comida', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   for (const a of sakeAreas) for (const f of a.items) index.push({ u: `sake/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.sake.ja}・${a.ja}`, en: `${TH.sake.en} · ${a.en}`, es: `${TH.sake.es} · ${a.es || a.en}` },
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '地酒 お酒 sake drinks bebidas', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
+  if (castles) for (const c of castles.items) index.push({ u: `castles/#${c.id}`, n: c.name, k: 0, r: { ja: `城・${c.pref}`, en: 'Castle', es: 'Castillo' },
+    t: [c.name.ja, c.name.en, c.name.es, c.alias?.ja || '', c.alias?.en || '', c.pref, '城 castle castillo', ...Object.values(c.desc)].map(plain).join(' ') });
   write('assets/search-index.json', JSON.stringify(index));
 }
 
@@ -938,6 +992,38 @@ ${topicSection(T.sights, f.topics.sights)}${topicSection(T.origin, f.topics.orig
 };
 areaThemePage({ dir: 'food', areas: foodAreas, defTitle: { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, icon: 'Food' });
 if (sakeAreas.some(a => a.items.length)) areaThemePage({ dir: 'sake', areas: sakeAreas, defTitle: SAKE_TITLE, icon: 'Sake' });
+
+// 日本の城ページ（content/castles/castles.md）
+if (castles && castles.items.length) {
+  write('assets/maps/castles.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M8 58 L14 44 H50 L56 58z" fill="#9e9e9e"/><rect x="16" y="34" width="32" height="10" fill="#fafafa" stroke="#555" stroke-width="1.5"/><path d="M10 36 L32 27 L54 36z" fill="#37474f"/><rect x="21" y="20" width="22" height="8" fill="#fafafa" stroke="#555" stroke-width="1.5"/><path d="M15 22 L32 13 L49 22z" fill="#37474f"/><rect x="26" y="9" width="12" height="5" fill="#fafafa" stroke="#555" stroke-width="1.5"/><path d="M21 10 L32 3 L43 10z" fill="#37474f"/><rect x="29" y="36" width="6" height="8" fill="#555"/></svg>');
+  const intro = readIntro('content/castles/_intro.md');
+  const title = intro?.title || castles.title;
+  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
+  const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
+  const L = { alias: { ja: '別名', en: 'Also called', es: 'También llamado' }, built: { ja: '築城', en: 'Built', es: 'Construcción' }, keep: { ja: '天守', en: 'Keep', es: 'Torre' } };
+  const areas = castleAreas.filter(a => a.items.length);
+  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
+  const cnt = k => castles.items.filter(c => c.area === k || c.tags.includes(k)).length;
+  const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', castles.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
+<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${CASTLE_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する城はありません', en: 'No matching castles', es: 'No hay castillos' })}</p></div>`;
+  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
+<div class="events">${a.items.map(c => {
+    const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/castles/castles.md（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
+    const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '';
+    const dl = [`<dt>${t3({ ja: '場所', en: 'Location', es: 'Ubicación' })}</dt><dd>${t3({ ja: c.pref + (c.pref === '北海道' ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県'), en: c.pref === '北海道' ? 'Hokkaido' : `${rm} Prefecture`, es: c.pref === '北海道' ? 'Hokkaido' : `Prefectura de ${({ Tokyo: 'Tokio', Kyoto: 'Kioto' })[rm] || rm}` })}</dd>`,
+      c.alias ? `<dt>${t3(L.alias)}</dt><dd>${t3(c.alias)}</dd>` : '', c.built ? `<dt>${t3(L.built)}</dt><dd>${t3(c.built)}</dd>` : '', c.keep ? `<dt>${t3(L.keep)}</dt><dd>${t3(c.keep)}</dd>` : ''].join('');
+    return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${CASTLE_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${(c.urls || []).length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+  }).join('')}</div></section>`).join('');
+  write('castles/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/castles.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+${nav}
+${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${secs}
+${FILM_FILTER_JS}` }));
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+}
 
 // 島の一覧ページ
 {
