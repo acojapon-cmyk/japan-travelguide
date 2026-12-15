@@ -929,7 +929,7 @@ ${anime ? `<li><a href="anime/"><img src="assets/maps/anime.svg" alt="" width="6
 ${miyazaki ? `<li><a href="anime/miyazaki/"><img src="assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${pilgrimage ? `<li><a href="anime/pilgrimage/"><img src="assets/maps/pilgrimage.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(pilgrimage.title)}</span><span class="cnt">${pilgrimage.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(film.title)}</span><span class="cnt">${film.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
-${thaiParks && thaiParks.items.length ? `<li><a href="thailand/"><img src="assets/maps/thai-parks.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/thailand/_intro.md')?.title || thaiParks.title)}</span><span class="cnt">${thaiParks.items.length}</span></a></li>` : ''}
+${thaiParks && thaiParks.items.length ? `<li><a href="thailand/"><img src="assets/maps/thailand.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/thailand/_intro.md')?.title || { ja: 'タイ', en: 'Thailand', es: 'Tailandia' })}</span><span class="cnt">1</span></a></li>` : ''}
 ${chepe && chepe.secs.length ? `<li><a href="mexico/"><img src="assets/maps/mexico.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/mexico/_intro.md')?.title || { ja: 'メキシコ', en: 'Mexico', es: 'México' })}</span><span class="cnt">1</span></a></li>` : ''}
 </ul></section>
 </div>
@@ -950,7 +950,9 @@ ${chepe && chepe.secs.length ? `<li><a href="mexico/"><img src="assets/maps/mexi
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '地酒 お酒 sake drinks bebidas', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   if (castles) for (const c of castles.items) index.push({ u: `castles/#${c.id}`, n: c.name, k: 0, r: { ja: `城・${c.pref}`, en: 'Castle', es: 'Castillo' },
     t: [c.name.ja, c.name.en, c.name.es, c.alias?.ja || '', c.alias?.en || '', c.pref, '城 castle castillo', ...Object.values(c.desc)].map(plain).join(' ') });
-  if (thaiParks) for (const c of thaiParks.items) index.push({ u: `thailand/#${c.id}`, n: c.name, k: 0, r: { ja: 'タイの国立公園', en: 'Thailand · National park', es: 'Tailandia · Parque nacional' },
+  if (thaiParks) index.push({ u: 'thailand/', n: { ja: 'タイ', en: 'Thailand', es: 'Tailandia' }, k: 0, r: { ja: '海外', en: 'Abroad', es: 'Extranjero' },
+    t: ['タイ 王国 Thailand Tailandia', thaiParks.title.ja, thaiParks.title.en, thaiParks.title.es, '国立公園 national park parque nacional'].map(plain).join(' ') });
+  if (thaiParks) for (const c of thaiParks.items) index.push({ u: `thailand/national-parks/#${c.id}`, n: c.name, k: 0, r: { ja: 'タイの国立公園', en: 'Thailand · National park', es: 'Tailandia · Parque nacional' },
     t: [c.name.ja, c.name.en, c.name.es, c.prov?.ja || '', c.prov?.en || '', 'タイ 国立公園 Thailand national park Tailandia parque nacional', ...Object.values(c.desc)].map(plain).join(' ') });
   if (chepe) index.push({ u: 'mexico/', n: { ja: 'メキシコ', en: 'Mexico', es: 'México' }, k: 0, r: { ja: '海外', en: 'Abroad', es: 'Extranjero' },
     t: ['メキシコ Mexico México', chepe.title.ja, chepe.title.en, chepe.title.es, 'チェペ エクスプレス 列車 鉄道 銅峡谷 Chepe Express train Copper Canyon tren Barrancas del Cobre'].map(plain).join(' ') });
@@ -1130,9 +1132,17 @@ ${FILM_FILTER_JS}` }));
 // タイの国立公園ページ（content/thailand/national-parks.md）
 if (thaiParks && thaiParks.items.length) {
   write('assets/maps/thai-parks.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="6" y="14" width="52" height="36" rx="2" fill="#a51931"/><rect x="6" y="20" width="52" height="24" fill="#f4f5f8"/><rect x="6" y="26" width="52" height="12" fill="#2d2a4a"/><path d="M14 58 L26 40 L32 48 L40 36 L54 58z" fill="#2e7d32" stroke="#fff" stroke-width="1.5"/></svg>');
-  const intro = readIntro('content/thailand/_intro.md');
+  const intro = readIntro('content/thailand/national-parks-intro.md');
   const title = intro?.title || thaiParks.title;
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  // タイのまとめページ（content/thailand/_intro.md の文と、タイのページの一覧）
+  const thIntro = readIntro('content/thailand/_intro.md');
+  const thTitle = thIntro?.title || { ja: 'タイ', en: 'Thailand', es: 'Tailandia' };
+  write('assets/maps/thailand.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="6" y="14" width="52" height="36" rx="2" fill="#a51931"/><rect x="6" y="20" width="52" height="24" fill="#f4f5f8"/><rect x="6" y="26" width="52" height="12" fill="#2d2a4a"/></svg>');
+  write('thailand/index.html', layout({ depth: 1, title: `${thTitle.ja} | ${thTitle.en} | ${thTitle.es}`, desc: thTitle.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/thailand.svg" alt="" width="120" height="120"><h1>${t3(thTitle)}</h1></div>
+${thIntro ? `<section class="topic">${langBlocks(thIntro.body)}</section>` : ''}
+<section><ul class="regions themes"><li><a href="national-parks/"><img src="../assets/maps/thai-parks.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(title)}</span><span class="cnt">${thaiParks.items.length}</span></a></li></ul></section>` }));
   const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
   const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
   const L = { prov: { ja: '場所', en: 'Location', es: 'Ubicación' }, access: { ja: 'アクセス', en: 'Access', es: 'Acceso' }, closed: { ja: '閉鎖期間', en: 'Closed', es: 'Cierre' } };
@@ -1144,8 +1154,8 @@ if (thaiParks && thaiParks.items.length) {
     const dl = [c.prov ? `<dt>${t3(L.prov)}</dt><dd>${t3(c.prov)}</dd>` : '', c.access ? `<dt>${t3(L.access)}</dt><dd>${t3(c.access)}</dd>` : '', c.closed ? `<dt>${t3(L.closed)}</dt><dd>${t3(c.closed)}</dd>` : ''].join('');
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${TH_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}${dl ? `<dl class="rdl">${dl}</dl>` : ''}<div class="evd">${para(c.desc)}</div>${(c.urls || []).length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}</article>`;
   }).join('')}</div></section>`).join('');
-  write('thailand/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
-<div class="head"><img class="minimap" src="../assets/maps/thai-parks.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+  write('thailand/national-parks/index.html', layout({ depth: 2, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../">${t3(thTitle)}</a></nav>
+<div class="head"><img class="minimap" src="../../assets/maps/thai-parks.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
 ${secs}
