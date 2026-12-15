@@ -563,99 +563,6 @@ if (castles) {
   castles.items.forEach(c => { c.id = 'c' + (castles.items.indexOf(c) + 1); });
 }
 
-// ---------- タイの国立公園（海外） ----------
-// content/thailand/national-parks.md（書き方はファイル先頭の説明を参照）。日本の地図・地域とは別に、タイの地方で分ける
-const TH_REGIONS = [
-  { k: 'th-north', ja: '北部', en: 'North', es: 'Norte', color: '#2e7d32' },
-  { k: 'th-northeast', ja: '東北部', en: 'Northeast', es: 'Noreste', color: '#8d6e63' },
-  { k: 'th-central', ja: '中部', en: 'Central', es: 'Centro', color: '#c9a227' },
-  { k: 'th-east', ja: '東部', en: 'East', es: 'Este', color: '#00897b' },
-  { k: 'th-west', ja: '西部', en: 'West', es: 'Oeste', color: '#ef6c00' },
-  { k: 'th-south', ja: '南部', en: 'South', es: 'Sur', color: '#1565c0' },
-];
-const TH_TAGS = [
-  { k: 'th-wh', ja: '世界遺産', en: 'World Heritage', es: 'Patrimonio Mundial', color: '#c62828' },
-  { k: 'th-mt', ja: '山・森', en: 'Mountains & forests', es: 'Montañas y bosques', color: '#558b2f' },
-  { k: 'th-fall', ja: '滝', en: 'Waterfalls', es: 'Cascadas', color: '#0277bd' },
-  { k: 'th-sea', ja: '海・島', en: 'Sea & islands', es: 'Mar e islas', color: '#00838f' },
-];
-function readThaiParks(file) {
-  if (!fs.existsSync(file)) return null;
-  const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
-  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
-  const meta = {};
-  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
-  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
-  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
-  const items = []; let it = null;
-  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
-  body.split('\n').forEach((line, n) => {
-    let x;
-    const where = `${rel(file)} ${n + 1}行目`;
-    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, tags: [], line: n + 1 }; items.push(it); }
-    else if (/^##\s/.test(line)) errors.push(`${where}: 国立公園は「### 名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
-    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
-      if (!it) { errors.push(`${where}: 「### 名前」より前に項目があります。`); return; }
-      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
-      if (lk) it.desc[lk] = v;
-      else if (k === '地方') { const r = TH_REGIONS.find(r => r.ja === v); if (!r) errors.push(`${where}: 地方「${v}」は使えません（${TH_REGIONS.map(r => r.ja).join('/')}）。`); it.area = r?.k; }
-      else if (k === '県') it.prov = tri(v);
-      else if (k === 'アクセス') it.access = tri(v);
-      else if (k === '閉鎖期間') it.closed = tri(v);
-      else if (k === '分類') it.tags = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean).map(s => { const t = TH_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 分類「${s}」は使えません（${TH_TAGS.map(t => t.ja).join('/')}）。`); return t?.k; }).filter(Boolean);
-      else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
-      else errors.push(`${where}: 「${k}」はここでは使えません（地方/県/分類/アクセス/閉鎖期間/日本語/English/Español/公式サイト）。`);
-    }
-  });
-  for (const c of items) if (!c.area) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 地方:」がありません。`);
-  items.forEach((c, i) => { c.id = 'p' + (i + 1); });
-  return { title: { ja: meta.title_ja || 'タイの国立公園', en: meta.title_en || 'National Parks of Thailand', es: meta.title_es || 'Parques nacionales de Tailandia' }, items };
-}
-const thaiParks = readThaiParks(path.join(ROOT, 'content/thailand/national-parks.md'));
-
-// ---------- メキシコ・チェペ・エクスプレス（海外） ----------
-// content/mexico/chepe.md（書き方はファイル先頭の説明を参照）。「## まとまり」の中に説明の行と「### 駅」
-function readChepe(file) {
-  if (!fs.existsSync(file)) return null;
-  const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
-  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
-  const meta = {};
-  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
-  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
-  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
-  const secs = []; let sec = null, st = null;
-  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
-  const urls = (v, where) => { const a = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean); a.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); return a; };
-  body.split('\n').forEach((line, n) => {
-    let x;
-    const where = `${rel(file)} ${n + 1}行目`;
-    if ((x = line.match(/^##\s+(.+?)\s*$/)) && !/^###/.test(line)) { sec = { name: tri(x[1]), text: { ja: [], en: [], es: [] }, urls: [], stations: [] }; secs.push(sec); st = null; }
-    else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
-      if (!sec) { errors.push(`${where}: 「### 駅」の前に「## 見出し」が必要です。`); return; }
-      st = { name: tri(x[1]), desc: {}, urls: [], line: n + 1 }; sec.stations.push(st);
-    }
-    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
-      if (!sec) { errors.push(`${where}: 「## 見出し」より前に項目があります。`); return; }
-      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
-      if (st) {
-        if (lk) st.desc[lk] = v;
-        else if (k === '州') st.state = tri(v);
-        else if (k === '次の駅まで') st.next = tri(v);
-        else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) st.urls = urls(v, where);
-        else errors.push(`${where}: 「${k}」はここでは使えません（州/次の駅まで/日本語/English/Español/公式サイト）。`);
-      } else {
-        if (lk) sec.text[lk].push(v);
-        else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) sec.urls = urls(v, where);
-        else errors.push(`${where}: 「${k}」はここでは使えません（日本語/English/Español/公式サイト）。`);
-      }
-    }
-  });
-  let i = 0;
-  for (const s of secs) { s.id = 's' + (secs.indexOf(s) + 1); for (const t of s.stations) t.id = 'st' + (++i); }
-  return { title: { ja: meta.title_ja || 'メキシコ・チェペ・エクスプレスの旅', en: meta.title_en || 'The Chepe Express Journey, Mexico', es: meta.title_es || 'Viaje en el Chepe Express, México' }, secs, stations: secs.flatMap(s => s.stations) };
-}
-const chepe = readChepe(path.join(ROOT, 'content/mexico/chepe.md'));
-
 // ---------- 日本のアニメ史 ----------
 // content/anime/history.md を読み込む（書き方はファイル先頭の説明を参照）
 function readAnime(file, def) {
@@ -929,8 +836,6 @@ ${anime ? `<li><a href="anime/"><img src="assets/maps/anime.svg" alt="" width="6
 ${miyazaki ? `<li><a href="anime/miyazaki/"><img src="assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${pilgrimage ? `<li><a href="anime/pilgrimage/"><img src="assets/maps/pilgrimage.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(pilgrimage.title)}</span><span class="cnt">${pilgrimage.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(film.title)}</span><span class="cnt">${film.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
-${thaiParks && thaiParks.items.length ? `<li><a href="thailand/"><img src="assets/maps/thai-parks.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/thailand/_intro.md')?.title || thaiParks.title)}</span><span class="cnt">${thaiParks.items.length}</span></a></li>` : ''}
-${chepe && chepe.secs.length ? `<li><a href="mexico/"><img src="assets/maps/mexico.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/mexico/_intro.md')?.title || { ja: 'メキシコ', en: 'Mexico', es: 'México' })}</span><span class="cnt">1</span></a></li>` : ''}
 </ul></section>
 </div>
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
@@ -950,12 +855,6 @@ ${chepe && chepe.secs.length ? `<li><a href="mexico/"><img src="assets/maps/mexi
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '地酒 お酒 sake drinks bebidas', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   if (castles) for (const c of castles.items) index.push({ u: `castles/#${c.id}`, n: c.name, k: 0, r: { ja: `城・${c.pref}`, en: 'Castle', es: 'Castillo' },
     t: [c.name.ja, c.name.en, c.name.es, c.alias?.ja || '', c.alias?.en || '', c.pref, '城 castle castillo', ...Object.values(c.desc)].map(plain).join(' ') });
-  if (thaiParks) for (const c of thaiParks.items) index.push({ u: `thailand/#${c.id}`, n: c.name, k: 0, r: { ja: 'タイの国立公園', en: 'Thailand · National park', es: 'Tailandia · Parque nacional' },
-    t: [c.name.ja, c.name.en, c.name.es, c.prov?.ja || '', c.prov?.en || '', 'タイ 国立公園 Thailand national park Tailandia parque nacional', ...Object.values(c.desc)].map(plain).join(' ') });
-  if (chepe) index.push({ u: 'mexico/', n: { ja: 'メキシコ', en: 'Mexico', es: 'México' }, k: 0, r: { ja: '海外', en: 'Abroad', es: 'Extranjero' },
-    t: ['メキシコ Mexico México', chepe.title.ja, chepe.title.en, chepe.title.es, 'チェペ エクスプレス 列車 鉄道 銅峡谷 Chepe Express train Copper Canyon tren Barrancas del Cobre'].map(plain).join(' ') });
-  if (chepe) for (const c of chepe.stations) index.push({ u: `mexico/chepe/#${c.id}`, n: c.name, k: 0, r: { ja: 'メキシコ・チェペ', en: 'Mexico · Chepe Express', es: 'México · Chepe Express' },
-    t: [c.name.ja, c.name.en, c.name.es, c.state?.ja || '', 'メキシコ チェペ 鉄道 列車 銅峡谷 Mexico Chepe train Copper Canyon México tren Barrancas del Cobre', ...Object.values(c.desc)].map(plain).join(' ') });
   write('assets/search-index.json', JSON.stringify(index));
 }
 
@@ -1124,61 +1023,6 @@ ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
 ${secs}
 ${FILM_FILTER_JS}` }));
-  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
-}
-
-// タイの国立公園ページ（content/thailand/national-parks.md）
-if (thaiParks && thaiParks.items.length) {
-  write('assets/maps/thai-parks.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="6" y="14" width="52" height="36" rx="2" fill="#a51931"/><rect x="6" y="20" width="52" height="24" fill="#f4f5f8"/><rect x="6" y="26" width="52" height="12" fill="#2d2a4a"/><path d="M14 58 L26 40 L32 48 L40 36 L54 58z" fill="#2e7d32" stroke="#fff" stroke-width="1.5"/></svg>');
-  const intro = readIntro('content/thailand/_intro.md');
-  const title = intro?.title || thaiParks.title;
-  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
-  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
-  const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
-  const L = { prov: { ja: '場所', en: 'Location', es: 'Ubicación' }, access: { ja: 'アクセス', en: 'Access', es: 'Acceso' }, closed: { ja: '閉鎖期間', en: 'Closed', es: 'Cierre' } };
-  const cnt = k => thaiParks.items.filter(c => c.area === k || c.tags.includes(k)).length;
-  const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地方で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', thaiParks.items.length, true)}${TH_REGIONS.map(r => regionButton(r.k, r, r.color, cnt(r.k), false)).join('')}</div>
-<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${TH_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する国立公園はありません', en: 'No matching parks', es: 'No hay parques' })}</p></div>`;
-  const secs = TH_REGIONS.filter(r => cnt(r.k)).map(r => `<section class="era month relg" id="${r.k}" style="--c:${r.color}"><div class="erahead"><h2>${t3(r)}</h2></div>
-<div class="events">${thaiParks.items.filter(c => c.area === r.k).map(c => {
-    const dl = [c.prov ? `<dt>${t3(L.prov)}</dt><dd>${t3(c.prov)}</dd>` : '', c.access ? `<dt>${t3(L.access)}</dt><dd>${t3(c.access)}</dd>` : '', c.closed ? `<dt>${t3(L.closed)}</dt><dd>${t3(c.closed)}</dd>` : ''].join('');
-    return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${TH_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}${dl ? `<dl class="rdl">${dl}</dl>` : ''}<div class="evd">${para(c.desc)}</div>${(c.urls || []).length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}</article>`;
-  }).join('')}</div></section>`).join('');
-  write('thailand/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
-<div class="head"><img class="minimap" src="../assets/maps/thai-parks.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
-${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
-${secs}
-${FILM_FILTER_JS}` }));
-  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
-}
-// メキシコ・チェペ・エクスプレスのページ（content/mexico/chepe.md）
-if (chepe && chepe.secs.length) {
-  write('assets/maps/chepe.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="6" y="8" width="17" height="22" fill="#006847"/><rect x="23" y="8" width="18" height="22" fill="#f4f5f8"/><rect x="41" y="8" width="17" height="22" fill="#ce1126"/><circle cx="32" cy="19" r="4" fill="#8d6e63"/><path d="M4 58 L18 36 L26 46 L36 32 L60 58z" fill="#b5653a"/><rect x="14" y="44" width="34" height="10" rx="3" fill="#c62828" stroke="#fff" stroke-width="1.5"/><rect x="18" y="46" width="6" height="4" fill="#fff"/><rect x="28" y="46" width="6" height="4" fill="#fff"/><rect x="38" y="46" width="6" height="4" fill="#fff"/></svg>');
-  const title = chepe.title;
-  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
-  // メキシコのまとめページ（content/mexico/_intro.md の文と、メキシコのページの一覧）
-  const mxIntro = readIntro('content/mexico/_intro.md');
-  const mxTitle = mxIntro?.title || { ja: 'メキシコ', en: 'Mexico', es: 'México' };
-  write('assets/maps/mexico.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><rect x="6" y="14" width="17" height="36" fill="#006847"/><rect x="23" y="14" width="18" height="36" fill="#f4f5f8"/><rect x="41" y="14" width="17" height="36" fill="#ce1126"/><circle cx="32" cy="32" r="6" fill="#8d6e63"/><path d="M27 33 Q32 40 37 33" fill="none" stroke="#2e7d32" stroke-width="2"/></svg>');
-  write('mexico/index.html', layout({ depth: 1, title: `${mxTitle.ja} | ${mxTitle.en} | ${mxTitle.es}`, desc: mxTitle.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
-<div class="head"><img class="minimap" src="../assets/maps/mexico.svg" alt="" width="120" height="120"><h1>${t3(mxTitle)}</h1></div>
-${mxIntro ? `<section class="topic">${langBlocks(mxIntro.body)}</section>` : ''}
-<section><ul class="regions themes"><li><a href="chepe/"><img src="../assets/maps/chepe.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(title)}</span><span class="cnt">${chepe.stations.length}</span></a></li></ul></section>` }));
-  const colors = ['#b5653a', '#c62828', '#2e7d32', '#00695c', '#1565c0', '#6a1b9a', '#555'];
-  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
-  const off = us => us.length ? `<p class="offsite">${us.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : '';
-  const toc = `<nav class="eranav">${chepe.secs.map((s, i) => `<a href="#${s.id}" style="--c:${colors[i % colors.length]}">${esc(s.name.ja)}</a>`).join('')}</nav>`;
-  const secs = chepe.secs.map((s, i) => {
-    const txt = LANGS.filter(l => s.text[l].length).map(l => `<div class="lb lb-${l}" lang="${l}"><div class="lt">${LANG_LABEL[l]}</div>${s.text[l].map(p => `<p>${inline(p)}</p>`).join('')}</div>`).join('');
-    const sts = s.stations.map(t => `<article class="ev stop" id="${t.id}"><h3>${t3(t.name)}</h3>${t.state ? `<p class="date">${t3(t.state)}</p>` : ''}<div class="evd">${para(t.desc)}</div>${off(t.urls)}</article>${t.next ? `<p class="leg">↓ ${t3(t.next)}</p>` : ''}`).join('');
-    return `<section class="era month relg" id="${s.id}" style="--c:${colors[i % colors.length]}"><div class="erahead"><h2>${t3(s.name)}</h2></div>
-<div class="events">${txt ? `<div class="topic">${txt}</div>` : ''}${sts ? `<div class="route">${sts}</div>` : ''}${off(s.urls)}</div></section>`;
-  }).join('');
-  write('mexico/chepe/index.html', layout({ depth: 2, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../">${t3(mxTitle)}</a></nav>
-<div class="head"><img class="minimap" src="../../assets/maps/chepe.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
-${toc}
-${secs}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
