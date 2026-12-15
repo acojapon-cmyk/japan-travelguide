@@ -20,12 +20,12 @@ El sata andagi es un dulce frito de Okinawa hecho con bolas de masa de harina, a
 
 ## 外国人向けの説明・注意点
 
-素朴な甘さで、外はサクッと中はしっとり。国際通りや市場で揚げたてが買える。卵と小麦を使うのでアレルギーに注意。沖縄の泡盛は「全国の地酒」のページで紹介している。
+素朴な甘さで、外はサクッと中はしっとり。国際通りや市場で揚げたてが買える。卵と小麦を使うのでアレルギーに注意。沖縄の泡盛は「全国の銘酒」のページで紹介している。
 
 ## Explanation & cautions for foreign guests
 
-Simply sweet, crisp outside and moist inside. Buy them freshly fried on Kokusai-dori or in the markets. Contains egg and wheat. Okinawa's awamori is on the "Local Sake & Drinks of Japan" page.
+Simply sweet, crisp outside and moist inside. Buy them freshly fried on Kokusai-dori or in the markets. Contains egg and wheat. Okinawa's awamori is on the "Renowned Sake & Drinks of Japan" page.
 
 ## Explicación y precauciones para invitados extranjeros
 
-De dulzor sencillo, crujiente por fuera y tierno por dentro. Se compran recién fritos en Kokusai-dori o en los mercados. Contiene huevo y trigo. El awamori de Okinawa está en la página "Sake y bebidas locales de Japón".
+De dulzor sencillo, crujiente por fuera y tierno por dentro. Se compran recién fritos en Kokusai-dori o en los mercados. Contiene huevo y trigo. El awamori de Okinawa está en la página "Sake y bebidas célebres de Japón".

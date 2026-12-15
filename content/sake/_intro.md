@@ -1,7 +1,7 @@
 ---
-title_ja: 全国の地酒
-title_en: Local Sake & Drinks of Japan
-title_es: Sake y bebidas locales de Japón
+title_ja: 全国の銘酒
+title_en: Renowned Sake & Drinks of Japan
+title_es: Sake y bebidas célebres de Japón
 ---
 
 ## 日本語

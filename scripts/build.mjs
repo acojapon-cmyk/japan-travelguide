@@ -221,7 +221,7 @@ const onsen = readItems('content/onsen');
 for (const o of onsen) o.prefs = prefIds(o.file, o.meta.prefectures);
 for (const o of onsen) for (const u of String(o.meta['公式サイト'] || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean))
   if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(o.file)}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`);
-// 名物料理（content/food）と全国の地酒（content/sake）は同じ形: 地域（data/site.json の foodAreas）ごとのフォルダに1品1ファイル
+// 名物料理（content/food）と全国の銘酒（content/sake）は同じ形: 地域（data/site.json の foodAreas）ごとのフォルダに1品1ファイル
 // 地域の中を都道府県順（北から南、JISコード順）に並べる。各ファイルの「prefecture: 大阪」で県を指定（無ければ地域の最後）。同じ県の中は order 順
 const readAreaItems = dir => {
   const areas = (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: readItems(`content/${dir}/${a.key}`) }));
@@ -236,7 +236,7 @@ const readAreaItems = dir => {
 };
 const foodAreas = readAreaItems('food');
 const sakeAreas = readAreaItems('sake');
-const SAKE_TITLE = { ja: '全国の地酒', en: 'Local Sake & Drinks of Japan', es: 'Sake y bebidas locales de Japón' };
+const SAKE_TITLE = { ja: '全国の銘酒', en: 'Renowned Sake & Drinks of Japan', es: 'Sake y bebidas célebres de Japón' };
 
 if (errors.length) {
   console.error('\n⚠️ ファイルの書き方に問題があります。直してからもう一度保存してください:\n');
@@ -877,7 +877,7 @@ ${relatedSpots(o, `content/onsen/${o.slug}.md`, '../../')}
 }
 
 
-// 名物料理ページ・全国の地酒ページ（同じ作り）
+// 名物料理ページ・全国の銘酒ページ（同じ作り）
 const areaThemePage = ({ dir, areas, defTitle, icon }) => {
   const intro = readIntro(`content/${dir}/_intro.md`);
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
