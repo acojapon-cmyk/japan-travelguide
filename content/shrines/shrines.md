@@ -469,6 +469,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/uji
 
 ### 住吉大社 / Sumiyoshi Taisha / Sumiyoshi Taisha
+- エリア: 大阪 / Osaka / Osaka
 - 種類: 神社
 - 県: 大阪
 - 日本語: 伝承では3世紀の創建。海の神・航海安全の神をまつる全国の住吉神社の総本社で、反り返った朱色の反橋（太鼓橋）が有名です。
@@ -477,6 +478,7 @@ title_es: Santuarios y templos de Japón
 - リンク: osaka/sumiyoshi-taisha
 
 ### 四天王寺 / Shitennō-ji / Shitennō-ji
+- エリア: 大阪 / Osaka / Osaka
 - 種類: 寺
 - 県: 大阪
 - 日本語: 593年に聖徳太子が創建したと伝わる、日本で最も古い官寺の一つ。中門・五重塔・金堂・講堂を一直線に並べる「四天王寺式伽藍配置」で知られます。
@@ -934,6 +936,7 @@ title_es: Santuarios y templos de Japón
 - リンク: kyoto/nariaiji
 
 ### 大阪天満宮 / Osaka Tenmangū / Osaka Tenmangū
+- エリア: 大阪 / Osaka / Osaka
 - 種類: 神社
 - 県: 大阪
 - まつる: 菅原道真 / Sugawara no Michizane / Sugawara no Michizane
@@ -943,6 +946,7 @@ title_es: Santuarios y templos de Japón
 - リンク: osaka/osaka-tenmangu-and-tenjin-matsuri
 
 ### 勝尾寺（箕面） / Katsuō-ji (Minoh) / Katsuō-ji (Minoh)
+- エリア: 大阪 / Osaka / Osaka
 - 種類: 寺
 - 県: 大阪
 - 日本語: 大阪北部・箕面の山の中にある、西国三十三所の第23番札所。「勝ち運」の寺として知られ、境内のあちこちに願いがかなった人が奉納した小さな「勝ちダルマ」が置かれています。
