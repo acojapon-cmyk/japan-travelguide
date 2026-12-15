@@ -8,15 +8,15 @@ order: 1
 
 ## 由来・背景
 
-和歌山は梅の生産量日本一で、南高梅を使った梅酒を酒蔵などが造っている。日本酒では海南市の平和酒造「紀土」、名手酒造店「黒牛」が知られる。
+和歌山は梅の生産量日本一で、南高梅を使った梅酒を海南市の中野BCなどの酒蔵が造っている。日本酒では海南市の平和酒造「紀土」、名手酒造店「黒牛」が知られる。
 
 ## Origin & background
 
-Wakayama is Japan's top ume (Japanese apricot) producer, and breweries make umeshu with Nanko ume. Known sakes include Kid (Heiwa Shuzo) and Kuroushi (Nate Shuzo), both from Kainan.
+Wakayama is Japan's top ume (Japanese apricot) producer, and breweries such as Nakano BC in Kainan make umeshu with Nanko ume. Known sakes include Kid (Heiwa Shuzo) and Kuroushi (Nate Shuzo), both from Kainan.
 
 ## Origen y contexto
 
-Wakayama es el mayor productor de ume (albaricoque japonés), y las bodegas elaboran umeshu con ume Nanko. Entre los sakes destacan Kid (Heiwa Shuzo) y Kuroushi (Nate Shuzo), ambos de Kainan.
+Wakayama es el mayor productor de ume (albaricoque japonés), y bodegas como Nakano BC (Kainan) elaboran umeshu con ume Nanko. Entre los sakes destacan Kid (Heiwa Shuzo) y Kuroushi (Nate Shuzo), ambos de Kainan.
 
 ## 外国人向けの説明・注意点
 
