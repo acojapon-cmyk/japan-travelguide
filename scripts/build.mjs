@@ -815,6 +815,14 @@ ${relatedSpots(s, `content/spots/${r.key}/${s.slug}.md`, up)}
   });
 }
 
+// 地域ボタン（カレンダー・温泉・名物料理で共通）: data/site.json の foodAreas を短い名前と地方の色で
+const AREA_COLOR = { hokkaido: 'hokkaido-tohoku', tohoku: 'hokkaido-tohoku', kanto: 'kanto', koshinetsu: 'koshinetsu', hokuriku: 'hokuriku', tokai: 'tokai', kinki: 'kansai', chugoku: 'chugoku-shikoku', shikoku: 'chugoku-shikoku', kyushu: 'kyushu', okinawa: 'kyushu' };
+const btnAreas = (site.foodAreas || []).map(f => ({ key: f.key, ja: f.ja.replace(/（.*$/, '').replace(/地方$/, ''), en: f.en.replace(/\s*\(.*$/, '').replace(/ Region$/, ''), es: (f.es || f.en).replace(/\s*\(.*$/, '').replace(/^Región de /, ''), prefs: f.prefectures, color: (site.areas.find(a => a.key === AREA_COLOR[f.key]) || {}).color || '#777' }));
+const regionButton = (k, name, color, n, pressed) => `<button type="button" data-r="${k}" style="--c:${color}"${n ? '' : ' disabled'} aria-pressed="${pressed ? 'true' : 'false'}"><b>${esc(name.ja)}</b><small>${esc(name.en)}${name.es !== name.en ? ' / ' + esc(name.es) : ''}</small><i>${n}</i></button>`;
+// 一覧ページの地域フィルタ（温泉・名物料理）: groups = [{key, items}]、各 section に data-r="key" を付け、.rlist で囲む
+const regionFilterNav = groups => { const n = k => (groups.find(g => g.key === k) || { items: [] }).items.length; const total = groups.reduce((t, g) => t + g.items.length, 0); return `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', total, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, n(b.key), false)).join('')}${n('other') ? regionButton('other', { ja: 'その他', en: 'Other', es: 'Otros' }, '#777', n('other'), false) : ''}</div></div>`; };
+const REGION_FILTER_JS = "<script>(function(){var bs=document.querySelectorAll('.regnav button');function go(r,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('.rlist section').forEach(function(sec){sec.hidden=!(r==='all'||sec.dataset.r===r);});if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.rlist section:not([hidden])');if(s)s.scrollIntoView({behavior:'smooth',block:'start'});}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);if(b.dataset.r!=='all')jump();});});var r0=new URLSearchParams(location.search).get('r');if(r0&&document.querySelector('.regnav button[data-r=\"'+r0+'\"]'))go(r0,false);})();</script>";
+
 // 温泉ページ
 {
   const onsenSpots = allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || ''));
@@ -842,8 +850,10 @@ ${relatedSpots(s, `content/spots/${r.key}/${s.slug}.md`, up)}
   const title = intro?.title || { ja: '全国の有名温泉地', en: 'Famous Hot-Spring Areas', es: 'Zonas termales' };
   write('onsen/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/onsen.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+${regionFilterNav(onsenGroups)}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
-${onsenGroups.map(g => `<section><h2 class="withmap"><img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(g)}<span class="n">${g.items.length}</span></h2><ul class="regions">${g.items.map(onsenLi).join('')}</ul></section>`).join('')}` }));
+<div class="rlist">${onsenGroups.map(g => `<section data-r="${g.key}"><h2 class="withmap"><img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(g)}<span class="n">${g.items.length}</span></h2><ul class="regions">${g.items.map(onsenLi).join('')}</ul></section>`).join('')}</div>
+${REGION_FILTER_JS}` }));
   onsen.forEach((o, i) => {
     const prev = onsen[i - 1], next = onsen[i + 1];
     write(`onsen/${o.slug}/index.html`, layout({ depth: 2, title: `${o.name.ja} | ${o.name.en} | ${o.name.es}`, desc: plain(o.topics.hist?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../">${esc(title.ja)}</a></nav>
@@ -855,10 +865,6 @@ ${relatedSpots(o, `content/onsen/${o.slug}.md`, '../../')}
   });
 }
 
-// 地域ボタン（カレンダー・名物料理で共通）: data/site.json の foodAreas を短い名前と地方の色で
-const AREA_COLOR = { hokkaido: 'hokkaido-tohoku', tohoku: 'hokkaido-tohoku', kanto: 'kanto', koshinetsu: 'koshinetsu', hokuriku: 'hokuriku', tokai: 'tokai', kinki: 'kansai', chugoku: 'chugoku-shikoku', shikoku: 'chugoku-shikoku', kyushu: 'kyushu', okinawa: 'kyushu' };
-const btnAreas = (site.foodAreas || []).map(f => ({ key: f.key, ja: f.ja.replace(/（.*$/, '').replace(/地方$/, ''), en: f.en.replace(/\s*\(.*$/, '').replace(/ Region$/, ''), es: (f.es || f.en).replace(/\s*\(.*$/, '').replace(/^Región de /, ''), prefs: f.prefectures, color: (site.areas.find(a => a.key === AREA_COLOR[f.key]) || {}).color || '#777' }));
-const regionButton = (k, name, color, n, pressed) => `<button type="button" data-r="${k}" style="--c:${color}"${n ? '' : ' disabled'} aria-pressed="${pressed ? 'true' : 'false'}"><b>${esc(name.ja)}</b><small>${esc(name.en)}${name.es !== name.en ? ' / ' + esc(name.es) : ''}</small><i>${n}</i></button>`;
 
 // 名物料理ページ
 {
@@ -867,14 +873,13 @@ const regionButton = (k, name, color, n, pressed) => `<button type="button" data
   const title = intro?.title || { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' };
   write('assets/maps/food.svg', mapSvg([], { title: 'Food', fillAll: true }));
   for (const a of foodAreas) write(`assets/maps/food-${a.key}.svg`, mapSvg(a.prefs, { title: a.en }));
-  const foodTotal = foodAreas.reduce((n, a) => n + a.items.length, 0);
-  const foodNav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', foodTotal, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, (foodAreas.find(a => a.key === b.key) || { items: [] }).items.length, false)).join('')}</div></div>`;
+  const foodNav = regionFilterNav(foodAreas);
   write('food/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(title)}</h1>
 ${foodNav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
-<div class="foodlist">${foodAreas.filter(a => a.items.length).map(a => `<section data-r="${a.key}"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2><ul class="spots">${a.items.map(f => `<li><a href="${a.key}/${f.slug}/"><span class="nm">${t3(f.name)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>
-<script>(function(){var bs=document.querySelectorAll('.regnav button');function go(r,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('.foodlist section').forEach(function(sec){sec.hidden=!(r==='all'||sec.dataset.r===r);});if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.foodlist section:not([hidden])');if(s)s.scrollIntoView({behavior:'smooth',block:'start'});}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);if(b.dataset.r!=='all')jump();});});var r0=new URLSearchParams(location.search).get('r');if(r0&&document.querySelector('.regnav button[data-r="'+r0+'"]'))go(r0,false);})();</script>` }));
+<div class="rlist">${foodAreas.filter(a => a.items.length).map(a => `<section data-r="${a.key}"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2><ul class="spots">${a.items.map(f => `<li><a href="${a.key}/${f.slug}/"><span class="nm">${t3(f.name)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>
+${REGION_FILTER_JS}` }));
   for (const a of foodAreas) a.items.forEach((f, i) => {
     const prev = a.items[i - 1], next = a.items[i + 1];
     write(`food/${a.key}/${f.slug}/index.html`, layout({ depth: 3, title: `${f.name.ja} | ${f.name.en} | ${f.name.es}`, desc: plain(f.topics.origin?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../../">${home}</a> › <a href="../../">${esc(title.ja)}</a> › ${esc(a.ja)}</nav>
