@@ -250,3 +250,4 @@ p.tags .tag { margin: 0; }
 .regnav button:disabled{opacity:.35;cursor:default}
 .calfilter .cfnone{color:#a33}
 .eranav a.off{opacity:.3;pointer-events:none}
+.foodlist section{scroll-margin-top:90px}
