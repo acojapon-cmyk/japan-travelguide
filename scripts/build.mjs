@@ -369,6 +369,41 @@ function readReligion(file) {
 }
 const religion = readReligion(path.join(ROOT, 'content/religion/religions.md'));
 
+// ---------- 日本の神社仏閣 ----------
+// content/shrines/shrines.md を読み込む（書き方はファイル先頭の説明を参照）
+function readShrines(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const KIND = { '神社': 'jinja', '寺': 'tera', 'お寺': 'tera', '聖地': 'seichi' };
+  const guide = [], items = []; let sec = null, it = null;
+  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
+  body.split('\n').forEach((line, n) => {
+    let x;
+    if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { sec = { name: tri(x[1]), lines: { ja: [], en: [], es: [] } }; guide.push(sec); it = null; }
+    else if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], prefs: [], line: n + 1 }; items.push(it); sec = null; }
+    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
+      const k = x[1].trim(), v = x[2].trim();
+      const lang = k === '日本語' ? 'ja' : /^English$/i.test(k) ? 'en' : /^Español$/i.test(k) ? 'es' : null;
+      if (sec && lang) sec.lines[lang].push(v);
+      else if (it && lang) it.desc[lang] = v;
+      else if (it && k === '種類') { it.kind = KIND[v]; if (!it.kind) errors.push(`${rel(file)} ${n + 1}行目: 種類「${v}」は 神社 / 寺 / 聖地 のどれかにしてください。`); }
+      else if (it && k === '県') { it.prefNames = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean); it.prefs = prefIds(file, it.prefNames); }
+      else if (it && k === 'まつる') it.deity = tri(v);
+      else if (it && /^(リンク|Link|Enlace)$/i.test(k)) it.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      else if (it && k === '公式サイト') { it.official = v; if (!/^https?:\/\/[^\s]+$/.test(v)) errors.push(`${rel(file)} ${n + 1}行目: 公式サイトのURLは http:// か https:// で始めてください。`); }
+      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（説明: 日本語/English/Español、神社・寺: 種類/県/まつる/日本語/English/Español/リンク/公式サイト）。`);
+    }
+  });
+  for (const x of items) if (!x.prefs.length) errors.push(`${rel(file)} ${x.line}行目: 「${x.name.ja}」に「- 県:」がありません。`);
+  return { title: { ja: meta.title_ja || '日本の神社仏閣', en: meta.title_en || 'Shrines & Temples of Japan', es: meta.title_es || 'Santuarios y templos de Japón' }, guide, items };
+}
+const shrines = readShrines(path.join(ROOT, 'content/shrines/shrines.md'));
+const shrineLinked = new Set((shrines?.items || []).flatMap(x => x.links));
+
 // ---------- 仏教用語と派生語 ----------
 // content/religion/buddhist-words.md を読み込む（書き方はファイル先頭の説明を参照）
 function readBuddhistWords(file) {
@@ -743,6 +778,7 @@ ${calendar ? `<li><a href="calendar/"><img src="assets/maps/calendar.svg" alt=""
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 ${religion ? `<li><a href="religion/"><img src="assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
 ${bwords ? `<li><a href="religion/words/"><img src="assets/maps/bwords.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(bwords.title)}</span><span class="cnt">${bwords.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
+${shrines ? `<li><a href="shrines/"><img src="assets/maps/shrines.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(shrines.title)}</span><span class="cnt">${shrines.items.length}</span></a></li>` : ''}
 ${anime ? `<li><a href="anime/"><img src="assets/maps/anime.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(anime.title)}</span><span class="cnt">${anime.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${miyazaki ? `<li><a href="anime/miyazaki/"><img src="assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${pilgrimage ? `<li><a href="anime/pilgrimage/"><img src="assets/maps/pilgrimage.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(pilgrimage.title)}</span><span class="cnt">${pilgrimage.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
@@ -815,6 +851,7 @@ for (const r of regions) {
 <h1>${t3(s.name)}</h1>
 <p class="region">${t3(r.name)}</p>${recBadge(s)}${kidsBadge(s.kids)}</div>
 ${officialLinks(s)}
+${shrineLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn shr" href="${up}shrines/">⛩ ${t3(shrines.title)} →</a></p>` : ''}
 ${topicSection(T.sights, s.topics.sights)}
 ${topicSection(T.hist, s.topics.hist)}
 ${topicSection(T.pts, s.topics.pts)}
@@ -1026,11 +1063,53 @@ if (religion) {
   write('religion/index.html', layout({ depth: 1, title: `${religion.title.ja} | ${religion.title.en} | ${religion.title.es}`, desc: religion.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(religion.title)}</h1>
 ${religion.source.ja ? `<div class="small legend">${para(religion.source)}</div>` : ''}
-${bwords ? `<p class="animelinks"><a class="btn" href="words/">${t3(bwords.title)} →</a></p>` : ''}
+<p class="animelinks">${bwords ? `<a class="btn" href="words/">${t3(bwords.title)} →</a> ` : ''}${shrines ? `<a class="btn" href="../shrines/">${t3(shrines.title)} →</a>` : ''}</p>
 <nav class="eranav">${nav}</nav>
 ${groups}` }));
 }
 
+
+// 日本の神社仏閣ページ
+if (shrines) {
+  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  write('assets/maps/shrines.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><path d="M6 14 Q32 8 58 14 L57 19 Q32 14 7 19z" fill="#d23c2f"/><rect x="12" y="24" width="40" height="4" fill="#d23c2f"/><rect x="16" y="18" width="5" height="40" fill="#d23c2f"/><rect x="43" y="18" width="5" height="40" fill="#d23c2f"/><rect x="29" y="19" width="6" height="5" fill="#d23c2f"/><rect x="14" y="56" width="9" height="3" fill="#333"/><rect x="41" y="56" width="9" height="3" fill="#333"/></svg>');
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const KT = { jinja: { ja: '神社', en: 'Shrine', es: 'Santuario', i: '⛩' }, tera: { ja: '寺', en: 'Temple', es: 'Templo', i: '卍' }, seichi: { ja: '聖地', en: 'Sacred site', es: 'Lugar sagrado', i: '◎' } };
+  const DL = { pref: { ja: '都道府県', en: 'Prefecture', es: 'Prefectura' }, deity: { ja: 'まつる神・仏', en: 'Enshrined', es: 'Venerado' } };
+  const para = o => LANGS.filter(l => o?.[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(o[l])}</p>`).join('');
+  const areaOf = it => (foodAreas.find(a => a.prefs.includes(it.prefs[0])) || { key: 'other' }).key;
+  const groups = [...btnAreas.map(a => ({ key: a.key, ja: a.ja, en: a.en, es: a.es, items: [] })), { key: 'other', ja: 'その他', en: 'Other', es: 'Otros', items: [] }];
+  shrines.items.forEach((it, i) => { it.no = i; groups.find(g => g.key === areaOf(it)).items.push(it); });
+  for (const g of groups) g.items.sort((p, q) => (Number(p.prefs[0]) - Number(q.prefs[0])) || p.no - q.no);
+  const RM = 'Hokkaido,Aomori,Iwate,Miyagi,Akita,Yamagata,Fukushima,Ibaraki,Tochigi,Gunma,Saitama,Chiba,Tokyo,Kanagawa,Niigata,Toyama,Ishikawa,Fukui,Yamanashi,Nagano,Gifu,Shizuoka,Aichi,Mie,Shiga,Kyoto,Osaka,Hyogo,Nara,Wakayama,Tottori,Shimane,Okayama,Hiroshima,Yamaguchi,Tokushima,Kagawa,Ehime,Kochi,Fukuoka,Saga,Nagasaki,Kumamoto,Oita,Miyazaki,Kagoshima,Okinawa'.split(',');
+  const prefName = id => { const en = RM[Number(id) - 1] || ''; return { ja: map.prefs[id].ja, en, es: ({ Tokyo: 'Tokio', Kyoto: 'Kioto' })[en] || en }; };
+  const card = it => {
+    const k = KT[it.kind] || KT.jinja;
+    const spots = it.links.map(key => { const s = spotBy[key]; if (!s) { errors.push(`content/shrines/shrines.md（${it.name.ja}）: リンク先「${key}」の観光スポットが見つかりません。`); return null; } return s; }).filter(Boolean);
+    const pn = it.prefs.map(prefName);
+    const dl = it.deity ? `<dt>${t3(DL.deity)}</dt><dd>${t3(it.deity)}</dd>` : '';
+    const pl = `<p class="shpref">📍 ${esc(pn.map(p => p.ja).join('・'))} <small>${esc(pn.map(p => p.en).join(', '))}</small></p>`;
+    const urls = [...new Set([...(it.official ? [it.official] : []), ...(spots.length ? String(spots[0].meta['公式サイト'] || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean).slice(0, 1) : [])])];
+    const name = spots.length ? `<a href="../spots/${spots[0].region.key}/${spots[0].slug}/">${t3(it.name)}</a>` : t3(it.name);
+    return `<article class="ev rel shr k-${it.kind}" data-k="${it.kind}"><h3><em class="tag t-${it.kind}">${k.i} ${esc(k.ja)} · ${esc(k.en)}</em>${name}</h3>${pl}${dl ? `<dl class="rdl">${dl}</dl>` : ''}<div class="evd">${para(it.desc)}</div>${spots.length ? `<p class="evlinks">→ ${spots.map(s => `<a href="../spots/${s.region.key}/${s.slug}/">${esc(s.name.ja)}</a>`).join(' / ')}</p>` : ''}${urls.length ? `<p class="evlinks">${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3(OFFICIAL_T)} ↗</a>`).join(' ')}</p>` : ''}</article>`;
+  };
+  const guideHtml = shrines.guide.map((g, i) => {
+    const blk = l => { const a = g.lines[l]; if (!a.length) return ''; return a.length > 1 ? `<ul class="l-${l}" lang="${l}">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p class="l-${l}" lang="${l}">${esc(a[0])}</p>`; };
+    return i ? `<details class="topic shg"><summary><h2>${t3(g.name)}</h2></summary>${LANGS.map(blk).join('')}</details>` : `<section class="topic shg first"><h2>${t3(g.name)}</h2>${LANGS.map(blk).join('')}</section>`;
+  }).join('');
+  const kindBtns = `<div class="calfilter"><p class="cfh">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav knav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', shrines.items.length, true)}${Object.entries(KT).map(([key, k]) => regionButton(key, k, key === 'jinja' ? '#d23c2f' : key === 'tera' ? '#7b5e3b' : '#00897b', shrines.items.filter(x => x.kind === key).length, false)).join('')}</div></div>`;
+  const sections = groups.filter(g => g.items.length).map(g => `<section data-r="${g.key}"><h2 class="withmap">${g.key !== 'other' ? `<img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">` : ''}${t3(g)}</h2><div class="events">${g.items.map(card).join('')}</div></section>`).join('');
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+  write('shrines/index.html', layout({ depth: 1, title: `${shrines.title.ja} | ${shrines.title.en} | ${shrines.title.es}`, desc: shrines.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/shrines.svg" alt="" width="120" height="120"><h1>${t3(shrines.title)}</h1></div>
+${regionFilterNav(groups.filter(g => g.key !== 'other' || g.items.length))}
+${kindBtns}
+<p class="animelinks">${religion ? `<a class="btn" href="../religion/">${t3(religion.title)} →</a> ` : ''}${bwords ? `<a class="btn" href="../religion/words/">${t3(bwords.title)} →</a>` : ''}</p>
+${guideHtml}
+<div class="rlist shlist">${sections}</div>
+<p id="shnone" class="small" hidden>${t3({ ja: '該当なし', en: 'No matches', es: 'Sin resultados' })}</p>
+<script>(function(){var r='all',k='all',rb=document.querySelectorAll('.regnav:not(.knav) button'),kb=document.querySelectorAll('.knav button'),none=document.getElementById('shnone');function apply(push){rb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});kb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===k?'true':'false');});var any=false;document.querySelectorAll('.shlist section').forEach(function(sec){var n=0;sec.querySelectorAll('article').forEach(function(a){var ok=(r==='all'||sec.dataset.r===r)&&(k==='all'||a.dataset.k===k);a.hidden=!ok;if(ok)n++;});sec.hidden=!n;if(n)any=true;});none.hidden=any;if(push){var u=new URL(location.href);r==='all'?u.searchParams.delete('r'):u.searchParams.set('r',r);k==='all'?u.searchParams.delete('k'):u.searchParams.set('k',k);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.shlist section:not([hidden])');if(s)s.scrollIntoView({behavior:'smooth',block:'start'});}rb.forEach(function(b){b.addEventListener('click',function(){r=b.dataset.r;apply(true);if(r!=='all')jump();});});kb.forEach(function(b){b.addEventListener('click',function(){k=b.dataset.r;apply(true);jump();});});var q=new URLSearchParams(location.search);if(q.get('r')&&document.querySelector('.regnav button[data-r="'+q.get('r')+'"]'))r=q.get('r');if(q.get('k')&&document.querySelector('.knav button[data-r="'+q.get('k')+'"]'))k=q.get('k');apply(false);})();</script>` }));
+}
 
 // 仏教用語と派生語のページ
 if (bwords) {
