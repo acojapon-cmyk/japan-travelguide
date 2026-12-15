@@ -221,15 +221,22 @@ const onsen = readItems('content/onsen');
 for (const o of onsen) o.prefs = prefIds(o.file, o.meta.prefectures);
 for (const o of onsen) for (const u of String(o.meta['公式サイト'] || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean))
   if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(o.file)}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`);
-const foodAreas = (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: readItems(`content/food/${a.key}`) }));
-// 名物料理は地域の中を都道府県順（北から南、JISコード順）に並べる。各ファイルの「prefecture: 大阪」で県を指定（無ければ地域の最後）。同じ県の中は order 順
-for (const a of foodAreas) {
-  for (const f of a.items) f.prefNo = f.meta.prefecture ? Number(prefIds(f.file, f.meta.prefecture)[0]) || 99 : 99;
-  a.items.sort((p, q) => p.prefNo - q.prefNo);
-}
-if (fs.existsSync(path.join(ROOT, 'content/food'))) for (const d of fs.readdirSync(path.join(ROOT, 'content/food')))
-  if (fs.statSync(path.join(ROOT, 'content/food', d)).isDirectory() && !foodAreas.find(a => a.key === d))
-    errors.push(`content/food/${d}: この地域の記号は data/site.json の foodAreas にありません。`);
+// 名物料理（content/food）と全国の地酒（content/sake）は同じ形: 地域（data/site.json の foodAreas）ごとのフォルダに1品1ファイル
+// 地域の中を都道府県順（北から南、JISコード順）に並べる。各ファイルの「prefecture: 大阪」で県を指定（無ければ地域の最後）。同じ県の中は order 順
+const readAreaItems = dir => {
+  const areas = (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: readItems(`content/${dir}/${a.key}`) }));
+  for (const a of areas) {
+    for (const f of a.items) f.prefNo = f.meta.prefecture ? Number(prefIds(f.file, f.meta.prefecture)[0]) || 99 : 99;
+    a.items.sort((p, q) => p.prefNo - q.prefNo);
+  }
+  if (fs.existsSync(path.join(ROOT, `content/${dir}`))) for (const d of fs.readdirSync(path.join(ROOT, `content/${dir}`)))
+    if (fs.statSync(path.join(ROOT, `content/${dir}`, d)).isDirectory() && !areas.find(a => a.key === d))
+      errors.push(`content/${dir}/${d}: この地域の記号は data/site.json の foodAreas にありません。`);
+  return areas;
+};
+const foodAreas = readAreaItems('food');
+const sakeAreas = readAreaItems('sake');
+const SAKE_TITLE = { ja: '全国の地酒', en: 'Local Sake & Drinks of Japan', es: 'Sake y bebidas locales de Japón' };
 
 if (errors.length) {
   console.error('\n⚠️ ファイルの書き方に問題があります。直してからもう一度保存してください:\n');
@@ -730,6 +737,7 @@ ${areaHtml}
 <section class="area"><h2>${t3({ ja: 'テーマ別', en: 'By theme', es: 'Por tema' })}</h2><ul class="regions themes">
 <li><a href="onsen/"><img src="assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
 <li><a href="food/"><img src="assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '地域の名物料理', en: 'Regional specialty foods', es: 'Gastronomía regional' })}</span><span class="cnt">${foodAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
+${sakeAreas.some(a => a.items.length) ? `<li><a href="sake/"><img src="assets/maps/sake.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/sake/_intro.md')?.title || SAKE_TITLE)}</span><span class="cnt">${sakeAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>` : ''}
 <li><a href="islands/"><img src="assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
 ${calendar ? `<li><a href="calendar/"><img src="assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${timeline ? `<li><a href="history/"><img src="assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
@@ -749,11 +757,13 @@ ${film ? `<li><a href="film/"><img src="assets/maps/film.svg" alt="" width="64" 
     t: [s.name.ja, s.name.en, s.name.es, s.region.name.ja, s.region.name.en, s.meta.keywords || '', s.rec ? 'おすすめ recommended recomendado' : '',
       ...Object.values(s.topics).flatMap(o => Object.values(o))].map(plain).join(' '),
   }));
-  const TH = { onsen: { ja: '温泉', en: 'Hot springs', es: 'Aguas termales' }, food: { ja: '名物料理', en: 'Food', es: 'Gastronomía' } };
+  const TH = { onsen: { ja: '温泉', en: 'Hot springs', es: 'Aguas termales' }, food: { ja: '名物料理', en: 'Food', es: 'Gastronomía' }, sake: { ja: '地酒', en: 'Local drinks', es: 'Bebidas locales' } };
   for (const o of onsen) index.push({ u: `onsen/${o.slug}/`, n: o.name, k: 0, r: TH.onsen,
     t: [o.name.ja, o.name.en, o.name.es, '温泉 onsen hot spring', ...Object.values(o.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   for (const a of foodAreas) for (const f of a.items) index.push({ u: `food/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.food.ja}・${a.ja}`, en: `${TH.food.en} · ${a.en}`, es: `${TH.food.es} · ${a.es || a.en}` },
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '料理 food comida', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
+  for (const a of sakeAreas) for (const f of a.items) index.push({ u: `sake/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.sake.ja}・${a.ja}`, en: `${TH.sake.en} · ${a.en}`, es: `${TH.sake.es} · ${a.es || a.en}` },
+    t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '地酒 お酒 sake drinks bebidas', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   write('assets/search-index.json', JSON.stringify(index));
 }
 
@@ -867,28 +877,30 @@ ${relatedSpots(o, `content/onsen/${o.slug}.md`, '../../')}
 }
 
 
-// 名物料理ページ
-{
-  const intro = readIntro('content/food/_intro.md');
+// 名物料理ページ・全国の地酒ページ（同じ作り）
+const areaThemePage = ({ dir, areas, defTitle, icon }) => {
+  const intro = readIntro(`content/${dir}/_intro.md`);
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
-  const title = intro?.title || { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' };
-  write('assets/maps/food.svg', mapSvg([], { title: 'Food', fillAll: true }));
-  for (const a of foodAreas) write(`assets/maps/food-${a.key}.svg`, mapSvg(a.prefs, { title: a.en }));
-  const foodNav = regionFilterNav(foodAreas);
-  write('food/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+  const title = intro?.title || defTitle;
+  write(`assets/maps/${dir}.svg`, mapSvg([], { title: icon, fillAll: true }));
+  if (dir === 'food') for (const a of areas) write(`assets/maps/food-${a.key}.svg`, mapSvg(a.prefs, { title: a.en }));
+  const foodNav = regionFilterNav(areas);
+  write(`${dir}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(title)}</h1>
 ${foodNav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
-<div class="rlist">${foodAreas.filter(a => a.items.length).map(a => `<section data-r="${a.key}"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2><ul class="spots">${a.items.map(f => `<li><a href="${a.key}/${f.slug}/"><span class="nm">${t3(f.name)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>
+<div class="rlist">${areas.filter(a => a.items.length).map(a => `<section data-r="${a.key}"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2><ul class="spots">${a.items.map(f => `<li><a href="${a.key}/${f.slug}/"><span class="nm">${t3(f.name)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>
 ${REGION_FILTER_JS}` }));
-  for (const a of foodAreas) a.items.forEach((f, i) => {
+  for (const a of areas) a.items.forEach((f, i) => {
     const prev = a.items[i - 1], next = a.items[i + 1];
-    write(`food/${a.key}/${f.slug}/index.html`, layout({ depth: 3, title: `${f.name.ja} | ${f.name.en} | ${f.name.es}`, desc: plain(f.topics.origin?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../../">${home}</a> › <a href="../../">${esc(title.ja)}</a> › ${esc(a.ja)}</nav>
+    write(`${dir}/${a.key}/${f.slug}/index.html`, layout({ depth: 3, title: `${f.name.ja} | ${f.name.en} | ${f.name.es}`, desc: plain(f.topics.origin?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../../">${home}</a> › <a href="../../">${esc(title.ja)}</a> › ${esc(a.ja)}</nav>
 <div class="head"><img class="minimap" src="../../../assets/maps/food-${a.key}.svg" alt="" width="120" height="120"><h1>${t3(f.name)}</h1><p class="region">${t3(a)}</p></div>
 ${topicSection(T.sights, f.topics.sights)}${topicSection(T.origin, f.topics.origin)}${topicSection(T.cautions, f.topics.cautions)}${topicSection(T.hist, f.topics.hist)}${topicSection(T.pts, f.topics.pts)}${extraSections(f.extra)}
 <nav class="pager">${prev ? `<a href="../${prev.slug}/">‹ ${esc(prev.name.ja)}</a>` : '<span></span>'}${next ? `<a href="../${next.slug}/">${esc(next.name.ja)} ›</a>` : '<span></span>'}</nav>` }));
   });
-}
+};
+areaThemePage({ dir: 'food', areas: foodAreas, defTitle: { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, icon: 'Food' });
+if (sakeAreas.some(a => a.items.length)) areaThemePage({ dir: 'sake', areas: sakeAreas, defTitle: SAKE_TITLE, icon: 'Sake' });
 
 // 島の一覧ページ
 {
