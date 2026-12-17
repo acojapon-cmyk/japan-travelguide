@@ -22,6 +22,7 @@ source_es: Cifras del Anuario Religioso 2025 de la Agencia de Asuntos Culturales
   - 開祖: … / … / …
   - 本山: … / … / …
   - 寺院数: … / … / …
+  - ボタン: 仏教ページ上部の宗派ボタンの名前（省略可。省略すると宗派名から（）などを除いて自動で作ります）
   - 日本語: 説明
   - English: 説明
   - Español: 説明
@@ -99,6 +100,7 @@ source_es: Cifras del Anuario Religioso 2025 de la Agencia de Asuntos Culturales
 - リンク: nara/todai-ji
 
 ### 律宗・真言律宗 / Ritsu and Shingon-Ritsu schools / Escuelas Ritsu y Shingon-Ritsu
+- ボタン: 律宗・真言律宗 / Ritsu / Ritsu
 - 系統: 奈良仏教（南都六宗） / Nara Buddhism (Six Nara schools) / Budismo de Nara (seis escuelas de Nara)
 - 開祖: 鑑真（753年来日） / Jianzhen (Ganjin), arrived 753 / Jianzhen (Ganjin), llegó en 753
 - 本山: 唐招提寺（奈良）。真言律宗＝西大寺（奈良） / Tōshōdai-ji (Nara); Shingon-Ritsu: Saidai-ji (Nara) / Tōshōdai-ji (Nara); Shingon-Ritsu: Saidai-ji (Nara)
@@ -196,6 +198,7 @@ source_es: Cifras del Anuario Religioso 2025 de la Agencia de Asuntos Culturales
 - リンク: kyoto/uji
 
 ### 日蓮宗・法華系各派 / Nichiren school and Lotus-based branches / Escuela Nichiren y ramas del Loto
+- ボタン: 日蓮宗・法華系 / Nichiren / Nichiren
 - 系統: 鎌倉仏教（題目） / Kamakura Buddhism (daimoku) / Budismo de Kamakura (daimoku)
 - 開祖: 日蓮（1253年） / Nichiren (1253) / Nichiren (1253)
 - 本山: 日蓮宗＝久遠寺（山梨・身延山）、池上本門寺（東京）、中山法華経寺（千葉）など。日蓮正宗＝大石寺（静岡）、法華宗（本門流・陣門流・真門流）、顕本法華宗、本門佛立宗など / Nichiren-shū: Kuon-ji (Mt Minobu, Yamanashi), Ikegami Honmon-ji (Tokyo), Nakayama Hokekyō-ji (Chiba) and others; Nichiren Shōshū: Taiseki-ji (Shizuoka); Hokke-shū (Honmon, Jinmon, Shinmon), Kenpon Hokke-shū, Honmon Butsuryū-shū and others / Nichiren-shū: Kuon-ji (monte Minobu, Yamanashi), Ikegami Honmon-ji (Tokio), Nakayama Hokekyō-ji (Chiba) y otros; Nichiren Shōshū: Taiseki-ji (Shizuoka); Hokke-shū (Honmon, Jinmon, Shinmon), Kenpon Hokke-shū, Honmon Butsuryū-shū y otros

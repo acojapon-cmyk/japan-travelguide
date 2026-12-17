@@ -347,7 +347,7 @@ function readReligion(file) {
   (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
   const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
   const GF = { '歴史': 'history', '特徴': 'feature', '信者': 'followers', '地域': 'area', '現状': 'today' };
-  const EF = { '系統': 'kind', '開祖': 'founder', '本山': 'head', '寺院数': 'count' };
+  const EF = { '系統': 'kind', '開祖': 'founder', '本山': 'head', '寺院数': 'count', 'ボタン': 'btn' };
   const groups = []; let g = null, it = null;
   const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
   body.split('\n').forEach((line, n) => {
@@ -362,7 +362,7 @@ function readReligion(file) {
       else if (!it && GF[k]) g.f[GF[k]] = tri(v);
       else if (it && EF[k]) it.f[EF[k]] = tri(v);
       else if (it && k === '日本語') it.desc.ja = v; else if (it && /^English$/i.test(k)) it.desc.en = v; else if (it && /^Español$/i.test(k)) it.desc.es = v;
-      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（グループ: 歴史/特徴/信者/地域/現状/リンク、項目: 系統/開祖/本山/寺院数/日本語/English/Español/リンク）。`);
+      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（グループ: 歴史/特徴/信者/地域/現状/リンク、項目: 系統/開祖/本山/寺院数/ボタン/日本語/English/Español/リンク）。`);
     }
   });
   return { title: { ja: meta.title_ja || '日本の宗教', en: meta.title_en || 'Religions in Japan', es: meta.title_es || 'Las religiones en Japón' }, source: { ja: meta.source_ja, en: meta.source_en, es: meta.source_es }, groups };
@@ -924,6 +924,7 @@ const regionButton = (k, name, color, n, pressed) => `<button type="button" data
 // 一覧ページの地域フィルタ（温泉・名物料理）: groups = [{key, items}]、各 section に data-r="key" を付け、.rlist で囲む
 const regionFilterNav = groups => { const n = k => (groups.find(g => g.key === k) || { items: [] }).items.length; const total = groups.reduce((t, g) => t + g.items.length, 0); return `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', total, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, n(b.key), false)).join('')}${n('other') ? regionButton('other', { ja: 'その他', en: 'Other', es: 'Otros' }, '#777', n('other'), false) : ''}</div></div>`; };
 const FILM_FILTER_JS = `<script>(function(){var bs=document.querySelectorAll('.regnav button'),none=document.querySelector('.cfnone');function go(r,push){var any=false;bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('section.era').forEach(function(sec){var n=0;sec.querySelectorAll('article.ev[data-k]').forEach(function(a){var ok=r==='all'||(' '+a.dataset.k+' ').indexOf(' '+r+' ')>=0;a.hidden=!ok;if(ok)n++;});sec.hidden=!n;var l=document.querySelector('.eranav a[href="#'+sec.id+'"]');if(l)l.classList.toggle('off',!n);if(n)any=true;});if(none)none.hidden=any;if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('g');else u.searchParams.set('g',r);history.replaceState(null,'',u);}}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);});});var r0=new URLSearchParams(location.search).get('g');if(r0&&document.querySelector('.regnav button[data-r="'+r0+'"]'))go(r0,false);})();</script>`;
+const SECT_FILTER_JS = `<script>(function(){var bs=document.querySelectorAll('.sectfilter button');function go(k,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===k?'true':'false');});var all=k==='all',gid=all?'':k.split('-')[0];document.querySelectorAll('section.relg').forEach(function(sec){var on=all||sec.id===gid;sec.hidden=!on;var l=document.querySelector('.eranav a[href="#'+sec.id+'"]');if(l)l.classList.toggle('off',!on);if(!on)return;Array.prototype.forEach.call(sec.children,function(c){if(c.classList.contains('erahead'))return;if(c.classList.contains('events')){c.querySelectorAll('article.ev').forEach(function(a){a.hidden=!(all||a.id===k);});}else c.hidden=!all;});});if(push){var u=new URL(location.href);if(all)u.searchParams.delete('s');else u.searchParams.set('s',k);u.hash='';history.replaceState(null,'',u);}}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);});});var k0=new URLSearchParams(location.search).get('s');if(k0&&document.querySelector('.sectfilter button[data-r="'+k0+'"]'))go(k0,false);})();</script>`;
 const REGION_FILTER_JS = "<script>(function(){var bs=document.querySelectorAll('.regnav button');function go(r,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('.rlist section').forEach(function(sec){sec.hidden=!(r==='all'||sec.dataset.r===r);});if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.rlist section:not([hidden])');if(s)s.scrollIntoView({behavior:'smooth',block:'start'});}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);if(b.dataset.r!=='all')jump();});});var r0=new URLSearchParams(location.search).get('r');if(r0&&document.querySelector('.regnav button[data-r=\"'+r0+'\"]'))go(r0,false);})();</script>";
 
 // 温泉ページ
@@ -1146,13 +1147,22 @@ if (religion) {
     }).join('');
     return `<section class="era month relg" id="g${i + 1}" style="--c:${GCOL[i % GCOL.length]}"><div class="erahead"><h2>${t3(g.name)}</h2></div>${facts}${linkHtml(g.links, g.name.ja)}${toc}${items ? `<div class="events">${items}</div>` : ''}</section>`;
   }).join('');
+  // 仏教の宗派ボタン（宗教の並びの下）。ボタン名は「- ボタン:」があればそれ、なければ宗派名を短くしたもの
+  const bi = religion.groups.findIndex(g => g.name.ja === '仏教');
+  const sectNav = bi < 0 || !religion.groups[bi].items.length ? '' : (() => {
+    const g = religion.groups[bi], col = GCOL[bi % GCOL.length];
+    const short = it => it.f.btn || { ja: it.name.ja.replace(/（.*?）/g, '').trim(), en: it.name.en.replace(/\s*\(.*?\)/g, '').replace(/\s+schools?$/i, '').trim(), es: it.name.es.replace(/\s*\(.*?\)/g, '').replace(/^Escuelas?\s+/i, '').trim() };
+    const b = (k, n, pressed) => `<button type="button" data-r="${k}" style="--c:${col}" aria-pressed="${pressed}"><b>${esc(n.ja)}</b><small>${esc(n.en)}${n.es !== n.en ? ' / ' + esc(n.es) : ''}</small></button>`;
+    return `<div class="calfilter sectfilter"><p class="cfh">${t3({ ja: '仏教の宗派で絞り込む', en: 'Filter by Buddhist school', es: 'Filtrar por escuela budista' })}</p><div class="regnav">${b('all', { ja: 'すべて', en: 'All', es: 'Todo' }, 'true')}${g.items.map((it, j) => b(`g${bi + 1}-${j + 1}`, short(it), 'false')).join('')}</div></div>`;
+  })();
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
   write('religion/index.html', layout({ depth: 1, title: `${religion.title.ja} | ${religion.title.en} | ${religion.title.es}`, desc: religion.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(religion.title)}</h1>
 ${religion.source.ja ? `<div class="small legend">${para(religion.source)}</div>` : ''}
 <p class="animelinks">${bwords ? `<a class="btn" href="words/">${t3(bwords.title)} →</a> ` : ''}${shrines ? `<a class="btn" href="../shrines/">${t3(shrines.title)} →</a>` : ''}</p>
 <nav class="eranav">${nav}</nav>
-${groups}` }));
+${sectNav}
+${groups}${sectNav ? SECT_FILTER_JS : ''}` }));
 }
 
 
