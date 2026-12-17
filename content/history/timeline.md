@@ -968,6 +968,12 @@ title_es: Cronología de la historia de Japón
 - World: 1870: the unification of Italy is completed; 1871: the German Empire is founded.
 - Mundo: 1870: se completa la unificación de Italia; 1871: se funda el Imperio alemán.
 
+### 1869
+- 表示: くわしくのみ
+- 日本: 版籍奉還。蝦夷地を北海道とし開拓使を置く。
+- Japan: Domains returned to the emperor; Ezo renamed Hokkaido.
+- Japón: Los dominios vuelven al emperador; Ezo pasa a ser Hokkaidō.
+
 ### 1871
 - 日本: 廃藩置県。藩がなくなり、府県が置かれる（今の47都道府県のもと）。1872年、新橋〜横浜に鉄道。
 - Japan: Domains are abolished and prefectures created (the basis of today's 47); in 1872 the first railway opens between Shinbashi and Yokohama.
@@ -975,6 +981,18 @@ title_es: Cronología de la historia de Japón
 - 世界: 1876年　ベルが電話を発明。1879年　エジソンが電球を実用化。
 - World: 1876: Bell invents the telephone; 1879: Edison's practical light bulb.
 - Mundo: 1876: Bell inventa el teléfono; 1879: Edison desarrolla la bombilla práctica.
+
+### 1871〜1873
+- 表示: くわしくのみ
+- 日本: 岩倉使節団が欧米を回る。
+- Japan: The Iwakura Mission tours the US and Europe.
+- Japón: La Misión Iwakura recorre EE. UU. y Europa.
+
+### 1872
+- 表示: くわしくのみ
+- 日本: 学制。富岡製糸場。太陽暦を採用。
+- Japan: Education Order; Tomioka Silk Mill; solar calendar adopted.
+- Japón: Ley de Educación; hilandería de Tomioka; se adopta el calendario solar.
 
 ### 1873
 - 分類: 経済
@@ -985,6 +1003,68 @@ title_es: Cronología de la historia de Japón
 - World: 1873: a long depression begins in Europe and the US.
 - Mundo: 1873: comienza una larga depresión en Europa y EE. UU.
 
+### 1874
+- 表示: くわしくのみ
+- 日本: 民撰議院設立建白書。自由民権運動が始まる。
+- Japan: Petition for an elected assembly; the People's Rights Movement begins.
+- Japón: Petición de una asamblea electa; nace el movimiento por los derechos del pueblo.
+
+### 1876
+- 表示: くわしくのみ
+- 日本: 廃刀令。日朝修好条規。
+- Japan: Ban on wearing swords; treaty forces Korea to open.
+- Japón: Prohibición de llevar espada; tratado que obliga a Corea a abrirse.
+
+### 1877
+- 表示: くわしくのみ
+- 日本: 西南戦争。西郷隆盛が敗れる。
+- Japan: Satsuma Rebellion; Saigō Takamori is defeated.
+- Japón: Rebelión de Satsuma; Saigō Takamori es derrotado.
+
+### 1879
+- 表示: くわしくのみ
+- 日本: 琉球処分。沖縄県を置く。
+- Japan: Ryūkyū becomes Okinawa Prefecture.
+- Japón: Ryūkyū pasa a ser la prefectura de Okinawa.
+
+### 1881
+- 表示: くわしくのみ
+- 日本: 国会開設の勅諭。自由党が結成される。
+- Japan: Promise of a parliament by 1890; Liberal Party founded.
+- Japón: Promesa de un parlamento para 1890; se funda el Partido Liberal.
+
+### 1882
+- 表示: くわしくのみ
+- 分類: 経済
+- 日本: 日本銀行が設立される。
+- Japan: The Bank of Japan is founded.
+- Japón: Se funda el Banco de Japón.
+
+### 1883
+- 表示: くわしくのみ
+- 日本: 鹿鳴館が完成。
+- Japan: The Rokumeikan is completed.
+- Japón: Se termina el Rokumeikan.
+
+### 1884
+- 表示: くわしくのみ
+- 分類: 社会
+- 日本: 秩父事件。
+- Japan: The Chichibu Incident.
+- Japón: Incidente de Chichibu.
+
+### 1885
+- 表示: くわしくのみ
+- 日本: 内閣制度。伊藤博文が初代首相に。
+- Japan: Cabinet system; Itō Hirobumi becomes first prime minister.
+- Japón: Sistema de gabinete; Itō Hirobumi, primer primer ministro.
+
+### 1888
+- 表示: くわしくのみ
+- 日本: メキシコと対等な日墨修好通商条約。
+- Japan: Equal Treaty of Amity and Commerce with Mexico.
+- Japón: Tratado de Amistad y Comercio en pie de igualdad con México.
+
 ### 1889
 - 日本: 大日本帝国憲法が発布される。1890年、第1回帝国議会。
 - Japan: The Meiji Constitution is promulgated; the first Imperial Diet meets in 1890.
@@ -992,6 +1072,18 @@ title_es: Cronología de la historia de Japón
 - 世界: 1888年　ブラジルが奴隷制を廃止。1889年　パリ万博でエッフェル塔が完成。
 - World: 1888: Brazil abolishes slavery; 1889: the Eiffel Tower is completed for the Paris World's Fair.
 - Mundo: 1888: Brasil abolece la esclavitud; 1889: se termina la torre Eiffel para la Exposición Universal de París.
+
+### 1890
+- 表示: くわしくのみ
+- 日本: 教育勅語が出される。
+- Japan: The Imperial Rescript on Education.
+- Japón: El Rescripto Imperial sobre la Educación.
+
+### 1894
+- 表示: くわしくのみ
+- 日本: 陸奥宗光が領事裁判権を撤廃させる。
+- Japan: Mutsu Munemitsu ends extraterritoriality.
+- Japón: Mutsu Munemitsu acaba con la extraterritorialidad.
 
 ### 1894・1904
 - 日本: 日清戦争（1894〜95年）と日露戦争（1904〜05年）。
@@ -1001,8 +1093,64 @@ title_es: Cronología de la historia de Japón
 - World: 1896: the first modern Olympics (Athens); 1903: the Wright brothers' first flight.
 - Mundo: 1896: primeros Juegos Olímpicos modernos (Atenas); 1903: primer vuelo de los hermanos Wright.
 
+### 1895
+- 表示: くわしくのみ
+- 日本: 下関条約。三国干渉。
+- Japan: Treaty of Shimonoseki; Triple Intervention.
+- Japón: Tratado de Shimonoseki; Triple Intervención.
+
+### 1901
+- 表示: くわしくのみ
+- 分類: 経済
+- 日本: 官営八幡製鉄所が操業。
+- Japan: The state-run Yawata Steel Works opens.
+- Japón: Abre la acería estatal de Yawata.
+
+### 1902
+- 表示: くわしくのみ
+- 日本: 日英同盟。
+- Japan: Anglo-Japanese Alliance.
+- Japón: Alianza anglo-japonesa.
+
+### 1905
+- 表示: くわしくのみ
+- 日本: ポーツマス条約。日比谷焼き打ち事件。
+- Japan: Treaty of Portsmouth; Hibiya riots.
+- Japón: Tratado de Portsmouth; disturbios de Hibiya.
+
+### 1908
+- 表示: くわしくのみ
+- 分類: 社会
+- 日本: 笠戸丸でブラジル移民が始まる。
+- Japan: Emigration to Brazil begins on the Kasato Maru.
+- Japón: Comienza la emigración a Brasil en el Kasato Maru.
+
+### 1910
+- 表示: くわしくのみ
+- 日本: 韓国併合。大逆事件。
+- Japan: Annexation of Korea; High Treason Incident.
+- Japón: Anexión de Corea; incidente de alta traición.
+
+### 1911
+- 表示: くわしくのみ
+- 日本: 小村寿太郎が関税自主権を回復。
+- Japan: Komura Jutarō recovers tariff autonomy.
+- Japón: Komura Jutarō recupera la autonomía arancelaria.
+
+### 1912
+- 表示: くわしくのみ
+- 日本: 初のオリンピック参加。明治天皇が亡くなる。
+- Japan: First Olympic Games for Japan; Emperor Meiji dies.
+- Japón: Primeros Juegos Olímpicos de Japón; muere el emperador Meiji.
+
 ## 大正時代 / Taishō period / Período Taishō
 期間: 1912〜1926 / 1912–1926 / 1912–1926
+
+### 1912〜1913
+- 表示: くわしくのみ
+- 日本: 大正に改元。第一次護憲運動で桂内閣が倒れる。
+- Japan: Taishō era begins; protests topple the Katsura cabinet.
+- Japón: Empieza la era Taishō; las protestas derriban al gabinete Katsura.
 
 ### 1914
 - 日本: 第一次世界大戦に参戦。大正デモクラシーの風潮が広がる。
@@ -1011,6 +1159,24 @@ title_es: Cronología de la historia de Japón
 - 世界: 1914〜18年　第一次世界大戦。1917年　ロシア革命。
 - World: 1914–18: World War I; 1917: the Russian Revolution.
 - Mundo: 1914–18: Primera Guerra Mundial; 1917: Revolución rusa.
+
+### 1914
+- 表示: くわしくのみ
+- 日本: 桜島の大噴火。東京駅が完成。宝塚少女歌劇が始まる。
+- Japan: Sakurajima erupts; Tokyo Station completed; Takarazuka Revue begins.
+- Japón: Erupción del Sakurajima; se termina la estación de Tokio; nace la revista de Takarazuka.
+
+### 1915
+- 表示: くわしくのみ
+- 日本: 二十一か条の要求。中等学校野球大会が始まる。
+- Japan: Twenty-One Demands; national school baseball tournament begins.
+- Japón: Veintiuna Exigencias; empieza el torneo escolar de béisbol.
+
+### 1916
+- 表示: くわしくのみ
+- 日本: 吉野作造が民本主義を唱える。
+- Japan: Yoshino Sakuzō advocates minponshugi.
+- Japón: Yoshino Sakuzō defiende el minponshugi.
 
 ### 1918
 - 分類: 社会
@@ -1021,6 +1187,37 @@ title_es: Cronología de la historia de Japón
 - World: 1918–20: the Spanish flu pandemic.
 - Mundo: 1918–20: pandemia de la gripe española.
 
+### 1918
+- 表示: くわしくのみ
+- 日本: 原敬の政党内閣。シベリア出兵。『赤い鳥』創刊。
+- Japan: Hara's party cabinet; Siberian Intervention; Akai Tori magazine.
+- Japón: Gabinete de partido de Hara; intervención en Siberia; revista Akai Tori.
+
+### 1919
+- 表示: くわしくのみ
+- 日本: ヴェルサイユ条約。三・一独立運動。
+- Japan: Treaty of Versailles; March First Movement in Korea.
+- Japón: Tratado de Versalles; Movimiento del Primero de Marzo en Corea.
+
+### 1920
+- 表示: くわしくのみ
+- 日本: 国際連盟の常任理事国に。戦後恐慌。明治神宮の創建。
+- Japan: Permanent seat on the League Council; postwar slump; Meiji Jingū founded.
+- Japón: Puesto permanente en la Sociedad de Naciones; crisis de posguerra; se funda el Meiji Jingū.
+
+### 1921
+- 表示: くわしくのみ
+- 日本: 原敬暗殺。ワシントン会議（〜1922年）。
+- Japan: Hara assassinated; Washington Conference (to 1922).
+- Japón: Asesinato de Hara; Conferencia de Washington (hasta 1922).
+
+### 1922
+- 表示: くわしくのみ
+- 分類: 社会
+- 日本: 全国水平社が結成される。
+- Japan: The Suiheisha is founded.
+- Japón: Se funda la Suiheisha.
+
 ### 1923
 - 日本: 関東大震災。東京・横浜が大きな被害を受ける。1925年に普通選挙法（男子）。
 - Japan: The Great Kantō Earthquake devastates Tokyo and Yokohama; universal male suffrage is enacted in 1925.
@@ -1028,6 +1225,24 @@ title_es: Cronología de la historia de Japón
 - 世界: 1920年　国際連盟が発足。1922年　ソビエト連邦が成立。
 - World: 1920: the League of Nations is founded; 1922: the Soviet Union is founded.
 - Mundo: 1920: se funda la Sociedad de Naciones; 1922: se funda la Unión Soviética.
+
+### 1924
+- 表示: くわしくのみ
+- 日本: 甲子園球場が完成。第二次護憲運動。
+- Japan: Kōshien Stadium opens; Second Constitution Protection Movement.
+- Japón: Abre el estadio de Kōshien; Segundo Movimiento de Protección de la Constitución.
+
+### 1925
+- 表示: くわしくのみ
+- 日本: 普通選挙法・治安維持法。ラジオ放送が始まる。
+- Japan: Universal male suffrage and Peace Preservation laws; radio begins.
+- Japón: Sufragio universal masculino y Ley de Preservación de la Paz; empieza la radio.
+
+### 1926
+- 表示: くわしくのみ
+- 日本: 大正天皇が亡くなり、昭和へ。
+- Japan: Emperor Taishō dies; the Shōwa era begins.
+- Japón: Muere el emperador Taishō; empieza la era Shōwa.
 
 ## 昭和時代 / Shōwa period / Período Shōwa
 期間: 1926〜1989 / 1926–1989 / 1926–1989
@@ -1041,6 +1256,12 @@ title_es: Cronología de la historia de Japón
 - World: 1929: the Wall Street Crash leads to the Great Depression.
 - Mundo: 1929: el crac de Wall Street desemboca en la Gran Depresión.
 
+### 1928
+- 表示: くわしくのみ
+- 日本: 初めての男子普通選挙。
+- Japan: First general election under universal male suffrage.
+- Japón: Primeras elecciones con sufragio universal masculino.
+
 ### 1931
 - 日本: 満州事変。1937年に日中戦争が始まる。
 - Japan: The Manchurian Incident; full-scale war with China begins in 1937.
@@ -1049,6 +1270,43 @@ title_es: Cronología de la historia de Japón
 - World: 1929: the Great Depression; 1939: World War II begins.
 - Mundo: 1929: la Gran Depresión; 1939: comienza la Segunda Guerra Mundial.
 
+### 1932
+- 表示: くわしくのみ
+- 日本: 「満州国」建国。五・一五事件で政党内閣が終わる。
+- Japan: "Manchukuo" set up; May 15 Incident ends party cabinets.
+- Japón: Se crea el «Manchukuo»; el incidente del 15 de mayo acaba con los gabinetes de partido.
+
+### 1933
+- 表示: くわしくのみ
+- 日本: 国際連盟を脱退。
+- Japan: Japan leaves the League of Nations.
+- Japón: Japón abandona la Sociedad de Naciones.
+
+### 1936
+- 表示: くわしくのみ
+- 日本: 二・二六事件。
+- Japan: February 26 Incident.
+- Japón: Incidente del 26 de febrero.
+
+### 1937
+- 表示: くわしくのみ
+- 日本: 盧溝橋事件から日中戦争へ。
+- Japan: Marco Polo Bridge clash leads to war with China.
+- Japón: El choque del puente de Marco Polo lleva a la guerra con China.
+
+### 1938
+- 表示: くわしくのみ
+- 分類: 経済
+- 日本: 国家総動員法。
+- Japan: National Mobilization Law.
+- Japón: Ley de Movilización Nacional.
+
+### 1940
+- 表示: くわしくのみ
+- 日本: 日独伊三国同盟。大政翼賛会。
+- Japan: Tripartite Pact; Imperial Rule Assistance Association.
+- Japón: Pacto Tripartito; Asociación de Apoyo al Gobierno Imperial.
+
 ### 1941〜1945
 - 日本: 太平洋戦争。1945年に沖縄戦、広島（8月6日）・長崎（8月9日）に原爆が投下され、8月15日に終戦。
 - Japan: The Pacific War; in 1945 come the Battle of Okinawa and the atomic bombings of Hiroshima (6 Aug) and Nagasaki (9 Aug), and the war ends on 15 August.
@@ -1056,6 +1314,25 @@ title_es: Cronología de la historia de Japón
 - 世界: 1945年　ドイツが降伏。国際連合が発足。
 - World: 1945: Germany surrenders; the United Nations is founded.
 - Mundo: 1945: Alemania se rinde; se funda la ONU.
+
+### 1942
+- 表示: くわしくのみ
+- 日本: ミッドウェー海戦で大敗。
+- Japan: Heavy defeat at the Battle of Midway.
+- Japón: Gran derrota en la batalla de Midway.
+
+### 1944
+- 表示: くわしくのみ
+- 分類: 社会
+- 日本: サイパン陥落。本土空襲と学童疎開。
+- Japan: Saipan falls; air raids and evacuation of schoolchildren.
+- Japón: Cae Saipán; bombardeos y evacuación de escolares.
+
+### 1945
+- 表示: くわしくのみ
+- 日本: 東京大空襲（3月10日）。GHQの占領が始まる。
+- Japan: Great Tokyo Air Raid (10 March); Allied occupation begins.
+- Japón: Gran bombardeo de Tokio (10 de marzo); empieza la ocupación aliada.
 
 ### 1946
 - 日本: 日本国憲法が公布される（1947年施行）。1951年にサンフランシスコ平和条約。
@@ -1074,6 +1351,37 @@ title_es: Cronología de la historia de Japón
 - World: 1947: the US announces the Marshall Plan for European recovery.
 - Mundo: 1947: EE. UU. anuncia el Plan Marshall para la reconstrucción de Europa.
 
+### 1949
+- 表示: くわしくのみ
+- 日本: 湯川秀樹が日本人初のノーベル賞。
+- Japan: Yukawa Hideki, Japan's first Nobel laureate.
+- Japón: Yukawa Hideki, primer Nobel japonés.
+
+### 1950
+- 表示: くわしくのみ
+- 分類: 経済
+- 日本: 朝鮮戦争の特需。警察予備隊。
+- Japan: Korean War procurement boom; National Police Reserve.
+- Japón: Auge por la guerra de Corea; Reserva Nacional de Policía.
+
+### 1951
+- 表示: くわしくのみ
+- 日本: サンフランシスコ平和条約・日米安保条約（1952年に独立）。
+- Japan: San Francisco Peace Treaty and US–Japan Security Treaty (independence 1952).
+- Japón: Tratado de San Francisco y Tratado de Seguridad (independencia en 1952).
+
+### 1953
+- 表示: くわしくのみ
+- 日本: テレビ放送が始まる。奄美群島が復帰。
+- Japan: TV broadcasting begins; Amami Islands returned.
+- Japón: Empieza la televisión; vuelven las islas Amami.
+
+### 1954
+- 表示: くわしくのみ
+- 日本: 自衛隊が発足。映画『ゴジラ』。
+- Japan: Self-Defense Forces created; Godzilla released.
+- Japón: Nacen las Fuerzas de Autodefensa; se estrena Godzilla.
+
 ### 1955〜1973
 - 分類: 経済
 - 日本: 高度経済成長。1956年の経済白書は「もはや戦後ではない」と書いた。1960年に所得倍増計画、1968年にGNP（国民総生産）が資本主義国で世界2位に。テレビ・洗濯機・冷蔵庫（三種の神器）が家庭に広まる。
@@ -1083,6 +1391,30 @@ title_es: Cronología de la historia de Japón
 - World: 1957: the Soviet Union launches Sputnik; 1960: 17 African countries gain independence ("Year of Africa").
 - Mundo: 1957: la URSS lanza el Sputnik; 1960: 17 países africanos se independizan («Año de África»).
 
+### 1955
+- 表示: くわしくのみ
+- 日本: 自由民主党の結成（55年体制）。
+- Japan: The LDP is formed (the "1955 system").
+- Japón: Se forma el PLD (el «sistema de 1955»).
+
+### 1956
+- 表示: くわしくのみ
+- 日本: 日ソ共同宣言。国際連合に加盟。
+- Japan: Soviet–Japanese Joint Declaration; Japan joins the UN.
+- Japón: Declaración conjunta con la URSS; Japón entra en la ONU.
+
+### 1958
+- 表示: くわしくのみ
+- 日本: 東京タワー完成。チキンラーメン発売。
+- Japan: Tokyo Tower completed; Chicken Ramen launched.
+- Japón: Se termina la Torre de Tokio; sale el Chicken Ramen.
+
+### 1960
+- 表示: くわしくのみ
+- 日本: 安保闘争。所得倍増計画。
+- Japan: Anpo protests; income-doubling plan.
+- Japón: Protestas Anpo; plan de duplicación de ingresos.
+
 ### 1964
 - 日本: 東京オリンピック、東海道新幹線が開業。高度経済成長の時代。
 - Japan: The Tokyo Olympics and the opening of the Tōkaidō Shinkansen, in an era of rapid economic growth.
@@ -1091,6 +1423,25 @@ title_es: Cronología de la historia de Japón
 - World: 1962: the Cuban Missile Crisis; 1969: Apollo 11 lands on the Moon.
 - Mundo: 1962: crisis de los misiles de Cuba; 1969: el Apolo 11 llega a la Luna.
 
+### 1965
+- 表示: くわしくのみ
+- 日本: 日韓基本条約。
+- Japan: Treaty on Basic Relations with South Korea.
+- Japón: Tratado de Relaciones Básicas con Corea del Sur.
+
+### 1967
+- 表示: くわしくのみ
+- 分類: 社会
+- 日本: 公害対策基本法。四大公害裁判が進む。
+- Japan: Pollution control law; the four big pollution lawsuits.
+- Japón: Ley contra la contaminación; los cuatro grandes juicios por contaminación.
+
+### 1968
+- 表示: くわしくのみ
+- 日本: 小笠原諸島が復帰。川端康成がノーベル文学賞。
+- Japan: Ogasawara Islands returned; Kawabata wins the Nobel Prize.
+- Japón: Vuelven las islas Ogasawara; Kawabata gana el Nobel.
+
 ### 1970
 - 日本: 大阪万博。1972年に沖縄が日本に返還される。
 - Japan: Expo '70 in Osaka; Okinawa is returned to Japan in 1972.
@@ -1098,6 +1449,12 @@ title_es: Cronología de la historia de Japón
 - 世界: 1973年　石油危機。1975年　ベトナム戦争が終わる。
 - World: 1973: the oil crisis; 1975: the Vietnam War ends.
 - Mundo: 1973: crisis del petróleo; 1975: termina la guerra de Vietnam.
+
+### 1972
+- 表示: くわしくのみ
+- 日本: 札幌冬季五輪。沖縄返還。日中国交正常化。
+- Japan: Sapporo Winter Olympics; Okinawa returned; ties with China.
+- Japón: Juegos de Invierno de Sapporo; devolución de Okinawa; relaciones con China.
 
 ### 1973
 - 分類: 経済
@@ -1108,6 +1465,32 @@ title_es: Cronología de la historia de Japón
 - World: 1971: the Nixon shock ends the dollar's convertibility into gold.
 - Mundo: 1971: el «shock de Nixon» pone fin a la convertibilidad del dólar en oro.
 
+### 1976
+- 表示: くわしくのみ
+- 日本: ロッキード事件。
+- Japan: Lockheed scandal.
+- Japón: Escándalo Lockheed.
+
+### 1978
+- 表示: くわしくのみ
+- 日本: 日中平和友好条約。
+- Japan: Treaty of Peace and Friendship with China.
+- Japón: Tratado de Paz y Amistad con China.
+
+### 1983
+- 表示: くわしくのみ
+- 分類: 社会
+- 日本: 東京ディズニーランド開園。ファミコン発売。
+- Japan: Tokyo Disneyland opens; Famicom launched.
+- Japón: Abre Tokyo Disneyland; sale la Famicom.
+
+### 1985
+- 表示: くわしくのみ
+- 分類: 経済
+- 日本: プラザ合意で円高が進む。
+- Japan: Plaza Accord; the yen soars.
+- Japón: Acuerdo Plaza; el yen se dispara.
+
 ### 1986〜1991
 - 分類: 経済
 - 日本: バブル景気。1985年のプラザ合意後の金融緩和で株や土地の値段が急上昇する。1989年末に日経平均株価が最高値（3万8915円）。
@@ -1116,6 +1499,24 @@ title_es: Cronología de la historia de Japón
 - 世界: 1986年　チェルノブイリ原発事故。1987年　ニューヨーク株式市場が大暴落（ブラックマンデー）。
 - World: 1986: the Chernobyl nuclear disaster; 1987: the New York stock market crashes (Black Monday).
 - Mundo: 1986: el desastre nuclear de Chernóbil; 1987: se desploma la bolsa de Nueva York (lunes negro).
+
+### 1987
+- 表示: くわしくのみ
+- 日本: 国鉄が分割・民営化されJRに。
+- Japan: Japanese National Railways privatized as JR.
+- Japón: Los Ferrocarriles Nacionales se privatizan como JR.
+
+### 1988
+- 表示: くわしくのみ
+- 日本: 青函トンネルと瀬戸大橋が開通。
+- Japan: Seikan Tunnel and Great Seto Bridge open.
+- Japón: Abren el túnel Seikan y el Gran Puente de Seto.
+
+### 1989
+- 表示: くわしくのみ
+- 日本: 昭和天皇が亡くなり、平成へ（1月7日）。
+- Japan: Emperor Shōwa dies; the Heisei era begins (7 January).
+- Japón: Muere el emperador Shōwa; empieza la era Heisei (7 de enero).
 
 ## 平成時代 / Heisei period / Período Heisei
 期間: 1989〜2019 / 1989–2019 / 1989–2019
