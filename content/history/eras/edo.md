@@ -5,7 +5,7 @@ title_en: The Edo period in detail
 title_es: El período Edo en detalle
 # timeline: そのまま … 年表ページでは要約にせず、年ごとの項目をそのまま表示する
 timeline: そのまま
-spots: tokyo/imperial-palace-edo-castle-site, tokyo/asakusa-and-senso-ji, tochigi/nikko-toshogu-and-the-shrines-and-temples-of-nikko, aichi/tokugawa-art-museum, kyoto/nijo-castle, hyogo/himeji-castle, shiga/hikone-castle, ishikawa/kenroku-en, ishikawa/nagamachi-samurai-district, okayama/korakuen, okayama/kurashiki-bikan-historical-quarter, fukushima/ouchi-juku, fukushima/aizu-wakamatsu-and-tsuruga-castle, miyagi/sendai-and-sites-linked-to-date-masamune, nagasaki/nagasaki, nagasaki/shimabara, yamaguchi/hagi, kochi/katsurahama, tochigi/edo-wonderland-nikko
+spots: tokyo/imperial-palace-edo-castle-site, tokyo/asakusa-and-senso-ji, tochigi/nikko-toshogu-and-the-shrines-and-temples-of-nikko, aichi/tokugawa-art-museum, kyoto/nijo-castle, hyogo/himeji-castle, shiga/hikone-castle, ishikawa/kenroku-en, ishikawa/nagamachi-samurai-district, okayama/korakuen, okayama/kurashiki-bikan-historical-quarter, fukushima/ouchi-juku, fukushima/aizu-wakamatsu-and-tsuruga-castle, miyagi/sendai-and-sites-linked-to-date-masamune, nagasaki/nagasaki, nagasaki/shimabara, yamaguchi/hagi, kochi/katsurahama, tochigi/edo-wonderland-nikko, tokyo/ryogoku, tokyo/fukagawa-monzen-nakacho-and-kiyosumi-shirakawa, tokyo/yanaka-nezu-and-sendagi, tokyo/shibamata, aichi/nagoya-castle, kumamoto/kumamoto-castle, nagano/matsumoto-castle, aomori/hirosaki-castle-and-cherry-blossoms, ehime/matsuyama-castle, kochi/kochi-castle, kagawa/marugame-castle, shimane/matsue-castle, aichi/inuyama-castle-and-meiji-mura-museum, fukui/maruoka-castle, akita/kakunodate, kagoshima/chiran, oita/kitsuki, miyazaki/obi-castle-town, nagano/tsumago-and-narai, gifu/magome-juku, hakone-izu/hakone-checkpoint-and-the-old-highway, saitama/kawagoe, chiba/sawara, gifu/takayama, shiga/omi-hachiman, hiroshima/takehara, aichi/arimatsu, ibaraki/mito-and-kairaku-en, kagawa/ritsurin-garden, kagoshima/sengan-en, ishikawa/higashi-chaya-district, nagasaki/glover-garden, nagasaki/oura-church, nagasaki/hirado, hakone-izu/shimoda, hokkaido/hakodate, fukushima/iimoriyama-and-sazaedo, yamaguchi/shimonoseki
 ---
 
 <!-- 書き方は nara.md の先頭を参照 -->
@@ -84,6 +84,7 @@ Mucho de lo que hoy los visitantes consideran «típicamente japonés» —el ka
 - 百姓一揆・打ちこわし：飢饉や重い年貢のたびに、農民は集団で訴え（一揆）、都市の人々は米屋などを襲った（打ちこわし）。
 - 大塩平八郎の乱（1837年）：大坂町奉行所の元役人が、飢饉に苦しむ人々を救おうと反乱を起こす。
 - 幕末の戦い：薩英戦争（1863年）、長州藩の外国船砲撃と四国艦隊下関砲撃事件（1863〜1864年）、禁門の変（1864年）、2度の長州征討（1864・1866年）。
+- 池田屋事件（1864年）：京都の治安を守る新選組（局長近藤勇・副長土方歳三）が、三条の旅館池田屋に集まった尊王攘夷派の志士たちを襲う。新選組の名が一気に知られた。
 - 戊辰戦争（1868〜1869年）：鳥羽・伏見の戦いから始まった新政府軍と旧幕府軍の戦い。勝海舟と西郷隆盛の話し合いで江戸城は戦わずに明け渡された（江戸無血開城）。会津の戦いでは白虎隊の悲劇が起き、1869年に函館の五稜郭で終わった。
 
 ### English
@@ -94,6 +95,7 @@ Mucho de lo que hoy los visitantes consideran «típicamente japonés» —el ka
 - Peasant uprisings and riots: in famines or under heavy taxes, farmers petitioned and protested in groups (ikki), and townspeople attacked rice dealers and others (uchikowashi).
 - Ōshio Heihachirō's revolt (1837): a former Osaka magistrate's official rose up to help people suffering from famine.
 - Conflicts of the final years: the Anglo-Satsuma War (1863), Chōshū's firing on foreign ships and the bombardment of Shimonoseki by four Western fleets (1863–1864), the Kinmon Incident in Kyoto (1864), and two shogunal expeditions against Chōshū (1864, 1866).
+- Ikedaya Incident (1864): the Shinsengumi, a shogunate police force guarding Kyoto (led by Kondō Isami and his deputy Hijikata Toshizō), raided pro-emperor activists meeting at the Ikedaya inn on Sanjō Street. The attack made the Shinsengumi famous overnight.
 - Boshin War (1868–1869): starting with the Battle of Toba–Fushimi, the new imperial government fought the former shogunate's forces. Talks between Katsu Kaishū and Saigō Takamori led to the peaceful surrender of Edo Castle. The siege of Aizu saw the tragedy of the young Byakkotai, and the war ended at Goryōkaku in Hakodate in 1869.
 
 ### Español
@@ -104,6 +106,7 @@ Mucho de lo que hoy los visitantes consideran «típicamente japonés» —el ka
 - Revueltas campesinas y motines: en las hambrunas o con impuestos pesados, los campesinos protestaban en grupo (ikki) y la gente de las ciudades asaltaba a los comerciantes de arroz y otros (uchikowashi).
 - Revuelta de Ōshio Heihachirō (1837): un antiguo funcionario de la magistratura de Osaka se alzó para ayudar a la gente que sufría el hambre.
 - Conflictos de los últimos años: la guerra anglo-satsuma (1863), los disparos de Chōshū contra barcos extranjeros y el bombardeo de Shimonoseki por cuatro flotas occidentales (1863–1864), el incidente de Kinmon en Kioto (1864) y dos expediciones del shogunato contra Chōshū (1864, 1866).
+- Incidente de Ikedaya (1864): el Shinsengumi, cuerpo policial del shogunato que vigilaba Kioto (dirigido por Kondō Isami y su segundo, Hijikata Toshizō), asaltó a activistas partidarios del emperador reunidos en la posada Ikedaya de la calle Sanjō. El ataque hizo famoso al Shinsengumi de la noche a la mañana.
 - Guerra Boshin (1868–1869): comenzó con la batalla de Toba–Fushimi entre el nuevo gobierno imperial y las fuerzas del antiguo shogunato. Las conversaciones entre Katsu Kaishū y Saigō Takamori llevaron a la rendición pacífica del castillo de Edo. El asedio de Aizu vio la tragedia de los jóvenes del Byakkotai, y la guerra terminó en Goryōkaku (Hakodate) en 1869.
 
 ## 経済・社会 / Economy & society / Economía y sociedad
@@ -139,6 +142,46 @@ Mucho de lo que hoy los visitantes consideran «típicamente japonés» —el ka
 **Dinero y comerciantes:** se usaban monedas de oro, plata y cobre, y los cambistas se ocupaban del cambio y las remesas. El Echigoya de Mitsui Takatoshi (luego Mitsukoshi) prosperó con una nueva forma de vender: precios fijos y solo al contado. Desde el siglo XVIII los comerciantes prestaban materiales y herramientas a las familias campesinas para producir (sistema de trabajo a domicilio), y en el siglo XIX aparecieron talleres que reunían trabajadores con división de tareas (manufactura).
 
 **Educación y vida cotidiana:** los niños del pueblo aprendían a leer, escribir y usar el ábaco en las escuelas terakoya, y los dominios crearon escuelas para samuráis. Por eso se cree que la alfabetización en Japón era alta para su época. Sin embargo, las grandes hambrunas de las eras Kan'ei, Kyōhō, Tenmei y Tenpō causaron sufrimiento una y otra vez.
+
+## 江戸の町と暮らし / Daily life in Edo / La vida cotidiana en Edo
+### 日本語
+**町のつくり**：江戸の土地のおよそ7割は大名屋敷などの武家地で、残りを寺社地と町人地が分け合っていました。人口約100万人のうち半分ほどの町人が、せまい町人地に集まって暮らしていたため、町はとても混み合っていました。江戸城を中心に「の」の字を描くように堀がめぐらされ、今の東京の道や地名（大手町・八丁堀・神田など）の多くは、この時代の町割りに由来します。
+
+**長屋の暮らし**：町人の多くは、表通りの裏にある長屋に住みました。一軒は四畳半ほどの部屋と土間の台所だけで、井戸・トイレ・ごみ捨て場は共同でした。風呂は家になく、町の銭湯（湯屋）に通うのが普通で、銭湯は近所の人たちのおしゃべりの場でもありました。水は神田上水や玉川上水（1653〜1654年）から木の管で町に引かれていました。古着・紙くず・灰・し尿まで売り買いされ、ものをくり返し使うリサイクルの社会だったことも知られています。
+
+**火事と火消し**：「火事と喧嘩は江戸の華」といわれるほど火事が多く、1657年の明暦の大火では町の大部分と江戸城の天守が焼けました（天守はその後再建されず、皇居東御苑に天守台だけが残ります）。焼け跡には火よけの広小路や空き地がつくられ、1720年ごろには町奉行の大岡忠相（大岡越前）が町人による「いろは四十八組」の町火消しを組織しました。
+
+**食べもの**：1日3食の習慣が広まったのはこの時代といわれます。忙しい江戸の人々は屋台で手早く食べられるものを好み、にぎり寿司（江戸前寿司）・天ぷら・そば・うなぎの蒲焼が人気になりました。千葉の野田や銚子でつくられた濃口しょうゆが、江戸の味を支えました。今の東京で味わう和食の多くは、このころの「ファストフード」がルーツです。
+
+**楽しみ**：8代将軍吉宗は飛鳥山や隅田川の堤に桜を植え、庶民の花見の名所をつくりました。1733年に始まった両国の川開きの花火は、今の隅田川花火大会のもとになっています。芝居小屋では歌舞伎、両国の回向院では相撲の興行が行われ、寄席では落語や講談が楽しまれました。
+
+**時間と旅**：時刻は日の出・日の入りを基準に昼と夜をそれぞれ6つに分ける方法（不定時法）で、町では「時の鐘」が時刻を知らせました（川越の時の鐘は今も1日4回鳴ります）。旅には通行手形が必要でしたが、お伊勢参りなど信仰を理由にした旅は認められやすく、ガイドブックや名所を描いた浮世絵も売られて、庶民の旅行ブームが起こりました。
+
+### English
+**How the city was laid out:** About 70 percent of Edo's land was taken up by samurai residences such as the daimyō mansions, and temples, shrines and townspeople's districts shared the rest. Roughly half of the city's million people were commoners squeezed into these narrow districts, so they were extremely crowded. Moats spiralled out from Edo Castle, and many of Tokyo's streets and place names today (Ōtemachi, Hatchōbori, Kanda and more) come from this period's town plan.
+
+**Life in the nagaya:** Most townspeople lived in nagaya, long row houses behind the main streets. A unit was little more than a room of about four and a half tatami mats and an earth-floored kitchen, with a shared well, toilet and rubbish area. Homes had no baths, so people went to the public bathhouse (sentō or yuya), which was also the place to catch up on neighbourhood news. Water was piped into the city through wooden pipes from the Kanda and Tamagawa aqueducts (1653–1654). Old clothes, wastepaper, ash and even human waste were bought and sold, and Edo is known as a society that reused almost everything.
+
+**Fires and firefighters:** Fires were so common that people said "fires and fights are the flowers of Edo." The Great Fire of Meireki in 1657 destroyed most of the city and the keep of Edo Castle (it was never rebuilt; only its stone base remains in the East Gardens of the Imperial Palace). Firebreaks and open spaces were made afterwards, and around 1720 the town magistrate Ōoka Tadasuke (Ōoka Echizen) organized townspeople's fire brigades, the "Iroha 48 companies."
+
+**Food:** The habit of eating three meals a day is said to have spread in this period. Busy Edo people loved quick food from street stalls, and hand-pressed sushi (Edomae-zushi), tempura, soba noodles and grilled eel (kabayaki) became popular. Dark soy sauce made in Noda and Chōshi (Chiba) gave Edo food its flavour. Much of the Japanese food visitors enjoy in Tokyo today began as the "fast food" of this time.
+
+**Leisure:** The eighth shogun, Yoshimune, planted cherry trees at Asukayama and along the Sumida River, creating cherry-blossom spots for ordinary people. The fireworks for the opening of the river season at Ryōgoku, which began in 1733, are the origin of today's Sumida River Fireworks Festival. People enjoyed kabuki in theatres, sumo tournaments at Ekōin Temple in Ryōgoku, and rakugo comic storytelling in small variety halls (yose).
+
+**Time and travel:** Day and night were each divided into six parts based on sunrise and sunset (a system of unequal hours), and "time bells" rang across the city (the Toki no Kane bell tower in Kawagoe still rings four times a day). Travellers needed a pass, but trips for religious reasons, such as a pilgrimage to Ise Grand Shrine, were readily allowed. Guidebooks and ukiyo-e prints of famous places were sold, and travel became a boom among ordinary people.
+
+### Español
+**Cómo era la ciudad:** cerca del 70 % del suelo de Edo lo ocupaban residencias de samuráis, como las mansiones de los daimyō, y los templos, santuarios y barrios de la gente común se repartían el resto. Aproximadamente la mitad del millón de habitantes eran gente común apiñada en esos barrios estrechos, que estaban muy abarrotados. Los fosos se extendían en espiral desde el castillo de Edo, y muchas calles y topónimos del Tokio actual (Ōtemachi, Hatchōbori, Kanda, etc.) proceden del trazado urbano de esta época.
+
+**La vida en los nagaya:** la mayoría de los habitantes vivía en nagaya, casas alargadas en hilera detrás de las calles principales. Cada vivienda era poco más que una habitación de unos cuatro tatamis y medio y una cocina de suelo de tierra, con pozo, letrina y basurero compartidos. Las casas no tenían baño, así que la gente iba al baño público (sentō o yuya), que también era el lugar para enterarse de las novedades del barrio. El agua llegaba por tuberías de madera desde los acueductos de Kanda y Tamagawa (1653–1654). Se compraban y vendían ropa usada, papel viejo, ceniza e incluso excrementos, y Edo es conocida como una sociedad que lo reutilizaba casi todo.
+
+**Incendios y bomberos:** los incendios eran tan frecuentes que se decía que «los incendios y las peleas son las flores de Edo». El gran incendio de Meireki de 1657 destruyó la mayor parte de la ciudad y la torre del castillo de Edo (nunca se reconstruyó; solo queda su base de piedra en los Jardines del Este del Palacio Imperial). Después se crearon cortafuegos y espacios abiertos, y hacia 1720 el magistrado Ōoka Tadasuke (Ōoka Echizen) organizó brigadas de bomberos de la gente común, las «48 compañías Iroha».
+
+**Comida:** se dice que la costumbre de hacer tres comidas al día se extendió en esta época. A la gente atareada de Edo le encantaba la comida rápida de los puestos callejeros, y se hicieron populares el sushi prensado a mano (Edomae-zushi), la tempura, los fideos soba y la anguila asada (kabayaki). La salsa de soja oscura de Noda y Chōshi (Chiba) dio su sabor a la cocina de Edo. Gran parte de la comida japonesa que hoy se disfruta en Tokio nació como la «comida rápida» de entonces.
+
+**Ocio:** el octavo shogun, Yoshimune, plantó cerezos en Asukayama y a orillas del río Sumida, creando lugares de hanami para la gente común. Los fuegos artificiales de la apertura de la temporada del río en Ryōgoku, iniciados en 1733, son el origen del actual Festival de Fuegos Artificiales del río Sumida. La gente disfrutaba del kabuki en los teatros, de torneos de sumo en el templo Ekōin de Ryōgoku y del rakugo, el monólogo cómico, en pequeñas salas de variedades (yose).
+
+**El tiempo y los viajes:** el día y la noche se dividían cada uno en seis partes según la salida y la puesta del sol (horas desiguales), y las «campanas del tiempo» marcaban la hora en la ciudad (la torre Toki no Kane de Kawagoe aún suena cuatro veces al día). Para viajar hacía falta un salvoconducto, pero los viajes por motivos religiosos, como la peregrinación al santuario de Ise, se permitían con facilidad. Se vendían guías y estampas ukiyo-e de lugares famosos, y los viajes se pusieron de moda entre la gente común.
 
 ## 文化・宗教 / Culture & religion / Cultura y religión
 ### 日本語
@@ -246,12 +289,19 @@ Mucho de lo que hoy los visitantes consideran «típicamente japonés» —el ka
 - 徳川吉宗：8代将軍。享保の改革を行い「米将軍」と呼ばれた。
 - 田沼意次・松平定信・水野忠邦：幕府の財政立て直しに取り組んだ老中たち。
 - 伊達政宗：仙台藩主。支倉常長をスペイン・ローマに送った。
+- 天草四郎：島原・天草一揆で大将とされた少年。
+- 大石内蔵助（良雄）：赤穂浪士を率いて主君の仇を討った家老。忠臣蔵の主人公。
+- 大岡忠相（大岡越前）：吉宗に仕えた江戸の町奉行。町火消しをつくり、名裁きの話で時代劇でもおなじみ。
 - 松尾芭蕉：俳人。『おくのほそ道』の作者。
+- 井原西鶴・近松門左衛門：元禄文化を代表する小説家と劇作家。
 - 葛飾北斎・歌川広重：世界に影響を与えた浮世絵師。
 - 杉田玄白・伊能忠敬・本居宣長：蘭学・測量・国学で活躍した学者。
 - シーボルト：長崎の出島に来たドイツ人医師。鳴滝塾で西洋医学を教え、日本の動植物や文化をヨーロッパに紹介した。
 - ペリー：開国を求めて来航したアメリカの東インド艦隊司令長官。
 - 井伊直弼：日米修好通商条約を結んだ大老。
+- 吉田松陰：長州藩の思想家。萩の松下村塾で高杉晋作・伊藤博文らを育てた。
+- 勝海舟・西郷隆盛：幕府と新政府の代表として話し合い、江戸城の無血開城を実現した。
+- 近藤勇・土方歳三：京都の治安を守った新選組の局長と副長。
 - 坂本龍馬：土佐出身。薩長同盟を仲立ちし、大政奉還の構想にも関わった。
 - 徳川慶喜：15代、最後の将軍。大政奉還を行った。
 
@@ -262,12 +312,19 @@ Mucho de lo que hoy los visitantes consideran «típicamente japonés» —el ka
 - Tokugawa Yoshimune: eighth shogun, who led the Kyōhō Reforms and was nicknamed the "rice shogun."
 - Tanuma Okitsugu, Matsudaira Sadanobu and Mizuno Tadakuni: senior councillors who tried to restore the shogunate's finances.
 - Date Masamune: lord of Sendai, who sent Hasekura Tsunenaga to Spain and Rome.
+- Amakusa Shirō: the teenage leader of the Shimabara–Amakusa Rebellion.
+- Ōishi Kuranosuke (Yoshio): chief retainer who led the 47 rōnin of Akō to avenge their lord; the hero of Chūshingura.
+- Ōoka Tadasuke (Ōoka Echizen): Edo town magistrate under Yoshimune who created the townspeople's fire brigades; his wise judgments are a favourite of period dramas.
 - Matsuo Bashō: haiku poet, author of The Narrow Road to the Deep North.
+- Ihara Saikaku and Chikamatsu Monzaemon: the leading novelist and playwright of Genroku culture.
 - Katsushika Hokusai and Utagawa Hiroshige: ukiyo-e artists who influenced the world.
 - Sugita Genpaku, Inō Tadataka and Motoori Norinaga: leading figures in Western learning, surveying and national learning.
 - Philipp Franz von Siebold: German physician at Dejima who taught Western medicine at his Narutaki school and introduced Japan's plants, animals and culture to Europe.
 - Matthew Perry: commander of the US East India Squadron who came to demand that Japan open its ports.
 - Ii Naosuke: the great councillor who signed the US–Japan Treaty of Amity and Commerce.
+- Yoshida Shōin: Chōshū thinker who taught Takasugi Shinsaku, Itō Hirobumi and others at his Shōka Sonjuku school in Hagi.
+- Katsu Kaishū and Saigō Takamori: negotiators for the shogunate and the new government who arranged the peaceful surrender of Edo Castle.
+- Kondō Isami and Hijikata Toshizō: commander and deputy commander of the Shinsengumi, who policed Kyoto.
 - Sakamoto Ryōma: from Tosa; brokered the Satsuma–Chōshū alliance and helped shape the idea of returning power to the court.
 - Tokugawa Yoshinobu: fifteenth and last shogun, who returned power to the emperor.
 
@@ -278,11 +335,196 @@ Mucho de lo que hoy los visitantes consideran «típicamente japonés» —el ka
 - Tokugawa Yoshimune: octavo shogun, dirigió las reformas Kyōhō y fue apodado el «shogun del arroz».
 - Tanuma Okitsugu, Matsudaira Sadanobu y Mizuno Tadakuni: consejeros mayores que intentaron sanear las finanzas del shogunato.
 - Date Masamune: señor de Sendai, envió a Hasekura Tsunenaga a España y Roma.
+- Amakusa Shirō: el joven líder de la rebelión de Shimabara–Amakusa.
+- Ōishi Kuranosuke (Yoshio): consejero principal que dirigió a los 47 rōnin de Akō para vengar a su señor; el héroe de Chūshingura.
+- Ōoka Tadasuke (Ōoka Echizen): magistrado de Edo al servicio de Yoshimune que creó las brigadas de bomberos de la gente común; sus sabios juicios son un clásico de los dramas de época.
 - Matsuo Bashō: poeta de haiku, autor de Sendas de Oku.
+- Ihara Saikaku y Chikamatsu Monzaemon: el novelista y el dramaturgo más destacados de la cultura Genroku.
 - Katsushika Hokusai y Utagawa Hiroshige: artistas de ukiyo-e que influyeron en todo el mundo.
 - Sugita Genpaku, Inō Tadataka y Motoori Norinaga: figuras destacadas del saber occidental, la cartografía y los estudios nacionales.
 - Philipp Franz von Siebold: médico alemán en Dejima que enseñó medicina occidental en su escuela de Narutaki y dio a conocer en Europa la flora, la fauna y la cultura de Japón.
 - Matthew Perry: comandante de la escuadra estadounidense de las Indias Orientales que llegó para exigir la apertura de Japón.
 - Ii Naosuke: el gran consejero que firmó el Tratado de Amistad y Comercio con Estados Unidos.
+- Yoshida Shōin: pensador de Chōshū que formó a Takasugi Shinsaku, Itō Hirobumi y otros en su escuela Shōka Sonjuku de Hagi.
+- Katsu Kaishū y Saigō Takamori: negociadores del shogunato y del nuevo gobierno que lograron la rendición pacífica del castillo de Edo.
+- Kondō Isami y Hijikata Toshizō: comandante y subcomandante del Shinsengumi, que vigilaba Kioto.
 - Sakamoto Ryōma: de Tosa; medió en la alianza Satsuma–Chōshū y contribuyó a la idea de devolver el poder a la corte.
 - Tokugawa Yoshinobu: decimoquinto y último shogun, que devolvió el poder al emperador.
+
+## 江戸時代を感じられる観光地 / Where to experience the Edo period / Dónde vivir el período Edo
+### 日本語
+江戸時代の建物や町並みは、今も全国に数多く残っています。テーマごとに主な場所を紹介します（このサイトにページがある場所は、下の「ゆかりの観光地」からも開けます）。
+
+**江戸の名残（東京）**
+
+- 皇居・江戸城跡：将軍の城。東御苑で天守台・百人番所・大手門などが見られる。
+- 日本橋：五街道の出発点。今も道路の距離の基準点（日本国道路元標）がある。
+- 浅草・浅草寺：江戸いちばんの盛り場。仲見世や門前町のにぎわいは江戸から続く。
+- 両国：相撲の町。江戸東京博物館（2026年3月にリニューアルオープン）では江戸の町や長屋を実物大や模型で再現している。
+- 深川・谷根千・柴又：江戸の下町の雰囲気が残る。深川江戸資料館では長屋の暮らしを再現。
+
+**城と城下町**：今も江戸時代以前の天守が残る「現存12天守」（弘前城・松本城・丸岡城・犬山城・彦根城・姫路城・松江城・備中松山城・丸亀城・松山城・宇和島城・高知城）の多くは、江戸時代の初めに完成したか、江戸時代に建て直されたものです。
+
+- 姫路城（兵庫）：1609年に今の姿が完成した世界遺産。
+- 彦根城（滋賀）：井伊家の城。幕末の大老井伊直弼もここの藩主。
+- 二条城（京都）：家康が建て、1867年に大政奉還が発表された場所。
+- 名古屋城（愛知）・熊本城（熊本）：江戸初期に築かれた大名の城（天守は再建）。
+
+**武家屋敷の町**：武士が住んだ屋敷町は、土塀や門が続く静かな通りです。
+
+- 角館（秋田）：「みちのくの小京都」。しだれ桜の武家屋敷通り。
+- 金沢・長町（石川）：加賀百万石の城下町。近くにひがし茶屋街もある。
+- 萩（山口）：長州藩の城下町。吉田松陰の松下村塾がある。
+- 知覧（鹿児島）・杵築（大分）・飫肥（宮崎）：九州の武家屋敷・城下町。
+
+**宿場町と街道**：参勤交代の大名や旅人が泊まった宿場町です。
+
+- 妻籠宿・奈良井宿（長野）・馬籠宿（岐阜）：中山道の宿場町。妻籠〜馬籠は約8kmの旧街道ハイキングが人気。
+- 大内宿（福島）：かやぶき屋根の宿場町。ねぎ1本で食べる「ねぎそば」が名物。
+- 箱根関所と旧街道（神奈川）：東海道の関所を復元。石畳の道が残る。
+
+**商人の町・蔵の町**：商業の発展で栄えた町には、白壁の蔵や商家が残ります。
+
+- 川越（埼玉）・佐原（千葉）：「小江戸」と呼ばれる蔵造りの町並み。川越の「時の鐘」も見られる。
+- 倉敷美観地区（岡山）：幕府の直轄地として栄えた運河沿いの白壁の町。
+- 高山（岐阜）：幕府直轄の天領。古い町並みと高山陣屋（代官所）が残る。
+- 近江八幡（滋賀）・竹原（広島）・有松（愛知）：近江商人・塩・絞り染めで栄えた町。
+
+**大名庭園**：大名たちが競ってつくった回遊式の庭園です。
+
+- 日本三名園：兼六園（金沢）・後楽園（岡山）・偕楽園（水戸）。
+- 栗林公園（高松）・仙巌園（鹿児島）、東京の浜離宮恩賜庭園・六義園・小石川後楽園など。
+
+**鎖国と開国の舞台**
+
+- 長崎：出島（オランダ商館跡を復元）、グラバー園、大浦天主堂。
+- 平戸（長崎）：出島の前にオランダ・イギリスの商館があった港町。
+- 下田（静岡）・函館（北海道）・横浜：日米和親条約や開国で開かれた港。函館の五稜郭は戊辰戦争最後の戦いの場。
+
+**幕末の舞台**
+
+- 京都：二条城、坂本龍馬ゆかりの寺田屋、新選組の屯所があった壬生。
+- 会津若松（福島）：鶴ヶ城と、白虎隊の飯盛山。
+- 鹿児島：薩摩藩の仙巌園と尚古集成館（近代化の工場跡）。
+- 高知：坂本龍馬像が立つ桂浜。
+- 下関（山口）：長州藩と外国艦隊が戦った関門海峡。
+
+**体験する**：日光江戸村（栃木）では江戸の町並みで忍者ショーや時代劇の衣装体験ができます。東京では歌舞伎座で歌舞伎を、両国国技館で大相撲を観戦でき、すみだ北斎美術館などで浮世絵にふれられます。
+
+### English
+Many buildings and streetscapes from the Edo period still survive across Japan. Here are the main places by theme (those with a page on this site can also be opened from "Related places to visit" below).
+
+**Traces of Edo (Tokyo)**
+
+- Imperial Palace / Edo Castle site: the shogun's castle. In the East Gardens you can see the base of the keep, the Hyakunin Bansho guardhouse and the Ōte Gate.
+- Nihonbashi: the starting point of the Five Highways, still home to the marker from which Japan's road distances are measured.
+- Asakusa and Sensō-ji: Edo's liveliest entertainment district. The bustle of the Nakamise shopping street dates back to this era.
+- Ryōgoku: the sumo district. The Edo-Tokyo Museum (reopened in March 2026 after renovation) recreates Edo's streets and row houses at full size and in models.
+- Fukagawa, Yanesen and Shibamata: neighbourhoods that keep the feel of old downtown Edo. The Fukagawa Edo Museum recreates life in the nagaya.
+
+**Castles and castle towns:** Most of the "twelve original keeps" that survive from before the modern era (Hirosaki, Matsumoto, Maruoka, Inuyama, Hikone, Himeji, Matsue, Bitchū-Matsuyama, Marugame, Matsuyama, Uwajima and Kōchi) were completed in the early Edo period or rebuilt during it.
+
+- Himeji Castle (Hyōgo): a World Heritage Site whose present form was completed in 1609.
+- Hikone Castle (Shiga): castle of the Ii family; Ii Naosuke, the great councillor of the final years, was its lord.
+- Nijō Castle (Kyoto): built by Ieyasu; the return of power to the emperor was announced here in 1867.
+- Nagoya Castle (Aichi) and Kumamoto Castle (Kumamoto): great lords' castles built in the early Edo period (the keeps are reconstructions).
+
+**Samurai districts:** the quarters where samurai lived are quiet streets lined with earthen walls and gates.
+
+- Kakunodate (Akita): the "little Kyoto of the north," with a samurai street of weeping cherry trees.
+- Nagamachi, Kanazawa (Ishikawa): castle town of the wealthy Kaga domain; the Higashi Chaya teahouse district is nearby.
+- Hagi (Yamaguchi): castle town of the Chōshū domain, home to Yoshida Shōin's Shōka Sonjuku school.
+- Chiran (Kagoshima), Kitsuki (Ōita) and Obi (Miyazaki): samurai residences and castle towns in Kyushu.
+
+**Post towns and old highways:** towns where daimyō processions and travellers stayed overnight.
+
+- Tsumago-juku and Narai-juku (Nagano) and Magome-juku (Gifu): post towns on the Nakasendō. The roughly 8 km walk on the old road between Tsumago and Magome is popular.
+- Ōuchi-juku (Fukushima): a post town of thatched roofs, famous for negi-soba eaten with a leek instead of chopsticks.
+- Hakone Checkpoint and the old highway (Kanagawa): a reconstructed Tōkaidō checkpoint, with stretches of the old stone-paved road.
+
+**Merchant towns and storehouse towns:** towns that grew rich from trade still have white-walled storehouses and merchant houses.
+
+- Kawagoe (Saitama) and Sawara (Chiba): known as "Little Edo" for their clay-walled storehouse streets. Kawagoe's Toki no Kane bell tower is here too.
+- Kurashiki Bikan Historical Quarter (Okayama): a canal-side town of white walls that prospered as land under direct shogunal rule.
+- Takayama (Gifu): a town under direct shogunal rule, with old streets and Takayama Jinya, the magistrate's office.
+- Ōmi-Hachiman (Shiga), Takehara (Hiroshima) and Arimatsu (Aichi): towns that prospered from Ōmi merchants, salt and shibori tie-dyeing.
+
+**Daimyō gardens:** stroll gardens that lords competed to build.
+
+- Japan's three great gardens: Kenroku-en (Kanazawa), Kōraku-en (Okayama) and Kairaku-en (Mito).
+- Also Ritsurin Garden (Takamatsu), Sengan-en (Kagoshima) and, in Tokyo, Hama-rikyū Gardens, Rikugien and Koishikawa Kōrakuen.
+
+**Seclusion and the opening of Japan**
+
+- Nagasaki: Dejima (the restored Dutch trading post), Glover Garden and Ōura Church.
+- Hirado (Nagasaki): the port that had Dutch and English trading houses before Dejima.
+- Shimoda (Shizuoka), Hakodate (Hokkaido) and Yokohama: ports opened by the treaties with the West. Goryōkaku in Hakodate was the site of the last battle of the Boshin War.
+
+**Stages of the final years**
+
+- Kyoto: Nijō Castle, the Teradaya inn linked to Sakamoto Ryōma, and Mibu, where the Shinsengumi had their headquarters.
+- Aizu-Wakamatsu (Fukushima): Tsuruga Castle and Iimoriyama hill of the Byakkotai.
+- Kagoshima: the Satsuma domain's Sengan-en and the Shōko Shūseikan (site of early modern factories).
+- Kōchi: Katsurahama beach with its statue of Sakamoto Ryōma.
+- Shimonoseki (Yamaguchi): the Kanmon Strait, where the Chōshū domain fought Western fleets.
+
+**Hands-on experiences:** at Edo Wonderland Nikko (Tochigi) you can watch ninja shows and dress up in period costume in a recreated Edo town. In Tokyo you can see kabuki at the Kabuki-za, watch grand sumo at the Ryōgoku Kokugikan, and enjoy ukiyo-e at places such as the Sumida Hokusai Museum.
+
+### Español
+En todo Japón se conservan muchos edificios y calles del período Edo. Estos son los lugares principales por temas (los que tienen página en este sitio también se pueden abrir desde «Lugares relacionados para visitar», más abajo).
+
+**Huellas de Edo (Tokio)**
+
+- Palacio Imperial / sitio del castillo de Edo: el castillo del shogun. En los Jardines del Este se ven la base de la torre, la caseta de guardia Hyakunin Bansho y la puerta Ōte.
+- Nihonbashi: punto de partida de los Cinco Caminos, donde sigue el hito desde el que se miden las distancias por carretera de Japón.
+- Asakusa y Sensō-ji: el barrio de diversión más animado de Edo. El bullicio de la calle comercial Nakamise viene de esta época.
+- Ryōgoku: el barrio del sumo. El Museo Edo-Tokio (reabierto en marzo de 2026 tras su renovación) recrea las calles y casas nagaya de Edo a tamaño real y en maquetas.
+- Fukagawa, Yanesen y Shibamata: barrios que conservan el ambiente del Edo popular. El Museo Edo de Fukagawa recrea la vida en los nagaya.
+
+**Castillos y ciudades castillo:** la mayoría de las «doce torres originales» que se conservan de antes de la era moderna (Hirosaki, Matsumoto, Maruoka, Inuyama, Hikone, Himeji, Matsue, Bitchū-Matsuyama, Marugame, Matsuyama, Uwajima y Kōchi) se terminaron a comienzos del período Edo o se reconstruyeron durante él.
+
+- Castillo de Himeji (Hyōgo): Patrimonio de la Humanidad cuya forma actual se completó en 1609.
+- Castillo de Hikone (Shiga): castillo de la familia Ii; Ii Naosuke, el gran consejero de los últimos años, fue su señor.
+- Castillo Nijō (Kioto): construido por Ieyasu; aquí se anunció en 1867 la devolución del poder al emperador.
+- Castillo de Nagoya (Aichi) y castillo de Kumamoto (Kumamoto): castillos de grandes señores construidos a comienzos del período Edo (las torres son reconstrucciones).
+
+**Barrios de samuráis:** los barrios donde vivían los samuráis son calles tranquilas bordeadas de muros de tierra y portones.
+
+- Kakunodate (Akita): el «pequeño Kioto del norte», con una calle de samuráis llena de cerezos llorones.
+- Nagamachi, Kanazawa (Ishikawa): ciudad castillo del rico dominio de Kaga; cerca está el barrio de casas de té Higashi Chaya.
+- Hagi (Yamaguchi): ciudad castillo del dominio de Chōshū, donde está la escuela Shōka Sonjuku de Yoshida Shōin.
+- Chiran (Kagoshima), Kitsuki (Ōita) y Obi (Miyazaki): residencias de samuráis y ciudades castillo de Kyūshū.
+
+**Ciudades de posta y caminos antiguos:** pueblos donde pernoctaban las comitivas de los daimyō y los viajeros.
+
+- Tsumago-juku y Narai-juku (Nagano) y Magome-juku (Gifu): ciudades de posta del Nakasendō. Es popular la caminata de unos 8 km por el camino antiguo entre Tsumago y Magome.
+- Ōuchi-juku (Fukushima): ciudad de posta de tejados de paja, famosa por el negi-soba, que se come con un puerro en lugar de palillos.
+- Puesto de control de Hakone y el camino antiguo (Kanagawa): un puesto del Tōkaidō reconstruido, con tramos del antiguo camino empedrado.
+
+**Ciudades de comerciantes y de almacenes:** las ciudades que se enriquecieron con el comercio conservan almacenes de paredes blancas y casas de mercaderes.
+
+- Kawagoe (Saitama) y Sawara (Chiba): llamadas «pequeño Edo» por sus calles de almacenes de barro. En Kawagoe está también la torre de la campana Toki no Kane.
+- Barrio histórico Bikan de Kurashiki (Okayama): una ciudad de paredes blancas junto al canal que prosperó como tierra bajo gobierno directo del shogunato.
+- Takayama (Gifu): ciudad bajo gobierno directo del shogunato, con calles antiguas y el Takayama Jinya, la oficina del magistrado.
+- Ōmi-Hachiman (Shiga), Takehara (Hiroshima) y Arimatsu (Aichi): ciudades que prosperaron gracias a los comerciantes de Ōmi, la sal y el teñido shibori.
+
+**Jardines de los daimyō:** jardines de paseo que los señores construían compitiendo entre sí.
+
+- Los tres grandes jardines de Japón: Kenroku-en (Kanazawa), Kōraku-en (Okayama) y Kairaku-en (Mito).
+- También el jardín Ritsurin (Takamatsu), Sengan-en (Kagoshima) y, en Tokio, los jardines Hama-rikyū, Rikugien y Koishikawa Kōrakuen.
+
+**Escenarios del aislamiento y la apertura**
+
+- Nagasaki: Dejima (la factoría holandesa restaurada), el Jardín Glover y la iglesia de Ōura.
+- Hirado (Nagasaki): el puerto que tuvo factorías holandesa e inglesa antes de Dejima.
+- Shimoda (Shizuoka), Hakodate (Hokkaidō) y Yokohama: puertos abiertos por los tratados con Occidente. Goryōkaku, en Hakodate, fue escenario de la última batalla de la guerra Boshin.
+
+**Escenarios de los últimos años**
+
+- Kioto: el castillo Nijō, la posada Teradaya, ligada a Sakamoto Ryōma, y Mibu, donde tenía su cuartel el Shinsengumi.
+- Aizu-Wakamatsu (Fukushima): el castillo Tsuruga y la colina Iimoriyama del Byakkotai.
+- Kagoshima: el Sengan-en del dominio de Satsuma y el Shōko Shūseikan (antiguas fábricas pioneras de la modernización).
+- Kōchi: la playa de Katsurahama, con la estatua de Sakamoto Ryōma.
+- Shimonoseki (Yamaguchi): el estrecho de Kanmon, donde el dominio de Chōshū combatió contra flotas occidentales.
+
+**Experiencias:** en Edo Wonderland Nikko (Tochigi) se pueden ver espectáculos de ninjas y vestirse con trajes de época en una ciudad de Edo recreada. En Tokio se puede ver kabuki en el Kabuki-za, asistir al gran sumo en el Ryōgoku Kokugikan y disfrutar del ukiyo-e en lugares como el Museo Sumida Hokusai.

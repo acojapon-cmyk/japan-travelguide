@@ -728,6 +728,36 @@ title_es: Cronología de la historia de Japón
 - World: 1616: Shakespeare and Cervantes die.
 - Mundo: 1616: mueren Shakespeare y Cervantes.
 
+### 1609
+- 表示: くわしくのみ
+- 日本: 薩摩藩が琉球を支配。平戸にオランダ商館。
+- Japan: Satsuma takes control of Ryūkyū; Dutch trading post at Hirado.
+- Japón: Satsuma domina Ryūkyū; factoría holandesa en Hirado.
+
+### 1613
+- 表示: くわしくのみ
+- 日本: 支倉常長がスペイン・ローマへ。
+- Japan: Hasekura Tsunenaga sails for Spain and Rome.
+- Japón: Hasekura Tsunenaga parte hacia España y Roma.
+
+### 1615
+- 表示: くわしくのみ
+- 日本: 大坂夏の陣で豊臣氏が滅亡。武家諸法度。
+- Japan: Toyotomi destroyed at Osaka; laws for the military houses.
+- Japón: Caen los Toyotomi en Osaka; leyes para las casas militares.
+
+### 1635
+- 表示: くわしくのみ
+- 日本: 参勤交代が制度になる。
+- Japan: Alternate attendance (sankin kōtai) is formalized.
+- Japón: Se formaliza la residencia alterna (sankin kōtai).
+
+### 1637
+- 表示: くわしくのみ
+- 日本: 島原・天草一揆。
+- Japan: Shimabara–Amakusa Rebellion.
+- Japón: Rebelión de Shimabara–Amakusa.
+
 ### 1639
 - 日本: 鎖国が完成。
 - Japan: Japan closes to most foreign trade.
@@ -735,6 +765,13 @@ title_es: Cronología de la historia de Japón
 - 世界: 1620年　メイフラワー号がアメリカへ。
 - World: 1620: the Mayflower reaches America.
 - Mundo: 1620: el Mayflower llega a América.
+
+### 1641
+- 表示: くわしくのみ
+- 分類: 経済
+- 日本: オランダ商館を長崎の出島へ。
+- Japan: Dutch trading post moved to Dejima, Nagasaki.
+- Japón: La factoría holandesa pasa a Dejima (Nagasaki).
 
 ### 1642
 - 表示: くわしくのみ
@@ -746,6 +783,19 @@ title_es: Cronología de la historia de Japón
 - World: 1644: the Ming dynasty falls.
 - Mundo: 1644: cae la dinastía Ming.
 
+### 1657
+- 表示: くわしくのみ
+- 分類: 社会
+- 日本: 明暦の大火。江戸城天守も焼ける。
+- Japan: Great Fire of Meireki; Edo Castle's keep burns.
+- Japón: Gran incendio de Meireki; arde la torre del castillo de Edo.
+
+### 1669
+- 表示: くわしくのみ
+- 日本: シャクシャインの戦い（アイヌ）。
+- Japan: Shakushain's War (Ainu).
+- Japón: Guerra de Shakushain (ainu).
+
 ### 1688
 - 日本: 元禄文化。芭蕉・近松が活躍。
 - Japan: Genroku culture: Bashō and Chikamatsu.
@@ -754,6 +804,12 @@ title_es: Cronología de la historia de Japón
 - World: 1688: England's Glorious Revolution.
 - Mundo: 1688: Revolución Gloriosa en Inglaterra.
 
+### 1702
+- 表示: くわしくのみ
+- 日本: 赤穂浪士の討ち入り（忠臣蔵）。
+- Japan: The 47 rōnin of Akō take revenge (Chūshingura).
+- Japón: Los 47 rōnin de Akō se vengan (Chūshingura).
+
 ### 1716
 - 日本: 徳川吉宗の享保の改革。
 - Japan: Yoshimune's Kyōhō Reforms.
@@ -761,6 +817,13 @@ title_es: Cronología de la historia de Japón
 - 世界: 1760年代〜　イギリスで産業革命。
 - World: 1760s on: the Industrial Revolution.
 - Mundo: Desde 1760: la Revolución Industrial.
+
+### 1720
+- 表示: くわしくのみ
+- 分類: 社会
+- 日本: 江戸に町火消し「いろは四十八組」。
+- Japan: Edo's townspeople's fire brigades are formed.
+- Japón: Se crean las brigadas de bomberos de Edo.
 
 ### 1732
 - 表示: くわしくのみ
@@ -771,6 +834,13 @@ title_es: Cronología de la historia de Japón
 - 世界: 1740年　オーストリア継承戦争。
 - World: 1740: War of the Austrian Succession.
 - Mundo: 1740: guerra de Sucesión austriaca.
+
+### 1772
+- 表示: くわしくのみ
+- 分類: 経済
+- 日本: 田沼意次が老中に。商業を重視。
+- Japan: Tanuma Okitsugu becomes senior councillor; favours commerce.
+- Japón: Tanuma Okitsugu, consejero mayor; impulsa el comercio.
 
 ### 1774
 - 表示: くわしくのみ
@@ -791,6 +861,30 @@ title_es: Cronología de la historia de Japón
 - World: 1789: the French Revolution.
 - Mundo: 1789: la Revolución francesa.
 
+### 1787
+- 表示: くわしくのみ
+- 日本: 松平定信の寛政の改革。
+- Japan: Matsudaira Sadanobu's Kansei Reforms.
+- Japón: Reformas Kansei de Matsudaira Sadanobu.
+
+### 1792
+- 表示: くわしくのみ
+- 日本: ロシアのラクスマンが根室に来航。
+- Japan: Russia's Laxman arrives at Nemuro.
+- Japón: El ruso Laxman llega a Nemuro.
+
+### 1800
+- 表示: くわしくのみ
+- 日本: 伊能忠敬が全国の測量を始める。
+- Japan: Inō Tadataka begins surveying Japan.
+- Japón: Inō Tadataka empieza a cartografiar Japón.
+
+### 1825
+- 表示: くわしくのみ
+- 日本: 異国船打払令。
+- Japan: Order to repel foreign ships.
+- Japón: Orden de expulsar a los barcos extranjeros.
+
 ### 1830年代 / 1830s / Década de 1830
 - 表示: くわしくのみ
 - 日本: 北斎・広重の浮世絵が人気。
@@ -810,6 +904,12 @@ title_es: Cronología de la historia de Japón
 - World: 1840: the Opium War.
 - Mundo: 1840: guerra del Opio.
 
+### 1841
+- 表示: くわしくのみ
+- 日本: 水野忠邦の天保の改革。
+- Japan: Mizuno Tadakuni's Tenpō Reforms.
+- Japón: Reformas Tenpō de Mizuno Tadakuni.
+
 ### 1853
 - 日本: ペリーが来航し、開国へ。
 - Japan: Perry arrives; Japan opens up.
@@ -817,6 +917,37 @@ title_es: Cronología de la historia de Japón
 - 世界: 1861年　アメリカの南北戦争。
 - World: 1861: the American Civil War.
 - Mundo: 1861: guerra de Secesión estadounidense.
+
+### 1854
+- 表示: くわしくのみ
+- 日本: 日米和親条約。下田・箱館を開く。
+- Japan: Treaty of Kanagawa opens Shimoda and Hakodate.
+- Japón: Tratado de Kanagawa: se abren Shimoda y Hakodate.
+
+### 1858
+- 表示: くわしくのみ
+- 分類: 経済
+- 日本: 日米修好通商条約。安政の大獄。
+- Japan: Treaty of Amity and Commerce; Ansei Purge.
+- Japón: Tratado de Amistad y Comercio; purga de Ansei.
+
+### 1860
+- 表示: くわしくのみ
+- 日本: 桜田門外の変（井伊直弼暗殺）。
+- Japan: Ii Naosuke assassinated at Sakurada Gate.
+- Japón: Asesinato de Ii Naosuke en la puerta Sakurada.
+
+### 1864
+- 表示: くわしくのみ
+- 日本: 池田屋事件・禁門の変（京都）。
+- Japan: Ikedaya Incident and Kinmon Incident in Kyoto.
+- Japón: Incidentes de Ikedaya y Kinmon en Kioto.
+
+### 1866
+- 表示: くわしくのみ
+- 日本: 薩長同盟が結ばれる。
+- Japan: Satsuma–Chōshū alliance formed.
+- Japón: Se forma la alianza Satsuma–Chōshū.
 
 ### 1867
 - 日本: 大政奉還。江戸幕府が終わる。
