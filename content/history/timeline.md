@@ -9,6 +9,8 @@ title_es: Cronología de la historia de Japón
 ・「## 時代名（日本語） / 英語 / スペイン語」で時代の見出し。
 ・その下の「期間: 日本語 / 英語 / スペイン語」が時代の年代。
 ・「### 年」で1行（年は日本語・英語・スペイン語に共通。「約3万8000年前」のような文字も可）。
+・明治〜令和の時代では、「### 1889」のように西暦だけ書けば、年の列に「明治22年 / Meiji 22」が自動で付きます（期間も同じ）。
+  本文に年を書くときは「明治22年（1889年）」のように和暦と西暦を併記してください（かっこの中では「明治22年＝1889年」）。
 ・「- 表示: くわしくのみ」と書いた行は、年表ページには出ず、その時代のページの「年表で見る」にだけ出ます。
 ・「- 分類: 経済」「- 分類: 社会」と書くと、年の下に色付きの小さな札が付きます（省略可）。
 ・行の中に「- 日本:」「- Japan:」「- Japón:」で日本の出来事、
@@ -961,7 +963,7 @@ title_es: Cronología de la historia de Japón
 期間: 1868〜1912 / 1868–1912 / 1868–1912
 
 ### 1868
-- 日本: 明治維新。江戸を東京と改め、1869年に天皇が東京へ移る。
+- 日本: 明治維新。江戸を東京と改め、明治2年（1869年）に天皇が東京へ移る。
 - Japan: The Meiji Restoration: Edo is renamed Tokyo, and the emperor moves there in 1869.
 - Japón: Restauración Meiji: Edo pasa a llamarse Tokio y el emperador se traslada allí en 1869.
 - 世界: 1870年　イタリアの統一が完成。1871年　ドイツ帝国が成立。
@@ -975,7 +977,7 @@ title_es: Cronología de la historia de Japón
 - Japón: Los dominios vuelven al emperador; Ezo pasa a ser Hokkaidō.
 
 ### 1871
-- 日本: 廃藩置県。藩がなくなり、府県が置かれる（今の47都道府県のもと）。1872年、新橋〜横浜に鉄道。
+- 日本: 廃藩置県。藩がなくなり、府県が置かれる（今の47都道府県のもと）。明治5年（1872年）、新橋〜横浜に鉄道。
 - Japan: Domains are abolished and prefectures created (the basis of today's 47); in 1872 the first railway opens between Shinbashi and Yokohama.
 - Japón: Se abolen los dominios y se crean prefecturas (base de las 47 actuales); en 1872 se abre el primer ferrocarril entre Shinbashi y Yokohama.
 - 世界: 1876年　ベルが電話を発明。1879年　エジソンが電球を実用化。
@@ -996,7 +998,7 @@ title_es: Cronología de la historia de Japón
 
 ### 1873
 - 分類: 経済
-- 日本: 地租改正。土地の価格をもとにお金で税を納める仕組みに変わり、各地で反対一揆も起きる。1872年に学制、1873年に徴兵令。
+- 日本: 地租改正。土地の価格をもとにお金で税を納める仕組みに変わり、各地で反対一揆も起きる。明治5年（1872年）に学制、明治6年（1873年）に徴兵令。
 - Japan: The land-tax reform: taxes are now paid in money based on land value, provoking protests; universal education (1872) and conscription (1873) are introduced.
 - Japón: La reforma del impuesto sobre la tierra: se paga en dinero según el valor del terreno, lo que provoca protestas; se introducen la educación universal (1872) y el servicio militar (1873).
 - 世界: 1873年　ヨーロッパ・アメリカで長い大不況が始まる。
@@ -1066,7 +1068,7 @@ title_es: Cronología de la historia de Japón
 - Japón: Tratado de Amistad y Comercio en pie de igualdad con México.
 
 ### 1889
-- 日本: 大日本帝国憲法が発布される。1890年、第1回帝国議会。
+- 日本: 大日本帝国憲法が発布される。明治23年（1890年）、第1回帝国議会。
 - Japan: The Meiji Constitution is promulgated; the first Imperial Diet meets in 1890.
 - Japón: Se promulga la Constitución Meiji; en 1890 se reúne la primera Dieta Imperial.
 - 世界: 1888年　ブラジルが奴隷制を廃止。1889年　パリ万博でエッフェル塔が完成。
@@ -1086,7 +1088,7 @@ title_es: Cronología de la historia de Japón
 - Japón: Mutsu Munemitsu acaba con la extraterritorialidad.
 
 ### 1894・1904
-- 日本: 日清戦争（1894〜95年）と日露戦争（1904〜05年）。
+- 日本: 日清戦争（明治27〜28年＝1894〜95年）と日露戦争（明治37〜38年＝1904〜05年）。
 - Japan: The First Sino-Japanese War (1894–95) and the Russo-Japanese War (1904–05).
 - Japón: La primera guerra sino-japonesa (1894–95) y la guerra ruso-japonesa (1904–05).
 - 世界: 1896年　第1回近代オリンピック（アテネ）。1903年　ライト兄弟が初飛行。
@@ -1219,7 +1221,7 @@ title_es: Cronología de la historia de Japón
 - Japón: Se funda la Suiheisha.
 
 ### 1923
-- 日本: 関東大震災。東京・横浜が大きな被害を受ける。1925年に普通選挙法（男子）。
+- 日本: 関東大震災。東京・横浜が大きな被害を受ける。大正14年（1925年）に普通選挙法（男子）。
 - Japan: The Great Kantō Earthquake devastates Tokyo and Yokohama; universal male suffrage is enacted in 1925.
 - Japón: El gran terremoto de Kantō devasta Tokio y Yokohama; en 1925 se aprueba el sufragio universal masculino.
 - 世界: 1920年　国際連盟が発足。1922年　ソビエト連邦が成立。
@@ -1249,7 +1251,7 @@ title_es: Cronología de la historia de Japón
 
 ### 1927・1930
 - 分類: 経済
-- 日本: 昭和金融恐慌（1927年）で銀行が次々に休業。世界恐慌の影響で昭和恐慌（1930年）となり、農村が特に苦しむ。
+- 日本: 昭和金融恐慌（昭和2年＝1927年）で銀行が次々に休業。世界恐慌の影響で昭和恐慌（昭和5年＝1930年）となり、農村が特に苦しむ。
 - Japan: Banks fail in the Shōwa financial crisis (1927); the Great Depression then brings the Shōwa Depression (1930), hitting farming villages hardest.
 - Japón: Quiebran bancos en la crisis financiera de Shōwa (1927); la Gran Depresión trae la depresión de Shōwa (1930), que golpea sobre todo a las aldeas.
 - 世界: 1929年　ニューヨーク株式市場の大暴落から世界恐慌へ。
@@ -1263,7 +1265,7 @@ title_es: Cronología de la historia de Japón
 - Japón: Primeras elecciones con sufragio universal masculino.
 
 ### 1931
-- 日本: 満州事変。1937年に日中戦争が始まる。
+- 日本: 満州事変。昭和12年（1937年）に日中戦争が始まる。
 - Japan: The Manchurian Incident; full-scale war with China begins in 1937.
 - Japón: El incidente de Manchuria; en 1937 comienza la guerra a gran escala con China.
 - 世界: 1929年　世界恐慌。1939年　第二次世界大戦が始まる。
@@ -1308,7 +1310,7 @@ title_es: Cronología de la historia de Japón
 - Japón: Pacto Tripartito; Asociación de Apoyo al Gobierno Imperial.
 
 ### 1941〜1945
-- 日本: 太平洋戦争。1945年に沖縄戦、広島（8月6日）・長崎（8月9日）に原爆が投下され、8月15日に終戦。
+- 日本: 太平洋戦争。昭和20年（1945年）に沖縄戦、広島（8月6日）・長崎（8月9日）に原爆が投下され、8月15日に終戦。
 - Japan: The Pacific War; in 1945 come the Battle of Okinawa and the atomic bombings of Hiroshima (6 Aug) and Nagasaki (9 Aug), and the war ends on 15 August.
 - Japón: La guerra del Pacífico; en 1945 llegan la batalla de Okinawa y las bombas atómicas sobre Hiroshima (6 de agosto) y Nagasaki (9 de agosto), y la guerra termina el 15 de agosto.
 - 世界: 1945年　ドイツが降伏。国際連合が発足。
@@ -1335,7 +1337,7 @@ title_es: Cronología de la historia de Japón
 - Japón: Gran bombardeo de Tokio (10 de marzo); empieza la ocupación aliada.
 
 ### 1946
-- 日本: 日本国憲法が公布される（1947年施行）。1951年にサンフランシスコ平和条約。
+- 日本: 日本国憲法が公布される（昭和22年＝1947年施行）。昭和26年（1951年）にサンフランシスコ平和条約。
 - Japan: The postwar Constitution is promulgated (in force 1947); the San Francisco Peace Treaty is signed in 1951.
 - Japón: Se promulga la Constitución de posguerra (vigente en 1947); en 1951 se firma el Tratado de Paz de San Francisco.
 - 世界: 1949年　中華人民共和国が成立。1950年　朝鮮戦争。
@@ -1366,7 +1368,7 @@ title_es: Cronología de la historia de Japón
 
 ### 1951
 - 表示: くわしくのみ
-- 日本: サンフランシスコ平和条約・日米安保条約（1952年に独立）。
+- 日本: サンフランシスコ平和条約・日米安保条約（昭和27年＝1952年に独立）。
 - Japan: San Francisco Peace Treaty and US–Japan Security Treaty (independence 1952).
 - Japón: Tratado de San Francisco y Tratado de Seguridad (independencia en 1952).
 
@@ -1384,7 +1386,7 @@ title_es: Cronología de la historia de Japón
 
 ### 1955〜1973
 - 分類: 経済
-- 日本: 高度経済成長。1956年の経済白書は「もはや戦後ではない」と書いた。1960年に所得倍増計画、1968年にGNP（国民総生産）が資本主義国で世界2位に。テレビ・洗濯機・冷蔵庫（三種の神器）が家庭に広まる。
+- 日本: 高度経済成長。昭和31年（1956年）の経済白書は「もはや戦後ではない」と書いた。昭和35年（1960年）に所得倍増計画、昭和43年（1968年）にGNP（国民総生産）が資本主義国で世界2位に。テレビ・洗濯機・冷蔵庫（三種の神器）が家庭に広まる。
 - Japan: Rapid economic growth: a 1956 white paper declared 'the postwar period is over'; the 1960 Income Doubling Plan followed, and in 1968 Japan's GNP became the second largest in the capitalist world. TVs, washing machines and refrigerators (the 'three sacred treasures') spread into homes.
 - Japón: El alto crecimiento económico: un libro blanco de 1956 declaró «la posguerra ha terminado»; en 1960 llegó el Plan de Duplicación de la Renta, y en 1968 el PNB de Japón fue el segundo del mundo capitalista. Televisores, lavadoras y neveras (los «tres tesoros sagrados») llegan a los hogares.
 - 世界: 1957年　ソ連が人工衛星スプートニクを打ち上げる。1960年　アフリカで17か国が独立（アフリカの年）。
@@ -1443,7 +1445,7 @@ title_es: Cronología de la historia de Japón
 - Japón: Vuelven las islas Ogasawara; Kawabata gana el Nobel.
 
 ### 1970
-- 日本: 大阪万博。1972年に沖縄が日本に返還される。
+- 日本: 大阪万博。昭和47年（1972年）に沖縄が日本に返還される。
 - Japan: Expo '70 in Osaka; Okinawa is returned to Japan in 1972.
 - Japón: Expo '70 en Osaka; Okinawa vuelve a Japón en 1972.
 - 世界: 1973年　石油危機。1975年　ベトナム戦争が終わる。
@@ -1493,7 +1495,7 @@ title_es: Cronología de la historia de Japón
 
 ### 1986〜1991
 - 分類: 経済
-- 日本: バブル景気。1985年のプラザ合意後の金融緩和で株や土地の値段が急上昇する。1989年末に日経平均株価が最高値（3万8915円）。
+- 日本: バブル景気。昭和60年（1985年）のプラザ合意後の金融緩和で株や土地の値段が急上昇する。平成元年（1989年）末に日経平均株価が最高値（3万8915円）。
 - Japan: The bubble economy: after the 1985 Plaza Accord, easy money sends stock and land prices soaring; the Nikkei peaks at 38,915 at the end of 1989.
 - Japón: La economía de burbuja: tras el Acuerdo del Plaza (1985), el dinero fácil dispara las acciones y el suelo; el Nikkei alcanza su máximo (38.915) a finales de 1989.
 - 世界: 1986年　チェルノブイリ原発事故。1987年　ニューヨーク株式市場が大暴落（ブラックマンデー）。
@@ -1586,7 +1588,7 @@ title_es: Cronología de la historia de Japón
 期間: 2019〜 / 2019– / 2019–
 
 ### 2019
-- 日本: 天皇の代替わりで元号が「令和」に。2021年に東京オリンピック・パラリンピック（1年延期）。
+- 日本: 天皇の代替わりで元号が「令和」に。令和3年（2021年）に東京オリンピック・パラリンピック（1年延期）。
 - Japan: A new emperor and the era name 'Reiwa'; the Tokyo Olympics and Paralympics are held in 2021 after a one-year delay.
 - Japón: Nuevo emperador y nueva era «Reiwa»; los Juegos Olímpicos y Paralímpicos de Tokio se celebran en 2021 tras un año de retraso.
 - 世界: 2020年〜　新型コロナウイルス感染症が世界的に流行。
