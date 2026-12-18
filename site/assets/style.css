@@ -96,6 +96,7 @@ table.tl td .l-ja{font-weight:500}
 table.tl .l-en,table.tl .l-es{color:#555;font-size:.82em;line-height:1.45}
 table.tl .l-en{border-left:3px solid var(--en);padding-left:6px}table.tl .l-es{border-left:3px solid var(--es);padding-left:6px}
 table.tl th.y .l-en,table.tl th.y .l-es{border:0;padding:0;font-weight:400}
+table.tl th.y .wa{font-size:.74em;white-space:nowrap;letter-spacing:-.02em;font-weight:500;color:#6a4f2a;margin-top:2px}table.tl th.y .wa.l-en{color:#7a6a55;font-weight:400;margin-top:0}
 table.tl .tag{display:inline-block;margin-top:6px;font-style:normal;font-size:.68rem;font-weight:700;border-radius:4px;padding:1px 5px;color:#fff;background:#888}
 table.tl .tag span{display:inline;border:0!important;padding:0!important;color:#fff!important;font-size:1em!important}
 table.tl .tag span+span::before{content:" / "}
