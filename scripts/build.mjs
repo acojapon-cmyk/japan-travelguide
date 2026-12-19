@@ -864,12 +864,11 @@ ${film ? `<li><a href="${up}film/"><img src="${up}assets/maps/film.svg" alt="" w
   <ul id="results" class="spots"></ul>
 </section>
 <div id="browse">
-<p class="themebtn"><a href="themes/"><img src="assets/maps/themes.svg" alt="" width="48" height="48"><span class="nm">${t3({ ja: 'テーマ別に探す（温泉・名物料理・城・神社仏閣・歴史など）', en: 'Explore by theme (hot springs, food, castles, temples, history…)', es: 'Explorar por tema (termas, comida, castillos, templos, historia…)' })}</span><span class="go">→</span></a></p>
+<section class="themehead"><h2>🗂️ ${t3(THEMES_T)}</h2><a class="themecard" href="themes/"><span class="ic">🧭</span><span class="nm">テーマ別に探す</span><span class="ds">温泉・名物料理・城・神社仏閣・祭り・歴史など<br><small>Explore by theme · Explorar por tema</small></span></a></section>
 <section class="bigmap">${mapSvg([], { links, title: 'Japan' })}
 <p class="small">${t3({ ja: '地図をタップして地域を選べます', en: 'Tap the map to choose a region', es: 'Toque el mapa para elegir una región' })}</p>
 ${prefSelect}</section>
 ${areaHtml}
-<p class="themebtn"><a href="themes/"><img src="assets/maps/themes.svg" alt="" width="48" height="48"><span class="nm">${t3({ ja: 'テーマ別に探す（温泉・名物料理・城・神社仏閣・歴史など）', en: 'Explore by theme (hot springs, food, castles, temples, history…)', es: 'Explorar por tema (termas, comida, castillos, templos, historia…)' })}</span><span class="go">→</span></a></p>
 </div>
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
   write('index.html', layout({ depth: 0, title: `${site.title.ja} | ${site.title.en} | ${site.title.es}`, body, desc: site.title.en }));

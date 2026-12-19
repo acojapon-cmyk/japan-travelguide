@@ -271,12 +271,12 @@ details.shg summary h2{margin:.4em 0;border:0;padding:0;font-size:1rem}
 .sharea-h span{margin-right:.5em}.sharea-h .l-en,.sharea-h .l-es{font-weight:400;font-size:.85em;color:#555}
 .sharea-h .n{float:right;background:#d23c2f;color:#fff;border-radius:999px;padding:0 .55em;font-size:.8rem;margin:0}
 .sectfilter{margin-top:0;margin-bottom:18px}
-/* トップの「テーマ別に探す」ボタン（テーマ別ページへ） */
-.themebtn{margin:12px 0}
-.themebtn a{display:flex;align-items:center;gap:12px;background:var(--red);color:#fff;border-radius:12px;padding:10px 14px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.12)}
-.themebtn img{width:44px;height:44px;flex:none;border-radius:8px}
-.themebtn .nm{flex:1;line-height:1.35}
-.themebtn .nm span{display:block}
-.themebtn .nm .l-ja{font-weight:700;font-size:1.02rem}
-.themebtn .nm .l-en,.themebtn .nm .l-es{font-size:.75rem;opacity:.9}
-.themebtn .go{font-size:1.6rem;font-weight:700}
+/* トップの「テーマ別」カード（テーマ別ページへ） */
+.themehead{margin:14px 0 8px}
+.themehead h2{border-left:none;padding:0 0 6px;border-bottom:2px solid var(--line);font-size:1.15rem}
+.themehead h2 .l-en,.themehead h2 .l-es{font-size:.8rem}
+.themecard{display:grid;grid-template-columns:52px 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;background:linear-gradient(135deg,#fffdf7,#fff6e6);border:2px solid #e9c27a;border-radius:14px;padding:14px 16px;text-decoration:none;margin-top:10px}
+.themecard .ic{grid-row:1/3;font-size:2.4rem;line-height:1;text-align:center}
+.themecard .nm{font-weight:700;font-size:1.15rem;line-height:1.3}
+.themecard .ds{font-size:.85rem;color:var(--sub);line-height:1.45;margin-top:2px}
+.themecard .ds small{font-size:.75rem}
