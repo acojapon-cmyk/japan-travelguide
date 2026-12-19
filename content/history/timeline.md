@@ -1418,9 +1418,9 @@ title_es: Cronología de la historia de Japón
 - Japón: Protestas Anpo; plan de duplicación de ingresos.
 
 ### 1964
-- 日本: 東京オリンピック、東海道新幹線が開業。高度経済成長の時代。
-- Japan: The Tokyo Olympics and the opening of the Tōkaidō Shinkansen, in an era of rapid economic growth.
-- Japón: Los Juegos Olímpicos de Tokio y la inauguración del Tōkaidō Shinkansen, en una era de rápido crecimiento económico.
+- 日本: 東海道新幹線が開業。高度経済成長の時代。
+- Japan: The Tōkaidō Shinkansen opens, in an era of rapid economic growth.
+- Japón: Se inaugura el Tōkaidō Shinkansen, en una era de rápido crecimiento económico.
 - 世界: 1962年　キューバ危機。1969年　アポロ11号が月面着陸。
 - World: 1962: the Cuban Missile Crisis; 1969: Apollo 11 lands on the Moon.
 - Mundo: 1962: crisis de los misiles de Cuba; 1969: el Apolo 11 llega a la Luna.
@@ -1445,9 +1445,9 @@ title_es: Cronología de la historia de Japón
 - Japón: Vuelven las islas Ogasawara; Kawabata gana el Nobel.
 
 ### 1970
-- 日本: 大阪万博。昭和47年（1972年）に沖縄が日本に返還される。
-- Japan: Expo '70 in Osaka; Okinawa is returned to Japan in 1972.
-- Japón: Expo '70 en Osaka; Okinawa vuelve a Japón en 1972.
+- 日本: 昭和47年（1972年）に沖縄が日本に返還される。
+- Japan: Okinawa is returned to Japan in 1972.
+- Japón: Okinawa vuelve a Japón en 1972.
 - 世界: 1973年　石油危機。1975年　ベトナム戦争が終わる。
 - World: 1973: the oil crisis; 1975: the Vietnam War ends.
 - Mundo: 1973: crisis del petróleo; 1975: termina la guerra de Vietnam.
