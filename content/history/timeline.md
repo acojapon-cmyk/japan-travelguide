@@ -1532,6 +1532,12 @@ title_es: Cronología de la historia de Japón
 - World: 1989: the Berlin Wall falls; the Tiananmen Square incident in China.
 - Mundo: 1989: cae el muro de Berlín; incidente de Tiananmén en China.
 
+### 1990
+- 表示: くわしくのみ
+- 日本: 「1.57ショック」。前年の出生率が過去最低となり、少子化が社会問題に。
+- Japan: The '1.57 shock': the previous year's birth rate hits a record low, making the falling birthrate a national issue.
+- Japón: El «choque del 1,57»: la natalidad del año anterior marca un mínimo histórico y el descenso de nacimientos se vuelve un problema nacional.
+
 ### 1991〜
 - 分類: 経済
 - 日本: バブル崩壊。株と土地の値段が大きく下がり、不良債権を抱えた銀行の経営難から長い不況（「失われた30年」）に入る。
@@ -1541,6 +1547,24 @@ title_es: Cronología de la historia de Japón
 - World: 1991: the Soviet Union dissolves; 1993: the EU is established.
 - Mundo: 1991: se disuelve la URSS; 1993: se establece la UE.
 
+### 1992
+- 表示: くわしくのみ
+- 日本: PKO協力法で自衛隊をカンボジアへ派遣。東海道新幹線に「のぞみ」登場。
+- Japan: Under the new PKO Act, the Self-Defense Forces go to Cambodia; the 'Nozomi' debuts on the Tōkaidō Shinkansen.
+- Japón: Con la nueva ley de PKO, las Fuerzas de Autodefensa van a Camboya; debuta el «Nozomi» en el Shinkansen Tōkaidō.
+
+### 1993
+- 表示: くわしくのみ
+- 日本: 非自民の細川内閣が成立し55年体制が終わる。Jリーグ開幕。法隆寺・姫路城などが日本初の世界遺産に。
+- Japan: The non-LDP Hosokawa cabinet ends the '1955 system'; the J.League kicks off; Hōryū-ji, Himeji Castle and others become Japan's first World Heritage Sites.
+- Japón: El gabinete Hosokawa, sin el PLD, pone fin al «sistema de 1955»; arranca la J.League; Hōryū-ji, el castillo de Himeji y otros son los primeros Patrimonios Mundiales de Japón.
+
+### 1994
+- 表示: くわしくのみ
+- 日本: 衆議院に小選挙区比例代表並立制を導入。関西国際空港が開港。
+- Japan: Single-seat districts with proportional representation are adopted for the lower house; Kansai International Airport opens.
+- Japón: Se adoptan distritos uninominales con representación proporcional para la Cámara Baja; abre el aeropuerto de Kansai.
+
 ### 1995
 - 日本: 阪神・淡路大震災。
 - Japan: The Great Hanshin-Awaji Earthquake.
@@ -1548,6 +1572,12 @@ title_es: Cronología de la historia de Japón
 - 世界: 1994年　南アフリカでマンデラが初の黒人大統領になる。1995年　WTO（世界貿易機関）が発足。
 - World: 1994: Nelson Mandela becomes South Africa's first Black president; 1995: the World Trade Organization is founded.
 - Mundo: 1994: Nelson Mandela es el primer presidente negro de Sudáfrica; 1995: se funda la Organización Mundial del Comercio.
+
+### 1996
+- 表示: くわしくのみ
+- 日本: ゲーム「ポケットモンスター」発売、のちに世界的なブームに。
+- Japan: The 'Pokémon' video games are released, later becoming a worldwide craze.
+- Japón: Salen los videojuegos «Pokémon», que luego causan furor en todo el mundo.
 
 ### 1997
 - 分類: 経済
@@ -1558,6 +1588,60 @@ title_es: Cronología de la historia de Japón
 - World: 1997: the Asian financial crisis; Hong Kong returns to China.
 - Mundo: 1997: crisis financiera asiática; Hong Kong vuelve a China.
 
+### 1998
+- 表示: くわしくのみ
+- 日本: 長野冬季オリンピック。明石海峡大橋が開通。
+- Japan: The Nagano Winter Olympics; the Akashi Kaikyō Bridge opens.
+- Japón: Juegos Olímpicos de Invierno de Nagano; abre el puente Akashi Kaikyō.
+
+### 1999
+- 表示: くわしくのみ
+- 日本: 携帯でネットが使える「iモード」開始。しまなみ海道が全通。
+- Japan: 'i-mode' brings the internet to mobile phones; the Shimanami Kaidō is completed.
+- Japón: El «i-mode» lleva internet a los móviles; se completa la Shimanami Kaidō.
+
+### 2000
+- 表示: くわしくのみ
+- 日本: 介護保険制度が始まる。
+- Japan: Long-term care insurance begins.
+- Japón: Comienza el seguro de cuidados de larga duración.
+
+### 2001
+- 表示: くわしくのみ
+- 日本: 中央省庁が1府12省庁に再編。小泉内閣が成立。USJと東京ディズニーシーが開業。
+- Japan: Ministries are reorganized; the Koizumi cabinet takes office; USJ and Tokyo DisneySea open.
+- Japón: Se reorganizan los ministerios; asume el gabinete Koizumi; abren USJ y Tokyo DisneySea.
+
+### 2002
+- 表示: くわしくのみ
+- 日本: 日朝首脳会談で北朝鮮が拉致を認め、被害者5人が帰国。日韓共催のサッカーW杯。
+- Japan: At the Japan–North Korea summit, the North admits abductions and five victims return; Japan and South Korea co-host the World Cup.
+- Japón: En la cumbre con Corea del Norte, esta admite los secuestros y vuelven cinco víctimas; Japón y Corea del Sur organizan el Mundial.
+
+### 2003
+- 表示: くわしくのみ
+- 日本: 「ビジット・ジャパン」開始。『千と千尋の神隠し』がアカデミー賞。
+- Japan: The 'Visit Japan' campaign begins; 'Spirited Away' wins an Academy Award.
+- Japón: Empieza la campaña «Visit Japan»; «El viaje de Chihiro» gana un Óscar.
+
+### 2004
+- 表示: くわしくのみ
+- 日本: 新潟県中越地震。自衛隊をイラクのサマワへ派遣。
+- Japan: The Niigata Chūetsu earthquake; the SDF are sent to Samawah, Iraq.
+- Japón: Terremoto de Niigata Chūetsu; las Fuerzas de Autodefensa van a Samawa (Irak).
+
+### 2005
+- 表示: くわしくのみ
+- 日本: 郵政選挙で小泉自民党が大勝。愛知万博（愛・地球博）。
+- Japan: Koizumi's LDP wins the 'postal election' by a landslide; Expo 2005 Aichi.
+- Japón: El PLD de Koizumi arrasa en las «elecciones postales»; Expo 2005 Aichi.
+
+### 2007
+- 表示: くわしくのみ
+- 日本: 郵政民営化で日本郵政グループ発足。
+- Japan: Postal privatization: the Japan Post Group is launched.
+- Japón: Privatización de Correos: nace el grupo Japan Post.
+
 ### 2008
 - 分類: 経済
 - 日本: リーマンショックで輸出が急減し、派遣切りなど雇用不安が広がる。
@@ -1567,6 +1651,18 @@ title_es: Cronología de la historia de Japón
 - World: 2001: the September 11 attacks; 2008: the US investment bank Lehman Brothers collapses, triggering the global financial crisis.
 - Mundo: 2001: atentados del 11 de septiembre; 2008: quiebra el banco de inversión Lehman Brothers y estalla la crisis financiera mundial.
 
+### 2009
+- 表示: くわしくのみ
+- 日本: 総選挙で民主党が大勝し政権交代、鳩山内閣が成立。裁判員制度が始まる。
+- Japan: The Democratic Party wins a landslide and takes power under Hatoyama; the lay-judge system begins.
+- Japón: El Partido Democrático arrasa y gobierna con Hatoyama; empieza el sistema de jueces legos.
+
+### 2010
+- 表示: くわしくのみ
+- 日本: 中国のGDPが日本を抜き世界2位に。探査機「はやぶさ」が地球に帰還。
+- Japan: China's GDP overtakes Japan's to become the world's second largest; the 'Hayabusa' probe returns to Earth.
+- Japón: El PIB de China supera al de Japón y pasa a ser el segundo del mundo; la sonda «Hayabusa» vuelve a la Tierra.
+
 ### 2011
 - 日本: 東日本大震災と福島第一原発事故。
 - Japan: The Great East Japan Earthquake and the Fukushima Daiichi nuclear accident.
@@ -1574,6 +1670,18 @@ title_es: Cronología de la historia de Japón
 - 世界: 2010〜12年　中東・北アフリカで「アラブの春」。
 - World: 2010–12: the Arab Spring in the Middle East and North Africa.
 - Mundo: 2010–12: la Primavera Árabe en Oriente Medio y el norte de África.
+
+### 2012
+- 表示: くわしくのみ
+- 日本: 東京スカイツリー開業。第2次安倍内閣が成立。
+- Japan: Tokyo Skytree opens; the second Abe cabinet takes office.
+- Japón: Abre la Tokyo Skytree; asume el segundo gabinete Abe.
+
+### 2013
+- 表示: くわしくのみ
+- 日本: 富士山が世界遺産、和食が無形文化遺産に。2020年東京オリンピック開催が決まる。
+- Japan: Mt. Fuji becomes a World Heritage Site and washoku Intangible Cultural Heritage; Tokyo wins the 2020 Olympics.
+- Japón: El monte Fuji es Patrimonio Mundial y el washoku Patrimonio Inmaterial; Tokio gana los Juegos de 2020.
 
 ### 2014
 - 分類: 経済
@@ -1583,6 +1691,36 @@ title_es: Cronología de la historia de Japón
 - 世界: 2015年　パリ協定（気候変動）が採択される。
 - World: 2015: the Paris Agreement on climate change is adopted.
 - Mundo: 2015: se adopta el Acuerdo de París sobre el cambio climático.
+
+### 2015
+- 表示: くわしくのみ
+- 日本: 安全保障関連法が成立。北陸新幹線が金沢まで開業。
+- Japan: Security legislation is passed; the Hokuriku Shinkansen reaches Kanazawa.
+- Japón: Se aprueban las leyes de seguridad; el Shinkansen Hokuriku llega a Kanazawa.
+
+### 2016
+- 表示: くわしくのみ
+- 日本: 熊本地震。選挙権が18歳以上に。オバマ大統領が広島を訪問。
+- Japan: The Kumamoto earthquakes; the voting age drops to 18; President Obama visits Hiroshima.
+- Japón: Terremotos de Kumamoto; la edad para votar baja a 18 años; el presidente Obama visita Hiroshima.
+
+### 2017
+- 表示: くわしくのみ
+- 日本: 天皇の退位を認める特例法が成立。
+- Japan: A special law allowing the emperor to abdicate is passed.
+- Japón: Se aprueba una ley especial que permite abdicar al emperador.
+
+### 2018
+- 表示: くわしくのみ
+- 日本: 訪日外国人が3000万人を突破。西日本豪雨。
+- Japan: Foreign visitors top 30 million; deadly floods in western Japan.
+- Japón: Los visitantes extranjeros superan los 30 millones; inundaciones mortales en el oeste de Japón.
+
+### 2019
+- 表示: くわしくのみ
+- 日本: 天皇が退位し、平成が終わる（4月30日）。
+- Japan: The emperor abdicates and the Heisei era ends (30 April).
+- Japón: El emperador abdica y termina la era Heisei (30 de abril).
 
 ## 令和時代 / Reiwa period / Período Reiwa
 期間: 2019〜 / 2019– / 2019–
