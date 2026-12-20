@@ -600,7 +600,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### ベルサイユのばら / The Rose of Versailles / La rosa de Versalles
 - 年: 1972
 - 種類: 映画・テレビ
-- 世界: 1973年 ブルース・リー「燃えよドラゴン」が世界的ヒット / 1973: Bruce Lee's "Enter the Dragon" is a global hit / 1973: «Operación Dragón» de Bruce Lee triunfa en todo el mundo
+- 世界: 1973年 ブルース・リー「燃えよドラゴン」が世界的ヒット。テニスのキング夫人（ビリー・ジーン・キング）が男子の元王者との「男女対決」に勝ち、女子スポーツの地位を高める / 1973: Bruce Lee's "Enter the Dragon" is a global hit; tennis star Billie Jean King beats former men's champion Bobby Riggs in the "Battle of the Sexes," boosting women's sport / 1973: «Operación Dragón» de Bruce Lee triunfa en todo el mundo; la tenista Billie Jean King vence al excampeón Bobby Riggs en la «Batalla de los sexos» e impulsa el deporte femenino
 - 日本語: 池田理代子の少女漫画で、フランス革命を舞台に男装の麗人オスカルを描きました。1974年の宝塚歌劇の舞台化で社会現象となり、「ベルばらブーム」と呼ばれました。
 - English: Ikeda Riyoko's girls' manga about Oscar, a woman raised as a man, set in the French Revolution. Its 1974 Takarazuka Revue stage version turned it into a social phenomenon, the "Berubara boom."
 - Español: Manga para chicas de Ikeda Riyoko sobre Oscar, una mujer criada como hombre, en la Revolución francesa. Su versión de 1974 en la Revista Takarazuka la convirtió en un fenómeno social, el «boom de Berubara».
@@ -614,7 +614,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### コンビニエンスストア / Convenience stores / Las tiendas de conveniencia
 - 年: 1974
 - 種類: 人気商品
-- 世界: 1973年 第一次石油ショック。1974年 テニスのジミー・コナーズがウィンブルドンと全米オープンで優勝 / 1973: the first oil shock; 1974: tennis star Jimmy Connors wins Wimbledon and the US Open / 1973: primera crisis del petróleo; 1974: el tenista Jimmy Connors gana Wimbledon y el Abierto de EE. UU.
+- 世界: 1973年 第一次石油ショック。1974年 テニスのジミー・コナーズがウィンブルドンと全米オープンで優勝、女子はクリス・エバートがウィンブルドン初優勝 / 1973: the first oil shock; 1974: tennis star Jimmy Connors wins Wimbledon and the US Open, and Chris Evert wins her first Wimbledon / 1973: primera crisis del petróleo; 1974: el tenista Jimmy Connors gana Wimbledon y el Abierto de EE. UU., y Chris Evert gana su primer Wimbledon
 - 日本語: 東京・豊洲にセブン-イレブンの日本1号店が開店しました。のちに24時間営業やおにぎり、お弁当で、日本独自の便利なコンビニ文化が育ちました。
 - English: The first Japanese 7-Eleven opened in Toyosu, Tokyo. With round-the-clock opening, onigiri and bento, Japan went on to develop its own uniquely convenient konbini culture.
 - Español: Se abrió en Toyosu (Tokio) el primer 7-Eleven de Japón. Con horario de 24 horas, onigiri y bento, Japón desarrolló su propia y práctica cultura de los «konbini».
