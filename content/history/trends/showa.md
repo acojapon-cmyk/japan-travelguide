@@ -591,7 +591,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 札幌オリンピックの「日の丸飛行隊」 / The "Rising Sun Flying Squad" at the Sapporo Olympics / El «escuadrón volador del sol naciente» en los Juegos de Sapporo
 - 年: 1972
 - 種類: スポーツ
-- 世界: 1972年 ミュンヘン五輪で、アメリカのマーク・スピッツが競泳で7つの金メダル / 1972: at the Munich Olympics, American swimmer Mark Spitz wins seven golds / 1972: en los Juegos de Múnich, el nadador estadounidense Mark Spitz gana siete oros
+- 世界: 1972年 ミュンヘン五輪で、アメリカのマーク・スピッツが競泳で7つの金メダル。1973年 テニスのキング夫人（ビリー・ジーン・キング）が男子の元王者との「男女対決」に勝ち、女子スポーツの地位を高める / 1972: at the Munich Olympics, American swimmer Mark Spitz wins seven golds; 1973: tennis star Billie Jean King beats former men's champion Bobby Riggs in the "Battle of the Sexes," boosting women's sport / 1972: en los Juegos de Múnich, el nadador estadounidense Mark Spitz gana siete oros; 1973: la tenista Billie Jean King vence al excampeón Bobby Riggs en la «Batalla de los sexos» e impulsa el deporte femenino
 - 日本語: アジア初の冬季五輪が札幌で開かれ、スキージャンプ70m級で笠谷幸生・金野昭次・青地清二が金・銀・銅を独占しました。同じ年のミュンヘン五輪では男子バレーボールも金メダルを取りました。
 - English: Asia's first Winter Olympics were held in Sapporo, where Kasaya Yukio, Konno Akitsugu and Aochi Seiji swept gold, silver and bronze in the 70 m ski jump. Later that year Japan's men's volleyball team won gold at the Munich Games.
 - Español: Sapporo acogió los primeros Juegos de Invierno de Asia, donde Kasaya Yukio, Konno Akitsugu y Aochi Seiji coparon oro, plata y bronce en el salto de 70 m. Ese mismo año, el voleibol masculino japonés ganó el oro en Múnich.
@@ -600,7 +600,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### ベルサイユのばら / The Rose of Versailles / La rosa de Versalles
 - 年: 1972
 - 種類: 映画・テレビ
-- 世界: 1973年 ブルース・リー「燃えよドラゴン」が世界的ヒット。テニスのキング夫人（ビリー・ジーン・キング）が男子の元王者との「男女対決」に勝ち、女子スポーツの地位を高める / 1973: Bruce Lee's "Enter the Dragon" is a global hit; tennis star Billie Jean King beats former men's champion Bobby Riggs in the "Battle of the Sexes," boosting women's sport / 1973: «Operación Dragón» de Bruce Lee triunfa en todo el mundo; la tenista Billie Jean King vence al excampeón Bobby Riggs en la «Batalla de los sexos» e impulsa el deporte femenino
+- 世界: 1973年 ブルース・リー「燃えよドラゴン」が世界的ヒット / 1973: Bruce Lee's "Enter the Dragon" is a global hit / 1973: «Operación Dragón» de Bruce Lee triunfa en todo el mundo
 - 日本語: 池田理代子の少女漫画で、フランス革命を舞台に男装の麗人オスカルを描きました。1974年の宝塚歌劇の舞台化で社会現象となり、「ベルばらブーム」と呼ばれました。
 - English: Ikeda Riyoko's girls' manga about Oscar, a woman raised as a man, set in the French Revolution. Its 1974 Takarazuka Revue stage version turned it into a social phenomenon, the "Berubara boom."
 - Español: Manga para chicas de Ikeda Riyoko sobre Oscar, una mujer criada como hombre, en la Revolución francesa. Su versión de 1974 en la Revista Takarazuka la convirtió en un fenómeno social, el «boom de Berubara».
@@ -614,7 +614,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### コンビニエンスストア / Convenience stores / Las tiendas de conveniencia
 - 年: 1974
 - 種類: 人気商品
-- 世界: 1973年 第一次石油ショック。1974年 テニスのジミー・コナーズがウィンブルドンと全米オープンで優勝、女子はクリス・エバートがウィンブルドン初優勝 / 1973: the first oil shock; 1974: tennis star Jimmy Connors wins Wimbledon and the US Open, and Chris Evert wins her first Wimbledon / 1973: primera crisis del petróleo; 1974: el tenista Jimmy Connors gana Wimbledon y el Abierto de EE. UU., y Chris Evert gana su primer Wimbledon
+- 世界: 1973年 第一次石油ショック / 1973: the first oil shock / 1973: primera crisis del petróleo
 - 日本語: 東京・豊洲にセブン-イレブンの日本1号店が開店しました。のちに24時間営業やおにぎり、お弁当で、日本独自の便利なコンビニ文化が育ちました。
 - English: The first Japanese 7-Eleven opened in Toyosu, Tokyo. With round-the-clock opening, onigiri and bento, Japan went on to develop its own uniquely convenient konbini culture.
 - Español: Se abrió en Toyosu (Tokio) el primer 7-Eleven de Japón. Con horario de 24 horas, onigiri y bento, Japón desarrolló su propia y práctica cultura de los «konbini».
@@ -638,7 +638,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 具志堅用高 / Gushiken Yōkō / Gushiken Yōkō
 - 年: 1976
 - 種類: スポーツ
-- 世界: 1974年 アリがフォアマンを破りヘビー級王座に返り咲く「キンシャサの奇跡」 / 1974: Ali beats Foreman to regain the heavyweight title, the "Rumble in the Jungle" / 1974: Ali vence a Foreman y recupera el título de los pesados, el «Rumble in the Jungle»
+- 世界: 1974年 アリがフォアマンを破りヘビー級王座に返り咲く「キンシャサの奇跡」。1976〜1980年 テニスのビョルン・ボルグ（スウェーデン）がウィンブルドン5連覇 / 1974: Ali beats Foreman to regain the heavyweight title, the "Rumble in the Jungle"; 1976–1980: Sweden's Björn Borg wins Wimbledon five years in a row / 1974: Ali vence a Foreman y recupera el título de los pesados, el «Rumble in the Jungle»; 1976–1980: el sueco Björn Borg gana Wimbledon cinco años seguidos
 - 日本語: 沖縄県石川市（今のうるま市）出身のボクサーで、WBA世界ライトフライ級チャンピオンになり、13回連続で防衛しました（世界王座の連続防衛の日本記録）。「カンムリワシ」の愛称と、アフロヘアで親しまれました。
 - English: A boxer from Ishikawa (now Uruma), Okinawa, he won the WBA world light-flyweight title and defended it 13 times in a row, still the Japanese record for consecutive world-title defences. Fans loved his nickname, the "Crested Eagle," and his Afro hairstyle.
 - Español: Boxeador de Ishikawa (hoy Uruma), en Okinawa, ganó el título mundial AMB del peso minimosca y lo defendió 13 veces seguidas, récord japonés de defensas consecutivas de un título mundial. El público adoraba su apodo, «el Águila Coronada», y su peinado afro.
@@ -654,7 +654,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 王貞治の756号ホームラン / Oh Sadaharu's 756th home run / El jonrón 756 de Oh Sadaharu
 - 年: 1977
 - 種類: スポーツ
-- 世界: 1974年 アメリカのハンク・アーロンが715号で、ベーブ・ルースの通算本塁打記録を破る / 1974: Hank Aaron hits his 715th home run, breaking Babe Ruth's career record / 1974: Hank Aaron conecta su jonrón 715 y supera el récord de Babe Ruth
+- 世界: 1974年 アメリカのハンク・アーロンが715号で、ベーブ・ルースの通算本塁打記録を破る。同じ年、テニスのジミー・コナーズがウィンブルドンと全米オープンで優勝、女子はクリス・エバートがウィンブルドン初優勝 / 1974: Hank Aaron hits his 715th home run, breaking Babe Ruth's career record; the same year, Jimmy Connors wins Wimbledon and the US Open, and Chris Evert wins her first Wimbledon / 1974: Hank Aaron conecta su jonrón 715 y supera el récord de Babe Ruth; ese año, Jimmy Connors gana Wimbledon y el Abierto de EE. UU., y Chris Evert gana su primer Wimbledon
 - 日本語: 巨人の王貞治が、ハンク・アーロンの記録を超える通算756本目のホームランを打ちました。この功績で、初めての国民栄誉賞が贈られました。片足で立つ「一本足打法」も子どもたちにまねされました。
 - English: Giants slugger Oh Sadaharu hit his 756th career home run, passing Hank Aaron's record, and received the very first People's Honour Award. Children everywhere copied his one-legged "flamingo" batting stance.
 - Español: Oh Sadaharu, de los Giants, conectó su jonrón 756, superando el récord de Hank Aaron, y recibió el primer Premio de Honor del Pueblo. Los niños imitaban su postura de bateo sobre una pierna, «de flamenco».
@@ -670,7 +670,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### ウォークマン / The Walkman / El Walkman
 - 年: 1979
 - 種類: 発明・技術
-- 世界: 1977年 アメリカでパソコン「Apple II」発売。1976〜1980年 テニスのビョルン・ボルグ（スウェーデン）がウィンブルドン5連覇 / 1977: the Apple II personal computer; 1976–1980: Sweden's Björn Borg wins Wimbledon five years in a row / 1977: sale el ordenador personal Apple II; 1976–1980: el sueco Björn Borg gana Wimbledon cinco años seguidos
+- 世界: 1977年 アメリカでパソコン「Apple II」発売 / 1977: the Apple II personal computer / 1977: sale el ordenador personal Apple II
 - 日本語: ソニーが発売した、ヘッドホンで音楽を聞きながら外を歩ける小さなカセットプレーヤー。音楽を「持ち歩く」という新しい楽しみ方を世界中に広めました。
 - English: Sony's small cassette player let you listen to music on headphones while out and about. It spread the new idea of carrying your music with you all over the world.
 - Español: Este pequeño reproductor de casetes de Sony permitía escuchar música con auriculares mientras se caminaba. Difundió por todo el mundo la nueva idea de llevar la música encima.
@@ -728,7 +728,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 山下泰裕の金メダル / Yamashita Yasuhiro's gold / El oro de Yamashita Yasuhiro
 - 年: 1984
 - 種類: スポーツ
-- 世界: 1984年 同じロサンゼルス五輪で、アメリカのカール・ルイスが陸上4冠。テニスではマルチナ・ナブラチロワがウィンブルドン6連覇（1982〜1987年）の全盛期 / 1984: at the same Los Angeles Games, Carl Lewis wins four athletics golds; in tennis, Martina Navratilova is at her peak, winning Wimbledon six years running (1982–1987) / 1984: en los mismos Juegos de Los Ángeles, Carl Lewis gana cuatro oros; en tenis, Martina Navratilova vive su apogeo y gana Wimbledon seis años seguidos (1982–1987)
+- 世界: 1984年 同じロサンゼルス五輪で、アメリカのカール・ルイスが陸上4冠。テニスではマルチナ・ナブラチロワがウィンブルドン6連覇（1982〜1987年）の全盛期。1985年 西ドイツの17歳ボリス・ベッカーがウィンブルドンで史上最年少優勝 / 1984: at the same Los Angeles Games, Carl Lewis wins four athletics golds; in tennis, Martina Navratilova is at her peak, winning Wimbledon six years running (1982–1987); 1985: 17-year-old Boris Becker of West Germany becomes Wimbledon's youngest men's champion / 1984: en los mismos Juegos de Los Ángeles, Carl Lewis gana cuatro oros; en tenis, Martina Navratilova vive su apogeo y gana Wimbledon seis años seguidos (1982–1987); 1985: el alemán occidental Boris Becker, con 17 años, se convierte en el campeón más joven de Wimbledon
 - 日本語: ロサンゼルス五輪の柔道無差別級で、山下泰裕が試合中に右足を痛めながらも金メダルを取りました。決勝の相手が痛めた足を攻めなかったことも話題になりました。現役中に203連勝を記録し、国民栄誉賞を受けました。
 - English: At the Los Angeles Olympics, Yamashita Yasuhiro won judo's open-weight gold despite injuring his right leg during the event; his opponent in the final famously did not attack the injured leg. Unbeaten in 203 straight bouts, he received the People's Honour Award.
 - Español: En los Juegos de Los Ángeles, Yamashita Yasuhiro ganó el oro de judo en peso libre pese a lesionarse la pierna derecha; su rival en la final no atacó la pierna herida, algo muy comentado. Invicto en 203 combates seguidos, recibió el Premio de Honor del Pueblo.
@@ -736,7 +736,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### ビックリマンシール / Bikkuriman stickers / Pegatinas Bikkuriman
 - 年: 1985
 - 種類: 人気商品
-- 世界: 1985年 チャリティーコンサート「ライブエイド」。西ドイツの17歳ボリス・ベッカーがウィンブルドンで史上最年少優勝 / 1985: the Live Aid concerts; 17-year-old Boris Becker of West Germany becomes Wimbledon's youngest men's champion / 1985: conciertos benéficos Live Aid; el alemán occidental Boris Becker, con 17 años, se convierte en el campeón más joven de Wimbledon
+- 世界: 1985年 チャリティーコンサート「ライブエイド」 / 1985: the Live Aid concerts / 1985: conciertos benéficos Live Aid
 - 日本語: ロッテのチョコレート菓子についてくる「悪魔vs天使」シールを集めるのが子どもたちに大流行。シールだけ取ってお菓子を捨てる子が問題になるほどでした。
 - English: Collecting the "Devils vs. Angels" stickers that came with Lotte's chocolate wafers became a children's craze, so much so that kids throwing away the snacks and keeping only the stickers became a social issue.
 - Español: Coleccionar las pegatinas «Demonios contra Ángeles» que venían con las obleas de chocolate de Lotte se volvió una fiebre infantil, hasta el punto de que tirar el dulce y quedarse solo la pegatina se convirtió en un problema social.
