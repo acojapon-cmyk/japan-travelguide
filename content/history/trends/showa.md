@@ -790,6 +790,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: At the Seoul Olympics, Suzuki Daichi won the 100 m backstroke using the "Vasso" technique of a long underwater kick after the start, and "Vasso" became a buzzword. These were the last Olympics of the Shōwa era.
 - Español: En los Juegos de Seúl, Suzuki Daichi ganó los 100 m espalda con la técnica «Vasso», una larga patada bajo el agua tras la salida, y «Vasso» se puso de moda. Fueron los últimos Juegos de la era Shōwa.
 
+### テトリス / Tetris / Tetris
+- 年: 1988
+- 種類: 人気商品
+- 世界: 1989年 イギリスのティム・バーナーズ＝リーが、のちのウェブ（WWW）のしくみを提案 / 1989: Britain's Tim Berners-Lee proposes what would become the World Wide Web / 1989: el británico Tim Berners-Lee propone lo que sería la World Wide Web
+- 日本語: 1984年にソ連（今のロシア）の科学者アレクセイ・パジトノフが作った、落ちてくるブロックを並べて消すパズルゲーム。日本では1988年にファミコン版とセガのゲームセンター版が出て大流行しました。翌1989年（平成元年）のゲームボーイ版で、世界中に広まりました。
+- English: A puzzle game of fitting and clearing falling blocks, created in 1984 by Soviet scientist Alexey Pajitnov. In Japan it became a craze in 1988 with a Famicom version and Sega's arcade version, and the Game Boy version the following year (1989, the first year of Heisei) spread it worldwide.
+- Español: Juego de rompecabezas en el que se encajan y eliminan bloques que caen, creado en 1984 por el científico soviético Alexéi Pázhitnov. En Japón causó furor en 1988 con la versión para Famicom y la de recreativas de Sega, y la versión de Game Boy del año siguiente (1989, primer año de Heisei) lo extendió por todo el mundo.
+
 ### となりのトトロ / My Neighbor Totoro / Mi vecino Totoro
 - 年: 1988
 - 種類: 映画・テレビ
