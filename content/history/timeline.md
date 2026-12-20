@@ -1359,47 +1359,62 @@ title_es: Cronología de la historia de Japón
 - 日本: 昭和金融恐慌（昭和2年＝1927年）で銀行が次々に休業。世界恐慌の影響で昭和恐慌（昭和5年＝1930年）となり、農村が特に苦しむ。
 - Japan: Banks fail in the Shōwa financial crisis (1927); the Great Depression then brings the Shōwa Depression (1930), hitting farming villages hardest.
 - Japón: Quiebran bancos en la crisis financiera de Shōwa (1927); la Gran Depresión trae la depresión de Shōwa (1930), que golpea sobre todo a las aldeas.
-- 世界: 1929年　ニューヨーク株式市場の大暴落から世界恐慌へ。
-- World: 1929: the Wall Street Crash leads to the Great Depression.
-- Mundo: 1929: el crac de Wall Street desemboca en la Gran Depresión.
+- 世界: 1927年　中国で国民党と共産党が分裂。1929年　ニューヨーク株式市場の大暴落から世界恐慌へ。
+- World: 1927: the Nationalists and Communists split in China; 1929: the New York stock market crash triggers the Great Depression.
+- Mundo: 1927: se rompe la alianza entre nacionalistas y comunistas en China; 1929: el crac de la bolsa de Nueva York desata la Gran Depresión.
 
 ### 1928
 - 表示: くわしくのみ
 - 日本: 初めての男子普通選挙。
 - Japan: First general election under universal male suffrage.
 - Japón: Primeras elecciones con sufragio universal masculino.
+- 世界: 1928年　戦争を放棄するパリ不戦条約。1928年　フレミングがペニシリンを発見。
+- World: 1928: the Kellogg–Briand Pact renounces war; 1928: Fleming discovers penicillin.
+- Mundo: 1928: el Pacto Briand-Kellogg renuncia a la guerra; 1928: Fleming descubre la penicilina.
 
 ### 1931
 - 日本: 満州事変。昭和12年（1937年）に日中戦争が始まる。
 - Japan: The Manchurian Incident; full-scale war with China begins in 1937.
 - Japón: El incidente de Manchuria; en 1937 comienza la guerra a gran escala con China.
-- 世界: 1929年　世界恐慌。1939年　第二次世界大戦が始まる。
-- World: 1929: the Great Depression; 1939: World War II begins.
-- Mundo: 1929: la Gran Depresión; 1939: comienza la Segunda Guerra Mundial.
+- 世界: 1933年　ドイツでヒトラーが政権を握る。1939年　第二次世界大戦が始まる。
+- World: 1933: Hitler takes power in Germany; 1939: World War II begins.
+- Mundo: 1933: Hitler llega al poder en Alemania; 1939: comienza la Segunda Guerra Mundial.
 
 ### 1932
 - 表示: くわしくのみ
 - 日本: 「満州国」建国。五・一五事件で政党内閣が終わる。
 - Japan: "Manchukuo" set up; May 15 Incident ends party cabinets.
 - Japón: Se crea el «Manchukuo»; el incidente del 15 de mayo acaba con los gabinetes de partido.
+- 世界: 1932年　サウジアラビア王国が成立。
+- World: 1932: the Kingdom of Saudi Arabia is founded.
+- Mundo: 1932: se funda el Reino de Arabia Saudí.
 
 ### 1933
 - 表示: くわしくのみ
 - 日本: 国際連盟を脱退。
 - Japan: Japan leaves the League of Nations.
 - Japón: Japón abandona la Sociedad de Naciones.
+- 世界: 1933年　アメリカでフランクリン・ルーズベルトがニューディール政策を始める。
+- World: 1933: Franklin Roosevelt launches the New Deal in the US.
+- Mundo: 1933: Franklin Roosevelt pone en marcha el New Deal en EE. UU..
 
 ### 1936
 - 表示: くわしくのみ
 - 日本: 二・二六事件。
 - Japan: February 26 Incident.
 - Japón: Incidente del 26 de febrero.
+- 世界: 1935年　イタリアがエチオピアに侵攻。1936年　スペイン内戦が始まる。
+- World: 1935: Italy invades Ethiopia; 1936: the Spanish Civil War begins.
+- Mundo: 1935: Italia invade Etiopía; 1936: comienza la Guerra Civil española.
 
 ### 1937
 - 表示: くわしくのみ
 - 日本: 盧溝橋事件から日中戦争へ。
 - Japan: Marco Polo Bridge clash leads to war with China.
 - Japón: El choque del puente de Marco Polo lleva a la guerra con China.
+- 世界: 1937年　スペイン内戦でゲルニカが爆撃される。
+- World: 1937: Guernica is bombed in the Spanish Civil War.
+- Mundo: 1937: bombardeo de Guernica en la Guerra Civil española.
 
 ### 1938
 - 表示: くわしくのみ
@@ -1407,26 +1422,35 @@ title_es: Cronología de la historia de Japón
 - 日本: 国家総動員法。
 - Japan: National Mobilization Law.
 - Japón: Ley de Movilización Nacional.
+- 世界: 1938年　メキシコが石油を国有化。1938年　ドイツがオーストリアを併合。ミュンヘン会談。
+- World: 1938: Mexico nationalizes its oil industry; 1938: Germany annexes Austria; the Munich Agreement.
+- Mundo: 1938: México nacionaliza el petróleo; 1938: Alemania se anexiona Austria; Acuerdos de Múnich.
 
 ### 1940
 - 表示: くわしくのみ
 - 日本: 日独伊三国同盟。大政翼賛会。
 - Japan: Tripartite Pact; Imperial Rule Assistance Association.
 - Japón: Pacto Tripartito; Asociación de Apoyo al Gobierno Imperial.
+- 世界: 1939年　スペイン内戦が終わる。1940年　ドイツ軍がパリを占領。
+- World: 1939: the Spanish Civil War ends; 1940: German troops occupy Paris.
+- Mundo: 1939: termina la Guerra Civil española; 1940: las tropas alemanas ocupan París.
 
 ### 1941〜1945
 - 日本: 太平洋戦争。昭和20年（1945年）に沖縄戦、広島（8月6日）・長崎（8月9日）に原爆が投下され、8月15日に終戦。
 - Japan: The Pacific War; in 1945 come the Battle of Okinawa and the atomic bombings of Hiroshima (6 Aug) and Nagasaki (9 Aug), and the war ends on 15 August.
 - Japón: La guerra del Pacífico; en 1945 llegan la batalla de Okinawa y las bombas atómicas sobre Hiroshima (6 de agosto) y Nagasaki (9 de agosto), y la guerra termina el 15 de agosto.
-- 世界: 1945年　ドイツが降伏。国際連合が発足。
-- World: 1945: Germany surrenders; the United Nations is founded.
-- Mundo: 1945: Alemania se rinde; se funda la ONU.
+- 世界: 1941年　ドイツがソ連に侵攻。1945年　ドイツが降伏。
+- World: 1941: Germany invades the Soviet Union; 1945: Germany surrenders.
+- Mundo: 1941: Alemania invade la Unión Soviética; 1945: Alemania se rinde.
 
 ### 1942
 - 表示: くわしくのみ
 - 日本: ミッドウェー海戦で大敗。
 - Japan: Heavy defeat at the Battle of Midway.
 - Japón: Gran derrota en la batalla de Midway.
+- 世界: 1942〜43年　スターリングラードの戦い。
+- World: 1942–43: the Battle of Stalingrad.
+- Mundo: 1942–43: batalla de Stalingrado.
 
 ### 1944
 - 表示: くわしくのみ
@@ -1434,35 +1458,44 @@ title_es: Cronología de la historia de Japón
 - 日本: サイパン陥落。本土空襲と学童疎開。
 - Japan: Saipan falls; air raids and evacuation of schoolchildren.
 - Japón: Cae Saipán; bombardeos y evacuación de escolares.
+- 世界: 1944年　連合軍がノルマンディーに上陸。1944年　戦後の通貨のしくみを決めるブレトン・ウッズ会議。
+- World: 1944: the Allies land in Normandy; 1944: the Bretton Woods Conference sets up the postwar monetary system.
+- Mundo: 1944: desembarco aliado en Normandía; 1944: la Conferencia de Bretton Woods crea el sistema monetario de posguerra.
 
 ### 1945
 - 表示: くわしくのみ
 - 日本: 東京大空襲（3月10日）。GHQの占領が始まる。
 - Japan: Great Tokyo Air Raid (10 March); Allied occupation begins.
 - Japón: Gran bombardeo de Tokio (10 de marzo); empieza la ocupación aliada.
+- 世界: 1945年　ヤルタ会談。1945年　アラブ連盟が発足。
+- World: 1945: the Yalta Conference; 1945: the Arab League is founded.
+- Mundo: 1945: Conferencia de Yalta; 1945: se funda la Liga Árabe.
 
 ### 1946
 - 日本: 日本国憲法が公布される（昭和22年＝1947年施行）。昭和26年（1951年）にサンフランシスコ平和条約。
 - Japan: The postwar Constitution is promulgated (in force 1947); the San Francisco Peace Treaty is signed in 1951.
 - Japón: Se promulga la Constitución de posguerra (vigente en 1947); en 1951 se firma el Tratado de Paz de San Francisco.
-- 世界: 1949年　中華人民共和国が成立。1950年　朝鮮戦争。
-- World: 1949: the People's Republic of China is founded; 1950: the Korean War.
-- Mundo: 1949: se funda la República Popular China; 1950: la guerra de Corea.
+- 世界: 1946年　フィリピンがアメリカから独立。1946年　チャーチルの「鉄のカーテン」演説。冷戦が始まる。
+- World: 1946: the Philippines becomes independent from the US; 1946: Churchill's "Iron Curtain" speech; the Cold War begins.
+- Mundo: 1946: Filipinas se independiza de EE. UU.; 1946: discurso del «telón de acero» de Churchill; comienza la Guerra Fría.
 
 ### 1947
 - 分類: 経済
 - 日本: 農地改革で多くの小作農が自分の土地を持つ。財閥解体も進む。
 - Japan: Land reform makes many tenant farmers landowners; the zaibatsu conglomerates are broken up.
 - Japón: La reforma agraria convierte a muchos arrendatarios en propietarios; se disuelven los conglomerados zaibatsu.
-- 世界: 1947年　アメリカがヨーロッパ復興のマーシャル・プランを発表。
-- World: 1947: the US announces the Marshall Plan for European recovery.
-- Mundo: 1947: EE. UU. anuncia el Plan Marshall para la reconstrucción de Europa.
+- 世界: 1947年　アメリカがヨーロッパ復興のマーシャル・プランを発表。1947年　インドとパキスタンが独立。
+- World: 1947: the US announces the Marshall Plan to rebuild Europe; 1947: India and Pakistan become independent.
+- Mundo: 1947: EE. UU. anuncia el Plan Marshall para reconstruir Europa; 1947: India y Pakistán se independizan.
 
 ### 1949
 - 表示: くわしくのみ
 - 日本: 湯川秀樹が日本人初のノーベル賞。
 - Japan: Yukawa Hideki, Japan's first Nobel laureate.
 - Japón: Yukawa Hideki, primer Nobel japonés.
+- 世界: 1948年　イスラエルが建国。1949年　北大西洋条約機構（NATO）が発足。中華人民共和国が成立。
+- World: 1948: the State of Israel is founded; 1949: NATO is founded; the People's Republic of China is proclaimed.
+- Mundo: 1948: se funda el Estado de Israel; 1949: se funda la OTAN; se proclama la República Popular China.
 
 ### 1950
 - 表示: くわしくのみ
@@ -1470,71 +1503,98 @@ title_es: Cronología de la historia de Japón
 - 日本: 朝鮮戦争の特需。警察予備隊。
 - Japan: Korean War procurement boom; National Police Reserve.
 - Japón: Auge por la guerra de Corea; Reserva Nacional de Policía.
+- 世界: 1950〜53年　朝鮮戦争。
+- World: 1950–53: the Korean War.
+- Mundo: 1950–53: guerra de Corea.
 
 ### 1951
 - 表示: くわしくのみ
 - 日本: サンフランシスコ平和条約・日米安保条約（昭和27年＝1952年に独立）。
 - Japan: San Francisco Peace Treaty and US–Japan Security Treaty (independence 1952).
 - Japón: Tratado de San Francisco y Tratado de Seguridad (independencia en 1952).
+- 世界: 1951年　今のEUのもとになるヨーロッパ石炭鉄鋼共同体の条約。
+- World: 1951: the treaty creating the European Coal and Steel Community, forerunner of the EU.
+- Mundo: 1951: tratado de la Comunidad Europea del Carbón y del Acero, precursora de la UE.
 
 ### 1953
 - 表示: くわしくのみ
 - 日本: テレビ放送が始まる。奄美群島が復帰。
 - Japan: TV broadcasting begins; Amami Islands returned.
 - Japón: Empieza la televisión; vuelven las islas Amami.
+- 世界: 1953年　ソ連のスターリンが死去。朝鮮戦争が休戦。
+- World: 1953: Stalin dies; an armistice ends the fighting in Korea.
+- Mundo: 1953: muere Stalin; un armisticio pone fin a los combates en Corea.
 
 ### 1954
 - 表示: くわしくのみ
 - 日本: 自衛隊が発足。映画『ゴジラ』。
 - Japan: Self-Defense Forces created; Godzilla released.
 - Japón: Nacen las Fuerzas de Autodefensa; se estrena Godzilla.
+- 世界: 1954年　ジュネーブ協定でインドシナ戦争が終わる。
+- World: 1954: the Geneva Accords end the Indochina War.
+- Mundo: 1954: los Acuerdos de Ginebra ponen fin a la guerra de Indochina.
 
 ### 1955〜1973
 - 分類: 経済
 - 日本: 高度経済成長。昭和31年（1956年）の経済白書は「もはや戦後ではない」と書いた。昭和35年（1960年）に所得倍増計画、昭和43年（1968年）にGNP（国民総生産）が資本主義国で世界2位に。テレビ・洗濯機・冷蔵庫（三種の神器）が家庭に広まる。
 - Japan: Rapid economic growth: a 1956 white paper declared 'the postwar period is over'; the 1960 Income Doubling Plan followed, and in 1968 Japan's GNP became the second largest in the capitalist world. TVs, washing machines and refrigerators (the 'three sacred treasures') spread into homes.
 - Japón: El alto crecimiento económico: un libro blanco de 1956 declaró «la posguerra ha terminado»; en 1960 llegó el Plan de Duplicación de la Renta, y en 1968 el PNB de Japón fue el segundo del mundo capitalista. Televisores, lavadoras y neveras (los «tres tesoros sagrados») llegan a los hogares.
-- 世界: 1957年　ソ連が人工衛星スプートニクを打ち上げる。1960年　アフリカで17か国が独立（アフリカの年）。
-- World: 1957: the Soviet Union launches Sputnik; 1960: 17 African countries gain independence ("Year of Africa").
-- Mundo: 1957: la URSS lanza el Sputnik; 1960: 17 países africanos se independizan («Año de África»).
+- 世界: 1959年　キューバ革命。1960年　アフリカで17か国が独立（アフリカの年）。
+- World: 1959: the Cuban Revolution; 1960: 17 African countries gain independence (the "Year of Africa").
+- Mundo: 1959: Revolución cubana; 1960: 17 países africanos se independizan (el «Año de África»).
 
 ### 1955
 - 表示: くわしくのみ
 - 日本: 自由民主党の結成（55年体制）。
 - Japan: The LDP is formed (the "1955 system").
 - Japón: Se forma el PLD (el «sistema de 1955»).
+- 世界: 1955年　インドネシアでアジア・アフリカ会議（バンドン会議）。1955年　ソ連と東欧がワルシャワ条約機構をつくる。
+- World: 1955: the Asian–African Conference in Bandung, Indonesia; 1955: the Soviet Union and Eastern Europe form the Warsaw Pact.
+- Mundo: 1955: Conferencia Afroasiática de Bandung (Indonesia); 1955: la Unión Soviética y Europa del Este forman el Pacto de Varsovia.
 
 ### 1956
 - 表示: くわしくのみ
 - 日本: 日ソ共同宣言。国際連合に加盟。
 - Japan: Soviet–Japanese Joint Declaration; Japan joins the UN.
 - Japón: Declaración conjunta con la URSS; Japón entra en la ONU.
+- 世界: 1956年　ハンガリー動乱。スエズ動乱。
+- World: 1956: the Hungarian uprising; the Suez Crisis.
+- Mundo: 1956: levantamiento húngaro; crisis de Suez.
 
 ### 1958
 - 表示: くわしくのみ
 - 日本: 東京タワー完成。チキンラーメン発売。
 - Japan: Tokyo Tower completed; Chicken Ramen launched.
 - Japón: Se termina la Torre de Tokio; sale el Chicken Ramen.
+- 世界: 1958年　ヨーロッパ経済共同体（EEC）が発足。1958年　中国で大躍進政策。
+- World: 1958: the European Economic Community (EEC) begins; 1958: the Great Leap Forward in China.
+- Mundo: 1958: comienza la Comunidad Económica Europea (CEE); 1958: el Gran Salto Adelante en China.
 
 ### 1960
 - 表示: くわしくのみ
 - 日本: 安保闘争。所得倍増計画。
 - Japan: Anpo protests; income-doubling plan.
 - Japón: Protestas Anpo; plan de duplicación de ingresos.
+- 世界: 1960年　石油輸出国機構（OPEC）が発足。1961年　東ドイツがベルリンの壁を築く。
+- World: 1960: OPEC is founded; 1961: East Germany builds the Berlin Wall.
+- Mundo: 1960: se funda la OPEP; 1961: Alemania Oriental levanta el Muro de Berlín.
 
 ### 1964
 - 日本: 東海道新幹線が開業。高度経済成長の時代。
 - Japan: The Tōkaidō Shinkansen opens, in an era of rapid economic growth.
 - Japón: Se inaugura el Tōkaidō Shinkansen, en una era de rápido crecimiento económico.
-- 世界: 1962年　キューバ危機。1969年　アポロ11号が月面着陸。
-- World: 1962: the Cuban Missile Crisis; 1969: Apollo 11 lands on the Moon.
-- Mundo: 1962: crisis de los misiles de Cuba; 1969: el Apolo 11 llega a la Luna.
+- 世界: 1962年　キューバ危機。1963年　アメリカのケネディ大統領が暗殺される。
+- World: 1962: the Cuban Missile Crisis; 1963: US President Kennedy is assassinated.
+- Mundo: 1962: crisis de los misiles en Cuba; 1963: es asesinado el presidente Kennedy de EE. UU..
 
 ### 1965
 - 表示: くわしくのみ
 - 日本: 日韓基本条約。
 - Japan: Treaty on Basic Relations with South Korea.
 - Japón: Tratado de Relaciones Básicas con Corea del Sur.
+- 世界: 1964年　アメリカで公民権法。1965年　アメリカがベトナム戦争に本格介入。
+- World: 1964: the Civil Rights Act in the US; 1965: the US escalates the Vietnam War.
+- Mundo: 1964: Ley de Derechos Civiles en EE. UU.; 1965: EE. UU. intensifica su intervención en la guerra de Vietnam.
 
 ### 1967
 - 表示: くわしくのみ
@@ -1542,47 +1602,62 @@ title_es: Cronología de la historia de Japón
 - 日本: 公害対策基本法。四大公害裁判が進む。
 - Japan: Pollution control law; the four big pollution lawsuits.
 - Japón: Ley contra la contaminación; los cuatro grandes juicios por contaminación.
+- 世界: 1967年　第三次中東戦争。1967年　東南アジア諸国連合（ASEAN）が発足。
+- World: 1967: the Six-Day War in the Middle East; 1967: ASEAN is founded.
+- Mundo: 1967: guerra de los Seis Días en Oriente Medio; 1967: se funda la ASEAN.
 
 ### 1968
 - 表示: くわしくのみ
 - 日本: 小笠原諸島が復帰。川端康成がノーベル文学賞。
 - Japan: Ogasawara Islands returned; Kawabata wins the Nobel Prize.
 - Japón: Vuelven las islas Ogasawara; Kawabata gana el Nobel.
+- 世界: 1968年　チェコスロバキアで「プラハの春」。1968年　アメリカでキング牧師が暗殺される。
+- World: 1968: the Prague Spring in Czechoslovakia; 1968: Martin Luther King Jr. is assassinated in the US.
+- Mundo: 1968: la Primavera de Praga en Checoslovaquia; 1968: es asesinado Martin Luther King en EE. UU..
 
 ### 1970
 - 日本: 昭和47年（1972年）に沖縄が日本に返還される。
 - Japan: Okinawa is returned to Japan in 1972.
 - Japón: Okinawa vuelve a Japón en 1972.
-- 世界: 1973年　石油危機。1975年　ベトナム戦争が終わる。
-- World: 1973: the oil crisis; 1975: the Vietnam War ends.
-- Mundo: 1973: crisis del petróleo; 1975: termina la guerra de Vietnam.
+- 世界: 1971年　中華人民共和国が国連の代表権を得る。1975年　ベトナム戦争が終わる。
+- World: 1971: the People's Republic of China takes China's seat at the UN; 1975: the Vietnam War ends.
+- Mundo: 1971: la República Popular China ocupa el puesto de China en la ONU; 1975: termina la guerra de Vietnam.
 
 ### 1972
 - 表示: くわしくのみ
 - 日本: 札幌冬季五輪。沖縄返還。日中国交正常化。
 - Japan: Sapporo Winter Olympics; Okinawa returned; ties with China.
 - Japón: Juegos de Invierno de Sapporo; devolución de Okinawa; relaciones con China.
+- 世界: 1972年　ストックホルムで国連人間環境会議。1972年　米ソが戦略兵器制限条約（SALT I）。
+- World: 1972: the UN Conference on the Human Environment in Stockholm; 1972: the US and USSR sign the SALT I arms treaty.
+- Mundo: 1972: Conferencia de la ONU sobre el Medio Humano en Estocolmo; 1972: EE. UU. y la URSS firman el tratado SALT I.
 
 ### 1973
 - 分類: 経済
 - 日本: 石油危機（オイルショック）で物価が急上昇し、トイレットペーパーの買い占め騒ぎも起きる。高度成長が終わる。
 - Japan: The oil crisis sends prices soaring, with panic buying of toilet paper; the era of rapid growth ends.
 - Japón: La crisis del petróleo dispara los precios, con compras de pánico de papel higiénico; termina el rápido crecimiento.
-- 世界: 1971年　ニクソン・ショック（ドルと金の交換停止）。
-- World: 1971: the Nixon shock ends the dollar's convertibility into gold.
-- Mundo: 1971: el «shock de Nixon» pone fin a la convertibilidad del dólar en oro.
+- 世界: 1971年　ニクソン・ショック（ドルと金の交換停止）。1973年　チリで軍事クーデター。
+- World: 1971: the Nixon Shock (the dollar is taken off gold); 1973: a military coup in Chile.
+- Mundo: 1971: el «choque Nixon» (fin de la convertibilidad del dólar en oro); 1973: golpe militar en Chile.
 
 ### 1976
 - 表示: くわしくのみ
 - 日本: ロッキード事件。
 - Japan: Lockheed scandal.
 - Japón: Escándalo Lockheed.
+- 世界: 1976年　中国の毛沢東が死去。ベトナムが統一。
+- World: 1976: Mao Zedong dies in China; Vietnam is reunified.
+- Mundo: 1976: muere Mao Zedong en China; Vietnam se reunifica.
 
 ### 1978
 - 表示: くわしくのみ
 - 日本: 日中平和友好条約。
 - Japan: Treaty of Peace and Friendship with China.
 - Japón: Tratado de Paz y Amistad con China.
+- 世界: 1978年　中国が改革開放政策へ。1979年　イラン革命。ソ連がアフガニスタンに侵攻。
+- World: 1978: China begins its reform and opening-up policy; 1979: the Iranian Revolution; the Soviet Union invades Afghanistan.
+- Mundo: 1978: China inicia la política de reforma y apertura; 1979: Revolución iraní; la Unión Soviética invade Afganistán.
 
 ### 1983
 - 表示: くわしくのみ
@@ -1590,6 +1665,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 東京ディズニーランド開園。ファミコン発売。
 - Japan: Tokyo Disneyland opens; Famicom launched.
 - Japón: Abre Tokyo Disneyland; sale la Famicom.
+- 世界: 1980年　ポーランドで自主管理労組「連帯」。1982年　フォークランド紛争。
+- World: 1980: the Solidarity trade union in Poland; 1982: the Falklands War.
+- Mundo: 1980: el sindicato Solidaridad en Polonia; 1982: guerra de las Malvinas.
 
 ### 1985
 - 表示: くわしくのみ
@@ -1597,6 +1675,9 @@ title_es: Cronología de la historia de Japón
 - 日本: プラザ合意で円高が進む。
 - Japan: Plaza Accord; the yen soars.
 - Japón: Acuerdo Plaza; el yen se dispara.
+- 世界: 1985年　ソ連でゴルバチョフが指導者になり、ペレストロイカ（改革）へ。
+- World: 1985: Gorbachev becomes Soviet leader and starts perestroika (reform).
+- Mundo: 1985: Gorbachov llega al poder en la URSS e inicia la perestroika.
 
 ### 1986〜1991
 - 分類: 経済
@@ -1612,18 +1693,27 @@ title_es: Cronología de la historia de Japón
 - 日本: 国鉄が分割・民営化されJRに。
 - Japan: Japanese National Railways privatized as JR.
 - Japón: Los Ferrocarriles Nacionales se privatizan como JR.
+- 世界: 1987年　米ソが中距離核戦力（INF）全廃条約。
+- World: 1987: the US and USSR sign the INF Treaty to scrap intermediate-range nuclear missiles.
+- Mundo: 1987: EE. UU. y la URSS firman el Tratado INF para eliminar los misiles nucleares de alcance intermedio.
 
 ### 1988
 - 表示: くわしくのみ
 - 日本: 青函トンネルと瀬戸大橋が開通。
 - Japan: Seikan Tunnel and Great Seto Bridge open.
 - Japón: Abren el túnel Seikan y el Gran Puente de Seto.
+- 世界: 1988年　イラン・イラク戦争が停戦。ソ連軍がアフガニスタンから撤退を始める。
+- World: 1988: a ceasefire ends the Iran–Iraq War; Soviet troops begin leaving Afghanistan.
+- Mundo: 1988: alto el fuego en la guerra Irán-Irak; las tropas soviéticas empiezan a salir de Afganistán.
 
 ### 1989
 - 表示: くわしくのみ
 - 日本: 昭和天皇が亡くなり、平成へ（1月7日）。
 - Japan: Emperor Shōwa dies; the Heisei era begins (7 January).
 - Japón: Muere el emperador Shōwa; empieza la era Heisei (7 de enero).
+- 世界: 1989年　中国で天安門事件。1989年　米ソ首脳のマルタ会談で冷戦の終わりを宣言。
+- World: 1989: the Tiananmen Square crackdown in China; 1989: US and Soviet leaders declare the end of the Cold War at the Malta Summit.
+- Mundo: 1989: represión de la plaza de Tiananmén en China; 1989: los líderes de EE. UU. y la URSS declaran el fin de la Guerra Fría en la cumbre de Malta.
 
 ## 平成時代 / Heisei period / Período Heisei
 期間: 1989〜2019 / 1989–2019 / 1989–2019
