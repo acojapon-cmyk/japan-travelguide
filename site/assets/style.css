@@ -292,4 +292,4 @@ table.trtl .evlinks{margin:6px 0 0;font-size:.8rem}
 .trsum p{margin:.15em 0}.trsum .l-en,.trsum .l-es{color:#555;font-size:.88em;padding-left:6px}.trsum .l-en{border-left:3px solid var(--en)}.trsum .l-es{border-left:3px solid var(--es)}
 .trsum.trnote{border:1px solid #ddd;border-radius:8px;margin:0 0 12px}
 @media (max-width:600px){table.trtl{font-size:.82rem}table.trtl th.y,table.trtl thead th:first-child{width:4.3em}table.trtl th,table.trtl td{padding:6px 5px}}
-table.trtl th.y .wa{white-space:normal;word-break:break-all}
+table.trtl th.y .wa{white-space:normal}
