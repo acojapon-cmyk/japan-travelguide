@@ -614,7 +614,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### コンビニエンスストア / Convenience stores / Las tiendas de conveniencia
 - 年: 1974
 - 種類: 人気商品
-- 世界: 1973年 第一次石油ショック / 1973: the first oil shock / 1973: primera crisis del petróleo
+- 世界: 1973年 第一次石油ショック。1974年 テニスのジミー・コナーズがウィンブルドンと全米オープンで優勝 / 1973: the first oil shock; 1974: tennis star Jimmy Connors wins Wimbledon and the US Open / 1973: primera crisis del petróleo; 1974: el tenista Jimmy Connors gana Wimbledon y el Abierto de EE. UU.
 - 日本語: 東京・豊洲にセブン-イレブンの日本1号店が開店しました。のちに24時間営業やおにぎり、お弁当で、日本独自の便利なコンビニ文化が育ちました。
 - English: The first Japanese 7-Eleven opened in Toyosu, Tokyo. With round-the-clock opening, onigiri and bento, Japan went on to develop its own uniquely convenient konbini culture.
 - Español: Se abrió en Toyosu (Tokio) el primer 7-Eleven de Japón. Con horario de 24 horas, onigiri y bento, Japón desarrolló su propia y práctica cultura de los «konbini».
@@ -670,7 +670,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### ウォークマン / The Walkman / El Walkman
 - 年: 1979
 - 種類: 発明・技術
-- 世界: 1977年 アメリカでパソコン「Apple II」発売 / 1977: the Apple II personal computer / 1977: sale el ordenador personal Apple II
+- 世界: 1977年 アメリカでパソコン「Apple II」発売。1976〜1980年 テニスのビョルン・ボルグ（スウェーデン）がウィンブルドン5連覇 / 1977: the Apple II personal computer; 1976–1980: Sweden's Björn Borg wins Wimbledon five years in a row / 1977: sale el ordenador personal Apple II; 1976–1980: el sueco Björn Borg gana Wimbledon cinco años seguidos
 - 日本語: ソニーが発売した、ヘッドホンで音楽を聞きながら外を歩ける小さなカセットプレーヤー。音楽を「持ち歩く」という新しい楽しみ方を世界中に広めました。
 - English: Sony's small cassette player let you listen to music on headphones while out and about. It spread the new idea of carrying your music with you all over the world.
 - Español: Este pequeño reproductor de casetes de Sony permitía escuchar música con auriculares mientras se caminaba. Difundió por todo el mundo la nueva idea de llevar la música encima.
@@ -695,7 +695,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 千代の富士ブーム / The Chiyonofuji boom / El fenómeno Chiyonofuji
 - 年: 1981
 - 種類: スポーツ
-- 世界: 1982年 サッカーW杯スペイン大会でイタリアが優勝 / 1982: Italy wins the football World Cup in Spain / 1982: Italia gana el Mundial de fútbol de España
+- 世界: 1980年 ウィンブルドン決勝でボルグとジョン・マッケンローが歴史的な名勝負。1981年 マッケンローがボルグを破り初優勝 / 1980: Borg and John McEnroe play a legendary Wimbledon final; 1981: McEnroe beats Borg for his first Wimbledon title / 1980: Borg y John McEnroe juegan una final legendaria en Wimbledon; 1981: McEnroe vence a Borg y gana su primer Wimbledon
 - 日本語: 筋肉質の体で大きな力士を投げる千代の富士が横綱になり、「ウルフ」の愛称で大人気になりました。のちに通算1045勝（当時最多）をあげ、力士として初めて国民栄誉賞を受けました。
 - English: Muscular Chiyonofuji, who threw much bigger wrestlers, became a yokozuna and a huge star nicknamed "the Wolf." He went on to win a then-record 1,045 bouts and became the first sumo wrestler to receive the People's Honour Award.
 - Español: El musculoso Chiyonofuji, que derribaba a luchadores mucho más grandes, llegó a yokozuna y se volvió una gran estrella apodada «el Lobo». Logró un récord entonces de 1.045 victorias y fue el primer luchador de sumo en recibir el Premio de Honor del Pueblo.
@@ -728,7 +728,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 山下泰裕の金メダル / Yamashita Yasuhiro's gold / El oro de Yamashita Yasuhiro
 - 年: 1984
 - 種類: スポーツ
-- 世界: 1984年 同じロサンゼルス五輪で、アメリカのカール・ルイスが陸上4冠 / 1984: at the same Los Angeles Games, Carl Lewis wins four athletics golds / 1984: en los mismos Juegos de Los Ángeles, Carl Lewis gana cuatro oros en atletismo
+- 世界: 1984年 同じロサンゼルス五輪で、アメリカのカール・ルイスが陸上4冠。テニスではマルチナ・ナブラチロワがウィンブルドン6連覇（1982〜1987年）の全盛期 / 1984: at the same Los Angeles Games, Carl Lewis wins four athletics golds; in tennis, Martina Navratilova is at her peak, winning Wimbledon six years running (1982–1987) / 1984: en los mismos Juegos de Los Ángeles, Carl Lewis gana cuatro oros; en tenis, Martina Navratilova vive su apogeo y gana Wimbledon seis años seguidos (1982–1987)
 - 日本語: ロサンゼルス五輪の柔道無差別級で、山下泰裕が試合中に右足を痛めながらも金メダルを取りました。決勝の相手が痛めた足を攻めなかったことも話題になりました。現役中に203連勝を記録し、国民栄誉賞を受けました。
 - English: At the Los Angeles Olympics, Yamashita Yasuhiro won judo's open-weight gold despite injuring his right leg during the event; his opponent in the final famously did not attack the injured leg. Unbeaten in 203 straight bouts, he received the People's Honour Award.
 - Español: En los Juegos de Los Ángeles, Yamashita Yasuhiro ganó el oro de judo en peso libre pese a lesionarse la pierna derecha; su rival en la final no atacó la pierna herida, algo muy comentado. Invicto en 203 combates seguidos, recibió el Premio de Honor del Pueblo.
@@ -736,7 +736,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### ビックリマンシール / Bikkuriman stickers / Pegatinas Bikkuriman
 - 年: 1985
 - 種類: 人気商品
-- 世界: 1985年 チャリティーコンサート「ライブエイド」 / 1985: the Live Aid concerts / 1985: conciertos benéficos Live Aid
+- 世界: 1985年 チャリティーコンサート「ライブエイド」。西ドイツの17歳ボリス・ベッカーがウィンブルドンで史上最年少優勝 / 1985: the Live Aid concerts; 17-year-old Boris Becker of West Germany becomes Wimbledon's youngest men's champion / 1985: conciertos benéficos Live Aid; el alemán occidental Boris Becker, con 17 años, se convierte en el campeón más joven de Wimbledon
 - 日本語: ロッテのチョコレート菓子についてくる「悪魔vs天使」シールを集めるのが子どもたちに大流行。シールだけ取ってお菓子を捨てる子が問題になるほどでした。
 - English: Collecting the "Devils vs. Angels" stickers that came with Lotte's chocolate wafers became a children's craze, so much so that kids throwing away the snacks and keeping only the stickers became a social issue.
 - Español: Coleccionar las pegatinas «Demonios contra Ángeles» que venían con las obleas de chocolate de Lotte se volvió una fiebre infantil, hasta el punto de que tirar el dulce y quedarse solo la pegatina se convirtió en un problema social.
@@ -785,7 +785,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 鈴木大地のバサロ泳法 / Suzuki Daichi's "Vasso" start / La salida «Vasso» de Suzuki Daichi
 - 年: 1988
 - 種類: スポーツ
-- 世界: 1988年 同じソウル五輪で、陸上100mのベン・ジョンソンがドーピングで金メダルをはく奪される / 1988: at the same Seoul Games, sprinter Ben Johnson is stripped of his 100 m gold for doping / 1988: en los mismos Juegos de Seúl, a Ben Johnson le retiran el oro de los 100 m por dopaje
+- 世界: 1988年 同じソウル五輪で、陸上100mのベン・ジョンソンがドーピングで金メダルをはく奪される。テニスではシュテフィ・グラフが4大大会全制覇と五輪金の「ゴールデンスラム」 / 1988: at the same Seoul Games, sprinter Ben Johnson is stripped of his 100 m gold for doping; in tennis, Steffi Graf wins all four Grand Slams plus Olympic gold, the "Golden Slam" / 1988: en los mismos Juegos de Seúl, a Ben Johnson le retiran el oro de los 100 m por dopaje; en tenis, Steffi Graf gana los cuatro Grand Slam y el oro olímpico, el «Golden Slam»
 - 日本語: ソウル五輪の100m背泳ぎで、鈴木大地がスタート後に水中を長くけって進む「バサロ泳法」で金メダルを取り、「バサロ」が流行語になりました。昭和最後のオリンピックでした。
 - English: At the Seoul Olympics, Suzuki Daichi won the 100 m backstroke using the "Vasso" technique of a long underwater kick after the start, and "Vasso" became a buzzword. These were the last Olympics of the Shōwa era.
 - Español: En los Juegos de Seúl, Suzuki Daichi ganó los 100 m espalda con la técnica «Vasso», una larga patada bajo el agua tras la salida, y «Vasso» se puso de moda. Fueron los últimos Juegos de la era Shōwa.
