@@ -3,9 +3,9 @@ era: 昭和時代
 title_ja: 昭和の流行
 title_en: Shōwa Trends
 title_es: Tendencias de Shōwa
-note_ja: 昭和（1926〜1989年）に流行した食べ物、音楽、映画・テレビ、発明、人気商品、ファッション、流行語などを、時期ごとに古い順に並べました。年は発売・公開・登場した年、または特に流行した年です（昭和〇年も併記）。下のボタンで種類ごとに絞り込めます。
-note_en: Foods, music, films and TV, inventions, popular products, fashions and buzzwords that were all the rage in the Shōwa era (1926–1989), listed by period from oldest to newest. The year is when each one was released, appeared, or was at its peak (with the Shōwa year alongside). Use the buttons below to filter by type.
-note_es: Comidas, música, cine y televisión, inventos, productos populares, modas y palabras de moda de la era Shōwa (1926–1989), ordenados por períodos del más antiguo al más reciente. El año es el de su lanzamiento, aparición o mayor popularidad (junto al año Shōwa). Use los botones de abajo para filtrar por tipo.
+note_ja: 昭和（1926〜1989年）に流行した食べ物、音楽、映画・テレビ、発明、人気商品、ファッション、スポーツ、流行語などを、時期ごとに古い順に並べました。年は発売・公開・登場した年、または特に流行した年です（昭和〇年も併記）。下のボタンで種類ごとに絞り込めます。
+note_en: Foods, music, films and TV, inventions, popular products, fashions, sports and buzzwords that were all the rage in the Shōwa era (1926–1989), listed by period from oldest to newest. The year is when each one was released, appeared, or was at its peak (with the Shōwa year alongside). Use the buttons below to filter by type.
+note_es: Comidas, música, cine y televisión, inventos, productos populares, modas, deportes y palabras de moda de la era Shōwa (1926–1989), ordenados por períodos del más antiguo al más reciente. El año es el de su lanzamiento, aparición o mayor popularidad (junto al año Shōwa). Use los botones de abajo para filtrar por tipo.
 ---
 
 <!--
@@ -13,7 +13,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ・「## 時期 / 英語 / スペイン語」で時期の見出し。その下に「- 期間: 1926〜1945」と「- 日本語:」「- English:」「- Español:」で説明（省略可）。
 ・「### 名前 / 英語 / スペイン語」で1項目。その下に:
   - 年: 1958 （発売・公開・流行した年。西暦4けたで書くと「昭和33年」が自動で付きます。「1976〜1978」のような期間も可）
-  - 種類: 食べ物 / 音楽 / 映画・テレビ / 発明・技術 / 人気商品 / ファッション・遊び / 流行語・できごと のどれか1つ
+  - 種類: 食べ物 / 音楽 / 映画・テレビ / 発明・技術 / 人気商品 / ファッション・遊び / スポーツ / 流行語・できごと のどれか1つ
   - 世界: 同じころの世界の流行・できごと（日本語 / 英語 / スペイン語）。表の右の「世界」列に出ます
   - 日本語: / English: / Español: 説明
   - リンク: ゆかりの観光スポット（例 tokyo/tokyo-tower）。複数はカンマ区切り。省略可。
@@ -60,6 +60,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - 日本語: 国民の健康のために、ラジオの号令に合わせて体を動かす体操が始まりました。戦後に今の形になり、夏休みの朝に子どもが集まる習慣は今も全国に残っています。
 - English: Exercises done to instructions broadcast on the radio began, to promote public health. The current routine dates from after the war, and children still gather for it on summer-holiday mornings across Japan.
 - Español: Comenzaron unos ejercicios guiados por la radio para mejorar la salud de la población. La versión actual es de la posguerra, y aún hoy los niños se reúnen para hacerla las mañanas de vacaciones de verano.
+
+### 織田幹雄と人見絹枝 / Oda Mikio and Hitomi Kinue / Oda Mikio y Hitomi Kinue
+- 年: 1928
+- 種類: スポーツ
+- 世界: 1928年 アムステルダム五輪で女子の陸上競技が初めて行われる / 1928: women's athletics events are held at the Olympics for the first time, in Amsterdam / 1928: se celebran por primera vez pruebas olímpicas de atletismo femenino, en Ámsterdam
+- 日本語: アムステルダム五輪で、織田幹雄が三段跳びで日本人初のオリンピック金メダルを取りました。同じ大会で人見絹枝が陸上800mで銀メダルを取り、日本の女子選手として初めてのメダルになりました。
+- English: At the Amsterdam Olympics, Oda Mikio won the triple jump, Japan's first-ever Olympic gold. At the same Games, Hitomi Kinue took silver in the 800 m, the first medal by a Japanese woman.
+- Español: En los Juegos de Ámsterdam, Oda Mikio ganó el triple salto, el primer oro olímpico de Japón. En los mismos Juegos, Hitomi Kinue fue plata en los 800 m, la primera medalla de una mujer japonesa.
 
 ### 東京行進曲 / "Tokyo March" / «Marcha de Tokio»
 - 年: 1929
@@ -109,6 +117,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: A huge hit composed by Koga Masao and sung by Fujiyama Ichirō. The melancholy guitar of the "Koga melody" captured hearts during the depression years and paved the way for later enka.
 - Español: Gran éxito compuesto por Koga Masao y cantado por Fujiyama Ichirō. La melancólica guitarra de la «melodía Koga» conquistó a la gente en los años de crisis y abrió camino al enka posterior.
 
+### バロン西（馬術の金メダル） / "Baron Nishi" and his equestrian gold / El «barón Nishi» y su oro en hípica
+- 年: 1932
+- 種類: スポーツ
+- 世界: 1932年 ベーブ・ルースがワールドシリーズで「予告ホームラン」 / 1932: Babe Ruth's "called shot" home run in the World Series / 1932: el «home run anunciado» de Babe Ruth en la Serie Mundial
+- 日本語: ロサンゼルス五輪で、陸軍の西竹一が愛馬ウラヌスとともに馬術障害飛越で金メダルを取り、「バロン西」としてアメリカでも人気者になりました。この大会では競泳の日本選手も多くのメダルを取りました。
+- English: At the Los Angeles Olympics, army officer Nishi Takeichi won gold in show jumping on his horse Uranus and became a celebrity in America as "Baron Nishi." Japanese swimmers also won many medals at these Games.
+- Español: En los Juegos de Los Ángeles, el oficial Nishi Takeichi ganó el oro en saltos ecuestres con su caballo Uranus y se hizo famoso en EE. UU. como el «barón Nishi». Los nadadores japoneses también ganaron muchas medallas.
+
 ### 東京音頭 / "Tokyo Ondo" / «Tokyo Ondo»
 - 年: 1933
 - 種類: 音楽
@@ -126,6 +142,22 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - Español: Los periódicos difundieron la historia de Hachi, un perro akita que esperó casi diez años en la estación de Shibuya a su amo fallecido, y se le erigió una estatua aún en vida. Sigue siendo un famoso punto de encuentro.
 - リンク: tokyo/shibuya, akita/odate-places-linked-to-hachiko
 
+### プロ野球の始まり / The birth of professional baseball / El nacimiento del béisbol profesional
+- 年: 1934〜1936
+- 種類: スポーツ
+- 世界: 1939年 アメリカ大リーグのルー・ゲーリッグが「私は世界一幸せな男」と引退スピーチ / 1939: Lou Gehrig's "luckiest man" farewell speech in the US major leagues / 1939: el discurso de despedida de Lou Gehrig, «el hombre más afortunado», en las Grandes Ligas
+- 日本語: 1934年にベーブ・ルースら大リーグ選抜が来日し、これに対抗するために今の読売ジャイアンツが生まれました。1936年には日本職業野球連盟ができ、プロ野球のリーグ戦が始まりました。
+- English: In 1934 a US all-star team including Babe Ruth toured Japan, and today's Yomiuri Giants were founded to play them. In 1936 the Japanese Professional Baseball League was formed and pro league games began.
+- Español: En 1934 una selección de las Grandes Ligas con Babe Ruth visitó Japón, y para enfrentarse a ella nacieron los actuales Yomiuri Giants. En 1936 se creó la liga profesional japonesa y empezaron los partidos de liga.
+
+### 「前畑ガンバレ」 / "Go, Maehata!" / «¡Vamos, Maehata!»
+- 年: 1936
+- 種類: スポーツ
+- 世界: 1936年 同じベルリン五輪で、アメリカのジェシー・オーエンスが陸上4冠 / 1936: at the same Berlin Games, American Jesse Owens wins four athletics golds / 1936: en los mismos Juegos de Berlín, el estadounidense Jesse Owens gana cuatro oros en atletismo
+- 日本語: ベルリン五輪の女子200m平泳ぎで、前畑秀子が日本の女子選手として初めて金メダルを取りました。ラジオの実況アナウンサーが「前畑ガンバレ」と何十回も叫び、日本中がラジオの前で応援しました。
+- English: Maehata Hideko won the women's 200 m breaststroke at the Berlin Olympics, the first gold for a Japanese woman. The radio commentator shouted "Go, Maehata!" dozens of times as the whole country cheered by the radio.
+- Español: Maehata Hideko ganó los 200 m braza femeninos en los Juegos de Berlín, el primer oro de una mujer japonesa. El locutor de radio gritó «¡Vamos, Maehata!» decenas de veces mientras todo el país animaba junto a la radio.
+
 ### 愛染かつら / "Aizen Katsura" / «Aizen Katsura»
 - 年: 1938
 - 種類: 映画・テレビ
@@ -133,6 +165,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - 日本語: 看護師と医師のすれ違う恋を描いたメロドラマ映画で、主題歌「旅の夜風」とともに空前のヒットとなりました。戦時中の数少ない楽しみの一つでした。
 - English: A melodrama about the star-crossed love of a nurse and a doctor; together with its theme song "Tabi no Yokaze" it was an unprecedented hit, one of the few pleasures of wartime.
 - Español: Melodrama sobre el amor desencontrado de una enfermera y un médico; junto con su canción «Tabi no Yokaze» fue un éxito sin precedentes, uno de los pocos placeres en tiempos de guerra.
+
 
 ### 「贅沢は敵だ」 / "Luxury is the enemy" / «El lujo es el enemigo»
 - 年: 1940
@@ -205,6 +238,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: Physicist Yukawa Hideki became the first Japanese Nobel laureate (Physics). It gave enormous hope to a nation that had lost its confidence in defeat.
 - Español: El físico Yukawa Hideki fue el primer japonés en ganar un premio Nobel (Física). Dio una enorme esperanza a un país que había perdido la confianza tras la derrota.
 
+### フジヤマのトビウオ（古橋廣之進） / "The Flying Fish of Fujiyama" (Furuhashi Hironoshin) / «El pez volador del Fuji» (Furuhashi Hironoshin)
+- 年: 1949
+- 種類: スポーツ
+- 世界: 1948年 ロンドン五輪（敗戦国の日本は招かれず） / 1948: the London Olympics (defeated Japan is not invited) / 1948: Juegos de Londres (Japón, país derrotado, no es invitado)
+- 日本語: 戦後で日本がオリンピックに出られない中、水泳の古橋廣之進がロサンゼルスの全米選手権で世界新記録を連発し、アメリカの新聞に「フジヤマのトビウオ」と呼ばれました。敗戦で落ち込んでいた日本人を勇気づけました。
+- English: With Japan still barred from the Olympics, swimmer Furuhashi Hironoshin set world record after world record at the US national championships in Los Angeles, and American papers dubbed him "the Flying Fish of Fujiyama." He lifted the spirits of a defeated nation.
+- Español: Con Japón aún excluido de los Juegos, el nadador Furuhashi Hironoshin batió un récord mundial tras otro en el campeonato de EE. UU. en Los Ángeles, y la prensa estadounidense lo llamó «el pez volador del Fuji». Levantó el ánimo de un país derrotado.
+
 ### 美空ひばりのデビュー / Misora Hibari's debut / El debut de Misora Hibari
 - 年: 1949
 - 種類: 音楽
@@ -220,6 +261,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - 日本語: 手塚治虫が雑誌「少年」に連載を始めた、心を持つロボットの少年アトムの物語。科学の夢と平和への願いを描き、日本の漫画とアニメの原点の一つになりました。
 - English: Tezuka Osamu began serializing the story of Atom, a robot boy with a heart, in the magazine Shōnen. Combining dreams of science with a wish for peace, it became one of the roots of Japanese manga and anime.
 - Español: Tezuka Osamu empezó a publicar en la revista Shōnen la historia de Atom, un niño robot con corazón. Con sueños científicos y deseos de paz, fue uno de los orígenes del manga y el anime japoneses.
+
+### 白井義男、初の世界チャンピオン / Shirai Yoshio, Japan's first world boxing champion / Shirai Yoshio, primer campeón mundial de boxeo de Japón
+- 年: 1952
+- 種類: スポーツ
+- 世界: 1952年 ヘルシンキ五輪でチェコのザトペックが長距離3冠 / 1952: at the Helsinki Olympics, Czech runner Emil Zátopek wins three distance golds / 1952: en los Juegos de Helsinki, el checo Emil Zátopek gana tres oros de fondo
+- 日本語: ボクシングの白井義男が、フライ級で日本人初の世界チャンピオンになりました。この年、日本はヘルシンキ五輪で戦後初めてオリンピックに復帰しました。
+- English: Boxer Shirai Yoshio became Japan's first world champion, at flyweight. The same year Japan returned to the Olympics for the first time since the war, at Helsinki.
+- Español: El boxeador Shirai Yoshio se convirtió en el primer campeón mundial de Japón, en peso mosca. Ese mismo año Japón volvió a los Juegos Olímpicos por primera vez desde la guerra, en Helsinki.
 
 ### テレビ放送開始と街頭テレビ / TV broadcasting and street-corner TVs / Inicio de la televisión y los televisores callejeros
 - 年: 1953
@@ -341,6 +390,22 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: Weekly Shōnen Magazine and Weekly Shōnen Sunday were launched on the same day. New manga every week, later joined by Shōnen Jump, turned manga into a culture for children and adults alike.
 - Español: Weekly Shōnen Magazine y Weekly Shōnen Sunday salieron el mismo día. El manga nuevo cada semana, al que luego se sumó Shōnen Jump, lo convirtió en una cultura para niños y adultos.
 
+### 長嶋茂雄と天覧試合 / Nagashima Shigeo and the Emperor's game / Nagashima Shigeo y el partido ante el emperador
+- 年: 1959
+- 種類: スポーツ
+- 世界: 1958年 ブラジルの17歳ペレが活躍し、サッカーW杯で優勝 / 1958: 17-year-old Pelé leads Brazil to World Cup victory / 1958: Pelé, con 17 años, lleva a Brasil a ganar el Mundial
+- 日本語: 天皇・皇后が初めてプロ野球を観戦した巨人対阪神戦で、巨人の長嶋茂雄がサヨナラホームランを打ちました。テレビの普及と重なり、プロ野球は国民的な人気スポーツになりました。
+- English: In the first pro baseball game ever watched by the Emperor and Empress, Giants star Nagashima Shigeo hit a walk-off home run against the Hanshin Tigers. Together with the spread of TV, it made pro baseball Japan's national pastime.
+- Español: En el primer partido de béisbol profesional al que asistieron el emperador y la emperatriz, Nagashima Shigeo, de los Giants, conectó un jonrón decisivo contra los Hanshin Tigers. Junto con la expansión de la televisión, convirtió el béisbol en el deporte nacional.
+
+### 体操ニッポン / "Gymnastics Nippon" / «Gimnasia Nippon»
+- 年: 1960〜1976
+- 種類: スポーツ
+- 世界: 1976年 モントリオール五輪で、ルーマニアのコマネチが体操で初の10点満点 / 1976: at the Montreal Olympics, Romania's Nadia Comăneci scores gymnastics' first perfect 10 / 1976: en los Juegos de Montreal, la rumana Nadia Comăneci logra el primer 10 perfecto de la gimnasia
+- 日本語: 男子体操の日本代表は、ローマ五輪からモントリオール五輪まで団体総合で5大会連続の金メダルを取りました。遠藤幸雄、加藤沢男らが活躍し、「体操ニッポン」と呼ばれました。
+- English: Japan's men's gymnastics team won the team all-around gold at five Olympics in a row, from Rome to Montreal. With stars like Endō Yukio and Katō Sawao, they were hailed as "Gymnastics Nippon."
+- Español: El equipo masculino de gimnasia de Japón ganó el oro por equipos en cinco Juegos seguidos, de Roma a Montreal. Con estrellas como Endō Yukio y Katō Sawao, se le llamó «Gimnasia Nippon».
+
 ### ダッコちゃん / Dakko-chan / Dakko-chan
 - 年: 1960
 - 種類: 人気商品
@@ -365,6 +430,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: A catchphrase listing children's favourite things: the Yomiuri Giants baseball team (with stars Nagashima and Oh), the mighty sumo grand champion Taihō, and sweet rolled omelette.
 - Español: Frase de moda que enumeraba lo favorito de los niños: los Yomiuri Giants de béisbol (con Nagashima y Oh), el poderoso yokozuna de sumo Taihō y la dulce tortilla enrollada.
 
+### ファイティング原田 / Fighting Harada / Fighting Harada
+- 年: 1962〜1965
+- 種類: スポーツ
+- 世界: 1964年 カシアス・クレイ（のちのモハメド・アリ）がボクシング世界ヘビー級王者に / 1964: Cassius Clay (later Muhammad Ali) becomes world heavyweight boxing champion / 1964: Cassius Clay (luego Muhammad Ali) se proclama campeón mundial de boxeo de los pesos pesados
+- 日本語: 19歳で世界フライ級チャンピオンになり、1965年には「黄金のバンタム」と呼ばれた強豪エデル・ジョフレを破ってバンタム級も制し、日本人初の2階級制覇を果たしました。休まず打ち続ける「ラッシュ」で人気を集めました。
+- English: He became world flyweight champion at 19, and in 1965 beat the great Éder Jofre, the "Golden Bantam," to take the bantamweight title too, the first Japanese boxer to win world titles in two divisions. Fans loved his relentless non-stop "rush."
+- Español: Fue campeón mundial del peso mosca con 19 años y en 1965 venció al gran Éder Jofre, el «Gallo de Oro», para ganar también el título gallo: el primer japonés campeón mundial en dos categorías. Su incansable «rush» de golpes entusiasmaba al público.
+
 ### 鉄腕アトム（テレビアニメ） / Astro Boy (TV anime) / Astroboy (anime de televisión)
 - 年: 1963
 - 種類: 映画・テレビ
@@ -384,7 +457,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 
 ### 東京オリンピックと「東洋の魔女」 / The Tokyo Olympics and the "Witches of the Orient" / Los Juegos de Tokio y las «brujas de Oriente»
 - 年: 1964
-- 種類: 流行語・できごと
+- 種類: スポーツ
 - 世界: 1964年 ビートルズがアメリカ上陸、「ビートルマニア」 / 1964: the Beatles hit America: Beatlemania / 1964: los Beatles llegan a EE. UU.: la beatlemanía
 - 日本語: アジアで初めてのオリンピックが東京で開かれました。決勝でソ連を破って金メダルを取った女子バレーボールチームは「東洋の魔女」と呼ばれ、テレビ視聴率は66.8％に達しました。
 - English: The first Olympics in Asia were held in Tokyo. The women's volleyball team, which beat the Soviet Union for gold, were dubbed the "Witches of the Orient," and the final drew a TV rating of 66.8%.
@@ -422,6 +495,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: A dress-up doll launched by Takara (today's Takara Tomy), sized for Japanese girls' hands and with a friendly face. It is still a best-seller today.
 - Español: Muñeca para vestir lanzada por Takara (hoy Takara Tomy), de tamaño adecuado para las manos de las niñas japonesas y con un rostro cercano. Sigue siendo un éxito de ventas.
 
+### 巨人の星 / Star of the Giants / La estrella de los Giants
+- 年: 1966〜1968
+- 種類: 映画・テレビ
+- 世界: 1967年 アメリカで日本のアニメ「マッハGoGoGo」が「スピード・レーサー」として放送 / 1967: the Japanese anime "Mach GoGoGo" airs in the US as "Speed Racer" / 1967: el anime japonés «Mach GoGoGo» se emite en EE. UU. como «Speed Racer»
+- 日本語: 梶原一騎原作、川崎のぼる作画のスポーツ漫画（1966年連載開始、1968年テレビアニメ化）。父の一徹にきびしく鍛えられた星飛雄馬が、巨人のエースを目指す物語で、「スポ根（スポーツ根性）」ブームを生みました。
+- English: A sports manga written by Kajiwara Ikki and drawn by Kawasaki Noboru (serialized from 1966, TV anime from 1968). Hoshi Hyūma, harshly trained by his father Ittetsu, strives to become the Giants' ace, sparking the "spo-kon" (sports guts) boom.
+- Español: Manga deportivo escrito por Kajiwara Ikki y dibujado por Kawasaki Noboru (publicado desde 1966, anime desde 1968). Hoshi Hyūma, entrenado con dureza por su padre Ittetsu, lucha por ser el as de los Giants, y desató el auge del «spo-kon» (espíritu deportivo).
+
 ### ボンカレー / Bon Curry / Bon Curry
 - 年: 1968
 - 種類: 食べ物
@@ -429,6 +510,22 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - 日本語: 大塚食品が発売した世界初の市販レトルトカレーで、袋ごとお湯で温めるだけで食べられました。女優・松山容子の看板でもおなじみです。
 - English: The world's first retail retort-pouch curry, launched by Otsuka Foods; you just heated the pouch in hot water. Its signboards featuring actress Matsuyama Yōko are a familiar Shōwa sight.
 - Español: El primer curry en bolsa retort a la venta del mundo, de Otsuka Foods: bastaba calentar la bolsa en agua. Sus carteles con la actriz Matsuyama Yōko son una imagen típica de Shōwa.
+
+### あしたのジョー / Tomorrow's Joe / El Joe de mañana
+- 年: 1968〜1970
+- 種類: 映画・テレビ
+- 世界: 1970年 ボクシングのモハメド・アリが3年半ぶりにリングへ復帰 / 1970: boxer Muhammad Ali returns to the ring after three and a half years / 1970: el boxeador Muhammad Ali vuelve al ring tras tres años y medio
+- 日本語: 高森朝雄（梶原一騎）原作、ちばてつや作画のボクシング漫画（1968年連載開始、1970年テレビアニメ化）。ライバル力石徹が作中で亡くなると、本当の葬儀が開かれるほどの社会現象になりました。最後の「真っ白な灰」の場面は今も語り継がれています。
+- English: A boxing manga written by Takamori Asao (Kajiwara Ikki) and drawn by Chiba Tetsuya (serialized from 1968, TV anime from 1970). When Joe's rival Rikiishi Tōru died in the story, fans held a real funeral for him. The final "pure white ashes" scene is still legendary.
+- Español: Manga de boxeo escrito por Takamori Asao (Kajiwara Ikki) y dibujado por Chiba Tetsuya (publicado desde 1968, anime desde 1970). Cuando murió en la historia el rival Rikiishi Tōru, los fans le hicieron un funeral de verdad. La escena final de las «cenizas blancas» sigue siendo legendaria.
+
+### メキシコ五輪サッカー銅メダル / Bronze in football at the Mexico City Olympics / Bronce en fútbol en los Juegos de México
+- 年: 1968
+- 種類: スポーツ
+- 世界: 1968年 同じメキシコ五輪で、ボブ・ビーモンが走り幅跳び8m90の世界記録 / 1968: at the same Mexico City Games, Bob Beamon long-jumps a world-record 8.90 m / 1968: en los mismos Juegos de México, Bob Beamon salta 8,90 m, récord mundial de longitud
+- 日本語: 日本の男子サッカーがメキシコ五輪で銅メダルを取り、釜本邦茂が7得点で得点王になりました。この大会ではマラソンの君原健二も銀メダルを取りました。
+- English: Japan's men's football team took bronze at the Mexico City Olympics, with Kamamoto Kunishige top scorer on 7 goals. Marathoner Kimihara Kenji also won silver at these Games.
+- Español: La selección masculina de fútbol de Japón ganó el bronce en los Juegos de México, y Kamamoto Kunishige fue máximo goleador con 7 goles. El maratoniano Kimihara Kenji también ganó la plata.
 
 ### 男はつらいよ / "It's Tough Being a Man" (Tora-san) / «Es duro ser hombre» (Tora-san)
 - 年: 1969
@@ -491,6 +588,15 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - Español: Para celebrar la normalización de relaciones con China, los pandas gigantes Kang Kang y Lan Lan llegaron al zoo de Ueno. Las colas alcanzaron 2 km y los productos de pandas se pusieron de moda.
 - リンク: tokyo/ueno-zoo
 
+### 札幌オリンピックの「日の丸飛行隊」 / The "Rising Sun Flying Squad" at the Sapporo Olympics / El «escuadrón volador del sol naciente» en los Juegos de Sapporo
+- 年: 1972
+- 種類: スポーツ
+- 世界: 1972年 ミュンヘン五輪で、アメリカのマーク・スピッツが競泳で7つの金メダル / 1972: at the Munich Olympics, American swimmer Mark Spitz wins seven golds / 1972: en los Juegos de Múnich, el nadador estadounidense Mark Spitz gana siete oros
+- 日本語: アジア初の冬季五輪が札幌で開かれ、スキージャンプ70m級で笠谷幸生・金野昭次・青地清二が金・銀・銅を独占しました。同じ年のミュンヘン五輪では男子バレーボールも金メダルを取りました。
+- English: Asia's first Winter Olympics were held in Sapporo, where Kasaya Yukio, Konno Akitsugu and Aochi Seiji swept gold, silver and bronze in the 70 m ski jump. Later that year Japan's men's volleyball team won gold at the Munich Games.
+- Español: Sapporo acogió los primeros Juegos de Invierno de Asia, donde Kasaya Yukio, Konno Akitsugu y Aochi Seiji coparon oro, plata y bronce en el salto de 70 m. Ese mismo año, el voleibol masculino japonés ganó el oro en Múnich.
+- リンク: hokkaido/sapporo-snow-festival
+
 ### ベルサイユのばら / The Rose of Versailles / La rosa de Versalles
 - 年: 1972
 - 種類: 映画・テレビ
@@ -521,6 +627,22 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: A song from the children's show "Hirake! Ponkikki" about a taiyaki fish cake who escapes to the sea, tired of being baked every day; adults related to it too. The single sold over 4.5 million copies, a Japanese record.
 - Español: Canción del programa infantil «Hirake! Ponkikki» sobre un pastelito taiyaki que, harto de que lo horneen cada día, huye al mar; también conmovió a los adultos. El single vendió más de 4,5 millones de copias, récord en Japón.
 
+### アントニオ猪木対モハメド・アリ / Antonio Inoki vs. Muhammad Ali / Antonio Inoki contra Muhammad Ali
+- 年: 1976
+- 種類: スポーツ
+- 世界: 1975年 アリ対フレージャーの「スリラー・イン・マニラ」 / 1975: Ali vs. Frazier, the "Thrilla in Manila" / 1975: Ali contra Frazier, el «Thrilla in Manila»
+- 日本語: プロレスラーのアントニオ猪木と、ボクシング世界ヘビー級王者モハメド・アリの「異種格闘技戦」が日本武道館で行われ、世界中に中継されました。猪木が寝ころんで足をけり続ける展開で引き分けとなり、当時は「世紀の凡戦」とも言われましたが、のちの総合格闘技の原点として見直されています。
+- English: Pro wrestler Antonio Inoki fought world heavyweight boxing champion Muhammad Ali in a "mixed martial arts" bout at the Nippon Budōkan, broadcast worldwide. Inoki spent most of it on his back kicking Ali's legs, and the draw was mocked at the time, but it is now seen as a forerunner of MMA.
+- Español: El luchador profesional Antonio Inoki se enfrentó al campeón mundial de los pesados Muhammad Ali en un combate de «artes marciales mixtas» en el Nippon Budōkan, retransmitido a todo el mundo. Inoki pasó casi todo el combate tumbado pateando las piernas de Ali; el empate fue criticado entonces, pero hoy se considera un precursor de las MMA.
+
+### 具志堅用高 / Gushiken Yōkō / Gushiken Yōkō
+- 年: 1976
+- 種類: スポーツ
+- 世界: 1974年 アリがフォアマンを破りヘビー級王座に返り咲く「キンシャサの奇跡」 / 1974: Ali beats Foreman to regain the heavyweight title, the "Rumble in the Jungle" / 1974: Ali vence a Foreman y recupera el título de los pesados, el «Rumble in the Jungle»
+- 日本語: 沖縄県石川市（今のうるま市）出身のボクサーで、WBA世界ライトフライ級チャンピオンになり、13回連続で防衛しました（世界王座の連続防衛の日本記録）。「カンムリワシ」の愛称と、アフロヘアで親しまれました。
+- English: A boxer from Ishikawa (now Uruma), Okinawa, he won the WBA world light-flyweight title and defended it 13 times in a row, still the Japanese record for consecutive world-title defences. Fans loved his nickname, the "Crested Eagle," and his Afro hairstyle.
+- Español: Boxeador de Ishikawa (hoy Uruma), en Okinawa, ganó el título mundial AMB del peso minimosca y lo defendió 13 veces seguidas, récord japonés de defensas consecutivas de un título mundial. El público adoraba su apodo, «el Águila Coronada», y su peinado afro.
+
 ### ピンク・レディー / Pink Lady / Pink Lady
 - 年: 1976〜1979
 - 種類: 音楽
@@ -528,6 +650,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - 日本語: ミーとケイの女性デュオで、「ペッパー警部」「UFO」「サウスポー」などがヒット。まねしやすい振り付けを子どもたちが学校で踊り、大ブームになりました。
 - English: The female duo of Mie and Kei scored hits like "Pepper Keibu," "UFO" and "Southpaw." Children danced their easy-to-copy routines at school, creating a massive craze.
 - Español: El dúo femenino de Mie y Kei triunfó con «Pepper Keibu», «UFO» y «Southpaw». Los niños bailaban en el colegio sus coreografías fáciles de imitar, lo que desató una gran fiebre.
+
+### 王貞治の756号ホームラン / Oh Sadaharu's 756th home run / El jonrón 756 de Oh Sadaharu
+- 年: 1977
+- 種類: スポーツ
+- 世界: 1974年 アメリカのハンク・アーロンが715号で、ベーブ・ルースの通算本塁打記録を破る / 1974: Hank Aaron hits his 715th home run, breaking Babe Ruth's career record / 1974: Hank Aaron conecta su jonrón 715 y supera el récord de Babe Ruth
+- 日本語: 巨人の王貞治が、ハンク・アーロンの記録を超える通算756本目のホームランを打ちました。この功績で、初めての国民栄誉賞が贈られました。片足で立つ「一本足打法」も子どもたちにまねされました。
+- English: Giants slugger Oh Sadaharu hit his 756th career home run, passing Hank Aaron's record, and received the very first People's Honour Award. Children everywhere copied his one-legged "flamingo" batting stance.
+- Español: Oh Sadaharu, de los Giants, conectó su jonrón 756, superando el récord de Hank Aaron, y recibió el primer Premio de Honor del Pueblo. Los niños imitaban su postura de bateo sobre una pierna, «de flamenco».
 
 ### インベーダーゲーム / Space Invaders / Space Invaders
 - 年: 1978
@@ -562,6 +692,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: Nintendo's handheld game with an LCD screen. Palm-sized and doubling as a clock, it was a huge hit and led to the later Famicom and Game Boy.
 - Español: Consola portátil de Nintendo con pantalla de cristal líquido. Del tamaño de la palma y con reloj, fue un gran éxito y abrió el camino a la Famicom y la Game Boy.
 
+### 千代の富士ブーム / The Chiyonofuji boom / El fenómeno Chiyonofuji
+- 年: 1981
+- 種類: スポーツ
+- 世界: 1982年 サッカーW杯スペイン大会でイタリアが優勝 / 1982: Italy wins the football World Cup in Spain / 1982: Italia gana el Mundial de fútbol de España
+- 日本語: 筋肉質の体で大きな力士を投げる千代の富士が横綱になり、「ウルフ」の愛称で大人気になりました。のちに通算1045勝（当時最多）をあげ、力士として初めて国民栄誉賞を受けました。
+- English: Muscular Chiyonofuji, who threw much bigger wrestlers, became a yokozuna and a huge star nicknamed "the Wolf." He went on to win a then-record 1,045 bouts and became the first sumo wrestler to receive the People's Honour Award.
+- Español: El musculoso Chiyonofuji, que derribaba a luchadores mucho más grandes, llegó a yokozuna y se volvió una gran estrella apodada «el Lobo». Logró un récord entonces de 1.045 victorias y fue el primer luchador de sumo en recibir el Premio de Honor del Pueblo.
+
 ### ファミコン / The Famicom / La Famicom
 - 年: 1983
 - 種類: 人気商品
@@ -586,6 +724,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - 日本語: NHKの朝の連続テレビ小説。貧しい山形の農村に生まれた少女おしんが、明治から昭和を苦労して生きる物語で、最高視聴率62.9％を記録し、世界60以上の国・地域で放送されました。
 - English: NHK's morning TV drama about Oshin, a girl from a poor farming village in Yamagata, struggling through life from Meiji to Shōwa. It peaked at a 62.9% rating and has aired in over 60 countries and regions.
 - Español: Telenovela matinal de NHK sobre Oshin, una niña de una aldea pobre de Yamagata que lucha por salir adelante desde Meiji hasta Shōwa. Alcanzó un 62,9 % de audiencia y se emitió en más de 60 países y regiones.
+
+### 山下泰裕の金メダル / Yamashita Yasuhiro's gold / El oro de Yamashita Yasuhiro
+- 年: 1984
+- 種類: スポーツ
+- 世界: 1984年 同じロサンゼルス五輪で、アメリカのカール・ルイスが陸上4冠 / 1984: at the same Los Angeles Games, Carl Lewis wins four athletics golds / 1984: en los mismos Juegos de Los Ángeles, Carl Lewis gana cuatro oros en atletismo
+- 日本語: ロサンゼルス五輪の柔道無差別級で、山下泰裕が試合中に右足を痛めながらも金メダルを取りました。決勝の相手が痛めた足を攻めなかったことも話題になりました。現役中に203連勝を記録し、国民栄誉賞を受けました。
+- English: At the Los Angeles Olympics, Yamashita Yasuhiro won judo's open-weight gold despite injuring his right leg during the event; his opponent in the final famously did not attack the injured leg. Unbeaten in 203 straight bouts, he received the People's Honour Award.
+- Español: En los Juegos de Los Ángeles, Yamashita Yasuhiro ganó el oro de judo en peso libre pese a lesionarse la pierna derecha; su rival en la final no atacó la pierna herida, algo muy comentado. Invicto en 203 combates seguidos, recibió el Premio de Honor del Pueblo.
 
 ### ビックリマンシール / Bikkuriman stickers / Pegatinas Bikkuriman
 - 年: 1985
@@ -635,6 +781,14 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 - English: In the same year, the undersea Seikan Tunnel (then the world's longest) linking Honshu and Hokkaido, and the Great Seto Bridge linking Honshu and Shikoku, both opened. Japan's four main islands were now joined by rail.
 - Español: El mismo año se inauguraron el túnel submarino de Seikan (entonces el más largo del mundo), entre Honshu y Hokkaido, y el gran puente de Seto, entre Honshu y Shikoku. Las cuatro islas principales quedaron unidas por tren.
 - リンク: kagawa/seto-ohashi
+
+### 鈴木大地のバサロ泳法 / Suzuki Daichi's "Vasso" start / La salida «Vasso» de Suzuki Daichi
+- 年: 1988
+- 種類: スポーツ
+- 世界: 1988年 同じソウル五輪で、陸上100mのベン・ジョンソンがドーピングで金メダルをはく奪される / 1988: at the same Seoul Games, sprinter Ben Johnson is stripped of his 100 m gold for doping / 1988: en los mismos Juegos de Seúl, a Ben Johnson le retiran el oro de los 100 m por dopaje
+- 日本語: ソウル五輪の100m背泳ぎで、鈴木大地がスタート後に水中を長くけって進む「バサロ泳法」で金メダルを取り、「バサロ」が流行語になりました。昭和最後のオリンピックでした。
+- English: At the Seoul Olympics, Suzuki Daichi won the 100 m backstroke using the "Vasso" technique of a long underwater kick after the start, and "Vasso" became a buzzword. These were the last Olympics of the Shōwa era.
+- Español: En los Juegos de Seúl, Suzuki Daichi ganó los 100 m espalda con la técnica «Vasso», una larga patada bajo el agua tras la salida, y «Vasso» se puso de moda. Fueron los últimos Juegos de la era Shōwa.
 
 ### となりのトトロ / My Neighbor Totoro / Mi vecino Totoro
 - 年: 1988
