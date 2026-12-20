@@ -1376,9 +1376,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 満州事変。昭和12年（1937年）に日中戦争が始まる。
 - Japan: The Manchurian Incident; full-scale war with China begins in 1937.
 - Japón: El incidente de Manchuria; en 1937 comienza la guerra a gran escala con China.
-- 世界: 1933年　ドイツでヒトラーが政権を握る。1939年　第二次世界大戦が始まる。
-- World: 1933: Hitler takes power in Germany; 1939: World War II begins.
-- Mundo: 1933: Hitler llega al poder en Alemania; 1939: comienza la Segunda Guerra Mundial.
+- 世界: 1933年　ドイツでヒトラーが政権を握る。1934〜35年　中国共産党の長征。
+- World: 1933: Hitler takes power in Germany; 1934–35: the Long March of the Chinese Communists.
+- Mundo: 1933: Hitler llega al poder en Alemania; 1934–35: la Larga Marcha de los comunistas chinos.
 
 ### 1932
 - 表示: くわしくのみ
