@@ -966,74 +966,98 @@ title_es: Cronología de la historia de Japón
 - 日本: 明治維新。江戸を東京と改め、明治2年（1869年）に天皇が東京へ移る。
 - Japan: The Meiji Restoration: Edo is renamed Tokyo, and the emperor moves there in 1869.
 - Japón: Restauración Meiji: Edo pasa a llamarse Tokio y el emperador se traslada allí en 1869.
-- 世界: 1870年　イタリアの統一が完成。1871年　ドイツ帝国が成立。
-- World: 1870: the unification of Italy is completed; 1871: the German Empire is founded.
-- Mundo: 1870: se completa la unificación de Italia; 1871: se funda el Imperio alemán.
+- 世界: 1869年　スエズ運河が開通。1870年　イタリアの統一が完成。
+- World: 1869: the Suez Canal opens; 1870: the unification of Italy is completed.
+- Mundo: 1869: se inaugura el canal de Suez; 1870: se completa la unificación de Italia.
 
 ### 1869
 - 表示: くわしくのみ
 - 日本: 版籍奉還。蝦夷地を北海道とし開拓使を置く。
 - Japan: Domains returned to the emperor; Ezo renamed Hokkaido.
 - Japón: Los dominios vuelven al emperador; Ezo pasa a ser Hokkaidō.
+- 世界: 1869年　アメリカ大陸横断鉄道が完成。1869年　メンデレーエフが元素の周期表を発表。
+- World: 1869: the first US transcontinental railroad is completed; 1869: Mendeleev presents the periodic table.
+- Mundo: 1869: se completa el primer ferrocarril transcontinental de EE. UU.; 1869: Mendeléiev presenta la tabla periódica.
 
 ### 1871
 - 日本: 廃藩置県。藩がなくなり、府県が置かれる（今の47都道府県のもと）。明治5年（1872年）、新橋〜横浜に鉄道。
 - Japan: Domains are abolished and prefectures created (the basis of today's 47); in 1872 the first railway opens between Shinbashi and Yokohama.
 - Japón: Se abolen los dominios y se crean prefecturas (base de las 47 actuales); en 1872 se abre el primer ferrocarril entre Shinbashi y Yokohama.
-- 世界: 1876年　ベルが電話を発明。1879年　エジソンが電球を実用化。
-- World: 1876: Bell invents the telephone; 1879: Edison's practical light bulb.
-- Mundo: 1876: Bell inventa el teléfono; 1879: Edison desarrolla la bombilla práctica.
+- 世界: 1870〜71年　普仏戦争。1871年　ドイツ帝国が成立。
+- World: 1870–71: the Franco-Prussian War; 1871: the German Empire is founded.
+- Mundo: 1870–71: guerra franco-prusiana; 1871: se funda el Imperio alemán.
 
 ### 1871〜1873
 - 表示: くわしくのみ
 - 日本: 岩倉使節団が欧米を回る。
 - Japan: The Iwakura Mission tours the US and Europe.
 - Japón: La Misión Iwakura recorre EE. UU. y Europa.
+- 世界: 1871年　パリ・コミューン。
+- World: 1871: the Paris Commune.
+- Mundo: 1871: la Comuna de París.
 
 ### 1872
 - 表示: くわしくのみ
 - 日本: 学制。富岡製糸場。太陽暦を採用。
 - Japan: Education Order; Tomioka Silk Mill; solar calendar adopted.
 - Japón: Ley de Educación; hilandería de Tomioka; se adopta el calendario solar.
+- 世界: 1872年　アメリカのイエローストーンが世界初の国立公園に。
+- World: 1872: Yellowstone (US) becomes the world's first national park.
+- Mundo: 1872: Yellowstone (EE. UU.) se convierte en el primer parque nacional del mundo.
 
 ### 1873
 - 分類: 経済
 - 日本: 地租改正。土地の価格をもとにお金で税を納める仕組みに変わり、各地で反対一揆も起きる。明治5年（1872年）に学制、明治6年（1873年）に徴兵令。
 - Japan: The land-tax reform: taxes are now paid in money based on land value, provoking protests; universal education (1872) and conscription (1873) are introduced.
 - Japón: La reforma del impuesto sobre la tierra: se paga en dinero según el valor del terreno, lo que provoca protestas; se introducen la educación universal (1872) y el servicio militar (1873).
-- 世界: 1873年　ヨーロッパ・アメリカで長い大不況が始まる。
-- World: 1873: a long depression begins in Europe and the US.
-- Mundo: 1873: comienza una larga depresión en Europa y EE. UU.
+- 世界: 1873年　ヨーロッパ・アメリカで長い大不況が始まる。1873年　ドイツ・オーストリア・ロシアが三帝同盟。
+- World: 1873: a long depression begins in Europe and the US; 1873: Germany, Austria and Russia form the League of the Three Emperors.
+- Mundo: 1873: comienza una larga depresión en Europa y EE. UU.; 1873: Alemania, Austria y Rusia forman la Liga de los Tres Emperadores.
 
 ### 1874
 - 表示: くわしくのみ
 - 日本: 民撰議院設立建白書。自由民権運動が始まる。
 - Japan: Petition for an elected assembly; the People's Rights Movement begins.
 - Japón: Petición de una asamblea electa; nace el movimiento por los derechos del pueblo.
+- 世界: 1874年　万国郵便連合のもとになる一般郵便連合ができる。1875年　イギリスがスエズ運河会社の株を買い、エジプトへの影響を強める。
+- World: 1874: the General Postal Union (later the Universal Postal Union) is founded; 1875: Britain buys shares in the Suez Canal Company, tightening its grip on Egypt.
+- Mundo: 1874: se funda la Unión General de Correos (después Unión Postal Universal); 1875: Gran Bretaña compra acciones de la Compañía del Canal de Suez y aumenta su control sobre Egipto.
 
 ### 1876
 - 表示: くわしくのみ
 - 日本: 廃刀令。日朝修好条規。
 - Japan: Ban on wearing swords; treaty forces Korea to open.
 - Japón: Prohibición de llevar espada; tratado que obliga a Corea a abrirse.
+- 世界: 1876年　ベルが電話を発明。1876年　オスマン帝国でアジア初の憲法（ミドハト憲法）。
+- World: 1876: Bell invents the telephone; 1876: the Ottoman Empire adopts Asia's first constitution (the Midhat Constitution).
+- Mundo: 1876: Bell inventa el teléfono; 1876: el Imperio otomano adopta la primera constitución de Asia (la Constitución de Midhat).
 
 ### 1877
 - 表示: くわしくのみ
 - 日本: 西南戦争。西郷隆盛が敗れる。
 - Japan: Satsuma Rebellion; Saigō Takamori is defeated.
 - Japón: Rebelión de Satsuma; Saigō Takamori es derrotado.
+- 世界: 1877年　イギリスのヴィクトリア女王がインド皇帝に。1877〜78年　露土戦争。
+- World: 1877: Queen Victoria is proclaimed Empress of India; 1877–78: the Russo-Turkish War.
+- Mundo: 1877: la reina Victoria es proclamada emperatriz de la India; 1877–78: guerra ruso-turca.
 
 ### 1879
 - 表示: くわしくのみ
 - 日本: 琉球処分。沖縄県を置く。
 - Japan: Ryūkyū becomes Okinawa Prefecture.
 - Japón: Ryūkyū pasa a ser la prefectura de Okinawa.
+- 世界: 1879年　エジソンが電球を実用化。1879〜84年　南米で太平洋戦争（チリ対ペルー・ボリビア）。
+- World: 1879: Edison's practical light bulb; 1879–84: the War of the Pacific in South America (Chile vs. Peru and Bolivia).
+- Mundo: 1879: Edison desarrolla la bombilla práctica; 1879–84: guerra del Pacífico en Sudamérica (Chile contra Perú y Bolivia).
 
 ### 1881
 - 表示: くわしくのみ
 - 日本: 国会開設の勅諭。自由党が結成される。
 - Japan: Promise of a parliament by 1890; Liberal Party founded.
 - Japón: Promesa de un parlamento para 1890; se funda el Partido Liberal.
+- 世界: 1881年　ロシア皇帝アレクサンドル2世が暗殺される。
+- World: 1881: Russian Tsar Alexander II is assassinated.
+- Mundo: 1881: es asesinado el zar Alejandro II de Rusia.
 
 ### 1882
 - 表示: くわしくのみ
@@ -1041,12 +1065,18 @@ title_es: Cronología de la historia de Japón
 - 日本: 日本銀行が設立される。
 - Japan: The Bank of Japan is founded.
 - Japón: Se funda el Banco de Japón.
+- 世界: 1882年　ドイツ・オーストリア・イタリアが三国同盟。1882年　コッホが結核菌を発見。
+- World: 1882: Germany, Austria-Hungary and Italy form the Triple Alliance; 1882: Koch discovers the tuberculosis bacterium.
+- Mundo: 1882: Alemania, Austria-Hungría e Italia forman la Triple Alianza; 1882: Koch descubre el bacilo de la tuberculosis.
 
 ### 1883
 - 表示: くわしくのみ
 - 日本: 鹿鳴館が完成。
 - Japan: The Rokumeikan is completed.
 - Japón: Se termina el Rokumeikan.
+- 世界: 1883年　インドネシアのクラカタウ火山が大噴火。
+- World: 1883: the great eruption of Krakatoa in Indonesia.
+- Mundo: 1883: gran erupción del Krakatoa en Indonesia.
 
 ### 1884
 - 表示: くわしくのみ
@@ -1054,38 +1084,53 @@ title_es: Cronología de la historia de Japón
 - 日本: 秩父事件。
 - Japan: The Chichibu Incident.
 - Japón: Incidente de Chichibu.
+- 世界: 1884年　グリニッジを経度0度（本初子午線）と決める国際会議。1884〜85年　ベルリン会議でヨーロッパ諸国がアフリカ分割のルールを決める。
+- World: 1884: an international conference makes Greenwich the prime meridian; 1884–85: the Berlin Conference sets rules for the European partition of Africa.
+- Mundo: 1884: una conferencia internacional fija Greenwich como meridiano cero; 1884–85: la Conferencia de Berlín fija las reglas del reparto europeo de África.
 
 ### 1885
 - 表示: くわしくのみ
 - 日本: 内閣制度。伊藤博文が初代首相に。
 - Japan: Cabinet system; Itō Hirobumi becomes first prime minister.
 - Japón: Sistema de gabinete; Itō Hirobumi, primer primer ministro.
+- 世界: 1885年　インド国民会議が結成される。1886年　ベンツがガソリン自動車の特許を取る。
+- World: 1885: the Indian National Congress is founded; 1886: Benz patents his petrol-powered car.
+- Mundo: 1885: se funda el Congreso Nacional Indio; 1886: Benz patenta su automóvil de gasolina.
 
 ### 1888
 - 表示: くわしくのみ
 - 日本: メキシコと対等な日墨修好通商条約。
 - Japan: Equal Treaty of Amity and Commerce with Mexico.
 - Japón: Tratado de Amistad y Comercio en pie de igualdad con México.
+- 世界: 1887年　フランス領インドシナが成立。1888年　ブラジルが奴隷制を廃止。
+- World: 1887: French Indochina is established; 1888: Brazil abolishes slavery.
+- Mundo: 1887: se establece la Indochina francesa; 1888: Brasil abolece la esclavitud.
 
 ### 1889
 - 日本: 大日本帝国憲法が発布される。明治23年（1890年）、第1回帝国議会。
 - Japan: The Meiji Constitution is promulgated; the first Imperial Diet meets in 1890.
 - Japón: Se promulga la Constitución Meiji; en 1890 se reúne la primera Dieta Imperial.
-- 世界: 1888年　ブラジルが奴隷制を廃止。1889年　パリ万博でエッフェル塔が完成。
-- World: 1888: Brazil abolishes slavery; 1889: the Eiffel Tower is completed for the Paris World's Fair.
-- Mundo: 1888: Brasil abolece la esclavitud; 1889: se termina la torre Eiffel para la Exposición Universal de París.
+- 世界: 1889年　パリ万博でエッフェル塔が完成。1889年　ブラジルで帝政が倒れ共和国に。
+- World: 1889: the Eiffel Tower is completed for the Paris World's Fair; 1889: Brazil's monarchy falls and it becomes a republic.
+- Mundo: 1889: se termina la torre Eiffel para la Exposición Universal de París; 1889: cae la monarquía en Brasil y se proclama la república.
 
 ### 1890
 - 表示: くわしくのみ
 - 日本: 教育勅語が出される。
 - Japan: The Imperial Rescript on Education.
 - Japón: El Rescripto Imperial sobre la Educación.
+- 世界: 1890年　ドイツのビスマルクが首相を辞める。1891年　ロシアでシベリア鉄道の建設が始まる。
+- World: 1890: Bismarck resigns as German chancellor; 1891: construction of the Trans-Siberian Railway begins.
+- Mundo: 1890: Bismarck dimite como canciller de Alemania; 1891: comienza la construcción del Transiberiano.
 
 ### 1894
 - 表示: くわしくのみ
 - 日本: 陸奥宗光が領事裁判権を撤廃させる。
 - Japan: Mutsu Munemitsu ends extraterritoriality.
 - Japón: Mutsu Munemitsu acaba con la extraterritorialidad.
+- 世界: 1893年　ニュージーランドで女性が世界で初めて国政選挙の投票。1894年　フランスでドレフュス事件。
+- World: 1893: New Zealand women become the first in the world to vote in national elections; 1894: the Dreyfus Affair begins in France.
+- Mundo: 1893: en Nueva Zelanda las mujeres votan por primera vez en el mundo en elecciones nacionales; 1894: comienza el caso Dreyfus en Francia.
 
 ### 1894・1904
 - 日本: 日清戦争（明治27〜28年＝1894〜95年）と日露戦争（明治37〜38年＝1904〜05年）。
@@ -1100,6 +1145,9 @@ title_es: Cronología de la historia de Japón
 - 日本: 下関条約。三国干渉。
 - Japan: Treaty of Shimonoseki; Triple Intervention.
 - Japón: Tratado de Shimonoseki; Triple Intervención.
+- 世界: 1895年　レントゲンがX線を発見。1895年　キューバでスペインからの独立戦争が始まる。
+- World: 1895: Röntgen discovers X-rays; 1895: Cuba's war of independence from Spain begins.
+- Mundo: 1895: Röntgen descubre los rayos X; 1895: comienza la guerra de independencia de Cuba contra España.
 
 ### 1901
 - 表示: くわしくのみ
@@ -1107,18 +1155,27 @@ title_es: Cronología de la historia de Japón
 - 日本: 官営八幡製鉄所が操業。
 - Japan: The state-run Yawata Steel Works opens.
 - Japón: Abre la acería estatal de Yawata.
+- 世界: 1898年　米西戦争。スペインがキューバ・フィリピンなどを失う。1900年　中国で義和団事件。1901年　第1回ノーベル賞。オーストラリア連邦が成立。
+- World: 1898: the Spanish–American War: Spain loses Cuba, the Philippines and more; 1900: the Boxer Rebellion in China; 1901: the first Nobel Prizes; the Commonwealth of Australia is formed.
+- Mundo: 1898: guerra hispano-estadounidense: España pierde Cuba, Filipinas y otros territorios; 1900: levantamiento de los bóxers en China; 1901: primeros Premios Nobel; se forma la Mancomunidad de Australia.
 
 ### 1902
 - 表示: くわしくのみ
 - 日本: 日英同盟。
 - Japan: Anglo-Japanese Alliance.
 - Japón: Alianza anglo-japonesa.
+- 世界: 1902年　南アフリカ戦争（ボーア戦争）が終わる。1902年　キューバが独立。
+- World: 1902: the South African (Boer) War ends; 1902: Cuba becomes independent.
+- Mundo: 1902: termina la guerra sudafricana (de los bóers); 1902: Cuba se independiza.
 
 ### 1905
 - 表示: くわしくのみ
 - 日本: ポーツマス条約。日比谷焼き打ち事件。
 - Japan: Treaty of Portsmouth; Hibiya riots.
 - Japón: Tratado de Portsmouth; disturbios de Hibiya.
+- 世界: 1905年　ロシアで血の日曜日事件（第一次ロシア革命）。1905年　アインシュタインが特殊相対性理論。
+- World: 1905: Bloody Sunday sparks the 1905 Russian Revolution; 1905: Einstein's special theory of relativity.
+- Mundo: 1905: el Domingo Sangriento desata la Revolución rusa de 1905; 1905: teoría especial de la relatividad de Einstein.
 
 ### 1908
 - 表示: くわしくのみ
@@ -1126,24 +1183,36 @@ title_es: Cronología de la historia de Japón
 - 日本: 笠戸丸でブラジル移民が始まる。
 - Japan: Emigration to Brazil begins on the Kasato Maru.
 - Japón: Comienza la emigración a Brasil en el Kasato Maru.
+- 世界: 1907年　イギリス・フランス・ロシアの三国協商。1908年　オスマン帝国で青年トルコ革命。オーストリアがボスニア・ヘルツェゴビナを併合。
+- World: 1907: Britain, France and Russia form the Triple Entente; 1908: the Young Turk Revolution in the Ottoman Empire; Austria-Hungary annexes Bosnia and Herzegovina.
+- Mundo: 1907: Gran Bretaña, Francia y Rusia forman la Triple Entente; 1908: Revolución de los Jóvenes Turcos en el Imperio otomano; Austria-Hungría se anexiona Bosnia y Herzegovina.
 
 ### 1910
 - 表示: くわしくのみ
 - 日本: 韓国併合。大逆事件。
 - Japan: Annexation of Korea; High Treason Incident.
 - Japón: Anexión de Corea; incidente de alta traición.
+- 世界: 1910年　南アフリカ連邦が成立。1910年　メキシコ革命が始まる。
+- World: 1910: the Union of South Africa is formed; 1910: the Mexican Revolution begins.
+- Mundo: 1910: se forma la Unión Sudafricana; 1910: comienza la Revolución mexicana.
 
 ### 1911
 - 表示: くわしくのみ
 - 日本: 小村寿太郎が関税自主権を回復。
 - Japan: Komura Jutarō recovers tariff autonomy.
 - Japón: Komura Jutarō recupera la autonomía arancelaria.
+- 世界: 1911年　中国で辛亥革命。1911年　アムンセンが南極点に初めて到達。
+- World: 1911: the Xinhai Revolution in China; 1911: Amundsen is the first to reach the South Pole.
+- Mundo: 1911: Revolución de Xinhai en China; 1911: Amundsen es el primero en llegar al Polo Sur.
 
 ### 1912
 - 表示: くわしくのみ
 - 日本: 初のオリンピック参加。明治天皇が亡くなる。
 - Japan: First Olympic Games for Japan; Emperor Meiji dies.
 - Japón: Primeros Juegos Olímpicos de Japón; muere el emperador Meiji.
+- 世界: 1912年　中華民国が成立し、翌月に清が滅ぶ。
+- World: 1912: the Republic of China is founded and the Qing dynasty ends the next month.
+- Mundo: 1912: se funda la República de China y al mes siguiente cae la dinastía Qing.
 
 ## 大正時代 / Taishō period / Período Taishō
 期間: 1912〜1926 / 1912–1926 / 1912–1926
@@ -1153,65 +1222,89 @@ title_es: Cronología de la historia de Japón
 - 日本: 大正に改元。第一次護憲運動で桂内閣が倒れる。
 - Japan: Taishō era begins; protests topple the Katsura cabinet.
 - Japón: Empieza la era Taishō; las protestas derriban al gabinete Katsura.
+- 世界: 1912〜13年　バルカン戦争。
+- World: 1912–13: the Balkan Wars.
+- Mundo: 1912–13: guerras de los Balcanes.
 
 ### 1914
 - 日本: 第一次世界大戦に参戦。大正デモクラシーの風潮が広がる。
 - Japan: Japan enters World War I; the spirit of 'Taishō democracy' spreads.
 - Japón: Japón entra en la Primera Guerra Mundial; se extiende el espíritu de la «democracia Taishō».
-- 世界: 1914〜18年　第一次世界大戦。1917年　ロシア革命。
-- World: 1914–18: World War I; 1917: the Russian Revolution.
-- Mundo: 1914–18: Primera Guerra Mundial; 1917: Revolución rusa.
+- 世界: 1914〜18年　第一次世界大戦。1917年　アメリカが参戦。ロシア革命。
+- World: 1914–18: World War I; 1917: the US enters the war; the Russian Revolution.
+- Mundo: 1914–18: Primera Guerra Mundial; 1917: EE. UU. entra en la guerra; Revolución rusa.
 
 ### 1914
 - 表示: くわしくのみ
 - 日本: 桜島の大噴火。東京駅が完成。宝塚少女歌劇が始まる。
 - Japan: Sakurajima erupts; Tokyo Station completed; Takarazuka Revue begins.
 - Japón: Erupción del Sakurajima; se termina la estación de Tokio; nace la revista de Takarazuka.
+- 世界: 1914年　サラエボ事件（大戦のきっかけ）。1914年　パナマ運河が開通。
+- World: 1914: the assassination in Sarajevo that sparks the war; 1914: the Panama Canal opens.
+- Mundo: 1914: el atentado de Sarajevo que desencadena la guerra; 1914: se inaugura el canal de Panamá.
 
 ### 1915
 - 表示: くわしくのみ
 - 日本: 二十一か条の要求。中等学校野球大会が始まる。
 - Japan: Twenty-One Demands; national school baseball tournament begins.
 - Japón: Veintiuna Exigencias; empieza el torneo escolar de béisbol.
+- 世界: 1915年　イギリスの客船ルシタニア号がドイツ潜水艦に沈められる。1915年　アインシュタインが一般相対性理論。
+- World: 1915: the British liner Lusitania is sunk by a German submarine; 1915: Einstein's general theory of relativity.
+- Mundo: 1915: un submarino alemán hunde el trasatlántico británico Lusitania; 1915: teoría general de la relatividad de Einstein.
 
 ### 1916
 - 表示: くわしくのみ
 - 日本: 吉野作造が民本主義を唱える。
 - Japan: Yoshino Sakuzō advocates minponshugi.
 - Japón: Yoshino Sakuzō defiende el minponshugi.
+- 世界: 1916年　ヴェルダンの戦い・ソンムの戦い。1916年　アイルランドでイースター蜂起。
+- World: 1916: the battles of Verdun and the Somme; 1916: the Easter Rising in Ireland.
+- Mundo: 1916: batallas de Verdún y del Somme; 1916: Alzamiento de Pascua en Irlanda.
 
 ### 1918
 - 分類: 社会
 - 日本: 米騒動。米の値段が急に上がり、富山から全国に暴動が広がる。
 - Japan: The Rice Riots: soaring rice prices spark riots that spread from Toyama across Japan.
 - Japón: Los disturbios del arroz: la subida del precio del arroz provoca revueltas que se extienden desde Toyama a todo Japón.
-- 世界: 1918〜20年　スペインかぜが世界で大流行。
-- World: 1918–20: the Spanish flu pandemic.
-- Mundo: 1918–20: pandemia de la gripe española.
+- 世界: 1918年　第一次世界大戦が終わる。1918〜20年　スペインかぜが世界で大流行。
+- World: 1918: World War I ends; 1918–20: the Spanish flu pandemic.
+- Mundo: 1918: termina la Primera Guerra Mundial; 1918–20: pandemia de la gripe española.
 
 ### 1918
 - 表示: くわしくのみ
 - 日本: 原敬の政党内閣。シベリア出兵。『赤い鳥』創刊。
 - Japan: Hara's party cabinet; Siberian Intervention; Akai Tori magazine.
 - Japón: Gabinete de partido de Hara; intervención en Siberia; revista Akai Tori.
+- 世界: 1918年　ドイツ革命で皇帝が退位。オーストリア＝ハンガリー帝国が解体し、ポーランドなどが独立。
+- World: 1918: revolution in Germany forces the Kaiser to abdicate; Austria-Hungary breaks up and Poland and others become independent.
+- Mundo: 1918: la revolución en Alemania obliga al káiser a abdicar; Austria-Hungría se disuelve y Polonia y otros países se independizan.
 
 ### 1919
 - 表示: くわしくのみ
 - 日本: ヴェルサイユ条約。三・一独立運動。
 - Japan: Treaty of Versailles; March First Movement in Korea.
 - Japón: Tratado de Versalles; Movimiento del Primero de Marzo en Corea.
+- 世界: 1919年　中国で五・四運動。1919年　ドイツでワイマール憲法。
+- World: 1919: the May Fourth Movement in China; 1919: Germany adopts the Weimar Constitution.
+- Mundo: 1919: Movimiento del Cuatro de Mayo en China; 1919: Alemania adopta la Constitución de Weimar.
 
 ### 1920
 - 表示: くわしくのみ
 - 日本: 国際連盟の常任理事国に。戦後恐慌。明治神宮の創建。
 - Japan: Permanent seat on the League Council; postwar slump; Meiji Jingū founded.
 - Japón: Puesto permanente en la Sociedad de Naciones; crisis de posguerra; se funda el Meiji Jingū.
+- 世界: 1920年　アメリカで女性参政権。1920年　国際連盟が発足。
+- World: 1920: women win the vote in the US; 1920: the League of Nations is founded.
+- Mundo: 1920: las mujeres obtienen el voto en EE. UU.; 1920: se funda la Sociedad de Naciones.
 
 ### 1921
 - 表示: くわしくのみ
 - 日本: 原敬暗殺。ワシントン会議（〜1922年）。
 - Japan: Hara assassinated; Washington Conference (to 1922).
 - Japón: Asesinato de Hara; Conferencia de Washington (hasta 1922).
+- 世界: 1921年　中国共産党が結成される。1921年　英愛条約。翌年アイルランド自由国が成立。
+- World: 1921: the Chinese Communist Party is founded; 1921: the Anglo-Irish Treaty; the Irish Free State is created the next year.
+- Mundo: 1921: se funda el Partido Comunista de China; 1921: Tratado anglo-irlandés; al año siguiente nace el Estado Libre Irlandés.
 
 ### 1922
 - 表示: くわしくのみ
@@ -1219,32 +1312,44 @@ title_es: Cronología de la historia de Japón
 - 日本: 全国水平社が結成される。
 - Japan: The Suiheisha is founded.
 - Japón: Se funda la Suiheisha.
+- 世界: 1922年　イタリアでムッソリーニがローマ進軍。1922年　エジプトがイギリスから独立。
+- World: 1922: Mussolini's March on Rome in Italy; 1922: Egypt gains independence from Britain.
+- Mundo: 1922: marcha sobre Roma de Mussolini en Italia; 1922: Egipto se independiza de Gran Bretaña.
 
 ### 1923
 - 日本: 関東大震災。東京・横浜が大きな被害を受ける。大正14年（1925年）に普通選挙法（男子）。
 - Japan: The Great Kantō Earthquake devastates Tokyo and Yokohama; universal male suffrage is enacted in 1925.
 - Japón: El gran terremoto de Kantō devasta Tokio y Yokohama; en 1925 se aprueba el sufragio universal masculino.
-- 世界: 1920年　国際連盟が発足。1922年　ソビエト連邦が成立。
-- World: 1920: the League of Nations is founded; 1922: the Soviet Union is founded.
-- Mundo: 1920: se funda la Sociedad de Naciones; 1922: se funda la Unión Soviética.
+- 世界: 1922年　ソビエト連邦が成立。1923年　トルコ共和国が成立。
+- World: 1922: the Soviet Union is founded; 1923: the Republic of Turkey is founded.
+- Mundo: 1922: se funda la Unión Soviética; 1923: se funda la República de Turquía.
 
 ### 1924
 - 表示: くわしくのみ
 - 日本: 甲子園球場が完成。第二次護憲運動。
 - Japan: Kōshien Stadium opens; Second Constitution Protection Movement.
 - Japón: Abre el estadio de Kōshien; Segundo Movimiento de Protección de la Constitución.
+- 世界: 1924年　ソ連のレーニンが死去。1924年　アメリカで新しい移民法。日本からの移民も禁止される。
+- World: 1924: Soviet leader Lenin dies; 1924: a new US immigration law also bans immigration from Japan.
+- Mundo: 1924: muere Lenin, líder soviético; 1924: una nueva ley de inmigración de EE. UU. prohíbe también la inmigración japonesa.
 
 ### 1925
 - 表示: くわしくのみ
 - 日本: 普通選挙法・治安維持法。ラジオ放送が始まる。
 - Japan: Universal male suffrage and Peace Preservation laws; radio begins.
 - Japón: Sufragio universal masculino y Ley de Preservación de la Paz; empieza la radio.
+- 世界: 1925年　中国の孫文が死去。1925年　ヨーロッパの平和を約束するロカルノ条約。
+- World: 1925: Sun Yat-sen dies in China; 1925: the Locarno Treaties seek peace in Europe.
+- Mundo: 1925: muere Sun Yat-sen en China; 1925: los Tratados de Locarno buscan la paz en Europa.
 
 ### 1926
 - 表示: くわしくのみ
 - 日本: 大正天皇が亡くなり、昭和へ。
 - Japan: Emperor Taishō dies; the Shōwa era begins.
 - Japón: Muere el emperador Taishō; empieza la era Shōwa.
+- 世界: 1926年　イギリスでゼネスト（大規模な一斉ストライキ）。1926年　中国で蔣介石が北伐を始める。
+- World: 1926: a general strike in Britain; 1926: Chiang Kai-shek launches the Northern Expedition in China.
+- Mundo: 1926: huelga general en Gran Bretaña; 1926: Chiang Kai-shek inicia la Expedición del Norte en China.
 
 ## 昭和時代 / Shōwa period / Período Shōwa
 期間: 1926〜1989 / 1926–1989 / 1926–1989
