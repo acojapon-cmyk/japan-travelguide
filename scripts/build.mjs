@@ -330,6 +330,41 @@ function readEraPages(dir) {
   });
 }
 const eraPages = timeline ? readEraPages(path.join(ROOT, 'content/history/eras')) : [];
+// 時代の流行ページ: content/history/trends/<key>.md（2026-12-20 ユーザー要望「昭和の流行」）→ /history/trends/<key>/
+// 「## 時期 / EN / ES」（- 期間: / 日本語: など）、「### 名前 / EN / ES」（- 年: / 種類: / 世界: / 日本語: / English: / Español: / リンク:）。年表の同じ時代（era:）の見出しにボタンが付く。
+const TREND_KINDS = { '食べ物': { k: 'food', ja: '食べ物', en: 'Food & drink', es: 'Comida y bebida', c: '#e65100' }, '音楽': { k: 'music', ja: '音楽', en: 'Music', es: 'Música', c: '#c2185b' }, '映画・テレビ': { k: 'screen', ja: '映画・テレビ・漫画', en: 'Film, TV & manga', es: 'Cine, TV y manga', c: '#5e35b1' }, '発明・技術': { k: 'tech', ja: '発明・技術', en: 'Inventions & tech', es: 'Inventos y tecnología', c: '#00838f' }, '人気商品': { k: 'goods', ja: '人気商品', en: 'Popular products', es: 'Productos populares', c: '#2e7d32' }, 'ファッション・遊び': { k: 'fashion', ja: 'ファッション・遊び', en: 'Fashion & fun', es: 'Moda y ocio', c: '#ad1457' }, '流行語・できごと': { k: 'words', ja: '流行語・できごと', en: 'Buzzwords & events', es: 'Frases y sucesos', c: '#546e7a' } };
+function readTrends(dir) {
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter(f => f.endsWith('.md')).sort().map(f => {
+    const file = path.join(dir, f);
+    const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+    const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+    const meta = {};
+    (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+    const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+    const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+    const groups = []; let g = null, it = null;
+    (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '').split('\n').forEach((line, n) => {
+      let x;
+      if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { g = { name: tri(x[1]), desc: {}, items: [] }; groups.push(g); it = null; }
+      else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
+        if (!g) { errors.push(`${rel(file)} ${n + 1}行目: 「## 時期」より前に「###」があります。`); return; }
+        it = { name: tri(x[1]), desc: {}, links: [] }; g.items.push(it);
+      } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && g) {
+        const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+        if (lk) (it || g).desc[lk] = v;
+        else if (!it && k === '期間') g.span = v;
+        else if (it && k === '年') { if (!/^\d{4}(\s*[〜～–-]\s*\d{4})?$/.test(v)) errors.push(`${rel(file)} ${n + 1}行目: 年は「1958」か「1976〜1979」の形で書いてください。`); it.year = v; }
+        else if (it && k === '種類') { it.kind = TREND_KINDS[v]; if (!it.kind) errors.push(`${rel(file)} ${n + 1}行目: 種類「${v}」は使えません（${Object.keys(TREND_KINDS).join(' / ')}）。`); }
+        else if (it && k === '世界') it.world = tri(v);
+        else if (it && /^(リンク|Link|Enlace)$/i.test(k)) it.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+        else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」はここでは使えません（年/種類/世界/日本語/English/Español/リンク）。`);
+      }
+    });
+    return { key: f.replace(/\.md$/, ''), file: rel(file), era: meta.era, title: { ja: meta.title_ja, en: meta.title_en, es: meta.title_es }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, groups };
+  });
+}
+const trendPages = timeline ? readTrends(path.join(ROOT, 'content/history/trends')) : [];
 if (timeline) for (const p of eraPages) if (!timeline.eras.find(e => e.name.ja === p.era)) errors.push(`${rel(p.file)}: era「${p.era}」が年表（content/history/timeline.md）の「## 時代名」に見つかりません。`);
 
 // ---------- 年中行事とお祭りカレンダー ----------
@@ -1136,11 +1171,12 @@ if (timeline) {
   const head = `<tr><th>${t3({ ja: '年', en: 'Year', es: 'Año' })}</th><th>${t3({ ja: '日本の出来事', en: 'Japan', es: 'Japón' })}</th><th class="w">${t3({ ja: '世界の主な出来事', en: 'World', es: 'Mundo' })}</th></tr>`;
   const MORE = { ja: 'この時代をくわしく', en: 'More', es: 'Más' };
   const pageOf = e => eraPages.find(p => p.era === e.name.ja);
+  const trendOf = e => trendPages.find(p => p.era === e.name.ja);
   // 時代別ページがある時代は、年表ページでは年ごとの項目の代わりに、その時代のページの「概要」の最初の段落をサマリーとして出す（ユーザー要望 2026-12-07）。年ごとの項目は時代のページの「年表で見る」に出る。
   const eraSummary = p => { const ov = p.sections.find(s => /^概要/.test(s.title.ja)) || p.sections[0]; if (!ov) return ''; const o = {}; for (const l of LANGS) if (ov.text[l]) o[l] = ov.text[l].split(/\n\s*\n/)[0]; return `<div class="erasum">${langBlocks(o)}</div>`; };
   const table = (e, rows = e.rows) => `<table class="tl"><thead>${head}</thead><tbody>${rows.map(r => `<tr${r.cat ? ` class="cat-${CAT[r.cat]?.key || 'other'}"` : ''}><th class="y">${cell(r.year)}${r.wa ? `<span class="wa l-ja" lang="ja">${esc(r.wa.ja)}</span><span class="wa l-en" lang="en">${esc(r.wa.en)}</span>` : ''}${r.cat ? `<em class="tag" title="${esc(CAT[r.cat] ? CAT[r.cat].en + ' / ' + CAT[r.cat].es : r.cat)}">${esc(r.cat)}</em>` : ''}</th><td>${cell(r.jp)}</td><td class="w">${cell(r.w)}</td></tr>`).join('')}</tbody></table>`;
   // 時代別ページがある時代は、年ごとの項目を年表ページに出さず、その時代のページの「年表で見る」にだけ出す（ユーザー要望 2026-12-07）
-  const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}" style="--c:${col(i)}"><div class="erahead"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}${pageOf(e) ? `<p class="eramore"><a href="${pageOf(e).key}/">${t3(MORE)} →</a></p>` : ''}</div>
+  const eras = timeline.eras.map((e, i) => `<section class="era" id="era${i + 1}" style="--c:${col(i)}"><div class="erahead"><h2>${t3(e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}${pageOf(e) || trendOf(e) ? `<p class="eramore">${pageOf(e) ? `<a href="${pageOf(e).key}/">${t3(MORE)} →</a>` : ''}${trendOf(e) ? ` <a class="trendbtn" href="trends/${trendOf(e).key}/">${t3(trendOf(e).title)} →</a>` : ''}</p>` : ''}</div>
 ${pageOf(e) && !pageOf(e).keepRows ? eraSummary(pageOf(e)) + (e.rows.some(r => r.key) ? `<h3 class="erakey">${t3({ ja: '主な出来事', en: 'Key events', es: 'Acontecimientos clave' })}</h3><ul class="keyev">${e.rows.filter(r => r.key).map(r => `<li><b>${esc(r.key.year || r.year.ja)}</b><span>${cell(r.key.text)}</span></li>`).join('')}</ul><p class="small erafull"><a href="${pageOf(e).key}/#chrono">${t3({ ja: 'この時代の年表をすべて見る', en: 'Full timeline of this period', es: 'Cronología completa del período' })} →</a></p>` : '') : table(e, e.rows.filter(r => !r.detailOnly))}</section>`).join('');
   // 時代別の詳しいページ
   const withPage = timeline.eras.map((e, i) => ({ e, i, p: pageOf(e) })).filter(x => x.p);
@@ -1151,7 +1187,7 @@ ${pageOf(e) && !pageOf(e).keepRows ? eraSummary(pageOf(e)) + (e.rows.some(r => r
     const toc = p.sections.map((s, j) => `<a href="#s${j + 1}" style="--c:${col(i)}">${esc(s.title.ja)}</a>`).join('');
     const pn = (x, arrow) => x ? `<a href="../${x.p.key}/" style="--c:${col(x.i)}">${arrow === '←' ? '← ' : ''}${t3(x.e.name)}${arrow === '→' ? ' →' : ''}</a>` : '<span></span>';
     write(`history/${p.key}/index.html`, layout({ depth: 2, title: `${p.title.ja || e.name.ja} | ${p.title.en || e.name.en} | ${p.title.es || e.name.es}`, desc: p.lead.en || e.name.en, body: `<nav class="crumbs"><a href="../../">${home}</a> › <a href="../#era${i + 1}">${t3(timeline.title)}</a></nav>
-<section class="era erapage" style="--c:${col(i)}"><div class="erahead"><h2>${t3(p.title.ja ? p.title : e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}</div></section>
+<section class="era erapage" style="--c:${col(i)}"><div class="erahead"><h2>${t3(p.title.ja ? p.title : e.name)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}${trendOf(e) ? `<p class="eramore"><a class="trendbtn" href="../trends/${trendOf(e).key}/">${t3(trendOf(e).title)} →</a></p>` : ''}</div></section>
 <section class="era" id="chrono" style="--c:${col(i)}"><div class="erahead"><h2>${t3({ ja: '年表で見る', en: 'Timeline', es: 'Cronología' })}</h2></div>${table(e)}</section>
 ${p.lead.ja ? `<div class="eralead">${langBlocks(p.lead)}</div>` : ''}
 <nav class="eranav">${toc}${spots.length ? `<a href="#spots" style="--c:${col(i)}">ゆかりの観光地</a>` : ''}</nav>
@@ -1160,6 +1196,35 @@ ${spots.length ? `<section id="spots"><h2>${t3({ ja: 'ゆかりの観光地', en
 <nav class="erapn">${pn(prev, '←')}${pn(next, '→')}</nav>
 <p class="animelinks"><a class="btn" href="../#era${i + 1}">${t3(timeline.title)} →</a></p>` }));
   });
+  // 時代の流行ページ（/history/trends/<key>/）
+  for (const tp of trendPages) {
+    const i = timeline.eras.findIndex(e => e.name.ja === tp.era);
+    if (i < 0) { errors.push(`${tp.file}: era「${tp.era}」が年表（timeline.md）の時代名にありません。`); continue; }
+    const e = timeline.eras[i], c = col(i), ep = pageOf(e);
+    const ctx = WAREKI.find(w => e.name.ja.startsWith(w.ja));
+    const waOf = y => { if (!ctx) return null; const [a, b] = String(y).split(/\s*[〜～–-]\s*/).map(Number); const w1 = warekiOf(a, ctx), w2 = b ? warekiOf(b, ctx) : null; if (!w1) return null; const n = x => x === 1 ? '元' : x; return w2 ? { ja: `${w1.e.ja}${n(w1.n)}〜${w2.n}年`, en: `${w1.e.ro} ${w1.n}–${w2.n}` } : { ja: `${w1.e.ja}${n(w1.n)}年`, en: `${w1.e.ro} ${w1.n}` }; };
+    const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+    const all = tp.groups.flatMap(g => g.items);
+    const cnt = k => all.filter(it => it.kind && it.kind.k === k).length;
+    const filter = `<div class="calfilter"><p class="cfh">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', all.length, true)}${Object.values(TREND_KINDS).map(t => regionButton(t.k, t, t.c, cnt(t.k), false)).join('')}</div></div>`;
+    const head = `<tr><th>${t3({ ja: '年', en: 'Year', es: 'Año' })}</th><th>${t3({ ja: '日本の流行', en: 'Trends in Japan', es: 'Tendencias en Japón' })}</th><th class="w">${t3({ ja: '世界の流行・できごと', en: 'Around the world', es: 'En el mundo' })}</th></tr>`;
+    const nav = tp.groups.map((g, j) => `<a href="#t${j + 1}" style="--c:${c}">${esc(g.name.ja)}</a>`).join('');
+    const secs = tp.groups.map((g, j) => `<section class="era trends" id="t${j + 1}" style="--c:${c}"><div class="erahead"><h2>${t3(g.name)}</h2>${g.span ? `<p class="span"><span>${esc(g.span)}</span></p>` : ''}</div>${g.desc.ja ? `<div class="trsum">${LANGS.filter(l => g.desc[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(g.desc[l])}</p>`).join('')}</div>` : ''}
+<table class="tl trtl"><thead>${head}</thead><tbody>${g.items.map((it, n) => {
+      const wa = waOf(it.year);
+      const links = it.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${tp.file}（${it.name.ja}）: スポット「${k}」が見つかりません。`); return ''; } return `<a href="../../../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
+      const kd = it.kind;
+      return `<tr id="t${j + 1}-${n + 1}" data-k="${kd ? kd.k : ''}"><th class="y"><span>${esc(it.year || '')}</span>${wa ? `<span class="wa l-ja" lang="ja">${esc(wa.ja)}</span><span class="wa l-en" lang="en">${esc(wa.en)}</span>` : ''}</th><td><div class="trn">${t3(it.name.es === it.name.en ? { ja: it.name.ja, en: it.name.en } : it.name)}</div>${kd ? `<em class="tag" style="background:${kd.c}" title="${esc(kd.en + ' / ' + kd.es)}">${esc(kd.ja)}</em>` : ''}${LANGS.filter(l => it.desc[l]).map(l => `<span class="l-${l} d" lang="${l}">${inline(it.desc[l])}</span>`).join('')}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</td><td class="w">${it.world ? t3(it.world) : ''}</td></tr>`;
+    }).join('')}</tbody></table></section>`).join('\n');
+    write(`history/trends/${tp.key}/index.html`, layout({ depth: 3, title: `${tp.title.ja} | ${tp.title.en} | ${tp.title.es}`, desc: tp.title.en, body: `<nav class="crumbs"><a href="../../../">${home}</a> › <a href="../../#era${i + 1}">${t3(timeline.title)}</a>${ep ? ` › <a href="../../${ep.key}/">${esc(e.name.ja)}</a>` : ''}</nav>
+<section class="era erapage" style="--c:${c}"><div class="erahead"><h2>${t3(tp.title)}</h2>${e.span ? `<p class="span">${t3(e.span)}</p>` : ''}</div></section>
+${tp.note.ja ? `<div class="trsum trnote">${LANGS.filter(l => tp.note[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(tp.note[l])}</p>`).join('')}</div>` : ''}
+${filter}
+<nav class="eranav">${nav}</nav>
+${secs}
+<p class="animelinks">${ep ? `<a class="btn" href="../../${ep.key}/">${t3(ep.title.ja ? ep.title : e.name)} →</a> ` : ''}<a class="btn" href="../../#era${i + 1}">${t3(timeline.title)} →</a></p>
+<script>(function(){var bs=document.querySelectorAll('.regnav button');function go(r,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('section.trends').forEach(function(sec){var n=0;sec.querySelectorAll('tbody tr').forEach(function(t){var ok=r==='all'||t.dataset.k===r;t.hidden=!ok;if(ok)n++;});sec.hidden=!n;var l=document.querySelector('.eranav a[href="#'+sec.id+'"]');if(l)l.classList.toggle('off',!n);});if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('g');else u.searchParams.set('g',r);history.replaceState(null,'',u);}}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);});});var r0=new URLSearchParams(location.search).get('g');if(r0&&document.querySelector('.regnav button[data-r="'+r0+'"]'))go(r0,false);})();</script>` }));
+  }
   if (errors.length) { errors.forEach(x => console.error(' - ' + x)); process.exit(1); }
   write('history/index.html', layout({ depth: 1, title: `${timeline.title.ja} | ${timeline.title.en} | ${timeline.title.es}`, desc: timeline.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(timeline.title)}</h1>
