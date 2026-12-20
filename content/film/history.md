@@ -344,6 +344,7 @@ note_es: Películas japonesas de imagen real emblemáticas, elegidas sobre todo 
 - 種類: 現代劇
 - 監督: 大島渚 / Ōshima Nagisa / Ōshima Nagisa
 - 出演: デヴィッド・ボウイ、坂本龍一、ビートたけし、トム・コンティ / David Bowie, Sakamoto Ryūichi, Beat Takeshi, Tom Conti
+- 受賞: 1983 カンヌ国際映画祭 コンペティション部門出品 / 1983 Cannes Film Festival, In Competition / 1983 Festival de Cannes, Sección Oficial a competición
 - 受賞: 1984 英国アカデミー賞 作曲賞（坂本龍一） / 1984 BAFTA Awards, Best Score (Sakamoto Ryūichi) / 1984 Premios BAFTA, Mejor Música (Sakamoto Ryūichi)
 - 日本語: 第二次世界大戦中、ジャワ島の日本軍捕虜収容所での日本兵とイギリス兵の関わりを描いた作品。デヴィッド・ボウイ、坂本龍一、ビートたけしが出演し、坂本龍一の音楽は世界中で愛されています。
 - English: Set in a Japanese prisoner-of-war camp on Java during the Second World War, it explores the bonds between Japanese and British soldiers. It stars David Bowie, Sakamoto Ryūichi and Beat Takeshi, and Sakamoto's theme is loved worldwide.
