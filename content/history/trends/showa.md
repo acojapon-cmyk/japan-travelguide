@@ -678,7 +678,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 竹の子族 / The Takenoko-zoku / Los Takenoko-zoku
 - 年: 1980
 - 種類: ファッション・遊び
-- 世界: 1980年 レークプラシッド冬季五輪で、スウェーデンのインゲマル・ステンマルクがアルペンスキーの回転・大回転で2冠。1981年 アメリカで音楽専門チャンネル「MTV」開局 / 1980: at the Lake Placid Winter Olympics, Sweden's Ingemar Stenmark wins both slalom and giant slalom golds; 1981: MTV launches in the US / 1980: en los Juegos de Invierno de Lake Placid, el sueco Ingemar Stenmark gana el oro en eslalon y eslalon gigante; 1981: nace MTV en EE. UU.
+- 世界: 1981年 アメリカで音楽専門チャンネル「MTV」開局 / 1981: MTV launches in the US / 1981: nace MTV en EE. UU.
 - 日本語: 日曜日の原宿の歩行者天国で、派手な色の衣装を着てディスコ音楽に合わせて輪になって踊った若者たち。原宿が若者文化の発信地になるきっかけの一つでした。
 - English: Young people in brightly coloured costumes who danced in circles to disco music on Harajuku's car-free street on Sundays. They helped make Harajuku a hub of youth culture.
 - Español: Jóvenes con trajes de colores llamativos que bailaban en corro al ritmo de música disco en la calle peatonal de Harajuku los domingos. Contribuyeron a convertir Harajuku en un centro de la cultura juvenil.
@@ -695,7 +695,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 千代の富士ブーム / The Chiyonofuji boom / El fenómeno Chiyonofuji
 - 年: 1981
 - 種類: スポーツ
-- 世界: 1980年 ウィンブルドン決勝でボルグとジョン・マッケンローが歴史的な名勝負。1981年 マッケンローがボルグを破り初優勝 / 1980: Borg and John McEnroe play a legendary Wimbledon final; 1981: McEnroe beats Borg for his first Wimbledon title / 1980: Borg y John McEnroe juegan una final legendaria en Wimbledon; 1981: McEnroe vence a Borg y gana su primer Wimbledon
+- 世界: 1980年 レークプラシッド冬季五輪で、スウェーデンのインゲマル・ステンマルクがアルペンスキーの回転・大回転で2冠。同じ年、ウィンブルドン決勝でボルグとジョン・マッケンローが歴史的な名勝負。1981年 マッケンローがボルグを破り初優勝 / 1980: at the Lake Placid Winter Olympics, Sweden's Ingemar Stenmark wins both slalom and giant slalom golds; the same year Borg and John McEnroe play a legendary Wimbledon final; 1981: McEnroe beats Borg for his first Wimbledon title / 1980: en los Juegos de Invierno de Lake Placid, el sueco Ingemar Stenmark gana el oro en eslalon y eslalon gigante; ese año Borg y John McEnroe juegan una final legendaria en Wimbledon; 1981: McEnroe vence a Borg y gana su primer Wimbledon
 - 日本語: 筋肉質の体で大きな力士を投げる千代の富士が横綱になり、「ウルフ」の愛称で大人気になりました。のちに通算1045勝（当時最多）をあげ、力士として初めて国民栄誉賞を受けました。
 - English: Muscular Chiyonofuji, who threw much bigger wrestlers, became a yokozuna and a huge star nicknamed "the Wolf." He went on to win a then-record 1,045 bouts and became the first sumo wrestler to receive the People's Honour Award.
 - Español: El musculoso Chiyonofuji, que derribaba a luchadores mucho más grandes, llegó a yokozuna y se volvió una gran estrella apodada «el Lobo». Logró un récord entonces de 1.045 victorias y fue el primer luchador de sumo en recibir el Premio de Honor del Pueblo.
@@ -776,7 +776,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 青函トンネルと瀬戸大橋 / The Seikan Tunnel and the Great Seto Bridge / El túnel de Seikan y el gran puente de Seto
 - 年: 1988
 - 種類: 発明・技術
-- 世界: 1981年 フランスで高速鉄道TGVが開業。1988年 カルガリー冬季五輪で、イタリアのアルベルト・トンバがアルペンスキーの回転・大回転で2冠 / 1981: France's TGV high-speed train begins service; 1988: at the Calgary Winter Olympics, Italy's Alberto Tomba wins both slalom and giant slalom golds / 1981: empieza a funcionar el TGV francés; 1988: en los Juegos de Invierno de Calgary, el italiano Alberto Tomba gana el oro en eslalon y eslalon gigante
+- 世界: 1981年 フランスで高速鉄道TGVが開業 / 1981: France's TGV high-speed train begins service / 1981: empieza a funcionar el TGV francés
 - 日本語: 同じ年に、本州と北海道を海底で結ぶ青函トンネル（当時世界最長）と、本州と四国を結ぶ瀬戸大橋が開通しました。日本の4つの大きな島が鉄道でつながりました。
 - English: In the same year, the undersea Seikan Tunnel (then the world's longest) linking Honshu and Hokkaido, and the Great Seto Bridge linking Honshu and Shikoku, both opened. Japan's four main islands were now joined by rail.
 - Español: El mismo año se inauguraron el túnel submarino de Seikan (entonces el más largo del mundo), entre Honshu y Hokkaido, y el gran puente de Seto, entre Honshu y Shikoku. Las cuatro islas principales quedaron unidas por tren.
@@ -785,7 +785,7 @@ note_es: Comidas, música, cine y televisión, inventos, productos populares, mo
 ### 鈴木大地のバサロ泳法 / Suzuki Daichi's "Vasso" start / La salida «Vasso» de Suzuki Daichi
 - 年: 1988
 - 種類: スポーツ
-- 世界: 1988年 同じソウル五輪で、陸上100mのベン・ジョンソンがドーピングで金メダルをはく奪される。テニスではシュテフィ・グラフが4大大会全制覇と五輪金の「ゴールデンスラム」 / 1988: at the same Seoul Games, sprinter Ben Johnson is stripped of his 100 m gold for doping; in tennis, Steffi Graf wins all four Grand Slams plus Olympic gold, the "Golden Slam" / 1988: en los mismos Juegos de Seúl, a Ben Johnson le retiran el oro de los 100 m por dopaje; en tenis, Steffi Graf gana los cuatro Grand Slam y el oro olímpico, el «Golden Slam»
+- 世界: 1988年 同じソウル五輪で、陸上100mのベン・ジョンソンがドーピングで金メダルをはく奪される。テニスではシュテフィ・グラフが4大大会全制覇と五輪金の「ゴールデンスラム」。カルガリー冬季五輪では、イタリアのアルベルト・トンバがアルペンスキーの回転・大回転で2冠 / 1988: at the same Seoul Games, sprinter Ben Johnson is stripped of his 100 m gold for doping; in tennis, Steffi Graf wins all four Grand Slams plus Olympic gold, the "Golden Slam"; at the Calgary Winter Olympics, Italy's Alberto Tomba wins both slalom and giant slalom golds / 1988: en los mismos Juegos de Seúl, a Ben Johnson le retiran el oro de los 100 m por dopaje; en tenis, Steffi Graf gana los cuatro Grand Slam y el oro olímpico, el «Golden Slam»; en los Juegos de Invierno de Calgary, el italiano Alberto Tomba gana el oro en eslalon y eslalon gigante
 - 日本語: ソウル五輪の100m背泳ぎで、鈴木大地がスタート後に水中を長くけって進む「バサロ泳法」で金メダルを取り、「バサロ」が流行語になりました。昭和最後のオリンピックでした。
 - English: At the Seoul Olympics, Suzuki Daichi won the 100 m backstroke using the "Vasso" technique of a long underwater kick after the start, and "Vasso" became a buzzword. These were the last Olympics of the Shōwa era.
 - Español: En los Juegos de Seúl, Suzuki Daichi ganó los 100 m espalda con la técnica «Vasso», una larga patada bajo el agua tras la salida, y «Vasso» se puso de moda. Fueron los últimos Juegos de la era Shōwa.
