@@ -345,7 +345,7 @@ table.trtl th.y .wa{white-space:normal}
 .foldnm small { font-size: .78rem; font-weight: 400; opacity: .9; }
 .foldbtns small { font-size: .72rem; color: #555; opacity: 1; }
 
-/* 宮崎駿・映画史のページ: 作品ごとの折りたたみ */
+/* 宮崎駿・映画史・年中行事カレンダーのページ: 作品・行事ごとの折りたたみ */
 .wfold > summary { display: flex; align-items: center; gap: 10px; margin: -12px -10px; padding: 12px 10px; cursor: pointer; list-style: none; }
 .wfold > summary::-webkit-details-marker { display: none; }
 .wfold > summary::after { content: "▼"; flex: none; margin-left: auto; color: var(--c); font-size: .8rem; }
@@ -358,3 +358,8 @@ table.trtl th.y .wa{white-space:normal}
 .eradesc { margin: 10px 0 4px; border-left-color: var(--c); }
 .eradesc > summary { color: var(--c); text-transform: none; }
 .eradesc > summary small { color: var(--sub); font-size: .95em; letter-spacing: 0; }
+.ev.cal { scroll-margin-top: 90px; }
+.ev.cal .wfold > summary > div { flex: 1; min-width: 0; }
+.ev.cal .wfold > summary h3 { display: block; }
+.ev.cal .wfold > summary .date { margin: 6px 0 0; }
+.ev.cal .evd { margin-top: 4px; }
