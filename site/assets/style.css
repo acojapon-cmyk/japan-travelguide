@@ -260,6 +260,7 @@ p.tags .tag { margin: 0; }
 .regnav button[aria-pressed="true"] i{background:#fff;color:var(--c);box-shadow:0 0 0 1px var(--c)}
 .regnav button:disabled{opacity:.35;cursor:default}
 .calfilter .cfnone{color:#a33}
+.eranav[hidden]{display:none}
 .eranav a.off{opacity:.3;pointer-events:none}
 .rlist section{scroll-margin-top:90px}
 /* 日本の神社仏閣 */
