@@ -210,15 +210,6 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: El festival del santuario de Asakusa, en el que unos 100 santuarios portátiles recorren Asakusa con el ambiente del viejo Edo.
 - 公式サイト: https://www.asakusajinja.jp/sanjamatsuri/
 
-### 逗子海岸花火大会 / Zushi Beach Fireworks / Fuegos artificiales de la playa de Zushi
-- 日付: 例年5月下旬〜6月上旬の1日（2026年は5月21日） / one evening in late May or early June (21 May in 2026) / una noche de finales de mayo o principios de junio (21 de mayo en 2026)
-- 種類: 祭り
-- 場所: 神奈川県逗子市 / Zushi, Kanagawa / Zushi, Kanagawa
-- 日本語: 夏より一足早く楽しめる、砂浜の花火大会。約1時間に約7,000発が上がり、最後の連続打ち上げが見どころです。荒天の場合は中止で、順延はありません。
-- English: A beach fireworks show held before summer begins. About 7,000 shells go up in under an hour, ending in a rapid-fire finale. Cancelled in bad weather, with no rain date.
-- Español: Fuegos artificiales en la playa antes de que empiece el verano. Se lanzan unos 7.000 en menos de una hora, con un gran final. Se cancelan con mal tiempo y no se aplazan.
-- 公式サイト: https://zushihanabi.com/
-
 ### 足立の花火 / Adachi Fireworks / Fuegos artificiales de Adachi
 - 日付: 例年5月下旬の土曜日（2027年は5月29日） / a Saturday in late May (29 May in 2027) / un sábado de finales de mayo (29 de mayo en 2027)
 - 種類: 祭り
@@ -239,16 +230,6 @@ title_es: Calendario de costumbres anuales y festivales
 - English: On 1 June school and work uniforms switch to summer wear. During the rainy season hydrangeas bloom; bring rain gear.
 - Español: El 1 de junio los uniformes escolares y laborales pasan a ropa de verano. En la estación de lluvias florecen las hortensias; lleve paraguas.
 - リンク: yokohama/meigetsuin, yokohama/hasedera-kamakura
-
-### 横浜開港祭の花火 / Yokohama Port Festival fireworks / Fuegos del Festival del Puerto de Yokohama
-- 日付: 例年6月2日（開港記念日）の夜 / the evening of 2 June (Port Opening Day) / la noche del 2 de junio (aniversario del puerto)
-- 種類: 祭り
-- 場所: 神奈川県横浜市 / Yokohama, Kanagawa / Yokohama, Kanagawa
-- 日本語: 横浜港の開港を祝う祭りの最後を飾る花火です。臨港パークの前の海で、花火にレーザー光線と音楽を組み合わせたショーが約30分続きます。みなとみらい駅から歩いて約5分。
-- English: The finale of the festival marking the opening of Yokohama's port: about 30 minutes of fireworks, lasers and music over the water in front of Rinkō Park, a 5-minute walk from Minatomirai Station.
-- Español: El final del festival que celebra la apertura del puerto de Yokohama: unos 30 minutos de fuegos, láser y música sobre el mar frente al parque Rinkō, a 5 minutos a pie de la estación Minatomirai.
-- 公式サイト: https://www.kaikosai.com/
-- リンク: yokohama/rinko-park, yokohama/yokohama-port-and-the-history-of-its-opening
 
 ### 白根大凧合戦 / Shirone Giant Kite Battle / Batalla de cometas de Shirone
 - 日付: 例年6月上旬 / early June / principios de junio
@@ -301,16 +282,6 @@ title_es: Calendario de costumbres anuales y festivales
 - 公式サイト: https://www.hakatayamakasa.com/
 - リンク: fukuoka/hakata-yatai-and-kushida-shrine
 
-### 鎌倉花火大会 / Kamakura Fireworks / Fuegos artificiales de Kamakura
-- 日付: 例年7月の平日（2026年は7月10日） / a weekday in July (10 July in 2026) / un día laborable de julio (10 de julio en 2026)
-- 種類: 祭り
-- 場所: 神奈川県鎌倉市 / Kamakura, Kanagawa / Kamakura, Kanagawa
-- 日本語: 由比ヶ浜と材木座の海岸で見る花火大会。海の上に半円形に開く「水中花火」が名物です。海が荒れると中止や縮小になることがあり、2026年は規模を縮小して開かれました。
-- English: Fireworks seen from Yuigahama and Zaimokuza beaches, famous for "underwater" shells that burst in half-circles on the sea. Rough seas can cancel or shrink the show; in 2026 it was held on a smaller scale.
-- Español: Fuegos vistos desde las playas de Yuigahama y Zaimokuza, famosos por los que estallan en semicírculo sobre el mar. Si hay oleaje pueden cancelarse o reducirse; en 2026 se celebraron a menor escala.
-- 公式サイト: https://www.trip-kamakura.com/subsite/topics.php?id=56
-- リンク: yokohama/yuigahama
-
 ### 天神祭 / Tenjin Matsuri / Tenjin Matsuri
 - 日付: 7月24日・25日 / 24–25 July / 24 y 25 de julio
 - 種類: 祭り
@@ -330,15 +301,6 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Los fuegos más famosos de Tokio, que se remontan a los de la apertura del río en Ryōgoku del período Edo. Acuden cerca de un millón de personas.
 - 公式サイト: https://www.sumidagawa-hanabi.com/
 - リンク: tokyo/mukojima-and-sumida-river
-
-### 立川まつり 国営昭和記念公園花火大会 / Tachikawa Festival Fireworks (Shōwa Kinen Park) / Fuegos del Festival de Tachikawa (parque Shōwa Kinen)
-- 日付: 例年7月の最終土曜日ごろ（2026年は7月25日） / around the last Saturday of July (25 July in 2026) / hacia el último sábado de julio (25 de julio en 2026)
-- 種類: 祭り
-- 場所: 東京都立川市 / Tachikawa, Tokyo / Tachikawa, Tokio
-- 日本語: 広い国営公園の芝生に座って見られる花火大会。約1時間に約5,000発が上がります。立川駅から歩いて約15分。
-- English: Fireworks you can watch sitting on the lawns of a huge national park, with about 5,000 shells in an hour. About 15 minutes' walk from Tachikawa Station.
-- Español: Fuegos que se ven sentado en el césped de un enorme parque nacional: unos 5.000 en una hora. A unos 15 minutos a pie de la estación de Tachikawa.
-- 公式サイト: https://hanabi.tokyo-tachikawa.org/
 
 ### 葛飾納涼花火大会 / Katsushika Fireworks (Shibamata) / Fuegos artificiales de Katsushika (Shibamata)
 - 日付: 例年7月下旬の火曜日（2026年は7月28日） / a Tuesday in late July (28 July in 2026) / un martes de finales de julio (28 de julio en 2026)
@@ -393,9 +355,9 @@ title_es: Calendario de costumbres anuales y festivales
 - 日付: 例年8月の第1土曜日（2026年は8月1日） / usually the first Saturday of August (1 August in 2026) / normalmente el primer sábado de agosto (1 de agosto en 2026)
 - 種類: 祭り
 - 場所: 千葉県柏市・我孫子市 / Kashiwa & Abiko, Chiba / Kashiwa y Abiko, Chiba
-- 日本語: 手賀沼の水面に花火が映る大会。岸に沿って会場が分かれています。無料で見られる会場と有料の会場があるので、事前に確認しましょう。
-- English: Fireworks reflected in Lake Teganuma, with viewing areas along the shore. Some areas are free and some need a ticket, so check in advance.
-- Español: Fuegos reflejados en el lago Teganuma, con varias zonas a lo largo de la orilla. Algunas son gratuitas y otras de pago: consúltelo antes.
+- 日本語: 手賀沼の水面に約13,500発の花火が映る大会。岸に沿って会場が分かれています。無料で見られる会場と有料の会場があるので、事前に確認しましょう。
+- English: About 13,500 fireworks reflected in Lake Teganuma, with viewing areas along the shore. Some areas are free and some need a ticket, so check in advance.
+- Español: Unos 13.500 fuegos reflejados en el lago Teganuma, con varias zonas a lo largo de la orilla. Algunas son gratuitas y otras de pago: consúltelo antes.
 - 公式サイト: https://www.city.kashiwa.lg.jp/shoko/teganumahanabi2026.html
 
 ### 古河花火大会 / Koga Fireworks / Fuegos artificiales de Koga
@@ -607,16 +569,6 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Uno de los mayores espectáculos de Kantō: unos 30.000 fuegos en dos horas, con destacados pirotécnicos de todo Japón. No hay estación cerca: consulte el acceso en el sitio oficial. Se cancela con mal tiempo.
 - 公式サイト: https://www.sakai-hanabi.com/
 
-### 諏訪湖の新作花火（全国新作花火チャレンジカップ） / Lake Suwa New Fireworks Challenge Cup / Copa de nuevos fuegos artificiales del lago Suwa
-- 日付: 9月の土曜日に予選、10月に決勝（2026年は9月5日・12日・19日・26日、決勝は10月31日） / heats on Saturdays in September, final in October (2026: 5, 12, 19 and 26 September; final 31 October) / eliminatorias los sábados de septiembre y final en octubre (2026: 5, 12, 19 y 26 de septiembre; final, 31 de octubre)
-- 種類: 祭り
-- 場所: 長野県諏訪市 / Suwa, Nagano / Suwa, Nagano
-- 日本語: 全国の花火師が、新しく考えた花火の色や形を競う大会です。8月15日の大会とは別の催しで、秋の諏訪湖で楽しめます。
-- English: Pyrotechnicians from across Japan compete with newly designed colours and shapes. This is a separate event from the 15 August festival, held over Lake Suwa in autumn.
-- Español: Pirotécnicos de todo Japón compiten con fuegos de colores y formas nuevos. Es un evento distinto del festival del 15 de agosto y se celebra en otoño sobre el lago Suwa.
-- 公式サイト: https://suwako-hanabi.com/shinsaku/
-- リンク: nagano/suwa-taisha
-
 ### お月見（十五夜） / Tsukimi (moon viewing) / Tsukimi (contemplar la luna)
 - 日付: 9月中旬〜10月上旬ごろ（旧暦8月15日） / mid-September to early October (15th day of the 8th lunar month) / de mediados de septiembre a principios de octubre (día 15 del 8.º mes lunar)
 - 種類: 行事
@@ -699,16 +651,6 @@ title_es: Calendario de costumbres anuales y festivales
 - English: One of Kanagawa's largest shows, with about 10,000 shells on the Sagami riverbank. Long an August event, it moved to autumn in 2026. About 20 minutes' walk from Hon-Atsugi Station.
 - Español: Uno de los mayores de Kanagawa, con unos 10.000 fuegos junto al río Sagami. Durante años fue en agosto, pero desde 2026 se celebra en otoño. A unos 20 minutos a pie de la estación de Hon-Atsugi.
 - 公式サイト: https://www.atsugi-kankou.jp/soshiki/ac-kankou/ayu-festival9.html
-
-### ふじさわ江の島花火大会 / Fujisawa Enoshima Fireworks / Fuegos artificiales de Enoshima (Fujisawa)
-- 日付: 例年10月中旬の土曜日（2026年は10月17日） / a Saturday in mid-October (17 October in 2026) / un sábado de mediados de octubre (17 de octubre en 2026)
-- 種類: 祭り
-- 場所: 神奈川県藤沢市 / Fujisawa, Kanagawa / Fujisawa, Kanagawa
-- 日本語: 江の島のすぐ近くの片瀬海岸で見る、30分間の秋の花火。湘南では唯一の「二尺玉」という大きな花火が海の上に開きます。片瀬江ノ島駅から歩いて約2分。
-- English: Thirty minutes of autumn fireworks seen from Katase beach beside Enoshima, with large 60 cm "nishakudama" shells, the only ones in the Shōnan area. About 2 minutes' walk from Katase-Enoshima Station.
-- Español: Treinta minutos de fuegos de otoño vistos desde la playa de Katase, junto a Enoshima, con grandes bombas "nishakudama" de 60 cm, las únicas de la zona de Shōnan. A 2 minutos a pie de la estación Katase-Enoshima.
-- 公式サイト: https://www.fujisawa-kanko.jp/event/fujisawahanabi2026.html
-- リンク: yokohama/enoshima
 
 ### 時代祭 / Jidai Matsuri / Jidai Matsuri
 - 日付: 10月22日 / 22 October / 22 de octubre
@@ -837,23 +779,3 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: En la isla con acuario y parque de atracciones cerca de Kanazawa-Hakkei se lanzan unos 2.500 fuegos con música en 10 minutos, a las 20:30 hasta septiembre y a las 20:00 desde octubre. Se ven gratis desde el paseo marítimo; también hay asientos de pago.
 - 公式サイト: https://www.seaparadise.co.jp/hanabisymphonia2026/index.html
 - リンク: yokohama/hakkeijima-sea-paradise
-
-### 横浜ナイトフラワーズ / Yokohama Night Flowers / Yokohama Night Flowers
-- 日付: 年に約30日、夜7時から約5分（夏は7時30分から） / about 30 nights a year, 5 minutes from 7 p.m. (7:30 p.m. in summer) / unas 30 noches al año, 5 minutos desde las 19:00 (19:30 en verano)
-- 種類: 祭り
-- 場所: 神奈川県横浜市 / Yokohama, Kanagawa / Yokohama, Kanagawa
-- 日本語: 横浜港の夜景の中で上がる短い花火です。日によって、新港ふ頭か大さん橋で打ち上げます。港の周りから無料で見られます。2027年1月〜3月も、1月30日、2月6日など約10日の予定があります。日付は公式サイトで確認してください。
-- English: Short fireworks over Yokohama's harbour night view, launched from Shinkō Pier or Ōsanbashi Pier depending on the day, and free to watch from around the port. About ten nights are planned for January–March 2027, including 30 January and 6 February. Check dates on the official site.
-- Español: Fuegos breves sobre el paisaje nocturno del puerto de Yokohama, lanzados desde el muelle Shinkō u Ōsanbashi según el día, y gratis desde los alrededores del puerto. Para enero-marzo de 2027 hay previstas unas diez noches, como el 30 de enero y el 6 de febrero. Consulte las fechas en el sitio oficial.
-- 公式サイト: https://www.yokohama-nightflowers.com/
-- リンク: yokohama/osanbashi, yokohama/yokohama-red-brick-warehouse
-
-### 諏訪湖サマーナイト花火 / Lake Suwa Summer Night Fireworks / Fuegos de las noches de verano del lago Suwa
-- 日付: 7月下旬〜8月下旬の毎晩、夜8時30分から約10分（2026年は7月24日〜8月23日、8月15日を除く） / every night from late July to late August, about 10 minutes from 8:30 p.m. (24 July–23 August in 2026, except 15 August) / todas las noches de finales de julio a finales de agosto, unos 10 minutos desde las 20:30 (del 24 de julio al 23 de agosto en 2026, salvo el 15 de agosto)
-- 種類: 祭り
-- 場所: 長野県諏訪市 / Suwa, Nagano / Suwa, Nagano
-- 日本語: 夏の間、諏訪湖でほぼ毎晩上がる短い花火です。湖のほとりの上諏訪温泉に泊まって、夕食のあとに楽しめます。8月15日の大きな大会に行けない人にもおすすめです。
-- English: Short fireworks over Lake Suwa almost every summer night. Stay at the lakeside Kami-Suwa hot springs and enjoy them after dinner; a good choice if you cannot make the big 15 August show.
-- Español: Fuegos breves sobre el lago Suwa casi todas las noches de verano. Puede alojarse en las termas de Kami-Suwa, a orillas del lago, y verlos después de cenar; buena opción si no puede ir al gran festival del 15 de agosto.
-- 公式サイト: https://suwako-hanabi.com/smmr/
-- リンク: nagano/suwa-taisha
