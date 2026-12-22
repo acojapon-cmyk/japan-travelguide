@@ -1361,6 +1361,8 @@ if (ski && ski.items.length) {
     }).join('');
     return lis ? `<div class="near"><h4>${t3({ ja: '周辺観光', en: 'Nearby sights', es: 'Qué ver cerca' })}</h4><ul>${lis}</ul></div>` : '';
   };
+  // 同じスポットへのリンクは、ページ全体で1回だけ出す（ユーザー要望: 周辺観光をくり返さない）
+  const shown = new Set(ski.items.flatMap(c => c.near.map(n => n.key)).filter(Boolean));
   const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
 <div class="events">${a.items.map(c => {
     c.links.forEach(k => { if (!spotBy[k]) errors.push(`content/ski/ski.md（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); });
@@ -1371,7 +1373,7 @@ if (ski && ski.items.length) {
       c.elev ? row({ ja: '標高', en: 'Elevation', es: 'Altitud' }, esc(c.elev.replace(/^〜/, '山頂 Top · Cima '))) : '',
       c.runs ? row({ ja: 'コース数', en: 'Runs', es: 'Pistas' }, esc(c.runs)) : '',
       c.access ? row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, t3(c.access)) : ''].join('');
-    const own = c.links.filter(k => spotBy[k] && !c.near.some(n => n.key === k)).map(k => `<a href="../spots/${k}/">${esc(spotBy[k].name.ja)}</a>`);
+    const own = c.links.filter(k => spotBy[k] && !shown.has(k) && shown.add(k)).map(k => `<a href="../spots/${k}/">${esc(spotBy[k].name.ja)}</a>`);
     // 公式サイトが2つ以上のスキー場は、どちらのサイトか分かるようにドメイン名を付ける
     const off = c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })}${c.urls.length > 1 ? ` <small>(${esc(new URL(u).hostname.replace(/^www\./, ''))})</small>` : ''} ↗</a>`).join('');
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${SKI_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${off ? `<p class="offsite">${off}</p>` : ''}${nearHtml(c)}${own.length ? `<p class="evlinks">→ ${own.join(' / ')}</p>` : ''}</article>`;
