@@ -575,6 +575,81 @@ const restBy = Object.fromEntries(restaurants.map(c => [c.key, c]));
 
 const PREF_ROMA = 'Hokkaido,Aomori,Iwate,Miyagi,Akita,Yamagata,Fukushima,Ibaraki,Tochigi,Gunma,Saitama,Chiba,Tokyo,Kanagawa,Niigata,Toyama,Ishikawa,Fukui,Yamanashi,Nagano,Gifu,Shizuoka,Aichi,Mie,Shiga,Kyoto,Osaka,Hyogo,Nara,Wakayama,Tottori,Shimane,Okayama,Hiroshima,Yamaguchi,Tokushima,Kagawa,Ehime,Kochi,Fukuoka,Saga,Nagasaki,Kumamoto,Oita,Miyazaki,Kagoshima,Okinawa'.split(',');
 
+// ---------- 全国の桜の名所 ----------
+// content/sakura/sakura.md（書き方はファイル先頭の説明を参照）。地域は「県」から自動（data/site.json の foodAreas）
+const SAKURA_TAGS = [
+  { k: 'hyakusen', ja: 'さくら名所100選', en: 'Top 100', es: 'Lista de los 100', color: '#d81b60' },
+  { k: 'yozakura', ja: '夜桜', en: 'Night lights', es: 'Iluminación nocturna', color: '#4527a0' },
+  { k: 'shiro', ja: '城と桜', en: 'Castles', es: 'Castillos', color: '#6d4c41' },
+  { k: 'ippon', ja: '一本桜', en: 'Single old trees', es: 'Árboles centenarios', color: '#2e7d32' },
+  { k: 'hayazaki', ja: '早咲き', en: 'Early bloomers', es: 'Floración temprana', color: '#e65100' },
+];
+// 「3月下旬〜4月上旬」「約1,000本」の形なら英語・スペイン語を自動で作る（それ以外は「日本語 / 英語 / スペイン語」で書く）
+const SK_MONTHS = { en: 'January,February,March,April,May,June,July,August,September,October,November,December'.split(','), es: 'enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre'.split(',') };
+const SK_PART = { 上旬: { en: 'early', es: 'principios' }, 中旬: { en: 'mid', es: 'mediados' }, 下旬: { en: 'late', es: 'finales' } };
+function sakuraSeason(v) {
+  const m = v.match(/^(\d+)月([上中下]旬)(?:\s*[〜～]\s*(\d+)月([上中下]旬))?$/);
+  if (!m || +m[1] > 12 || +(m[3] || 1) > 12) return null;
+  const en = (mo, d) => `${SK_PART[d].en}${d === '中旬' ? '-' : ' '}${SK_MONTHS.en[mo - 1]}`, es = (mo, d) => `${SK_PART[d].es} de ${SK_MONTHS.es[mo - 1]}`;
+  const cap = t => t[0].toUpperCase() + t.slice(1);
+  return { ja: v, en: cap(en(m[1], m[2]) + (m[3] ? ` to ${en(m[3], m[4])}` : '')), es: m[3] ? `De ${es(m[1], m[2])} a ${es(m[3], m[4])}` : cap(es(m[1], m[2])) };
+}
+function sakuraTrees(v) {
+  const m = v.match(/^約([\d,]+)本$/);
+  return m && { ja: v, en: `About ${m[1]} trees`, es: `Unos ${m[1].replace(/,/g, '.')} árboles` };
+}
+function readSakura(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const list = v => v.split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean);
+  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+  const items = []; let it = null;
+  // コメントは行数を変えずに消す（エラーの行番号を合わせるため）
+  const head = m ? m[1].split('\n').length + 2 : 0;
+  const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, c => c.replace(/[^\n]/g, ''));
+  body.split('\n').forEach((line, i) => {
+    let x;
+    const n = head + i + 1, where = `${rel(file)} ${n}行目`;
+    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], near: [], urls: [], line: n }; items.push(it); }
+    else if (/^##\s/.test(line)) errors.push(`${where}: 桜の名所は「### 名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
+    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
+      if (!it) { errors.push(`${where}: 「### 名前」より前に項目があります。`); return; }
+      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+      if (lk) it.desc[lk] = v;
+      else if (k === '県') { it.pref = v; it.prefs = prefIds(file, v); }
+      else if (k === '市町村') it.city = tri(v);
+      else if (k === '見頃') { it.season = sakuraSeason(v) || tri(v); if (!sakuraSeason(v) && !/\s\/\s/.test(v)) errors.push(`${where}: 見頃は「3月下旬〜4月上旬」の形か、「日本語 / 英語 / スペイン語」で書いてください。`); }
+      else if (k === '本数') { it.trees = sakuraTrees(v) || tri(v); if (!sakuraTrees(v) && !/\s\/\s/.test(v)) errors.push(`${where}: 本数は「約1,000本」の形か、「日本語 / 英語 / スペイン語」で書いてください。`); }
+      else if (k === '分類') it.tags = list(v).map(t0 => { const t = SAKURA_TAGS.find(t => t.ja === t0); if (!t) errors.push(`${where}: 分類「${t0}」は使えません（${SAKURA_TAGS.map(t => t.ja).join('/')}）。`); return t?.k; }).filter(Boolean);
+      else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = list(v);
+      else if (k === '周辺') {
+        const [nm, ds, lnk] = v.split('|').map(t => t.trim());
+        if (!nm || !ds) { errors.push(`${where}: 周辺は「名前 / 英語 / スペイン語 | 説明 / 英語 / スペイン語 | 地域/スポット名」で書いてください（最後は省略可）。`); return; }
+        const isKey = /^[a-z0-9-]+\/[a-z0-9-]+$/.test(nm); // 「周辺: 地域/スポット名 | 説明」とも書ける（名前はリンク先のページから）
+        it.near.push({ name: isKey ? null : tri(nm), desc: tri(ds), link: isKey ? nm : lnk || '', line: n });
+      }
+      else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(v); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/市町村/見頃/本数/分類/日本語/English/Español/公式サイト/リンク/周辺）。`);
+    }
+  });
+  for (const c of items) {
+    for (const [f, l] of [['pref', '県'], ['season', '見頃']]) if (!c[f]) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- ${l}:」がありません。`);
+  }
+  return { title: { ja: meta.title_ja || '全国の桜の名所', en: meta.title_en || 'Cherry Blossom Spots of Japan', es: meta.title_es || 'Los mejores lugares para ver cerezos en Japón' }, items };
+}
+const sakura = readSakura(path.join(ROOT, 'content/sakura/sakura.md'));
+const sakuraAreas = sakura ? (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: [] })) : [];
+if (sakura) {
+  for (const c of sakura.items) { const a = sakuraAreas.find(a => a.prefs.includes((c.prefs || [])[0])); c.area = a?.key; if (a) a.items.push(c); }
+  for (const a of sakuraAreas) a.items.sort((p, q) => Number(p.prefs[0]) - Number(q.prefs[0]));
+  sakura.items.forEach((c, i) => { c.id = `s${i + 1}`; });
+}
+const sakuraLinked = new Set((sakura?.items || []).flatMap(x => x.links));
+
 // ---------- 日本の城 ----------
 // content/castles/castles.md（書き方はファイル先頭の説明を参照）。地域は「県」から自動（data/site.json の foodAreas）
 const CASTLE_TAGS = [
@@ -850,6 +925,7 @@ const themeLis = up => `${timeline ? `<li><a href="${up}history/"><img src="${up
 <li><a href="${up}onsen/"><img src="${up}assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
 <li><a href="${up}food/"><img src="${up}assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '地域の名物料理', en: 'Regional specialty foods', es: 'Gastronomía regional' })}</span><span class="cnt">${foodAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
 ${sakeAreas.some(a => a.items.length) ? `<li><a href="${up}sake/"><img src="${up}assets/maps/sake.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/sake/_intro.md')?.title || SAKE_TITLE)}</span><span class="cnt">${sakeAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>` : ''}
+${sakura && sakura.items.length ? `<li><a href="${up}sakura/"><img src="${up}assets/maps/sakura.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(sakura.title)}</span><span class="cnt">${sakura.items.length}</span></a></li>` : ''}
 ${castles && castles.items.length ? `<li><a href="${up}castles/"><img src="${up}assets/maps/castles.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/castles/_intro.md')?.title || castles.title)}</span><span class="cnt">${castles.items.length}</span></a></li>` : ''}
 <li><a href="${up}islands/"><img src="${up}assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
 ${calendar ? `<li><a href="${up}calendar/"><img src="${up}assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
@@ -920,6 +996,8 @@ ${areaHtml}
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '料理 food comida', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   for (const a of sakeAreas) for (const f of a.items) index.push({ u: `sake/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.sake.ja}・${a.ja}`, en: `${TH.sake.en} · ${a.en}`, es: `${TH.sake.es} · ${a.es || a.en}` },
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '地酒 お酒 sake drinks bebidas', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
+  if (sakura) for (const c of sakura.items) index.push({ u: `sakura/#${c.id}`, n: c.name, k: 0, r: { ja: `桜・${c.pref}`, en: 'Cherry blossoms', es: 'Cerezos' },
+    t: [c.name.ja, c.name.en, c.name.es, c.pref, c.city?.ja || '', c.city?.en || '', '桜 さくら 花見 cherry blossom sakura hanami cerezos', ...Object.values(c.desc)].map(plain).join(' ') });
   if (castles) for (const c of castles.items) index.push({ u: `castles/#${c.id}`, n: c.name, k: 0, r: { ja: `城・${c.pref}`, en: 'Castle', es: 'Castillo' },
     t: [c.name.ja, c.name.en, c.name.es, c.alias?.ja || '', c.alias?.en || '', c.pref, '城 castle castillo', ...Object.values(c.desc)].map(plain).join(' ') });
   write('assets/search-index.json', JSON.stringify(index));
@@ -942,6 +1020,7 @@ ${areaHtml}
   for (const a of foodAreas) for (const f of a.items) add(TT.food, `food/${a.key}/${f.slug}/`, f.name, [a.ja, a.en], f.topics);
   const sakeT = readIntro('content/sake/_intro.md')?.title || SAKE_TITLE;
   for (const a of sakeAreas) for (const f of a.items) add(sakeT, `sake/${a.key}/${f.slug}/`, f.name, [a.ja, a.en], f.topics);
+  if (sakura) for (const c of sakura.items) add(sakura.title, `sakura/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, SAKURA_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
   if (castles) { const ct = readIntro('content/castles/_intro.md')?.title || castles.title; for (const c of castles.items) add(ct, `castles/#${c.id}`, c.name, c.alias, c.pref, c.desc); }
   for (const s of allSpots.filter(isIsland)) add(TT.islands, `spots/${s.region.key}/${s.slug}/`, s.name, s.region.name, s.meta.keywords, s.topics);
   if (calendar) for (const mo of calendar.months) for (const e of mo.events) add(calendar.title, `calendar/#${e._id}`, e.name, mo.name, e.place, e.date, e.desc);
@@ -1021,6 +1100,7 @@ for (const r of regions) {
 <p class="region">${t3(r.name)}</p>${recBadge(s)}${kidsBadge(s.kids)}</div>
 ${officialLinks(s)}
 ${shrineLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn shr" href="${up}shrines/">⛩ ${t3(shrines.title)} →</a></p>` : ''}
+${sakuraLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn skr" href="${up}sakura/">🌸 ${t3(sakura.title)} →</a></p>` : ''}
 ${topicSection(T.sights, s.topics.sights)}
 ${topicSection(T.hist, s.topics.hist)}
 ${topicSection(T.pts, s.topics.pts)}
@@ -1108,6 +1188,52 @@ ${topicSection(T.sights, f.topics.sights)}${topicSection(T.origin, f.topics.orig
 };
 areaThemePage({ dir: 'food', areas: foodAreas, defTitle: { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, icon: 'Food' });
 if (sakeAreas.some(a => a.items.length)) areaThemePage({ dir: 'sake', areas: sakeAreas, defTitle: SAKE_TITLE, icon: 'Sake' });
+
+// 全国の桜の名所ページ（content/sakura/sakura.md）
+if (sakura && sakura.items.length) {
+  const petal = '<path d="M32 30 C22 24 23 10 29 8 L32 12 L35 8 C41 10 42 24 32 30z"/>';
+  write('assets/maps/sakura.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/><g fill="#f48fb1" stroke="#d81b60" stroke-width="1">${[0, 72, 144, 216, 288].map(d => `<g transform="rotate(${d} 32 32)">${petal}</g>`).join('')}</g><circle cx="32" cy="32" r="4" fill="#fdd835"/></svg>`);
+  const intro = readIntro('content/sakura/_intro.md');
+  const title = intro?.title || sakura.title;
+  const file = 'content/sakura/sakura.md';
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const onsenBy = Object.fromEntries(onsen.map(o => [`onsen/${o.slug}`, o]));
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
+  const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
+  const row = (label, v) => v ? `<dt>${t3(label)}</dt><dd>${t3(v)}</dd>` : '';
+  const areas = sakuraAreas.filter(a => a.items.length);
+  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
+  const cnt = k => sakura.items.filter(c => c.area === k || c.tags.includes(k)).length;
+  const place = c => {
+    const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', hk = c.pref === '北海道', ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
+    const p = { ja: c.pref + (hk ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県'), en: hk ? rm : `${rm} Prefecture`, es: hk ? rm : `Prefectura de ${ES[rm] || rm}` };
+    return c.city ? { ja: `${p.ja} ${c.city.ja}`, en: `${c.city.en}, ${p.en}`, es: `${c.city.es}, ${p.es}` } : p;
+  };
+  const nearLi = (c, x) => {
+    const s = x.link && (spotBy[x.link] || onsenBy[x.link]);
+    if (x.link && !s) errors.push(`${file} ${x.line}行目（${c.name.ja}）: 周辺のリンク先「${x.link}」のページが見つかりません。`);
+    const href = spotBy[x.link] ? `../spots/${x.link}/` : `../${x.link}/`;
+    const nm = x.name || s?.name;
+    if (!nm) return '';
+    return `<li>${s ? `<a href="${href}">${t3(nm)}</a>` : `<b>${t3(nm)}</b>`}<div class="nd">${para(x.desc)}</div></li>`;
+  };
+  const card = c => {
+    const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
+    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '見頃（例年の目安）', en: 'Usual peak', es: 'Mejor época habitual' }, c.season) + row({ ja: '桜の数', en: 'Trees', es: 'Árboles' }, c.trees);
+    return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${SAKURA_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}${c.near.length ? `<div class="near"><h4>${t3({ ja: '周辺観光', en: 'Nearby sights', es: 'Qué ver cerca' })}</h4><ul>${c.near.map(x => nearLi(c, x)).join('')}</ul></div>` : ''}</article>`;
+  };
+  const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', sakura.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
+<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${SAKURA_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する名所はありません', en: 'No matching spots', es: 'No hay resultados' })}</p></div>`;
+  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
+<div class="events">${a.items.map(card).join('')}</div></section>`).join('');
+  write('sakura/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/sakura.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+${nav}
+${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${secs}
+${FILM_FILTER_JS}` }));
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+}
 
 // 日本の城ページ（content/castles/castles.md）
 if (castles && castles.items.length) {
