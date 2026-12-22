@@ -260,7 +260,6 @@ p.tags .tag { margin: 0; }
 .regnav button[aria-pressed="true"] i{background:#fff;color:var(--c);box-shadow:0 0 0 1px var(--c)}
 .regnav button:disabled{opacity:.35;cursor:default}
 .calfilter .cfnone{color:#a33}
-.eranav[hidden]{display:none}
 .eranav a.off{opacity:.3;pointer-events:none}
 .rlist section{scroll-margin-top:90px}
 /* 日本の神社仏閣 */
@@ -326,6 +325,12 @@ table.trtl th.y .wa{white-space:normal}
 .prefnav { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 0 4px; }
 .prefnav a { padding: 5px 10px; border: 1.5px solid var(--c); border-radius: 999px; background: #fff; color: #222; font-size: .84rem; text-decoration: none; }
 .prefnav a small { color: #666; font-size: .72rem; }
+#calprefs[hidden], .calprefs[hidden] { display: none; }
+.prefg[data-p] + .prefg { margin-top: .5em; }
+.calprefs button { padding: 5px 10px; border: 1.5px solid var(--c); border-radius: 999px; background: #fff; color: #222; font: inherit; font-size: .84rem; cursor: pointer; }
+.calprefs button small { color: #666; font-size: .72rem; }
+.calprefs button i { font-style: normal; font-size: .72rem; font-weight: 700; color: var(--c); }
+.calprefs button[aria-pressed="true"], .calprefs button[aria-pressed="true"] small, .calprefs button[aria-pressed="true"] i { background: var(--c); color: #fff; }
 .prefjump { width: 100%; max-width: 420px; padding: 9px 10px; border: 2px solid #999; border-radius: 10px; background: #fff; color: #222; font: inherit; font-size: 16px; }
 
 /* スキー場・名物料理・銘酒・桜・紅葉・登山・建物・神社仏閣・離島・城のページ: 地域ごとの折りたたみ */
