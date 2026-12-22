@@ -6,7 +6,7 @@ title_es: Estaciones de esquí de Japón
 
 ## 日本語
 
-旅行で訪ねやすい全国の主なスキー場を、北から南へ地域別・県別にまとめました。それぞれに公式サイトを載せています。上のボタンで地域や特徴ごとに絞り込め、「県へ移動」で見たい県へすぐ進めます。
+旅行で訪ねやすい全国の主なスキー場を、北から南へ地域別・県別にまとめました。それぞれに公式サイトを載せています。上のボタンで地域や特徴ごとに絞り込め、「県へ移動」で見たい県へすぐ進めます。地域の名前を押すと、その地域のスキー場が開きます。
 
 - シーズンは12月中旬〜3月ごろが中心。標高の高い所や北海道・東北では4〜5月まで滑れるスキー場もあります。
 - 雪が少ない年は、開業が遅れたり一部のコースだけになったりします（2026年12月も各地で延期がありました）。営業日、料金、動いているリフトは、出かける前に必ず公式サイトで確認してください。
@@ -17,7 +17,7 @@ title_es: Estaciones de esquí de Japón
 
 ## English
 
-Major ski resorts across Japan that are easy to visit on a trip, grouped by region and prefecture from north to south. Each entry includes the official website. Use the buttons above to filter by region or feature, or jump straight to a prefecture.
+Major ski resorts across Japan that are easy to visit on a trip, grouped by region and prefecture from north to south. Each entry includes the official website. Use the buttons above to filter by region or feature, or jump straight to a prefecture. Tap a region name to open its list.
 
 - The main season is mid-December to March. Some high-altitude, Hokkaido and Tōhoku resorts stay open until April or May.
 - In years with little snow, openings are delayed or only some runs open (many were postponed in December 2026). Always check the official site for opening days, prices and running lifts before you go.
@@ -28,7 +28,7 @@ Major ski resorts across Japan that are easy to visit on a trip, grouped by regi
 
 ## Español
 
-Las principales estaciones de esquí de Japón fáciles de visitar en un viaje, agrupadas por región y prefectura de norte a sur. Cada una incluye su web oficial. Use los botones de arriba para filtrar por región o característica, o vaya directamente a una prefectura.
+Las principales estaciones de esquí de Japón fáciles de visitar en un viaje, agrupadas por región y prefectura de norte a sur. Cada una incluye su web oficial. Use los botones de arriba para filtrar por región o característica, o vaya directamente a una prefectura. Toque el nombre de una región para abrir su lista.
 
 - La temporada principal va de mediados de diciembre a marzo. Algunas estaciones altas, de Hokkaido y de Tōhoku abren hasta abril o mayo.
 - En años con poca nieve, la apertura se retrasa o solo abren algunas pistas (en diciembre de 2026 hubo muchos aplazamientos). Consulte siempre en la web oficial los días de apertura, los precios y los remontes en marcha.

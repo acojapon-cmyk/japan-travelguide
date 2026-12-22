@@ -223,7 +223,7 @@ for (const o of onsen) for (const u of String(o.meta['公式サイト'] || '').s
   if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(o.file)}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`);
 // 名物料理（content/food）と全国の銘酒（content/sake）は同じ形: 地域（data/site.json の foodAreas）ごとのフォルダに1品1ファイル
 // 地域の中を都道府県順（北から南、JISコード順）に並べる。各ファイルの「prefecture: 大阪」で県を指定（無ければ地域の最後）。同じ県の中は order 順
-// 県をまたぐものは「prefecture: 鳥取, 島根」。名物料理の一覧では書いた県すべての見出しに出る（並び順・前後のページは最初の県）
+// 県をまたぐものは「prefecture: 鳥取, 島根」。一覧では書いた県すべての見出しに出る（並び順・前後のページは最初の県）
 const readAreaItems = dir => {
   const areas = (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: readItems(`content/${dir}/${a.key}`) }));
   for (const a of areas) {
@@ -1054,9 +1054,10 @@ function mapSvg(highlight = [], { links = null, title = '', marker: useMarker = 
 
 // ---------- ページ部品 ----------
 const t3 = (o, cls = '') => LANGS.filter(l => o?.[l]).map(l => `<span class="l-${l} ${cls}" lang="${l}">${esc(o[l])}</span>`).join('');
-function langBlocks(o) {
-  return LANGS.filter(l => o?.[l]).map(l =>
-    `<div class="lb lb-${l}" lang="${l}"><div class="lt">${LANG_LABEL[l]}</div>${md(o[l])}</div>`).join('');
+// 言語ごとの枠。見出し（日本語 / English / Español）を押すと開閉する。最初は開いておき、一覧ページの上の説明文だけ閉じておく（closed）
+const langBox = (l, html, closed) => `<details class="lb lb-${l}" lang="${l}"${closed ? '' : ' open'}><summary class="lt">${LANG_LABEL[l]}</summary>${html}</details>`;
+function langBlocks(o, { closed } = {}) {
+  return LANGS.filter(l => o?.[l]).map(l => langBox(l, md(o[l]), closed)).join('');
 }
 function topicSection(topic, o) {
   if (!o) return '';
@@ -1384,7 +1385,7 @@ const regionButton = (k, name, color, n, pressed) => `<button type="button" data
 const regionFilterNav = groups => { const n = k => (groups.find(g => g.key === k) || { items: [] }).items.length; const total = groups.reduce((t, g) => t + g.items.length, 0); return `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', total, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, n(b.key), false)).join('')}${n('other') ? regionButton('other', { ja: 'その他', en: 'Other', es: 'Otros' }, '#777', n('other'), false) : ''}</div></div>`; };
 const FILM_FILTER_JS = `<script>(function(){var bs=document.querySelectorAll('.regnav button'),none=document.querySelector('.cfnone');function go(r,push){var any=false;bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('section.era').forEach(function(sec){var n=0;sec.querySelectorAll('article.ev[data-k]').forEach(function(a){var ok=r==='all'||(' '+a.dataset.k+' ').indexOf(' '+r+' ')>=0;a.hidden=!ok;if(ok)n++;});sec.querySelectorAll('.prefg').forEach(function(g){var m=g.querySelectorAll('article.ev:not([hidden])').length;g.hidden=!m;var c=g.querySelector('.prefn');if(c)c.textContent=m;var j=sec.querySelector('.prefnav a[href="#'+g.id+'"]');if(j)j.hidden=!m;});sec.hidden=!n;var l=document.querySelector('.eranav a[href="#'+sec.id+'"]');if(l)l.classList.toggle('off',!n);if(n)any=true;});if(none)none.hidden=any;if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('g');else u.searchParams.set('g',r);history.replaceState(null,'',u);}}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);});});var r0=new URLSearchParams(location.search).get('g');if(r0&&document.querySelector('.regnav button[data-r="'+r0+'"]'))go(r0,false);})();</script>`;
 const SECT_FILTER_JS = `<script>(function(){var bs=document.querySelectorAll('.sectfilter button');function go(k,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===k?'true':'false');});var all=k==='all',gid=all?'':k.split('-')[0];document.querySelectorAll('section.relg').forEach(function(sec){var on=all||sec.id===gid;sec.hidden=!on;var l=document.querySelector('.eranav a[href="#'+sec.id+'"]');if(l)l.classList.toggle('off',!on);if(!on)return;Array.prototype.forEach.call(sec.children,function(c){if(c.classList.contains('erahead'))return;if(c.classList.contains('events')){c.querySelectorAll('article.ev').forEach(function(a){a.hidden=!(all||a.id===k);});}else c.hidden=!all;});});if(push){var u=new URL(location.href);if(all)u.searchParams.delete('s');else u.searchParams.set('s',k);u.hash='';history.replaceState(null,'',u);}}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);});});var k0=new URLSearchParams(location.search).get('s');if(k0&&document.querySelector('.sectfilter button[data-r="'+k0+'"]'))go(k0,false);})();</script>`;
-const REGION_FILTER_JS = "<script>(function(){var bs=document.querySelectorAll('.regnav button');function go(r,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('.rlist section').forEach(function(sec){sec.hidden=!(r==='all'||sec.dataset.r===r);});if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.rlist section:not([hidden])');if(s)s.scrollIntoView({behavior:'smooth',block:'start'});}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);if(b.dataset.r!=='all')jump();});});var r0=new URLSearchParams(location.search).get('r');if(r0&&document.querySelector('.regnav button[data-r=\"'+r0+'\"]'))go(r0,false);})();</script>";
+const REGION_FILTER_JS = "<script>(function(){var bs=document.querySelectorAll('.regnav button');function go(r,push){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('.rlist section').forEach(function(sec){sec.hidden=!(r==='all'||sec.dataset.r===r);});if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.rlist section:not([hidden])');if(!s)return;var d=s.querySelector('details.fold');if(d)d.open=true;s.scrollIntoView({behavior:'smooth',block:'start'});}bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);if(b.dataset.r!=='all')jump();});});var r0=new URLSearchParams(location.search).get('r');if(r0&&document.querySelector('.regnav button[data-r=\"'+r0+'\"]'))go(r0,false);})();</script>";
 
 // 温泉ページ
 {
@@ -1414,7 +1415,7 @@ const REGION_FILTER_JS = "<script>(function(){var bs=document.querySelectorAll('
   write('onsen/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/onsen.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${regionFilterNav(onsenGroups)}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 <div class="rlist">${onsenGroups.map(g => `<section data-r="${g.key}"><h2 class="withmap"><img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(g)}<span class="n">${g.items.length}</span></h2><ul class="regions">${g.items.map(onsenLi).join('')}</ul></section>`).join('')}</div>
 ${REGION_FILTER_JS}` }));
   onsen.forEach((o, i) => {
@@ -1430,7 +1431,7 @@ ${relatedSpots(o, `content/onsen/${o.slug}.md`, '../../')}
 
 
 // 名物料理ページ・全国の銘酒ページ（同じ作り）
-const areaThemePage = ({ dir, areas, defTitle, icon, byPref }) => {
+const areaThemePage = ({ dir, areas, defTitle, icon }) => {
   const intro = readIntro(`content/${dir}/_intro.md`);
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
   const title = intro?.title || defTitle;
@@ -1438,16 +1439,16 @@ const areaThemePage = ({ dir, areas, defTitle, icon, byPref }) => {
   if (dir === 'food') for (const a of areas) write(`assets/maps/food-${a.key}.svg`, mapSvg(a.prefs, { title: a.en }));
   const foodNav = regionFilterNav(areas);
   const li = (a, f) => `<li><a href="${a.key}/${f.slug}/"><span class="nm">${t3(f.name)}</span></a></li>`;
-  // byPref: 地域の中を都道府県の見出しで分ける。県をまたぐものは、書いた県それぞれに1件ずつ出す
-  const prefAreas = byPref ? areas.filter(a => a.items.length).map(a => ({ ...a, items: a.items.flatMap(f => (f.prefs.length ? f.prefs : [null]).map(id => ({ ...f, prefs: id ? [id] : [], pref: id ? prefShort(id) : '', prefNo: Number(id) || 99 }))).sort((p, q) => p.prefNo - q.prefNo || p.order - q.order) })) : [];
-  const list = byPref ? prefSections(prefAreas, (f, a) => li(a, f), { ul: true })
-    : areas.filter(a => a.items.length).map(a => `<section data-r="${a.key}"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2><ul class="spots">${a.items.map(f => li(a, f)).join('')}</ul></section>`).join('');
+  // 地域の中を都道府県の見出しで分ける。県をまたぐものは、書いた県それぞれに1件ずつ出す（地域の件数 count では1件と数える）
+  const prefAreas = areas.filter(a => a.items.length).map(a => ({ ...a, count: a.items.length, items: a.items.flatMap(f => (f.prefs.length ? f.prefs : [null]).map(id => ({ ...f, prefs: id ? [id] : [], pref: id ? prefShort(id) : '', prefNo: Number(id) || 99 }))).sort((p, q) => p.prefNo - q.prefNo || p.order - q.order) }));
+  const list = prefSections(prefAreas, (f, a) => li(a, f), { ul: true, fold: true });
   write(`${dir}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(title)}</h1>
-${byPref ? foodNav.replace(/<\/div>$/, `${prefJump(prefAreas)}</div>`) : foodNav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${foodNav.replace(/<\/div>$/, `${prefJump(prefAreas)}</div>`)}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
+${foldButtons()}
 <div class="rlist">${list}</div>
-${REGION_FILTER_JS}${byPref ? PREF_JUMP_JS : ''}` }));
+${REGION_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
   for (const a of areas) a.items.forEach((f, i) => {
     const prev = a.items[i - 1], next = a.items[i + 1];
     write(`${dir}/${a.key}/${f.slug}/index.html`, layout({ depth: 3, title: `${f.name.ja} | ${f.name.en} | ${f.name.es}`, desc: plain(f.topics.origin?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../../">${home}</a> › <a href="../../">${esc(title.ja)}</a> › ${esc(a.ja)}</nav>
@@ -1458,8 +1459,13 @@ ${topicSection(T.sights, f.topics.sights)}${topicSection(T.origin, f.topics.orig
 };
 
 // 県の選択欄: 絞り込みで隠れている県なら「すべて」に戻してから移動する
-const PREF_JUMP_JS = `<script>(function(){var s=document.getElementById('prefjump');if(!s)return;s.addEventListener('change',function(){var g=s.value&&document.getElementById(s.value);if(!g)return;if(g.hidden||g.closest('section').hidden)document.querySelector('.regnav button[data-r="all"]').click();g.scrollIntoView({block:'start'});s.value='';});})();</script>`;
-// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・名物料理で共通）
+const PREF_JUMP_JS = `<script>(function(){var s=document.getElementById('prefjump');if(!s)return;s.addEventListener('change',function(){var g=s.value&&document.getElementById(s.value);if(!g)return;if(g.hidden||g.closest('section').hidden)document.querySelectorAll('.regnav button[data-r="all"]').forEach(function(b){b.click();});var d=g.closest('details');if(d)d.open=true;g.scrollIntoView({block:'start'});s.value='';});})();</script>`;
+// 地域ごとの折りたたみ（prefSections の fold）: 最初は閉じる。絞り込んだときは残った地域を開き、「すべて」に戻すと閉じる。検索などから項目へ直接来たときは、その地域を開く
+const FOLD_JS = `<script>(function(){var ds=[].slice.call(document.querySelectorAll('details.fold'));function all(o){ds.forEach(function(d){d.open=o;});}function sync(){var on=document.querySelector('.regnav button[aria-pressed="true"]:not([data-r="all"])');ds.forEach(function(d){if(d.querySelector('article.ev'))d.querySelector('.foldn b').textContent=d.querySelectorAll('article.ev:not([hidden])').length;});all(!!on);}function hash(){var id=decodeURIComponent(location.hash.slice(1)),t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details.fold')||t.querySelector('details.fold');if(d){d.open=true;t.scrollIntoView({block:'start'});}}document.querySelectorAll('.regnav button').forEach(function(b){b.addEventListener('click',sync);});document.querySelectorAll('.foldbtns button').forEach(function(b){b.addEventListener('click',function(){all(b.dataset.o==='1');});});window.addEventListener('hashchange',hash);sync();hash();})();</script>`;
+// 日本語の下に、英語とスペイン語を小さく1行で（同じなら1回だけ）
+const foldText = n => `<span class="foldnm"><span lang="ja">${esc(n.ja)}</span><small>${esc(n.en)}${n.es !== n.en ? ` / ${esc(n.es)}` : ''}</small></span>`;
+const foldButtons = () => `<p class="foldbtns"><button type="button" data-o="1">${foldText({ ja: 'すべて開く', en: 'Open all', es: 'Abrir todo' })}</button><button type="button" data-o="0">${foldText({ ja: 'すべて閉じる', en: 'Close all', es: 'Cerrar todo' })}</button></p>`;
+// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・名物料理・銘酒・神社仏閣で共通）
 const prefShort = id => Object.keys(prefByName).filter(n => prefByName[n] === id).sort((a, b) => a.length - b.length)[0];
 const prefName = c => {
   const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', hk = c.pref === '北海道', ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
@@ -1479,13 +1485,15 @@ const prefGroups = a => {
 };
 const prefText = n => `${n.short.ja} ${n.short.en}${n.short.es !== n.short.en ? ` / ${n.short.es}` : ''}`;
 const prefJump = areas => `<p class="cfh" style="margin-top:10px"><label for="prefjump">${t3({ ja: '県へ移動', en: 'Go to a prefecture', es: 'Ir a una prefectura' })}</label></p><select id="prefjump" class="prefjump"><option value="">都道府県を選ぶ / Choose / Elegir</option>${areas.map(a => `<optgroup label="${esc(`${a.ja} / ${a.en}`)}">${prefGroups(a).map(g => `<option value="${g.id}">${esc(prefText(g.name))} (${g.items.length})</option>`).join('')}</optgroup>`).join('')}</select>`;
-// ul: カードではなくリンクの一覧（li）で出す。地域ボタン（REGION_FILTER_JS）用に data-r も付ける
-const prefSections = (areas, card, { ul } = {}) => areas.map(a => {
+// ul: カードではなくリンクの一覧（li）で出す。data-r は地域ボタン（REGION_FILTER_JS など）用
+// cards: 県ごとの中身をまとめて作る関数（items, 県の表示名）。神社仏閣のエリアの枠で使う
+// fold: 地域ごとに折りたためるようにする（FOLD_JS と foldButtons を一緒に使う）
+const prefSections = (areas, card, { ul, fold, cards } = {}) => areas.map(a => {
   const gs = prefGroups(a), many = a.prefs.length > 1, ba = btnAreas.find(b => b.key === a.key);
-  return `<section class="era month relg" id="${a.key}"${ul ? ` data-r="${a.key}"` : ''} style="--c:${ba?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
-<div class="events">${gs.length > 1 ? `<nav class="prefnav" aria-label="${esc(a.ja)}の都道府県">${gs.map(g => `<a href="#${g.id}"><b>${esc(g.name.short.ja)}</b> <small>${esc(g.name.short.en)}</small></a>`).join('')}</nav>` : ''}${gs.map(g => `<div class="prefg" id="${g.id}">${many ? `<h3 class="prefh">${t3(g.name)}<i class="prefn">${g.items.length}</i></h3>` : ''}${ul ? `<ul class="spots">${g.items.map(c => card(c, a)).join('')}</ul>` : g.items.map(card).join('')}</div>`).join('')}</div></section>`;
+  return `<section class="era month relg" id="${a.key}" data-r="${a.key}" style="--c:${ba?.color || '#777'}">${fold ? '<details class="fold"><summary class="erahead">' : '<div class="erahead">'}<h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${fold ? foldText(ba) : t3(a)}</h2>${fold ? `<span class="foldn"><b>${a.count ?? a.items.length}</b>件</span></summary>` : '</div>'}
+<div class="events">${gs.length > 1 ? `<nav class="prefnav" aria-label="${esc(a.ja)}の都道府県">${gs.map(g => `<a href="#${g.id}"><b>${esc(g.name.short.ja)}</b> <small>${esc(g.name.short.en)}</small></a>`).join('')}</nav>` : ''}${gs.map(g => `<div class="prefg" id="${g.id}">${many ? `<h3 class="prefh">${t3(g.name)}<i class="prefn">${g.items.length}</i></h3>` : ''}${ul ? `<ul class="spots">${g.items.map(c => card(c, a)).join('')}</ul>` : cards ? cards(g.items, g.name) : g.items.map(card).join('')}</div>`).join('')}</div>${fold ? '</details>' : ''}</section>`;
 }).join('');
-areaThemePage({ dir: 'food', areas: foodAreas, defTitle: { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, icon: 'Food', byPref: true });
+areaThemePage({ dir: 'food', areas: foodAreas, defTitle: { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, icon: 'Food' });
 if (sakeAreas.some(a => a.items.length)) areaThemePage({ dir: 'sake', areas: sakeAreas, defTitle: SAKE_TITLE, icon: 'Sake' });
 
 // 桜・紅葉の名所ページ（content/<key>/<key>.md）
@@ -1528,13 +1536,14 @@ function seasonalPage({ key, data, areas: allAreas, tags, icon, treesLabel, noRe
   };
   const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', data.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
 ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${tags.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する名所はありません', en: 'No matching spots', es: 'No hay resultados' })}</p></div>`;
-  const secs = prefSections(areas, card);
+  const secs = prefSections(areas, card, { fold: true });
   write(`${key}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/${key}.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
+${foldButtons()}
 ${secs}
-${FILM_FILTER_JS}${PREF_JUMP_JS}` }));
+${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 const petal = '<path d="M32 30 C22 24 23 10 29 8 L32 12 L35 8 C41 10 42 24 32 30z"/>';
@@ -1567,7 +1576,7 @@ if (castles && castles.items.length) {
   write('castles/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/castles.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 ${secs}
 ${FILM_FILTER_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
@@ -1600,13 +1609,14 @@ ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '特徴で�
     const off = c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })}${c.urls.length > 1 ? ` <small>(${esc(new URL(u).hostname.replace(/^www\./, ''))})</small>` : ''} ↗</a>`).join('');
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${SKI_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${off ? `<p class="offsite">${off}</p>` : ''}</article>`;
   };
-  const secs = prefSections(areas, card);
+  const secs = prefSections(areas, card, { fold: true });
   write('ski/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/ski.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
+${foldButtons()}
 ${secs}
-${FILM_FILTER_JS}${PREF_JUMP_JS}` }));
+${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
@@ -1659,13 +1669,14 @@ ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '難易度�
     const off = c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })}${c.urls.length > 1 ? ` <small>(${esc(new URL(u).hostname.replace(/^www\./, ''))})</small>` : ''} ↗</a>`).join('');
     return `<article class="ev rel" id="${c.id}" data-k="${keys(c).join(' ')}"><h3>${t3(c.name)}</h3><p class="tags">${[c.level, ...HIKE_TAGS.filter(t => c.tags.includes(t.k))].filter(Boolean).map(tag).join('')}</p><dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${off ? `<p class="offsite">${off}</p>` : ''}${nearHtml(c)}${own.length ? `<p class="evlinks">→ ${own.join(' / ')}</p>` : ''}</article>`;
   };
-  const secs = prefSections(areas, card);
+  const secs = prefSections(areas, card, { fold: true });
   write('hiking/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/hiking.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
+${foldButtons()}
 ${secs}
-${FILM_FILTER_JS}${PREF_JUMP_JS}` }));
+${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
@@ -1863,14 +1874,15 @@ ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で�
     const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '設計・建築', en: 'Architect', es: 'Arquitecto' }, c.architect) + row({ ja: '完成', en: 'Completed', es: 'Construcción' }, c.year) + row({ ja: '見学', en: 'Visiting', es: 'Visita' }, c.visit) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access);
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
   };
-  const secs = prefSections(areas, card);
+  const secs = prefSections(areas, card, { fold: true });
   write('buildings/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/buildings.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 <p class="animelinks">${castles ? `<a class="btn" href="../castles/">🏯 ${t3(readIntro('content/castles/_intro.md')?.title || castles.title)} →</a> ` : ''}${shrines ? `<a class="btn shr" href="../shrines/">⛩ ${t3(shrines.title)} →</a>` : ''}</p>
+${foldButtons()}
 ${secs}
-${FILM_FILTER_JS}${PREF_JUMP_JS}` }));
+${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
@@ -1882,10 +1894,7 @@ if (shrines) {
   const KT = { jinja: { ja: '神社', en: 'Shrine', es: 'Santuario', i: '⛩' }, tera: { ja: '寺', en: 'Temple', es: 'Templo', i: '卍' }, seichi: { ja: '聖地', en: 'Sacred site', es: 'Lugar sagrado', i: '◎' } };
   const DL = { pref: { ja: '都道府県', en: 'Prefecture', es: 'Prefectura' }, deity: { ja: 'まつる神・仏', en: 'Enshrined', es: 'Venerado' } };
   const para = o => LANGS.filter(l => o?.[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(o[l])}</p>`).join('');
-  const areaOf = it => (foodAreas.find(a => a.prefs.includes(it.prefs[0])) || { key: 'other' }).key;
-  const groups = [...btnAreas.map(a => ({ key: a.key, ja: a.ja, en: a.en, es: a.es, items: [] })), { key: 'other', ja: 'その他', en: 'Other', es: 'Otros', items: [] }];
-  shrines.items.forEach((it, i) => { it.no = i; groups.find(g => g.key === areaOf(it)).items.push(it); });
-  for (const g of groups) g.items.sort((p, q) => (Number(p.prefs[0]) - Number(q.prefs[0])) || p.no - q.no);
+  const areas = foodAreas.map(a => ({ ...a, items: shrines.items.filter(it => a.prefs.includes(it.prefs[0])).map(it => ({ ...it, pref: prefShort(it.prefs[0]) })).sort((p, q) => Number(p.prefs[0]) - Number(q.prefs[0])) })).filter(a => a.items.length);
   const RM = 'Hokkaido,Aomori,Iwate,Miyagi,Akita,Yamagata,Fukushima,Ibaraki,Tochigi,Gunma,Saitama,Chiba,Tokyo,Kanagawa,Niigata,Toyama,Ishikawa,Fukui,Yamanashi,Nagano,Gifu,Shizuoka,Aichi,Mie,Shiga,Kyoto,Osaka,Hyogo,Nara,Wakayama,Tottori,Shimane,Okayama,Hiroshima,Yamaguchi,Tokushima,Kagawa,Ehime,Kochi,Fukuoka,Saga,Nagasaki,Kumamoto,Oita,Miyazaki,Kagoshima,Okinawa'.split(',');
   const prefName = id => { const en = RM[Number(id) - 1] || ''; return { ja: map.prefs[id].ja, en, es: ({ Tokyo: 'Tokio', Kyoto: 'Kioto' })[en] || en }; };
   const card = it => {
@@ -1898,30 +1907,31 @@ if (shrines) {
     const name = spots.length ? `<a href="../spots/${spots[0].region.key}/${spots[0].slug}/">${t3(it.name)}</a>` : t3(it.name);
     return `<article class="ev rel shr k-${it.kind}" id="${it._id}" data-k="${it.kind}"><h3><em class="tag t-${it.kind}">${k.i} ${esc(k.ja)} · ${esc(k.en)}</em>${name}</h3>${pl}${dl ? `<dl class="rdl">${dl}</dl>` : ''}<div class="evd">${para(it.desc)}</div>${spots.length ? `<p class="evlinks">→ ${spots.map(s => `<a href="../spots/${s.region.key}/${s.slug}/">${esc(s.name.ja)}</a>`).join(' / ')}</p>` : ''}${urls.length ? `<p class="evlinks">${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3(OFFICIAL_T)} ↗</a>`).join(' ')}</p>` : ''}</article>`;
   };
-  // 同じ「エリア」（例 鎌倉）の寺社は、最初に出てくる位置に小見出し付きでまとめる
-  const blocks = items => { const seen = new Set(); return items.map(it => {
-    if (!it.area) return card(it);
+  // 同じ「エリア」（例 鎌倉）の寺社は、最初に出てくる位置に小見出し付きでまとめる。県名と同じエリア（京都・大阪・奈良など）は県の見出しと重なるので枠を付けない
+  const blocks = (items, pref) => { const seen = new Set(); return items.map(it => {
+    if (!it.area || it.area.ja === pref.short.ja) return card(it);
     if (seen.has(it.area.ja)) return '';
     seen.add(it.area.ja);
     const grp = items.filter(x => x.area?.ja === it.area.ja);
     return `<div class="sharea"><p class="sharea-h">${t3(it.area)}<span class="n">${grp.length}</span></p>${grp.map(card).join('')}</div>`;
   }).join(''); };
   const guideHtml = shrines.guide.map((g, i) => {
-    const blk = l => { const a = g.lines[l]; if (!a.length) return ''; return a.length > 1 ? `<ul class="l-${l}" lang="${l}">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p class="l-${l}" lang="${l}">${esc(a[0])}</p>`; };
+    const blk = l => { const a = g.lines[l]; if (!a.length) return ''; return langBox(l, a.length > 1 ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(a[0])}</p>`, !i); };
     return i ? `<details class="topic shg"><summary><h2>${t3(g.name)}</h2></summary>${LANGS.map(blk).join('')}</details>` : `<section class="topic shg first"><h2>${t3(g.name)}</h2>${LANGS.map(blk).join('')}</section>`;
   }).join('');
   const kindBtns = `<div class="calfilter"><p class="cfh">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav knav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', shrines.items.length, true)}${Object.entries(KT).map(([key, k]) => regionButton(key, k, key === 'jinja' ? '#d23c2f' : key === 'tera' ? '#7b5e3b' : '#00897b', shrines.items.filter(x => x.kind === key).length, false)).join('')}</div></div>`;
-  const sections = groups.filter(g => g.items.length).map(g => `<section data-r="${g.key}"><h2 class="withmap">${g.key !== 'other' ? `<img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">` : ''}${t3(g)}</h2><div class="events">${blocks(g.items)}</div></section>`).join('');
+  const sections = prefSections(areas, card, { fold: true, cards: blocks });
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
   write('shrines/index.html', layout({ depth: 1, title: `${shrines.title.ja} | ${shrines.title.en} | ${shrines.title.es}`, desc: shrines.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/shrines.svg" alt="" width="120" height="120"><h1>${t3(shrines.title)}</h1></div>
-${regionFilterNav(groups.filter(g => g.key !== 'other' || g.items.length))}
+${regionFilterNav(areas).replace(/<\/div>$/, `${prefJump(areas)}</div>`)}
 ${kindBtns}
 <p class="animelinks">${religion ? `<a class="btn" href="../religion/">${t3(religion.title)} →</a> ` : ''}${bwords ? `<a class="btn" href="../religion/words/">${t3(bwords.title)} →</a>` : ''}</p>
 ${guideHtml}
+${foldButtons()}
 <div class="rlist shlist">${sections}</div>
 <p id="shnone" class="small" hidden>${t3({ ja: '該当なし', en: 'No matches', es: 'Sin resultados' })}</p>
-<script>(function(){var r='all',k='all',rb=document.querySelectorAll('.regnav:not(.knav) button'),kb=document.querySelectorAll('.knav button'),none=document.getElementById('shnone');function cnt(rr,kk){var n=0;document.querySelectorAll('.shlist section').forEach(function(sec){if(rr!=='all'&&sec.dataset.r!==rr)return;sec.querySelectorAll('article').forEach(function(a){if(kk==='all'||a.dataset.k===kk)n++;});});return n;}function counts(){rb.forEach(function(b){var n=cnt(b.dataset.r,k);b.querySelector('i').textContent=n;b.disabled=!n;});kb.forEach(function(b){var n=cnt(r,b.dataset.r);b.querySelector('i').textContent=n;b.disabled=!n;});}function apply(push){if(cnt(r,k)===0){if(cnt(r,'all'))k='all';else r='all';}counts();rb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});kb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===k?'true':'false');});var any=false;document.querySelectorAll('.shlist section').forEach(function(sec){var n=0;sec.querySelectorAll('article').forEach(function(a){var ok=(r==='all'||sec.dataset.r===r)&&(k==='all'||a.dataset.k===k);a.hidden=!ok;if(ok)n++;});sec.hidden=!n;if(n)any=true;});none.hidden=any;if(push){var u=new URL(location.href);r==='all'?u.searchParams.delete('r'):u.searchParams.set('r',r);k==='all'?u.searchParams.delete('k'):u.searchParams.set('k',k);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.shlist section:not([hidden])');if(s)s.scrollIntoView({behavior:'smooth',block:'start'});}rb.forEach(function(b){b.addEventListener('click',function(){r=b.dataset.r;apply(true);if(r!=='all')jump();});});kb.forEach(function(b){b.addEventListener('click',function(){k=b.dataset.r;apply(true);jump();});});var q=new URLSearchParams(location.search);if(q.get('r')&&document.querySelector('.regnav button[data-r="'+q.get('r')+'"]'))r=q.get('r');if(q.get('k')&&document.querySelector('.knav button[data-r="'+q.get('k')+'"]'))k=q.get('k');apply(false);})();</script>` }));
+<script>(function(){var r='all',k='all',rb=document.querySelectorAll('.regnav:not(.knav) button'),kb=document.querySelectorAll('.knav button'),none=document.getElementById('shnone');function cnt(rr,kk){var n=0;document.querySelectorAll('.shlist section').forEach(function(sec){if(rr!=='all'&&sec.dataset.r!==rr)return;sec.querySelectorAll('article').forEach(function(a){if(kk==='all'||a.dataset.k===kk)n++;});});return n;}function counts(){rb.forEach(function(b){var n=cnt(b.dataset.r,k);b.querySelector('i').textContent=n;b.disabled=!n;});kb.forEach(function(b){var n=cnt(r,b.dataset.r);b.querySelector('i').textContent=n;b.disabled=!n;});}function apply(push){if(cnt(r,k)===0){if(cnt(r,'all'))k='all';else r='all';}counts();rb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});kb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===k?'true':'false');});var any=false;document.querySelectorAll('.shlist section').forEach(function(sec){var n=0;sec.querySelectorAll('article').forEach(function(a){var ok=(r==='all'||sec.dataset.r===r)&&(k==='all'||a.dataset.k===k);a.hidden=!ok;if(ok)n++;});sec.querySelectorAll('.prefg,.sharea').forEach(function(g){var m=g.querySelectorAll('article:not([hidden])').length;g.hidden=!m;var c=g.querySelector('.prefn,.sharea-h .n');if(c)c.textContent=m;var j=g.id&&sec.querySelector('.prefnav a[href="#'+g.id+'"]');if(j)j.hidden=!m;});sec.hidden=!n;if(n)any=true;});none.hidden=any;if(push){var u=new URL(location.href);r==='all'?u.searchParams.delete('r'):u.searchParams.set('r',r);k==='all'?u.searchParams.delete('k'):u.searchParams.set('k',k);history.replaceState(null,'',u);}}function jump(){var s=document.querySelector('.shlist section:not([hidden])');if(!s)return;var d=s.querySelector('details.fold');if(d)d.open=true;s.scrollIntoView({behavior:'smooth',block:'start'});}rb.forEach(function(b){b.addEventListener('click',function(){r=b.dataset.r;apply(true);if(r!=='all')jump();});});kb.forEach(function(b){b.addEventListener('click',function(){k=b.dataset.r;apply(true);jump();});});var q=new URLSearchParams(location.search);if(q.get('r')&&document.querySelector('.regnav button[data-r="'+q.get('r')+'"]'))r=q.get('r');if(q.get('k')&&document.querySelector('.knav button[data-r="'+q.get('k')+'"]'))k=q.get('k');apply(false);})();</script>${PREF_JUMP_JS}${FOLD_JS}` }));
 }
 
 // 仏教用語と派生語のページ
