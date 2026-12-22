@@ -466,6 +466,65 @@ function readShrines(file) {
 const shrines = readShrines(path.join(ROOT, 'content/shrines/shrines.md'));
 const shrineLinked = new Set((shrines?.items || []).flatMap(x => x.links));
 
+// ---------- 日本の美しい建物 ----------
+// content/buildings/buildings.md（書き方はファイル先頭の説明を参照）。地域は「県」から自動（data/site.json の foodAreas）
+const BUILDING_TAGS = [
+  { k: 'trad', ja: '伝統建築', en: 'Traditional', es: 'Tradicional', color: '#6d4c41' },
+  { k: 'west', ja: '洋館・近代', en: 'Western-style & early modern', es: 'Occidental y moderno temprano', color: '#a23b2a' },
+  { k: 'modern', ja: '現代建築', en: 'Contemporary', es: 'Contemporáneo', color: '#1565c0' },
+  { k: 'museum', ja: '美術館・博物館', en: 'Museums', es: 'Museos', color: '#6a1b9a' },
+  { k: 'hall', ja: '図書館・ホール', en: 'Libraries & halls', es: 'Bibliotecas y salas', color: '#00695c' },
+  { k: 'prayer', ja: '教会・祈りの場', en: 'Churches & places of prayer', es: 'Iglesias y lugares de oración', color: '#8d6e00' },
+  { k: 'tower', ja: '高層ビル・塔', en: 'Skyscrapers & towers', es: 'Rascacielos y torres', color: '#37474f' },
+  { k: 'heritage', ja: '世界遺産', en: 'World Heritage', es: 'Patrimonio Mundial', color: '#2e7d32' },
+];
+function readBuildings(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+  const items = []; let it = null;
+  // コメントは行数を変えずに消す（エラーの行番号を合わせるため）
+  const text = raw.replace(/<!--[\s\S]*?-->/g, c => c.replace(/[^\n]/g, ''));
+  const skip = m ? raw.slice(0, raw.length - m[2].length).split('\n').length - 1 : 0;
+  text.split('\n').forEach((line, n) => {
+    if (n < skip) return;
+    let x;
+    const where = `${rel(file)} ${n + 1}行目`;
+    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], urls: [], line: n + 1 }; items.push(it); }
+    else if (/^##\s/.test(line)) errors.push(`${where}: 建物は「### 名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
+    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
+      if (!it) { errors.push(`${where}: 「### 建物の名前」より前に項目があります。`); return; }
+      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+      const list = () => v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      if (lk) it.desc[lk] = v;
+      else if (k === '県') { it.pref = v; it.prefs = prefIds(file, v); }
+      else if (k === '場所') it.place = tri(v);
+      else if (k === '設計') it.architect = tri(v);
+      else if (k === '完成') { const y = v.match(/^(\d{3,4})年$/); it.year = y ? { ja: v, en: y[1], es: y[1] } : tri(v); }
+      else if (k === '見学') it.visit = tri(v);
+      else if (k === 'アクセス') it.access = tri(v);
+      else if (k === '分類') it.tags = list().map(s => { const t = BUILDING_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 分類「${s}」は使えません（${BUILDING_TAGS.map(t => t.ja).join(', ')}）。`); return t?.k; }).filter(Boolean);
+      else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = list();
+      else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/設計/完成/分類/見学/アクセス/日本語/English/Español/公式サイト/リンク）。`);
+    }
+  });
+  for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
+  return { title: { ja: meta.title_ja || '日本の美しい建物', en: meta.title_en || 'Beautiful Buildings of Japan', es: meta.title_es || 'Edificios bellos de Japón' }, items };
+}
+const buildings = readBuildings(path.join(ROOT, 'content/buildings/buildings.md'));
+const buildingLinked = new Set((buildings?.items || []).flatMap(x => x.links));
+const buildingAreas = buildings ? (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: [] })) : [];
+if (buildings) {
+  for (const c of buildings.items) { const a = buildingAreas.find(a => a.prefs.includes((c.prefs || [])[0])); c.area = a?.key; if (a) a.items.push(c); }
+  for (const a of buildingAreas) a.items.sort((p, q) => (Number(p.prefs[0]) || 99) - (Number(q.prefs[0]) || 99));
+  buildings.items.forEach((c, i) => { c.id = 'b' + (i + 1); });
+}
+
 // ---------- 仏教用語と派生語 ----------
 // content/religion/buddhist-words.md を読み込む（書き方はファイル先頭の説明を参照）
 function readBuddhistWords(file) {
@@ -1012,6 +1071,7 @@ ${calendar ? `<li><a href="${up}calendar/"><img src="${up}assets/maps/calendar.s
 ${religion ? `<li><a href="${up}religion/"><img src="${up}assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
 ${bwords ? `<li><a href="${up}religion/words/"><img src="${up}assets/maps/bwords.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(bwords.title)}</span><span class="cnt">${bwords.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
 ${shrines ? `<li><a href="${up}shrines/"><img src="${up}assets/maps/shrines.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(shrines.title)}</span><span class="cnt">${shrines.items.length}</span></a></li>` : ''}
+${buildings && buildings.items.length ? `<li><a href="${up}buildings/"><img src="${up}assets/maps/buildings.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(buildings.title)}</span><span class="cnt">${buildings.items.length}</span></a></li>` : ''}
 ${anime ? `<li><a href="${up}anime/"><img src="${up}assets/maps/anime.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(anime.title)}</span><span class="cnt">${anime.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${miyazaki ? `<li><a href="${up}anime/miyazaki/"><img src="${up}assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${pilgrimage ? `<li><a href="${up}anime/pilgrimage/"><img src="${up}assets/maps/pilgrimage.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(pilgrimage.title)}</span><span class="cnt">${pilgrimage.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
@@ -1074,6 +1134,8 @@ ${areaHtml}
     t: [o.name.ja, o.name.en, o.name.es, '温泉 onsen hot spring', ...Object.values(o.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   for (const a of foodAreas) for (const f of a.items) index.push({ u: `food/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.food.ja}・${a.ja}`, en: `${TH.food.en} · ${a.en}`, es: `${TH.food.es} · ${a.es || a.en}` },
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '料理 food comida', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
+  if (buildings) for (const c of buildings.items) index.push({ u: `buildings/#${c.id}`, n: c.name, k: 0, r: { ja: `建物・${c.pref}`, en: 'Architecture', es: 'Arquitectura' },
+    t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', c.architect?.ja || '', c.architect?.en || '', '建物 建築 建造物 architecture building arquitectura edificio', ...Object.values(c.desc)].map(plain).join(' ') });
   for (const a of sakeAreas) for (const f of a.items) index.push({ u: `sake/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.sake.ja}・${a.ja}`, en: `${TH.sake.en} · ${a.en}`, es: `${TH.sake.es} · ${a.es || a.en}` },
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '地酒 お酒 sake drinks bebidas', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   if (sakura) for (const c of sakura.items) index.push({ u: `sakura/#${c.id}`, n: c.name, k: 0, r: { ja: `桜・${c.pref}`, en: 'Cherry blossoms', es: 'Cerezos' },
@@ -1118,6 +1180,7 @@ ${areaHtml}
     g.items.forEach((it, j) => add(religion.title, `religion/#g${i + 1}-${j + 1}`, it.name, it.f, it.desc)); });
   if (bwords) bwords.groups.forEach((g, i) => g.items.forEach((it, j) => add(bwords.title, `religion/words/#g${i + 1}-${j + 1}`, it.name, it.yomi, it.src, it.f)));
   if (shrines) for (const it of shrines.items) add(shrines.title, `shrines/#${it._id}`, it.name, it.area, it.deity, it.desc, it.prefs.map(id => map.prefs[id]?.ja));
+  if (buildings) for (const c of buildings.items) add(buildings.title, `buildings/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.architect, c.year, BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, c.access, '建築 建造物 architecture');
   for (const [a, dir] of [[anime, 'anime/'], [miyazaki, 'anime/miyazaki/'], [pilgrimage, 'anime/pilgrimage/'], [film, 'film/']]) if (a)
     for (const e of a.eras) for (const w of e.works) add(a.title, `${dir}#${w._id}`, w.name, w.year, w.type, w.studio, w.director, w.cast, w.place, w.abroad, w.awards, w.desc);
   write('assets/themes-index.json', JSON.stringify(idx));
@@ -1187,6 +1250,7 @@ for (const r of regions) {
 ${officialLinks(s)}
 ${skiLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" href="${up}ski/">⛷ ${t3(ski.title)} →</a></p>` : ''}
 ${shrineLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn shr" href="${up}shrines/">⛩ ${t3(shrines.title)} →</a></p>` : ''}
+${buildingLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" href="${up}buildings/">🏛 ${t3(buildings.title)} →</a></p>` : ''}
 ${sakuraLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn skr" href="${up}sakura/">🌸 ${t3(sakura.title)} →</a></p>` : ''}
 ${koyoLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn kyo" href="${up}koyo/">🍁 ${t3(koyo.title)} →</a></p>` : ''}
 ${topicSection(T.sights, s.topics.sights)}
@@ -1571,6 +1635,44 @@ ${sectNav}
 ${groups}${sectNav ? SECT_FILTER_JS : ''}` }));
 }
 
+
+// 日本の美しい建物ページ（content/buildings/buildings.md）
+if (buildings && buildings.items.length) {
+  write('assets/maps/buildings.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#eaf2f8"/><path d="M36 56 V14 L52 8 V56z" fill="#5b8fb0"/><path d="M40 20h8M40 27h8M40 34h8M40 41h8M40 48h8" stroke="#fff" stroke-width="2.5"/><path d="M8 30 L22 20 L36 30z" fill="#a23b2a"/><path d="M10 30h24v26H10z" fill="#f3e3cf"/><path d="M14 33v20M20 33v20M26 33v20M31 33v20" stroke="#a23b2a" stroke-width="2.5"/><path d="M5 56h54" stroke="#37474f" stroke-width="3" stroke-linecap="round"/></svg>');
+  const file = 'content/buildings/buildings.md';
+  const intro = readIntro('content/buildings/_intro.md');
+  const title = buildings.title;
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
+  const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
+  // 英語とスペイン語が同じとき（人名・年など）は1回だけ出す
+  const row = (l, v) => v ? `<dt>${t3(l)}</dt><dd>${LANGS.filter(k => v[k] && (k === 'ja' || (v[k] !== v.ja && (k !== 'es' || v.es !== v.en)))).map(k => `<span class="l-${k}" lang="${k}">${esc(v[k])}</span>`).join('')}</dd>` : '';
+  const areas = buildingAreas.filter(a => a.items.length);
+  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
+  const cnt = k => buildings.items.filter(c => c.area === k || c.tags.includes(k)).length;
+  const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', buildings.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
+<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${BUILDING_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する建物はありません', en: 'No matching buildings', es: 'No hay edificios' })}</p></div>`;
+  const place = c => {
+    const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', pl = c.place || { ja: '', en: '', es: '' };
+    const full = c.pref + (c.pref === '北海道' ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県');
+    return { ja: `${full} ${pl.ja}`.trim(), en: [pl.en, rm].filter(Boolean).join(', '), es: [pl.es, { Tokyo: 'Tokio', Kyoto: 'Kioto' }[rm] || rm].filter(Boolean).join(', ') };
+  };
+  const card = c => {
+    const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
+    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '設計・建築', en: 'Architect', es: 'Arquitecto' }, c.architect) + row({ ja: '完成', en: 'Completed', es: 'Construcción' }, c.year) + row({ ja: '見学', en: 'Visiting', es: 'Visita' }, c.visit) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access);
+    return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+  };
+  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
+<div class="events">${a.items.map(card).join('')}</div></section>`).join('');
+  write('buildings/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/buildings.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+${nav}
+${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+<p class="animelinks">${castles ? `<a class="btn" href="../castles/">🏯 ${t3(readIntro('content/castles/_intro.md')?.title || castles.title)} →</a> ` : ''}${shrines ? `<a class="btn shr" href="../shrines/">⛩ ${t3(shrines.title)} →</a>` : ''}</p>
+${secs}
+${FILM_FILTER_JS}` }));
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+}
 
 // 日本の神社仏閣ページ
 if (shrines) {
