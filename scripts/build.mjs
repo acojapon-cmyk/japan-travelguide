@@ -1529,7 +1529,7 @@ const FOLD_JS = `<script>(function(){var ds=[].slice.call(document.querySelector
 // 日本語の下に、英語とスペイン語を小さく1行で（同じなら1回だけ）
 const foldText = n => `<span class="foldnm"><span lang="ja">${esc(n.ja)}</span><small>${esc(n.en)}${n.es !== n.en ? ` / ${esc(n.es)}` : ''}</small></span>`;
 const foldButtons = () => `<p class="foldbtns"><button type="button" data-o="1">${foldText({ ja: 'すべて開く', en: 'Open all', es: 'Abrir todo' })}</button><button type="button" data-o="0">${foldText({ ja: 'すべて閉じる', en: 'Close all', es: 'Cerrar todo' })}</button></p>`;
-// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・神社仏閣で共通）
+// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・神社仏閣・離島で共通）
 const prefShort = id => Object.keys(prefByName).filter(n => prefByName[n] === id).sort((a, b) => a.length - b.length)[0];
 const prefName = c => {
   const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', hk = c.pref === '北海道', ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
@@ -1750,15 +1750,18 @@ ${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
   const prefsOf = [...new Set(isl.flatMap(x => x.region.prefs))];
   write('assets/maps/islands.svg', mapSvg(prefsOf, { title: 'Islands', marker: false }));
   const title = { ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' };
-  const groups = regions.filter(r => r.spots.some(isIsland));
-  // 地域ボタン用: 県ページの最初の県から foodAreas の地域を決める
-  const islArea = r => (foodAreas.find(a => a.prefs.includes((r.prefs || [])[0])) || { key: 'other' }).key;
-  const islCounts = [...new Set(groups.map(islArea))].map(k => ({ key: k, items: groups.filter(r => islArea(r) === k).flatMap(r => r.spots.filter(isIsland)) }));
+  // 県は、地域ページの県（複数の県にまたがる地域では、スポットの「prefecture: 静岡」を優先）
+  const items = isl.map(x => { const id = prefIds(x.file, x.meta.prefecture)[0] || x.region.prefs[0]; return { ...x, prefs: [id], pref: prefShort(id) }; })
+    .sort((p, q) => Number(p.prefs[0]) - Number(q.prefs[0]));
+  const areas = foodAreas.map(a => ({ ...a, items: items.filter(x => a.prefs.includes(x.prefs[0])) })).filter(a => a.items.length);
+  // 県ごとの一覧の下に、その県（地域）のページへのリンクを付ける
+  const cards = xs => `<ul class="spots">${xs.map(x => spotItem(x, '../')).join('')}</ul><p class="evlinks">→ ${[...new Set(xs.map(x => x.region))].map(r => `<a href="../regions/${r.key}/">${esc(r.name.ja)}の観光ページ <small>${esc(r.name.en)}</small></a>`).join(' / ')}</p>`;
   write('islands/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/islands.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
-${regionFilterNav(islCounts)}
-<div class="rlist">${groups.map(r => `<section data-r="${islArea(r)}"><h2 class="withmap"><img src="../assets/maps/${r.key}.svg" alt="" width="48" height="48" loading="lazy"><a href="../regions/${r.key}/">${t3(r.name)}</a></h2><ul class="spots">${r.spots.filter(isIsland).map(x => spotItem(x, '../')).join('')}</ul></section>`).join('')}</div>
-${REGION_FILTER_JS}` }));
+${regionFilterNav(areas).replace(/<\/div>$/, `${prefJump(areas)}</div>`)}
+${foldButtons()}
+<div class="rlist">${prefSections(areas, null, { fold: true, cards })}</div>
+${REGION_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
 }
 
 // 日本史年表ページ

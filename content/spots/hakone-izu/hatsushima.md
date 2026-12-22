@@ -6,6 +6,7 @@ yomi: はつしま
 region: hakone-izu
 order: 12
 kids: 子ども・家族
+prefecture: 静岡
 island: はい
 公式サイト: https://www.hatsushima.jp/
 ---
