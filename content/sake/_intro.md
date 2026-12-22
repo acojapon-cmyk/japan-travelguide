@@ -6,7 +6,7 @@ title_es: Sake y bebidas célebres de Japón
 
 ## 日本語
 
-47都道府県の知られた地酒を地域別にまとめました。日本酒だけでなく、焼酎・泡盛・ワイン・梅酒・地ビール・ウイスキーも紹介しています。お酒は、その土地の米・水・気候と、造り手の歴史を伝えるものです。
+47都道府県の知られた地酒を地域別・県別にまとめました。地域の名前を押すと一覧が開きます。日本酒だけでなく、焼酎・泡盛・ワイン・梅酒・地ビール・ウイスキーも紹介しています。お酒は、その土地の米・水・気候と、造り手の歴史を伝えるものです。
 
 - 日本酒は米・米こうじ・水で造る醸造酒（15度前後）。焼酎・泡盛は蒸留酒（25〜30度前後）なので、水割りやお湯割りで少しずつ。
 - 1994年の酒税法の改正で小さな醸造所でもビールを造れるようになり、全国に「地ビール」（クラフトビール）が生まれた。
@@ -16,7 +16,7 @@ title_es: Sake y bebidas célebres de Japón
 
 ## English
 
-Well-known local drinks of all 47 prefectures, by region. Besides sake, it covers shochu, awamori, wine, umeshu, craft beer and whisky. Each drink tells the story of the local rice, water, climate and brewers.
+Well-known local drinks of all 47 prefectures, by region and prefecture. Tap a region name to open its list. Besides sake, it covers shochu, awamori, wine, umeshu, craft beer and whisky. Each drink tells the story of the local rice, water, climate and brewers.
 
 - Sake is brewed from rice, rice koji and water (around 15% alcohol). Shochu and awamori are distilled (around 25–30%), so drink them slowly, mixed with water or hot water.
 - A 1994 change in the liquor tax law allowed small breweries to make beer, and local "ji-biru" craft beers sprang up across Japan.
@@ -26,7 +26,7 @@ Well-known local drinks of all 47 prefectures, by region. Besides sake, it cover
 
 ## Español
 
-Las bebidas locales más conocidas de las 47 prefecturas, por región. Además del sake, incluye shochu, awamori, vino, umeshu, cerveza artesanal y whisky. Cada bebida cuenta la historia del arroz, el agua, el clima y los productores de su tierra.
+Las bebidas locales más conocidas de las 47 prefecturas, por región y prefectura. Toque el nombre de una región para abrir su lista. Además del sake, incluye shochu, awamori, vino, umeshu, cerveza artesanal y whisky. Cada bebida cuenta la historia del arroz, el agua, el clima y los productores de su tierra.
 
 - El sake se elabora con arroz, koji de arroz y agua (unos 15 % de alcohol). El shochu y el awamori son destilados (unos 25–30 %), así que tómelos despacio, con agua o agua caliente.
 - Un cambio en la ley del impuesto sobre el alcohol en 1994 permitió a pequeñas cervecerías elaborar cerveza, y surgieron cervezas artesanales locales ("ji-biru") por todo Japón.

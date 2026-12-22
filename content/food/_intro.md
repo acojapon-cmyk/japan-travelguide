@@ -6,7 +6,7 @@ title_es: Gastronomía regional
 
 ## 日本語
 
-日本各地の名物料理を地域別にまとめました。食は外国人旅行者にとって大きな楽しみであり、土地の歴史や文化を語る入口にもなります。
+日本各地の名物料理を地域別・県別にまとめました。地域の名前を押すと一覧が開きます。食は外国人旅行者にとって大きな楽しみであり、土地の歴史や文化を語る入口にもなります。
 
 - 和食は2013年にユネスコ無形文化遺産に登録されました。季節感と素材の味を大切にする食文化として紹介できます。
 - 食の制限（ハラール・ベジタリアン・アレルギー）は必ず事前に確認します。出汁（かつお・豚骨）、醤油（小麦・大豆）、みりん・酒など、見た目では分からない原材料が多く使われます。
@@ -15,7 +15,7 @@ title_es: Gastronomía regional
 
 ## English
 
-Specialty dishes by region. Food is a major joy for foreign travelers and a gateway to telling the story of each place's history and culture.
+Specialty dishes by region and prefecture. Tap a region name to open its list. Food is a major joy for foreign travelers and a gateway to telling the story of each place's history and culture.
 
 - Washoku was inscribed on UNESCO's Intangible Cultural Heritage list in 2013. It can be introduced as a food culture that values seasonality and the natural flavor of ingredients.
 - Always confirm dietary restrictions (halal, vegetarian, allergies) in advance. Many ingredients are invisible: dashi (bonito, pork bone), soy sauce (wheat, soy), mirin and sake.
@@ -24,7 +24,7 @@ Specialty dishes by region. Food is a major joy for foreign travelers and a gate
 
 ## Español
 
-Platos típicos por región. La comida es una gran alegría para los viajeros extranjeros y una puerta para contar la historia y la cultura de cada lugar.
+Platos típicos por región y prefectura. Toque el nombre de una región para abrir su lista. La comida es una gran alegría para los viajeros extranjeros y una puerta para contar la historia y la cultura de cada lugar.
 
 - El washoku fue inscrito en 2013 en la lista del Patrimonio Cultural Inmaterial de la UNESCO. Se puede presentar como una cultura gastronómica que valora la estacionalidad y el sabor natural de los ingredientes.
 - Confirme siempre de antemano las restricciones alimentarias (halal, vegetariano, alergias). Se usan muchos ingredientes no visibles: dashi (bonito, hueso de cerdo), salsa de soja (trigo, soja), mirin y sake.
