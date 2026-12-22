@@ -8,7 +8,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 <!--
 書き方:
 ・「### コースの名前 / 英語 / スペイン語」で1つのコース。その下に:
-  - 県: 長野 （都道府県名。「県」は付けない）→ 地域（北海道〜九州）は自動で決まります
+  - 県: 長野 （都道府県名。「県」は付けない）→ 地域（北海道〜九州）は自動で決まります。ページでは県ごとの見出しにまとまります。複数の県にまたがるコースは、主な登山口がある県を1つだけ書き、ほかの県は「場所」に書いてください
   - 場所: 松本市 / Matsumoto / Matsumoto （市町村名）
   - 難易度: 初級 （初級、中級、上級 のどれか1つ）
   - 分類: 百名山, 歴史の道, 湿原・湖・渓谷, ロープウェイ・リフト, 花 （当てはまるものをカンマ区切り。省略可）
@@ -414,23 +414,6 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 周辺: 岳温泉 / Dake Onsen / Dake Onsen | 登山の後に寄れる、ふもとの酸性の温泉 / Acidic hot springs at the foot of the mountain / Aguas termales ácidas al pie de la montaña
 - 周辺: 二本松城（霞ヶ城公園） / Nihonmatsu Castle (Kasumigajō Park) / Castillo de Nihonmatsu (parque Kasumigajō) | 石垣が残る、桜と菊人形の城跡 / Castle ruins with stone walls, cherry blossoms and chrysanthemum dolls / Ruinas con murallas de piedra, cerezos y muñecos de crisantemos
 
-### 尾瀬ヶ原 / Ozegahara Marsh / Humedal de Ozegahara
-- 県: 福島
-- 場所: 檜枝岐村・群馬県片品村・新潟県魚沼市 / Hinoemata, Katashina (Gunma) and Uonuma (Niigata) / Hinoemata, Katashina (Gunma) y Uonuma (Niigata)
-- 難易度: 中級
-- 分類: 湿原・湖・渓谷, 花
-- 標高: 最高地点 1,591m（鳩待峠）、尾瀬ヶ原 約1,400m / Highest point 1,591 m (Hatomachi Pass); the marsh is at about 1,400 m / Punto más alto: 1.591 m (paso Hatomachi); el humedal está a unos 1.400 m
-- 時間: 片道 鳩待峠〜山ノ鼻 約1時間、山ノ鼻〜牛首〜ヨッピ橋 約2時間 / One way: Hatomachi Pass to Yamanohana about 1 h; Yamanohana to Yoppi Bridge via Ushikubi about 2 h / Solo ida: del paso Hatomachi a Yamanohana, 1 h aprox.; de Yamanohana al puente Yoppi por Ushikubi, 2 h aprox.
-- 時期: 5月下旬〜10月中旬
-- アクセス: JR上毛高原駅（約100分）かJR沼田駅（約75分）からバスで尾瀬戸倉へ。乗り換えて約35分で鳩待峠。規制中は車で鳩待峠へ行けず、戸倉に止めます。新宿からの直通バスもあります（5月下旬〜10月中旬） / Bus to Oze-Tokura from JR Jōmō-Kōgen Station (about 100 min) or JR Numata Station (about 75 min), then about 35 min to Hatomachi Pass. During restrictions, drivers park at Tokura. Direct buses from Shinjuku run from late May to mid-October / Autobús a Oze-Tokura desde JR Jōmō-Kōgen (unos 100 min) o JR Numata (unos 75 min), y unos 35 min más hasta el paso Hatomachi. Con restricciones, se aparca en Tokura. Hay autobús directo desde Shinjuku de finales de mayo a mediados de octubre
-- 日本語: 本州最大の湿原を木道で歩きます。5月下旬〜6月は水芭蕉、7月は黄色いニッコウキスゲ、秋は草紅葉。群馬県片品村の鳩待峠から入るのが一般的です。木道はぬれるとすべります。
-- English: Boardwalks cross Honshū's largest marshland. White skunk cabbage blooms from late May to June, yellow daylilies in July, and the grass turns gold in autumn. The usual way in is Hatomachi Pass in Katashina, Gunma. The boards are slippery when wet.
-- Español: Pasarelas de madera cruzan el mayor humedal de Honshū. A finales de mayo y junio florece la mizubashō blanca, en julio los lirios amarillos, y en otoño la hierba se vuelve dorada. Lo habitual es entrar por el paso Hatomachi, en Katashina (Gunma). La madera mojada resbala.
-- 公式サイト: https://oze-fnd.or.jp/
-- リンク: fukushima/oze
-- 周辺: 檜枝岐村 / Hinoemata Village / Pueblo de Hinoemata | 江戸時代からの村歌舞伎が残る山里 / Mountain village with a kabuki tradition from the Edo period / Pueblo de montaña con kabuki desde la época Edo
-- 周辺: fukushima/ouchi-juku | 茅葺きの家が並ぶ宿場町 / Post town of thatched houses / Pueblo de posta con casas de paja
-
 ### 筑波山 / Mount Tsukuba / Monte Tsukuba
 - 県: 茨城
 - 場所: つくば市 / Tsukuba / Tsukuba
@@ -495,6 +478,23 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 公式サイト: https://www.nasu-ropeway.jp/
 - リンク: tochigi/nasu-highlands
 - 周辺: 殺生石 / Sesshō-seki, the Killing Stone / Sesshō-seki, la Piedra Asesina | 九尾の狐の伝説が残る、硫黄の匂う岩場 / Sulphurous rocks tied to the legend of the nine-tailed fox / Rocas sulfurosas ligadas a la leyenda del zorro de nueve colas
+
+### 尾瀬ヶ原 / Ozegahara Marsh / Humedal de Ozegahara
+- 県: 群馬
+- 場所: 片品村・福島県檜枝岐村・新潟県魚沼市 / Katashina, Hinoemata (Fukushima) and Uonuma (Niigata) / Katashina, Hinoemata (Fukushima) y Uonuma (Niigata)
+- 難易度: 中級
+- 分類: 湿原・湖・渓谷, 花
+- 標高: 最高地点 1,591m（鳩待峠）、尾瀬ヶ原 約1,400m / Highest point 1,591 m (Hatomachi Pass); the marsh is at about 1,400 m / Punto más alto: 1.591 m (paso Hatomachi); el humedal está a unos 1.400 m
+- 時間: 片道 鳩待峠〜山ノ鼻 約1時間、山ノ鼻〜牛首〜ヨッピ橋 約2時間 / One way: Hatomachi Pass to Yamanohana about 1 h; Yamanohana to Yoppi Bridge via Ushikubi about 2 h / Solo ida: del paso Hatomachi a Yamanohana, 1 h aprox.; de Yamanohana al puente Yoppi por Ushikubi, 2 h aprox.
+- 時期: 5月下旬〜10月中旬
+- アクセス: JR上毛高原駅（約100分）かJR沼田駅（約75分）からバスで尾瀬戸倉へ。乗り換えて約35分で鳩待峠。規制中は車で鳩待峠へ行けず、戸倉に止めます。新宿からの直通バスもあります（5月下旬〜10月中旬） / Bus to Oze-Tokura from JR Jōmō-Kōgen Station (about 100 min) or JR Numata Station (about 75 min), then about 35 min to Hatomachi Pass. During restrictions, drivers park at Tokura. Direct buses from Shinjuku run from late May to mid-October / Autobús a Oze-Tokura desde JR Jōmō-Kōgen (unos 100 min) o JR Numata (unos 75 min), y unos 35 min más hasta el paso Hatomachi. Con restricciones, se aparca en Tokura. Hay autobús directo desde Shinjuku de finales de mayo a mediados de octubre
+- 日本語: 本州最大の湿原を木道で歩きます。5月下旬〜6月は水芭蕉、7月は黄色いニッコウキスゲ、秋は草紅葉。群馬県片品村の鳩待峠から入るのが一般的です。木道はぬれるとすべります。
+- English: Boardwalks cross Honshū's largest marshland. White skunk cabbage blooms from late May to June, yellow daylilies in July, and the grass turns gold in autumn. The usual way in is Hatomachi Pass in Katashina, Gunma. The boards are slippery when wet.
+- Español: Pasarelas de madera cruzan el mayor humedal de Honshū. A finales de mayo y junio florece la mizubashō blanca, en julio los lirios amarillos, y en otoño la hierba se vuelve dorada. Lo habitual es entrar por el paso Hatomachi, en Katashina (Gunma). La madera mojada resbala.
+- 公式サイト: https://oze-fnd.or.jp/
+- リンク: fukushima/oze
+- 周辺: 檜枝岐村 / Hinoemata Village / Pueblo de Hinoemata | 江戸時代からの村歌舞伎が残る山里 / Mountain village with a kabuki tradition from the Edo period / Pueblo de montaña con kabuki desde la época Edo
+- 周辺: fukushima/ouchi-juku | 茅葺きの家が並ぶ宿場町 / Post town of thatched houses / Pueblo de posta con casas de paja
 
 ### 谷川岳（天神尾根コース） / Mount Tanigawa (Tenjin Ridge) / Monte Tanigawa (cresta Tenjin)
 - 県: 群馬
