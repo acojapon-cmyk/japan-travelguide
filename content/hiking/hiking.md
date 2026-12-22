@@ -12,6 +12,8 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
   - 場所: 松本市 / Matsumoto / Matsumoto （市町村名）
   - 難易度: 初級 （初級、中級、上級 のどれか1つ）
   - 分類: 百名山, 歴史の道, 湿原・湖・渓谷, ロープウェイ・リフト, 花 （当てはまるものをカンマ区切り。省略可）
+  - 標高: 山頂 1,721m （または「最高地点 1,419m」。約も使えます。この形なら英語とスペイン語は自動。省略可）
+      ほかの言葉を使うときは「日本語 / 英語 / スペイン語」。例: 最高地点 790m（馬籠峠） / Highest point 790 m (Magome Pass) / Punto más alto: 790 m (paso Magome)
   - 時間: 一周 約1時間・1.7km （省略可）
       使える言葉: 一周、往復、片道、上り、下り、約、〜、時間、分、km。この形なら英語とスペイン語は自動で付きます。
       ほかの言葉を使うときは「日本語 / 英語 / スペイン語」で書きます。
@@ -55,6 +57,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 利尻富士町 / Rishirifuji / Rishirifuji
 - 難易度: 上級
 - 分類: 百名山
+- 標高: 山頂 1,721m
 - 時間: 往復 約11時間
 - 時期: 7月〜9月
 - アクセス: 稚内港からフェリーで鴛泊港へ。ほとんどの宿が登山口まで送ってくれるので、予約の時に聞いてください / Ferry from Wakkanai to Oshidomari Port. Most lodgings offer a ride to the trailhead; ask when booking / Ferri de Wakkanai al puerto de Oshidomari. Casi todos los alojamientos llevan al inicio de la ruta; pregunte al reservar
@@ -86,6 +89,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 足寄町・釧路市 / Ashoro and Kushiro / Ashoro y Kushiro
 - 難易度: 中級
 - 分類: 百名山, 湿原・湖・渓谷
+- 標高: 山頂 1,499m
 - 時間: 一周 約5時間45分・9.9km
 - 時期: 6月〜10月上旬
 - アクセス（未確認）: 釧路空港や阿寒湖温泉からレンタカーが便利です。雌阿寒温泉の登山口へ / A rental car from Kushiro Airport or Akanko Onsen is the practical way to the trailhead at Meakan Onsen / Lo más práctico es un coche de alquiler desde el aeropuerto de Kushiro o Akanko Onsen hasta el inicio en Meakan Onsen
@@ -118,6 +122,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 東川町 / Higashikawa / Higashikawa
 - 難易度: 初級
 - 分類: 百名山, ロープウェイ・リフト, 花, 湿原・湖・渓谷
+- 標高: 旭岳の山頂 2,291m、コースの起点の姿見駅 約1,600m / Summit of Asahidake 2,291 m; the trail starts at Sugatami Station, about 1,600 m / Cima del Asahidake 2.291 m; la ruta empieza en la estación Sugatami, a unos 1.600 m
 - 時間: 一周 約1時間・1.7km
 - 時期: 6月〜10月中旬
 - アクセス: JR旭川駅や旭川空港からバス「いで湯号」で旭岳ロープウェイへ。車なら駅から約1時間10分、空港から約60分 / Ideyu-gō bus from JR Asahikawa Station or Asahikawa Airport to the Asahidake Ropeway. By car, about 1 h 10 min from the station or 60 min from the airport / Autobús Ideyu-gō desde la estación JR Asahikawa o el aeropuerto hasta el teleférico Asahidake. En coche, 1 h 10 min desde la estación o 60 min desde el aeropuerto
@@ -134,6 +139,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 苫小牧市・千歳市 / Tomakomai and Chitose / Tomakomai y Chitose
 - 難易度: 初級
 - 分類: 花
+- 標高: 山頂 1,041m
 - 時間: 7合目から上り 約50〜60分 / From the 7th station: about 50–60 min up / Desde la 7.ª estación: unos 50–60 min de subida
 - 時期: 6月〜10月
 - アクセス（未確認）: JR苫小牧駅や新千歳空港から車で7合目の駐車場へ。路線バスはありません / By car from JR Tomakomai Station or New Chitose Airport to the 7th station car park; there is no regular bus / En coche desde la estación JR Tomakomai o el aeropuerto de Nueva Chitose hasta la 7.ª estación; no hay autobús de línea
@@ -150,6 +156,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 十和田市 / Towada / Towada
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷
+- 標高: 最高地点 約400m（子ノ口、十和田湖の岸） / Highest point about 400 m (Nenokuchi, on the shore of Lake Towada) / Punto más alto: unos 400 m (Nenokuchi, a orillas del lago Towada)
 - 時間: 片道 約5時間・14.7km
 - 時期: 4月下旬〜11月上旬
 - アクセス: JR八戸駅からJRバス「おいらせ号」で渓流沿いの停留所へ。冬は運休です。渓流に沿ってバスが走るので、途中で乗って戻ることもできます / JR bus Oirase-gō from JR Hachinohe Station to stops along the stream (suspended in winter). The road runs beside the trail, so you can return by bus partway / Autobús JR Oirase-gō desde JR Hachinohe a las paradas junto al arroyo (no circula en invierno). La carretera va junto al sendero y se puede volver en autobús
@@ -165,6 +172,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 青森市 / Aomori / Aomori
 - 難易度: 中級
 - 分類: 百名山, 湿原・湖・渓谷, ロープウェイ・リフト, 花
+- 標高: 最高地点 約1,300m（ロープウェーで上がる稜線） / Highest point about 1,300 m (the ridge reached by ropeway) / Punto más alto: unos 1.300 m (la cresta a la que sube el teleférico)
 - 時間: 片道 約3時間・5.8km
 - 時期: 6月〜10月
 - アクセス（未確認）: JR青森駅からバスで八甲田ロープウェー駅前へ。ロープウェーは約10分。下りの終点の酸ヶ湯温泉からもバスで戻れます / Bus from JR Aomori Station to the Hakkōda Ropeway (ride about 10 min). Buses also return from Sukayu Onsen, where the walk ends / Autobús desde JR Aomori al teleférico Hakkōda (unos 10 min de subida). También hay autobús de vuelta desde Sukayu Onsen, donde termina la ruta
@@ -198,6 +206,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 滝沢市 / Takizawa / Takizawa
 - 難易度: 上級
 - 分類: 百名山, 花
+- 標高: 山頂 2,038m
 - 時間: 上り 約4時間30分、下り 約3時間30分・片道 5.7km
 - 時期: 7月〜10月上旬
 - アクセス: IGR滝沢駅からタクシーで約20分、東北自動車道の滝沢ICから車で約15分。登山口への路線バスはありません / About 20 min by taxi from IGR Takizawa Station, or 15 min by car from Takizawa IC. No regular bus to the trailhead / Unos 20 min en taxi desde la estación IGR Takizawa o 15 min en coche desde la salida Takizawa. No hay autobús de línea al inicio
@@ -215,6 +224,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 八幡平市・秋田県鹿角市 / Hachimantai and Kazuno (Akita) / Hachimantai y Kazuno (Akita)
 - 難易度: 初級
 - 分類: 百名山, 湿原・湖・渓谷, 花
+- 標高: 山頂 1,613m
 - 時間: 一周 約2時間30分
 - 時期: 6月〜10月
 - アクセス: JR盛岡駅からバスで約2時間、JR田沢湖駅からバスで約2時間20分、「八幡平頂上（見返峠）」へ。バスは春から秋の運行です / Bus to the summit car park (Mikaeri Pass): about 2 h from JR Morioka Station or 2 h 20 min from JR Tazawako Station. Buses run spring to autumn / Autobús al aparcamiento de la cima (paso Mikaeri): unas 2 h desde la estación JR Morioka o 2 h 20 min desde JR Tazawako. Circulan de primavera a otoño
@@ -230,6 +240,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 花巻市・宮古市・遠野市 / Hanamaki, Miyako and Tōno / Hanamaki, Miyako y Tōno
 - 難易度: 中級
 - 分類: 百名山, 花
+- 標高: 山頂 1,917m
 - 時間: 往復 約5時間
 - 時期: 6月中旬〜10月
 - アクセス: 車の規制がある日は、花巻駅（約94分）や新花巻駅（約79分）から小田越への予約制の直行バスがあります。ほかの日はタクシーか車です。車は河原の坊に止めて40〜50分歩きます / On certain restricted days, reservation-only direct buses run to Odagoe from Hanamaki Station (about 94 min) and Shin-Hanamaki Station (about 79 min). On other days go by taxi or car. Drivers park at Kawara-no-bō and walk 40–50 min / Algunos días con restricción hay autobuses directos con reserva a Odagoe desde Hanamaki (unos 94 min) y Shin-Hanamaki (unos 79 min). Otros días, en taxi o coche. En coche, se aparca en Kawara-no-bō y se caminan 40–50 min
@@ -263,6 +274,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 仙北市 / Semboku / Semboku
 - 難易度: 中級
 - 分類: 花
+- 標高: 山頂 1,637m（男女岳） / Summit 1,637 m (Mount Oname) / Cima 1.637 m (monte Oname)
 - 時間: 一周 約4時間30分
 - 時期: 6月〜10月
 - アクセス: JR田沢湖駅からバスでアルパこまくさへ約30分、そこから8合目へ約30分。2つ目のバスは車の規制がある期間だけです / Bus from JR Tazawako Station to Alpa Komakusa (about 30 min), then to the 8th station (about 30 min). The second bus runs only during private-car restriction periods / Autobús desde la estación JR Tazawako a Alpa Komakusa (unos 30 min) y otro a la 8.ª estación (unos 30 min). El segundo solo circula en los períodos con restricción de coches
@@ -280,6 +292,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 東成瀬村（秋田・岩手・宮城の県境） / Higashinaruse (Akita, Iwate and Miyagi border) / Higashinaruse (límite de Akita, Iwate y Miyagi)
 - 難易度: 中級
 - 分類: 花
+- 標高: 山頂 1,626m
 - 時間: 往復 約6時間・14.4km
 - 時期: 6月〜10月中旬
 - アクセス（未確認）: JR一ノ関駅から車で須川温泉へ。冬は道路が閉まります / By car from JR Ichinoseki Station to Sukawa Onsen. The road closes in winter / En coche desde la estación JR Ichinoseki hasta Sukawa Onsen. La carretera cierra en invierno
@@ -293,6 +306,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: にかほ市・由利本荘市・山形県遊佐町 / Nikaho, Yurihonjō and Yuza (Yamagata) / Nikaho, Yurihonjō y Yuza (Yamagata)
 - 難易度: 上級
 - 分類: 百名山, 花
+- 標高: 山頂 2,236m
 - 時間: 往復 祓川から約7時間20分・11.6km、鉾立から約9時間30分・18.2km / Return: from Haraikawa about 7 h 20 min · 11.6 km; from Hokodate about 9 h 30 min · 18.2 km / Ida y vuelta: desde Haraikawa unas 7 h 20 min · 11,6 km; desde Hokodate unas 9 h 30 min · 18,2 km
 - 時期: 7月〜10月上旬
 - アクセス（未確認）: 鉾立へはJR象潟駅から、祓川へはJR羽後本荘駅や矢島駅から車で行きます。道路は冬に閉まります / By car: from JR Kisakata Station to Hokodate, or from Ugo-Honjō or Yashima Station to Haraikawa. The roads close in winter / En coche: desde la estación JR Kisakata a Hokodate, o desde Ugo-Honjō o Yashima a Haraikawa. Las carreteras cierran en invierno
@@ -308,6 +322,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 鶴岡市・西川町・庄内町 / Tsuruoka, Nishikawa and Shōnai / Tsuruoka, Nishikawa y Shōnai
 - 難易度: 中級
 - 分類: 百名山, 歴史の道, ロープウェイ・リフト, 花
+- 標高: 山頂 1,984m
 - 時間: 往復 姥沢のリフトから約3時間40分・6km、8合目から約5時間40分・10.8km / Return: from the Ubasawa lift about 3 h 40 min · 6 km; from the 8th station about 5 h 40 min · 10.8 km / Ida y vuelta: desde el telesilla de Ubasawa unas 3 h 40 min · 6 km; desde la 8.ª estación unas 5 h 40 min · 10,8 km
 - 時期: 7月〜9月
 - アクセス（未確認）: 8合目へはJR鶴岡駅からバス（夏だけ）。姥沢へは西川町から車で行き、リフトに乗ります / In summer only, buses run from JR Tsuruoka Station to the 8th station. For Ubasawa, go by car via Nishikawa and take the lift / Solo en verano hay autobús desde la estación JR Tsuruoka a la 8.ª estación. A Ubasawa se va en coche por Nishikawa y se toma el telesilla
@@ -323,6 +338,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 鶴岡市 / Tsuruoka / Tsuruoka
 - 難易度: 初級
 - 分類: 歴史の道
+- 標高: 山頂 414m
 - 時間: 往復 約2時間10分・4.3km
 - 時期: 4月下旬〜11月上旬
 - アクセス（未確認）: JR鶴岡駅からバスで「羽黒随神門」へ。頂上へ行く便もあります / Bus from JR Tsuruoka Station to Haguro Zuishinmon; some continue to the top / Autobús desde la estación JR Tsuruoka a Haguro Zuishinmon; algunos siguen hasta la cima
@@ -338,6 +354,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 山形市 / Yamagata / Yamagata
 - 難易度: 初級
 - 分類: 百名山, 湿原・湖・渓谷, ロープウェイ・リフト, 花
+- 標高: 最高地点 1,661m（地蔵山頂駅） / Highest point 1,661 m (Jizō Sanchō Station) / Punto más alto: 1.661 m (estación Jizō Sanchō)
 - 時間: 片道 約1時間40分・4.5km
 - 時期: 6月〜10月
 - アクセス（未確認）: JR山形駅からバスで約40分の蔵王温泉へ。蔵王ロープウェイを乗り継いで地蔵山頂駅へ / Bus from JR Yamagata Station to Zaō Onsen (about 40 min), then the Zaō Ropeway in two stages to Jizō Sanchō Station / Autobús desde la estación JR Yamagata a Zaō Onsen (unos 40 min) y el teleférico Zaō en dos tramos hasta Jizō Sanchō
@@ -353,6 +370,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 北塩原村 / Kitashiobara / Kitashiobara
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷
+- 標高: 最高地点 約830m（柳沼） / Highest point about 830 m (Yanagi-numa Pond) / Punto más alto: unos 830 m (laguna Yanagi-numa)
 - 時間: 片道 約1時間10分・3.6km
 - 時期: 5月〜11月上旬
 - アクセス: JR猪苗代駅からバスで「五色沼入口」へ。時刻は裏磐梯観光協会のサイトにあります / Bus from JR Inawashiro Station to Goshikinuma-iriguchi. Timetables are on the Urabandai tourism site / Autobús desde la estación JR Inawashiro a Goshikinuma-iriguchi. Los horarios están en la web de turismo de Urabandai
@@ -369,6 +387,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 福島市 / Fukushima / Fukushima
 - 難易度: 中級
 - 分類: 湿原・湖・渓谷
+- 標高: 山頂 1,949m
 - 時間: 一周 約2時間50分・7km
 - 時期: 5月〜10月
 - アクセス: JR福島駅からバスで約1時間、浄土平へ。運行日が限られるので確認してください / About 1 h by bus from JR Fukushima Station to Jōdodaira. It runs only on certain days, so check first / Aprox. 1 h en autobús desde la estación JR Fukushima a Jōdodaira. Solo circula ciertos días: compruébelo antes
@@ -384,6 +403,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 二本松市 / Nihonmatsu / Nihonmatsu
 - 難易度: 中級
 - 分類: 百名山, ロープウェイ・リフト
+- 標高: 山頂 1,700m
 - 時間: ロープウェイ山頂駅から片道 約75分・2.4km / From the top ropeway station: about 75 min · 2.4 km one way / Desde la estación superior: unos 75 min · 2,4 km solo ida
 - 時期: 5月〜10月
 - アクセス: JR二本松駅からバスで約45分、岳温泉を通って奥岳登山口へ。平日だけの運行で、10月は臨時バスもあります。車なら無料の駐車場があります / About 45 min by bus from JR Nihonmatsu Station via Dake Onsen to Okudake. It runs on weekdays only, with extra buses in October. Free parking / Unos 45 min en autobús desde la estación JR Nihonmatsu, por Dake Onsen, hasta Okudake. Solo en días laborables, con refuerzos en octubre. Aparcamiento gratuito
@@ -399,6 +419,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 檜枝岐村・群馬県片品村・新潟県魚沼市 / Hinoemata, Katashina (Gunma) and Uonuma (Niigata) / Hinoemata, Katashina (Gunma) y Uonuma (Niigata)
 - 難易度: 中級
 - 分類: 湿原・湖・渓谷, 花
+- 標高: 最高地点 1,591m（鳩待峠）、尾瀬ヶ原 約1,400m / Highest point 1,591 m (Hatomachi Pass); the marsh is at about 1,400 m / Punto más alto: 1.591 m (paso Hatomachi); el humedal está a unos 1.400 m
 - 時間: 片道 鳩待峠〜山ノ鼻 約1時間、山ノ鼻〜牛首〜ヨッピ橋 約2時間 / One way: Hatomachi Pass to Yamanohana about 1 h; Yamanohana to Yoppi Bridge via Ushikubi about 2 h / Solo ida: del paso Hatomachi a Yamanohana, 1 h aprox.; de Yamanohana al puente Yoppi por Ushikubi, 2 h aprox.
 - 時期: 5月下旬〜10月中旬
 - アクセス: JR上毛高原駅（約100分）かJR沼田駅（約75分）からバスで尾瀬戸倉へ。乗り換えて約35分で鳩待峠。規制中は車で鳩待峠へ行けず、戸倉に止めます。新宿からの直通バスもあります（5月下旬〜10月中旬） / Bus to Oze-Tokura from JR Jōmō-Kōgen Station (about 100 min) or JR Numata Station (about 75 min), then about 35 min to Hatomachi Pass. During restrictions, drivers park at Tokura. Direct buses from Shinjuku run from late May to mid-October / Autobús a Oze-Tokura desde JR Jōmō-Kōgen (unos 100 min) o JR Numata (unos 75 min), y unos 35 min más hasta el paso Hatomachi. Con restricciones, se aparca en Tokura. Hay autobús directo desde Shinjuku de finales de mayo a mediados de octubre
@@ -415,6 +436,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: つくば市 / Tsukuba / Tsukuba
 - 難易度: 初級
 - 分類: 百名山, ロープウェイ・リフト
+- 標高: 山頂 877m
 - 時間: 御幸ヶ原コース 上り約1時間50分、下り約1時間15分・2.1km / Miyukigahara route: about 1 h 50 min up, 1 h 15 min down · 2.1 km / Ruta Miyukigahara: 1 h 50 min de subida, 1 h 15 min de bajada · 2,1 km
 - 時期: 一年中（冬は雪や氷に注意） / All year (snow or ice possible in winter) / Todo el año (posible nieve o hielo en invierno)
 - アクセス: つくばエクスプレスのつくば駅から、つくばセンター1番乗り場の「筑波山シャトルバス」で筑波山神社やロープウェイ乗り場へ / From Tsukuba Station (Tsukuba Express), take the Tsukuba-san Shuttle Bus from stop 1 at Tsukuba Center to Tsukuba-san Shrine or the ropeway / Desde la estación Tsukuba (Tsukuba Express), autobús lanzadera Tsukuba-san en la parada 1 de Tsukuba Center hasta el santuario o el teleférico
@@ -431,6 +453,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 日光市 / Nikkō / Nikkō
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷, 花
+- 標高: 戦場ヶ原 約1,400m / Senjōgahara marsh about 1,400 m / Humedal de Senjōgahara: unos 1.400 m
 - 時間: 片道 約2時間30分〜3時間・5km
 - 時期: 5月〜10月
 - アクセス: JR・東武の日光駅から、湯元温泉行きのバスで約60分の「赤沼」へ / About 60 min from Nikkō Station on the bus for Yumoto Onsen, to Akanuma / Unos 60 min desde la estación de Nikkō en el autobús a Yumoto Onsen, hasta Akanuma
@@ -446,6 +469,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 日光市 / Nikkō / Nikkō
 - 難易度: 上級
 - 分類: 百名山, 歴史の道
+- 標高: 山頂 2,486m
 - 時間: 往復 約6時間20分・8.3km
 - 時期: 5月〜10月
 - アクセス: 日光駅からバスで約40分の「中禅寺温泉」へ。そこから湖沿いに歩いて二荒山神社中宮祠へ / About 40 min by bus from Nikkō Station to Chūzenji Onsen, then walk along the lake to Futarasan Shrine Chūgūshi / Unos 40 min en autobús desde la estación de Nikkō a Chūzenji Onsen, y a pie por el lago hasta el santuario Futarasan Chūgūshi
@@ -460,6 +484,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 那須町 / Nasu / Nasu
 - 難易度: 初級
 - 分類: 百名山, ロープウェイ・リフト
+- 標高: 山頂 1,915m
 - 時間: 往復 ロープウェイ山頂駅から約1時間10分・1.8km、峠の茶屋から約2時間40分・5km / Return: from the top ropeway station about 1 h 10 min · 1.8 km; from Tōge-no-Chaya about 2 h 40 min · 5 km / Ida y vuelta: desde la estación superior 1 h 10 min aprox. · 1,8 km; desde Tōge-no-Chaya 2 h 40 min aprox. · 5 km
 - 時期: 5月〜10月
 - アクセス（未確認）: JR那須塩原駅やJR黒磯駅からバスで那須ロープウェイ山麓駅へ。紅葉の時期は駐車場が混みます / Bus from JR Nasu-Shiobara or JR Kuroiso Station to the Nasu Ropeway. Parking fills up in autumn / Autobús desde JR Nasu-Shiobara o JR Kuroiso al teleférico Nasu. En otoño el aparcamiento se llena
@@ -476,6 +501,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: みなかみ町 / Minakami / Minakami
 - 難易度: 中級
 - 分類: 百名山, ロープウェイ・リフト, 花
+- 標高: 山頂 1,977m（オキノ耳） / Summit 1,977 m (Oki-no-mimi) / Cima 1.977 m (Oki-no-mimi)
 - 時間: 往復 約5時間10分・6km
 - 時期: 7月〜10月
 - アクセス: 新幹線の上毛高原駅からバスで谷川岳ロープウェイへ。東京から最短約2時間です。冬に車で行く人は冬用タイヤが必要です / Bus from Jōmō-Kōgen Station (Shinkansen) to the Tanigawadake Ropeway; as little as 2 h from Tokyo. Winter tyres are needed if driving in winter / Autobús desde la estación Jōmō-Kōgen (Shinkansen) al teleférico Tanigawadake; desde 2 h desde Tokio. En invierno, neumáticos de invierno
@@ -493,6 +519,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 長瀞町 / Nagatoro / Nagatoro
 - 難易度: 初級
 - 分類: ロープウェイ・リフト, 花
+- 標高: 山頂 497m
 - 時期: 一年中（冬は雪や氷に注意） / All year (snow or ice possible in winter) / Todo el año (posible nieve o hielo en invierno)
 - アクセス: 秩父鉄道の長瀞駅へ。池袋から東武東上線で寄居まで約80分、乗り換えて約20分。駅から山麓駅へ歩きます / Nagatoro Station on the Chichibu Railway: about 80 min from Ikebukuro to Yorii (Tōbu Tōjō Line), then about 20 min. Walk from the station to the foot of the mountain / Estación Nagatoro (Chichibu Railway): unos 80 min de Ikebukuro a Yorii (línea Tōbu Tōjō) y otros 20 min. Desde la estación se va a pie
 - 日本語: 標高497mの低い山で、ロープウェイでも行けます。冬はロウバイ（1〜2月ごろ）と梅が咲き、寒い時期の軽いハイキングに向いています。ふもとに宝登山神社があります。
@@ -507,6 +534,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 富津市・鋸南町 / Futtsu and Kyonan / Futtsu y Kyonan
 - 難易度: 初級
 - 分類: ロープウェイ・リフト, 歴史の道
+- 標高: 山頂 329m
 - 時期: 一年中
 - アクセス: JR内房線の浜金谷駅から歩いて約8分のロープウェー山麓駅へ。久里浜から東京湾フェリー（約35分）でも行けます / JR Uchibō Line to Hama-Kanaya Station, then about 8 min on foot to the ropeway. You can also take the Tokyo Bay Ferry from Kurihama (about 35 min) / Línea JR Uchibō hasta Hama-Kanaya y unos 8 min a pie al teleférico. También en el ferri de la bahía de Tokio desde Kurihama (unos 35 min)
 - 注意: 土砂くずれのため、浜金谷から保田へは通り抜けできません。日本寺の表参道も通行止めで、別の入り口を使います / Because of a landslide you cannot walk through from Hama-Kanaya to Hota. The front approach of Nihon-ji is also closed; use another entrance / Por un desprendimiento no se puede cruzar de Hama-Kanaya a Hota. El acceso principal de Nihon-ji también está cerrado; use otra entrada
@@ -523,6 +551,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 八王子市 / Hachiōji / Hachiōji
 - 難易度: 初級
 - 分類: ロープウェイ・リフト, 歴史の道
+- 標高: 山頂 599m
 - 時間: 1号路 往復 約3時間50分・7.7km / Trail 1, return: about 3 h 50 min · 7.7 km / Sendero 1, ida y vuelta: unas 3 h 50 min · 7,7 km
 - 時期: 一年中
 - アクセス（未確認）: 京王線の高尾山口駅から歩いてすぐ / A short walk from Takaosanguchi Station on the Keiō Line / A pocos pasos de la estación Takaosanguchi (línea Keiō)
@@ -539,6 +568,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 青梅市 / Ōme / Ōme
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷, ロープウェイ・リフト, 歴史の道
+- 標高: 山頂 929m
 - 時間: 一周 約2時間30分
 - 時期: 4月〜11月
 - アクセス: JR青梅線の御嶽駅からバスで約10分の「ケーブル下」へ。ケーブルカーで約6分、御岳山駅から歩いて約55分でロックガーデンの方へ / JR Ōme Line to Mitake Station, bus to Cable-shita (about 10 min) and cable car (about 6 min). The Rock Garden area is about 55 min on foot from the top station / Línea JR Ōme hasta Mitake, autobús a Cable-shita (unos 10 min) y funicular (unos 6 min). La zona del Rock Garden está a unos 55 min a pie de la estación superior
@@ -554,6 +584,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 伊勢原市 / Isehara / Isehara
 - 難易度: 中級
 - 分類: 歴史の道, ロープウェイ・リフト
+- 標高: 山頂 1,252m
 - 時間: 下社から一周 約4時間40分・5.5km（休憩を含む） / Loop from the lower shrine: about 4 h 40 min · 5.5 km (including breaks) / Circuito desde el santuario inferior: unas 4 h 40 min · 5,5 km (con descansos)
 - 時期: 3月〜12月上旬
 - アクセス: 小田急線の伊勢原駅からバスで約30分の「大山ケーブル」へ。こま参道を約15分歩いてケーブルカーに乗ります / Odakyū Line to Isehara Station, bus to Ōyama Cable (about 30 min), then about 15 min on foot to the cable car / Línea Odakyū hasta Isehara, autobús a Ōyama Cable (unos 30 min) y unos 15 min a pie hasta el funicular
@@ -568,6 +599,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 鎌倉市 / Kamakura / Kamakura
 - 難易度: 初級
 - 分類: 歴史の道
+- 標高: 最高地点 159m（大平山） / Highest point 159 m (Mount Ōhira) / Punto más alto: 159 m (monte Ōhira)
 - 時間: 片道 約2時間〜2時間30分・4.5km
 - 時期: 一年中
 - アクセス（未確認）: JR横須賀線の北鎌倉駅から歩いて建長寺へ。境内の奥から尾根に上がります / Walk from Kita-Kamakura Station (JR Yokosuka Line) to Kenchō-ji and climb to the ridge from the back of the grounds / A pie desde la estación Kita-Kamakura (línea JR Yokosuka) hasta Kenchō-ji; se sube a la cresta desde el fondo del recinto
@@ -584,6 +616,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 県: 神奈川
 - 場所: 箱根町 / Hakone / Hakone
 - 難易度: 中級
+- 標高: 山頂 1,212m
 - 時間: 往復 約2時間30分・4.6km
 - 時期: 3月〜12月上旬
 - アクセス: 「金時神社入口」のバス停から歩き、下りは「金時登山口」のバス停へ。箱根湯本や御殿場の方からバスがあります / Start at the Kintoki-jinja-iriguchi bus stop and finish at Kintoki-tozanguchi. Buses come from the Hakone-Yumoto and Gotemba sides / Se empieza en la parada Kintoki-jinja-iriguchi y se termina en Kintoki-tozanguchi. Hay autobuses desde Hakone-Yumoto y Gotemba
@@ -600,6 +633,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 弥彦村 / Yahiko / Yahiko
 - 難易度: 初級
 - 分類: 歴史の道, ロープウェイ・リフト, 花
+- 標高: 山頂 634m
 - 時間: 往復 約2時間30分・6.4km
 - 時期: 4月〜11月
 - アクセス: JR弥彦線の弥彦駅から歩いて彌彦神社へ。ロープウェイの山麓駅は神社から歩いて約20分、無料のバスもあります / Walk from Yahiko Station (JR Yahiko Line) to Yahiko Shrine. The ropeway is about 20 min on foot from the shrine, or take the free shuttle / A pie desde la estación Yahiko (línea JR Yahiko) al santuario. El teleférico está a unos 20 min a pie del santuario; hay autobús gratuito
@@ -616,6 +650,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 富士吉田市 / Fujiyoshida / Fujiyoshida
 - 難易度: 上級
 - 分類: 百名山, 歴史の道
+- 標高: 山頂 3,776m
 - 時間: 往復 約11時間・16.1km
 - 時期: 7月上旬〜9月10日ごろ / Early July to about 10 September / De principios de julio al 10 de septiembre aprox.
 - アクセス: 富士急行線の富士山駅や河口湖駅、新宿からのバスで五合目へ。夏は車の規制があり、富士山パーキングからシャトルバスで約45分です（2026年は7月3日〜9月10日） / Buses run to the 5th station from Fujisan and Kawaguchiko stations and from Shinjuku. Private cars are restricted in summer (3 July to 10 September in 2026); shuttles from Fujisan Parking take about 45 min / Hay autobuses a la 5.ª estación desde Fujisan, Kawaguchiko y Shinjuku. En verano se restringen los coches (del 3 de julio al 10 de septiembre en 2026); la lanzadera desde Fujisan Parking tarda unos 45 min
@@ -632,6 +667,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 県: 山梨
 - 場所: 山中湖村・都留市 / Yamanakako and Tsuru / Yamanakako y Tsuru
 - 難易度: 初級
+- 標高: 山頂 1,413m
 - 時間: 往復 約2時間10分・3.1km
 - 時期: 4月〜11月
 - アクセス（未確認）: 富士山駅からバスで山中湖の平野へ、そこから歩いて登山口へ / Bus from Fujisan Station to Hirano on Lake Yamanaka, then walk to the trailhead / Autobús desde la estación Fujisan a Hirano (lago Yamanaka) y a pie hasta el inicio
@@ -645,6 +681,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 甲州市 / Kōshū / Kōshū
 - 難易度: 中級
 - 分類: 百名山
+- 標高: 山頂 2,057m
 - 時間: 一周 約3時間30分・7.4km
 - 時期: 5月〜11月
 - アクセス: JR中央線の甲斐大和駅からバスで約40分の上日川峠へ。冬はバスも道路も休みです / About 40 min by bus from Kai-Yamato Station (JR Chūō Line) to Kamihikawa Pass. No buses in winter, when the road closes / Unos 40 min en autobús desde Kai-Yamato (línea JR Chūō) al paso Kamihikawa. En invierno no hay autobús y la carretera cierra
@@ -658,6 +695,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 山梨市 / Yamanashi / Yamanashi
 - 難易度: 中級
 - 分類: 湿原・湖・渓谷
+- 標高: 最高地点 1,419m
 - 時間: 一周 約10km
 - 時期: 4月下旬〜11月
 - アクセス（未確認）: JR中央線の山梨市駅や塩山駅からバスで「西沢渓谷入口」へ / Bus from Yamanashishi or Enzan Station (JR Chūō Line) to Nishizawa-keikoku-iriguchi / Autobús desde Yamanashishi o Enzan (línea JR Chūō) a Nishizawa-keikoku-iriguchi
@@ -675,6 +713,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 北杜市 / Hokuto / Hokuto
 - 難易度: 上級
 - 分類: 百名山
+- 標高: 山頂 2,230m
 - 時間: 往復 約5時間・5.8km
 - 時期: 5月〜11月上旬
 - アクセス（未確認）: JR中央線の韮崎駅からバスで瑞牆山荘へ（春から秋） / Bus from Nirasaki Station (JR Chūō Line) to Mizugaki Sansō, spring to autumn / Autobús desde Nirasaki (línea JR Chūō) a Mizugaki Sansō, de primavera a otoño
@@ -689,6 +728,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 松本市 / Matsumoto / Matsumoto
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷
+- 標高: 上高地 約1,500m / Kamikōchi about 1,500 m / Kamikōchi: unos 1.500 m
 - 時間: 大正池〜河童橋 片道 約1時間30分・4km、河童橋〜明神 往復 約2時間10分・7km / Taishō Pond to Kappa Bridge: about 1 h 30 min · 4 km one way; Kappa Bridge to Myōjin: about 2 h 10 min · 7 km return / Estanque Taishō–puente Kappa: 1 h 30 min aprox. · 4 km solo ida; puente Kappa–Myōjin: 2 h 10 min aprox. · 7 km ida y vuelta
 - 時期: 4月下旬〜11月上旬
 - アクセス: 松本駅から電車で新島々へ、バスに乗り換えて合わせて約1時間30分。高山からは平湯温泉で乗り換えて約1時間25分。車は一年中入れず、沢渡か平湯に止めてバスで約30分 / From Matsumoto, train to Shin-Shimashima then bus: about 1 h 30 min in all. From Takayama, change at Hirayu Onsen: about 1 h 25 min. Private cars are banned all year; park at Sawando or Hirayu and take a bus (about 30 min) / Desde Matsumoto, tren a Shin-Shimashima y autobús: 1 h 30 min en total. Desde Takayama, transbordo en Hirayu Onsen: 1 h 25 min. Los coches están prohibidos todo el año; se aparca en Sawando o Hirayu y se sigue en autobús (unos 30 min)
@@ -706,6 +746,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 松本市 / Matsumoto / Matsumoto
 - 難易度: 上級
 - 分類: 百名山
+- 標高: 山頂 槍ヶ岳 3,180m、奥穂高岳 3,190m / Summits: Mount Yari 3,180 m, Mount Oku-Hotaka 3,190 m / Cimas: monte Yari 3.180 m y monte Oku-Hotaka 3.190 m
 - 時間: 上高地から涸沢まで往復 約11時間20分・30.6km（山小屋に1泊以上） / Kamikōchi to Karasawa and back: about 11 h 20 min · 30.6 km (at least one night in a hut) / De Kamikōchi a Karasawa, ida y vuelta: unas 11 h 20 min · 30,6 km (mínimo una noche en refugio)
 - 時期: 7月中旬〜10月上旬
 - アクセス: 上高地のバスターミナルから歩きます。上高地までの行き方は、すぐ上のコースと同じです / Walk in from Kamikōchi Bus Terminal. To reach Kamikōchi, see the entry just above / Se entra a pie desde la terminal de autobuses de Kamikōchi. Para llegar allí, vea la ruta anterior
@@ -720,6 +761,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 安曇野市 / Azumino / Azumino
 - 難易度: 上級
 - 分類: 花
+- 標高: 山頂 2,763m
 - 時間: 往復 約7時間50分・9.8km
 - 時期: 7月〜10月上旬
 - アクセス（未確認）: JR大糸線の穂高駅からバス（夏から秋）かタクシーで中房温泉へ / Bus (summer to autumn) or taxi from Hotaka Station (JR Ōito Line) to Nakabusa Onsen / Autobús (de verano a otoño) o taxi desde Hotaka (línea JR Ōito) a Nakabusa Onsen
@@ -733,6 +775,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 白馬村 / Hakuba / Hakuba
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷, ロープウェイ・リフト, 花
+- 標高: 最高地点 約2,060m（八方池） / Highest point about 2,060 m (Happō Pond) / Punto más alto: unos 2.060 m (laguna Happō)
 - 時間: 八方池山荘から片道 約1時間30分 / From Happōike-Sansō lodge: about 1 h 30 min one way / Desde el refugio Happōike-Sansō: 1 h 30 min aprox. solo ida
 - 時期: 6月中旬〜10月中旬
 - アクセス: JR大糸線の白馬駅から八方のゴンドラ乗り場へ。ゴンドラ「アダム」とリフト2本で八方池山荘（標高約1,830m）へ / From Hakuba Station (JR Ōito Line) go to the Happō gondola. The Adam gondola and two lifts reach Happōike-Sansō at about 1,830 m / Desde la estación Hakuba (línea JR Ōito) se va a la góndola de Happō. La góndola Adam y dos telesillas llegan a Happōike-Sansō, a unos 1.830 m
@@ -747,6 +790,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 県: 長野
 - 場所: 飯山市（長野と新潟の県境） / Iiyama (Nagano and Niigata border) / Iiyama (límite de Nagano y Niigata)
 - 難易度: 中級
+- 標高: 最高地点 2,145m（苗場山） / Highest point 2,145 m (Mount Naeba) / Punto más alto: 2.145 m (monte Naeba)
 - 時間: 全長 約110km・10区間（1区間ずつ歩けます） / About 110 km in 10 sections (can be walked one at a time) / Unos 110 km en 10 tramos (se puede hacer por tramos)
 - 時期: 6月下旬〜10月
 - アクセス（未確認）: 北陸新幹線の飯山駅から、タクシーや宿の車で登山口へ / From Iiyama Station (Hokuriku Shinkansen), go to the trailheads by taxi or lodge transfer / Desde la estación Iiyama (Hokuriku Shinkansen), en taxi o con el traslado del alojamiento
@@ -762,6 +806,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 諏訪市・下諏訪町・松本市 / Suwa, Shimosuwa and Matsumoto / Suwa, Shimosuwa y Matsumoto
 - 難易度: 中級
 - 分類: 百名山, 湿原・湖・渓谷, 花
+- 標高: 山頂 霧ヶ峰の車山 1,925m、美ヶ原の王ヶ頭 2,034m / Summits: Mount Kuruma (Kirigamine) 1,925 m, Ōgatō (Utsukushigahara) 2,034 m / Cimas: monte Kuruma (Kirigamine) 1.925 m y Ōgatō (Utsukushigahara) 2.034 m
 - 時間: 霧ヶ峰一周 約6時間10分・13.3km、美ヶ原 約4時間20分・8.3km / Kirigamine loop: about 6 h 10 min · 13.3 km; Utsukushigahara: about 4 h 20 min · 8.3 km / Circuito de Kirigamine: 6 h 10 min aprox. · 13,3 km; Utsukushigahara: 4 h 20 min aprox. · 8,3 km
 - 時期: 5月〜10月
 - アクセス（未確認）: JR上諏訪駅から霧ヶ峰へ、JR松本駅から美ヶ原へ、夏を中心にバスがあります。車が便利です / Mainly in summer, buses run from Kami-Suwa Station to Kirigamine and from Matsumoto Station to Utsukushigahara. A car is easier / Sobre todo en verano hay autobuses desde Kami-Suwa a Kirigamine y desde Matsumoto a Utsukushigahara. Es más cómodo el coche
@@ -776,6 +821,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 茅野市 / Chino / Chino
 - 難易度: 初級
 - 分類: ロープウェイ・リフト
+- 標高: 山頂 2,480m、坪庭 約2,237m / Summit 2,480 m; Tsuboniwa garden about 2,237 m / Cima 2.480 m; jardín Tsuboniwa: unos 2.237 m
 - 時間: 北横岳 往復 約2時間10分・4.2km、坪庭一周 30〜40分 / Kita-Yoko: about 2 h 10 min · 4.2 km return; Tsuboniwa loop: 30–40 min / Kita-Yoko: 2 h 10 min aprox. · 4,2 km ida y vuelta; circuito Tsuboniwa: 30–40 min
 - 時期: 6月〜10月
 - アクセス（未確認）: JR茅野駅からバスで北八ヶ岳ロープウェイ山麓駅へ / Bus from JR Chino Station to the Kita-Yatsugatake Ropeway / Autobús desde la estación JR Chino al teleférico Kita-Yatsugatake
@@ -790,6 +836,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 駒ヶ根市・宮田村・木曽町 / Komagane, Miyada and Kiso / Komagane, Miyada y Kiso
 - 難易度: 中級
 - 分類: 百名山, ロープウェイ・リフト, 花
+- 標高: 山頂 2,956m、千畳敷カール 2,612m / Summit 2,956 m; Senjōjiki Cirque 2,612 m / Cima 2.956 m; circo Senjōjiki: 2.612 m
 - 時間: 往復 約3時間40分・3.8km
 - 時期: 7月〜10月上旬
 - アクセス: JR駒ヶ根駅からバスで約50分のしらび平へ、ロープウェイで約7分30秒。車は菅の台に止めてバスで約30分。この先は一般の車は入れません / Bus from JR Komagane Station to Shirabidaira (about 50 min), then the ropeway (about 7.5 min). Drivers park at Suganodai and take the bus (about 30 min); private cars cannot go further / Autobús desde la estación JR Komagane a Shirabidaira (unos 50 min) y teleférico (7,5 min aprox.). En coche se aparca en Suganodai y se toma el autobús (unos 30 min); más allá no pueden pasar coches particulares
@@ -806,6 +853,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 南木曽町・岐阜県中津川市 / Nagiso and Nakatsugawa (Gifu) / Nagiso y Nakatsugawa (Gifu)
 - 難易度: 初級
 - 分類: 歴史の道
+- 標高: 最高地点 790m（馬籠峠） / Highest point 790 m (Magome Pass) / Punto más alto: 790 m (paso Magome)
 - 時間: 片道 約2時間30分〜3時間・約8km
 - 時期: 4月〜11月
 - アクセス: 馬籠へはJR中津川駅からバス、妻籠へはJR南木曽駅からバスで行きます / Bus from JR Nakatsugawa Station to Magome, or from JR Nagiso Station to Tsumago / Autobús desde JR Nakatsugawa a Magome, o desde JR Nagiso a Tsumago
@@ -821,6 +869,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 立山町 / Tateyama / Tateyama
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷, ロープウェイ・リフト, 花
+- 標高: 室堂平 2,450m / Murodō plateau 2,450 m / Meseta de Murodō: 2.450 m
 - 時間: 一周 約1時間
 - 時期: 6月下旬〜10月上旬
 - アクセス: 富山側は、立山駅からケーブルカー（約7分）と高原バス（約50分）で室堂へ。長野側は、扇沢から電気バス（約16分）などを乗り継ぎます。冬は運休で、一般の車は入れません / From Toyama: Tateyama Station, cable car (about 7 min) and highland bus (about 50 min) to Murodō. From Nagano: Ōgisawa, electric bus (about 16 min) and further connections. Closed in winter; no private cars / Desde Toyama: estación Tateyama, funicular (unos 7 min) y autobús (unos 50 min) a Murodō. Desde Nagano: Ōgisawa, autobús eléctrico (unos 16 min) y otros transbordos. Cierra en invierno; no se permiten coches
@@ -837,6 +886,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 立山町 / Tateyama / Tateyama
 - 難易度: 中級
 - 分類: 百名山, 歴史の道, ロープウェイ・リフト
+- 標高: 山頂 3,003m
 - 時間: 往復 約3時間30分・5.8km
 - 時期: 7月〜9月
 - アクセス: 室堂ターミナルから歩きます。室堂までの行き方は、すぐ上のコースと同じです / Walk from Murodō Terminal. To reach Murodō, see the entry just above / Se sale a pie de la terminal de Murodō. Para llegar allí, vea la ruta anterior
@@ -852,6 +902,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 白山市 / Hakusan / Hakusan
 - 難易度: 上級
 - 分類: 百名山, 歴史の道, 花
+- 標高: 山頂 2,702m
 - 時間: 上り 約4時間、下り 約2時間30分・片道 6km
 - 時期: 7月〜10月上旬
 - アクセス: JR金沢駅から登山バスで約2時間、別当出合へ。7〜10月の週末などは車の規制があり、市ノ瀬に止めてシャトルバスに乗ります。冬は通れません / Climbers' bus from JR Kanazawa Station to Bettō-deai (about 2 h). On weekends and busy days from July to October, park at Ichinose and take the shuttle. The road is closed in winter / Autobús de montaña desde JR Kanazawa a Bettō-deai (unas 2 h). Los fines de semana y días punta de julio a octubre se aparca en Ichinose y se toma la lanzadera. En invierno la carretera cierra
@@ -868,6 +919,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 大野市 / Ōno / Ōno
 - 難易度: 上級
 - 分類: 百名山
+- 標高: 山頂 1,523m
 - 時間: 勝原コース 上り約3時間30分、下り約2時間30分 / Kadohara route: about 3 h 30 min up, 2 h 30 min down / Ruta Kadohara: unas 3 h 30 min de subida y 2 h 30 min de bajada
 - 時期: 5月〜11月上旬
 - アクセス: JR越美北線の勝原駅から歩いて約10分。車なら福井ICから約1時間10分 / About 10 min on foot from Kadohara Station (JR Etsumi-Hoku Line), or 1 h 10 min by car from Fukui IC / Unos 10 min a pie desde la estación Kadohara (línea JR Etsumi-Hoku) o 1 h 10 min en coche desde Fukui IC
@@ -883,6 +935,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 高山市 / Takayama / Takayama
 - 難易度: 中級
 - 分類: ロープウェイ・リフト
+- 標高: 山頂 西穂丸山 2,452m、西穂独標 2,701m / Summits: Maruyama 2,452 m, Doppyō 2,701 m / Cimas: Maruyama 2.452 m y Doppyō 2.701 m
 - 時間: 丸山 往復 約3時間10分・4.7km / Maruyama: about 3 h 10 min · 4.7 km return / Maruyama: 3 h 10 min aprox. · 4,7 km ida y vuelta
 - 時期: 6月下旬〜10月中旬
 - アクセス（未確認）: 高山駅前からバスで平湯温泉を通って新穂高ロープウェイへ / Bus from Takayama via Hirayu Onsen to the Shinhotaka Ropeway / Autobús desde Takayama, por Hirayu Onsen, hasta el teleférico Shinhotaka
@@ -899,6 +952,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 高山市・長野県松本市 / Takayama and Matsumoto (Nagano) / Takayama y Matsumoto (Nagano)
 - 難易度: 中級
 - 分類: 百名山, 花
+- 標高: 山頂 3,026m（剣ヶ峰） / Summit 3,026 m (Kengamine) / Cima 3.026 m (Kengamine)
 - 時間: 往復 約2時間40分・6.2km
 - 時期: 7月〜10月上旬
 - アクセス: 高山からバスで約40分のほおのき平へ、シャトルバスに乗り換えて畳平へ。10月末ごろまでの運行です / Bus from Takayama to Hōnokidaira (about 40 min), then a shuttle bus to Tatamidaira. Runs until around the end of October / Autobús desde Takayama a Hōnokidaira (unos 40 min) y lanzadera a Tatamidaira. Circula hasta finales de octubre aprox.
@@ -914,6 +968,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 富士宮市・御殿場市・小山町 / Fujinomiya, Gotemba and Oyama / Fujinomiya, Gotemba y Oyama
 - 難易度: 上級
 - 分類: 百名山, 歴史の道
+- 標高: 山頂 3,776m
 - 時間: 往復 富士宮 約11時間50分・10.8km、須走 約14時間・15.4km、御殿場 約15時間20分・21.1km / Return: Fujinomiya about 11 h 50 min · 10.8 km; Subashiri about 14 h · 15.4 km; Gotemba about 15 h 20 min · 21.1 km / Ida y vuelta: Fujinomiya 11 h 50 min aprox. · 10,8 km; Subashiri 14 h aprox. · 15,4 km; Gotemba 15 h 20 min aprox. · 21,1 km
 - 時期: 7月上旬〜9月10日ごろ / Early July to about 10 September / De principios de julio al 10 de septiembre aprox.
 - アクセス: 夏は富士宮口と須走口への車が規制され（2026年は富士宮7月10日〜、須走7月1日〜、どちらも9月10日まで）、水ヶ塚駐車場や須走の駐車場からシャトルバスに乗ります。御殿場口は車で行けます。夏はふもとの駅からのバスもあります / In summer private cars are banned from the Fujinomiya and Subashiri 5th stations (in 2026 from 10 July and 1 July, both to 10 September); take shuttles from the Mizugatsuka or Subashiri car parks. Gotemba can be reached by car. Buses also run from nearby stations in summer / En verano no se permiten coches en las 5.ª estaciones de Fujinomiya y Subashiri (en 2026, desde el 10 y el 1 de julio, hasta el 10 de septiembre); hay lanzaderas desde los aparcamientos de Mizugatsuka y Subashiri. A Gotemba se puede ir en coche. En verano también hay autobuses desde las estaciones cercanas
@@ -931,6 +986,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 伊豆市・河津町 / Izu and Kawazu / Izu y Kawazu
 - 難易度: 中級
 - 分類: 歴史の道, 湿原・湖・渓谷
+- 標高: 最高地点 約710m（旧天城トンネル） / Highest point about 710 m (old Amagi Tunnel) / Punto más alto: unos 710 m (antiguo túnel de Amagi)
 - 時間: 片道 約5時間20分・16.2km
 - 時期: 3月〜12月上旬
 - アクセス（未確認）: 伊豆箱根鉄道の修善寺駅からバスで「浄蓮の滝」へ。帰りは河津七滝からバスで河津駅へ / Bus from Shuzenji Station (Izuhakone Railway) to Jōren Falls. Return by bus from Kawazu Nanadaru to Kawazu Station / Autobús desde Shuzenji (Izuhakone Railway) a la cascada Jōren. Vuelta en autobús de Kawazu Nanadaru a la estación Kawazu
@@ -959,6 +1015,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 新城市 / Shinshiro / Shinshiro
 - 難易度: 初級
 - 分類: 歴史の道
+- 標高: 山頂 695m（本堂は山の途中） / Summit 695 m (the main hall is partway up) / Cima 695 m (el templo principal está a media montaña)
 - 時間: 参道入口〜本堂 往復 約2時間30分 / Approach entrance to main hall: about 2 h 30 min return / De la entrada al pabellón principal: 2 h 30 min aprox. ida y vuelta
 - 時期: 3月〜12月上旬
 - アクセス: JR飯田線の本長篠駅からバスで約10分の「鳳来寺」へ / About 10 min by bus from Hon-Nagashino Station (JR Iida Line) to the Hōraiji stop / Unos 10 min en autobús desde Hon-Nagashino (línea JR Iida) a la parada Hōraiji
@@ -974,6 +1031,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 菰野町 / Komono / Komono
 - 難易度: 中級
 - 分類: ロープウェイ・リフト, 花
+- 標高: 山頂 1,212m
 - 時期: 4月〜11月
 - アクセス: 近鉄の湯の山温泉駅からバスでロープウェイ乗り場へ。車なら新名神の菰野ICから約10分 / Bus from Kintetsu Yunoyama Onsen Station to the ropeway, or about 10 min by car from Komono IC / Autobús desde la estación Kintetsu Yunoyama Onsen al teleférico, o unos 10 min en coche desde Komono IC
 - 注意: 中登山道はくずれる危険があるため、別の道を使うよう案内されています / The Naka-tozandō trail is at risk of collapse; hikers are asked to use other routes / El sendero Naka-tozandō tiene riesgo de derrumbe; se pide usar otras rutas
@@ -1003,6 +1061,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 紀北町・尾鷲市 / Kihoku and Owase / Kihoku y Owase
 - 難易度: 初級
 - 分類: 歴史の道
+- 標高: 最高地点 325m（馬越峠） / Highest point 325 m (Magose Pass) / Punto más alto: 325 m (paso Magose)
 - 時間: 片道 約3時間25分・5.2km
 - 時期: 3月〜11月
 - アクセス: JR紀勢本線の相賀駅から歩いて約30分の「道の駅 海山」が入り口。終点はJR尾鷲駅です / Start at Michi-no-Eki Miyama, about 30 min on foot from Aiga Station (JR Kisei Line). The walk ends at JR Owase Station / Se empieza en Michi-no-Eki Miyama, a unos 30 min a pie de la estación Aiga (línea JR Kisei). Termina en la estación JR Owase
@@ -1018,6 +1077,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 熊野市 / Kumano / Kumano
 - 難易度: 初級
 - 分類: 歴史の道
+- 標高: 松本峠 135m / Matsumoto Pass 135 m / Paso Matsumoto: 135 m
 - 時間: 片道 約2時間・4.1km
 - 時期: 一年中
 - アクセス: JR紀勢本線の大泊駅から歩き始め、熊野市駅で終わります / Start at Ōdomari Station (JR Kisei Line) and finish at Kumanoshi Station / Se empieza en la estación Ōdomari (línea JR Kisei) y se termina en Kumanoshi
@@ -1033,6 +1093,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 米原市 / Maibara / Maibara
 - 難易度: 初級
 - 分類: 百名山, 花
+- 標高: 山頂 1,377m
 - 時期: 4月下旬〜11月下旬
 - アクセス（未確認）: 車で伊吹山ドライブウェイを通って山頂の駐車場へ。JR関ケ原駅などから、春から秋の週末を中心にバスが出ます / By car on the Ibukiyama Driveway to the summit car park. Buses run from Sekigahara and other stations, mainly on weekends from spring to autumn / En coche por la Ibukiyama Driveway hasta el aparcamiento de la cima. Hay autobuses desde Sekigahara y otras estaciones, sobre todo los fines de semana de primavera a otoño
 - 注意: ふもとからの上野登山道は、2023年から通行止めが続いています。車かバスで伊吹山ドライブウェイを使います（冬は閉鎖） / The Ueno trail from the foot has been closed since 2023. Go by car or bus on the Ibukiyama Driveway (closed in winter) / El sendero Ueno desde la base está cerrado desde 2023. Suba en coche o autobús por la Ibukiyama Driveway (cerrada en invierno)
@@ -1048,6 +1109,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 京都市伏見区 / Fushimi, Kyoto / Fushimi, Kioto
 - 難易度: 初級
 - 分類: 歴史の道
+- 標高: 山頂 233m
 - 時間: 一周 約2〜3時間
 - 時期: 一年中
 - アクセス: JR奈良線の稲荷駅からすぐ。京阪の伏見稲荷駅から歩いて約5分 / Right by Inari Station (JR Nara Line), or about 5 min on foot from Keihan Fushimi-Inari Station / Junto a la estación Inari (línea JR Nara) o a unos 5 min a pie de Fushimi-Inari (Keihan)
@@ -1081,6 +1143,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 京都市左京区 / Sakyō, Kyoto / Sakyō, Kioto
 - 難易度: 初級
 - 分類: 歴史の道
+- 標高: 鞍馬山の山頂 584m（コースは山頂を通りません） / Summit of Mount Kurama 584 m (the trail does not go to the top) / Cima del monte Kurama: 584 m (la ruta no pasa por la cima)
 - 時間: 鞍馬駅〜貴船口駅 約2時間30分 / Kurama Station to Kibuneguchi Station: about 2 h 30 min / De la estación de Kurama a Kibuneguchi: 2 h 30 min aprox.
 - 時期: 3月〜12月上旬
 - アクセス: 京阪の終点、出町柳駅から叡山電車で約30分の鞍馬駅へ。帰りは同じ線の貴船口駅から / From Demachiyanagi (Keihan terminus), the Eizan Railway takes about 30 min to Kurama Station. Return from Kibuneguchi Station on the same line / Desde Demachiyanagi (final de Keihan), el tren Eizan tarda unos 30 min a Kurama. Vuelta desde Kibuneguchi, en la misma línea
@@ -1112,6 +1175,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 千早赤阪村 / Chihaya-Akasaka / Chihaya-Akasaka
 - 難易度: 中級
 - 分類: 歴史の道
+- 標高: 山頂 1,125m
 - 時間: 上り 約1時間40分、下り 約1時間20分
 - 時期: 一年中（冬は凍るのでアイゼンが必要） / All year (crampons needed on winter ice) / Todo el año (en invierno hacen falta crampones por el hielo)
 - アクセス: 南海の河内長野駅から「金剛山ロープウェイ前」行きのバスで終点の方へ。運行は変わりやすいので確認してください / From Nankai Kawachinagano Station take the bus for Kongōsan Ropeway-mae. Services change often, so check first / Desde la estación Nankai Kawachinagano, autobús hacia Kongōsan Ropeway-mae. El servicio cambia a menudo: compruébelo antes
@@ -1125,6 +1189,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 県: 兵庫
 - 場所: 芦屋市・神戸市 / Ashiya and Kobe / Ashiya y Kobe
 - 難易度: 中級
+- 標高: 山頂 931m
 - 時間: 片道 約5時間10分・12.2km
 - 時期: 3月〜12月上旬
 - アクセス（未確認）: 阪急の芦屋川駅から歩いてロックガーデンの入り口（高座の滝）へ。終点の有馬温泉からは電車やバスで神戸・大阪へ戻れます / Walk from Hankyū Ashiyagawa Station to the Rock Garden entrance at Kōza Falls. From Arima Onsen, trains and buses return to Kobe and Osaka / A pie desde la estación Hankyū Ashiyagawa a la entrada del Rock Garden (cascada Kōza). Desde Arima Onsen hay trenes y autobuses a Kobe y Osaka
@@ -1155,6 +1220,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 上北山村 / Kamikitayama / Kamikitayama
 - 難易度: 中級
 - 分類: 百名山
+- 標高: 山頂 1,695m（日出ヶ岳） / Summit 1,695 m (Mount Hinodegatake) / Cima 1.695 m (monte Hinodegatake)
 - 時間: 一周 約4時間・約9km
 - 時期: 4月下旬〜11月
 - アクセス: 近鉄の大和八木駅や橿原神宮前駅からバスがあります（春から秋の限られた日）。車なら橿原市から約2時間。運行日は毎年確認してください / Buses run from Kintetsu Yamato-Yagi and Kashihara-jingū-mae stations on limited days from spring to autumn. About 2 h by car from Kashihara. Check running days each year / Hay autobuses desde Yamato-Yagi y Kashihara-jingū-mae (Kintetsu) en días limitados de primavera a otoño. Unas 2 h en coche desde Kashihara. Compruebe los días cada año
@@ -1215,6 +1281,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 大山町 / Daisen / Daisen
 - 難易度: 中級
 - 分類: 百名山, 花
+- 標高: 最高峰 1,729m（剣ヶ峰） / Highest peak 1,729 m (Kengamine) / Pico más alto: 1.729 m (Kengamine)
 - 時間: 上り 約3時間、下り 約2時間30分
 - 時期: 5月〜11月上旬
 - アクセス: JR米子駅からバスで約50分の大山寺へ / About 50 min by bus from JR Yonago Station to Daisen-ji / Unos 50 min en autobús desde la estación JR Yonago a Daisen-ji
@@ -1231,6 +1298,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 三朝町 / Misasa / Misasa
 - 難易度: 上級
 - 分類: 歴史の道
+- 標高: 投入堂 約470m、三徳山の山頂 899m / Nageire-dō hall about 470 m; summit of Mount Mitoku 899 m / Pabellón Nageire-dō: unos 470 m; cima del monte Mitoku: 899 m
 - 時間: 往復 約1時間30分〜2時間
 - 時期: 4月〜11月
 - アクセス（未確認）: JR倉吉駅から三朝温泉を通るバスで「三徳山参道入口」へ / Bus from JR Kurayoshi Station via Misasa Onsen to Mitokusan-sandō-iriguchi / Autobús desde JR Kurayoshi, por Misasa Onsen, a Mitokusan-sandō-iriguchi
@@ -1247,6 +1315,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 大田市 / Ōda / Ōda
 - 難易度: 中級
 - 分類: 花, 湿原・湖・渓谷
+- 標高: 山頂 1,126m（男三瓶山） / Summit 1,126 m (Mount Osanbe) / Cima 1.126 m (monte Osanbe)
 - 時間: 男三瓶山まで上り 約80〜120分、全部の峰を一周 約4〜6時間 / To Osanbe peak: about 80–120 min up; loop of all peaks: about 4–6 h / Hasta el pico Osanbe: 80–120 min de subida; circuito de todos los picos: 4–6 h aprox.
 - 時期: 4月〜11月
 - アクセス（未確認）: JR大田市駅からバスか車で三瓶自然館サヒメルへ。姫逃池コースはこの駐車場から始まります / Bus or car from JR Ōdashi Station to the Sanbe Nature Museum Sahimel; the Himenogaike route starts from its car park / Autobús o coche desde JR Ōdashi hasta el museo Sahimel; la ruta Himenogaike sale de su aparcamiento
@@ -1262,6 +1331,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 真庭市 / Maniwa / Maniwa
 - 難易度: 上級
 - 分類: 花
+- 標高: 山頂 上蒜山 1,202m、中蒜山 1,123m、下蒜山 1,100m / Summits: Upper 1,202 m, Middle 1,123 m, Lower 1,100 m / Cimas: alto 1.202 m, medio 1.123 m y bajo 1.100 m
 - 時間: 片道 約7時間50分・11km
 - 時期: 4月〜11月
 - アクセス（未確認）: 車で米子自動車道の蒜山ICから下蒜山登山口へ。終点は上蒜山登山口で、離れているので車の手配が必要です / By car from Hiruzen IC to the Shimo-Hiruzen trailhead. The route ends at Kami-Hiruzen, some distance away, so arrange a ride / En coche desde Hiruzen IC al inicio de Shimo-Hiruzen. Termina en Kami-Hiruzen, lejos del comienzo: organice el transporte
@@ -1277,6 +1347,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 廿日市市 / Hatsukaichi / Hatsukaichi
 - 難易度: 初級
 - 分類: 歴史の道, ロープウェイ・リフト
+- 標高: 山頂 535m
 - 時間: 上り 約1時間30分〜2時間
 - 時期: 一年中
 - アクセス: 宮島口からフェリーで宮島桟橋へ。桟橋から歩いて、厳島神社の先の各登山口やロープウェイの紅葉谷駅へ / Ferry from Miyajimaguchi to Miyajima Pier. Walk past Itsukushima Shrine to the trailheads or the ropeway at Momijidani Station / Ferri de Miyajimaguchi al muelle de Miyajima. Se camina más allá del santuario Itsukushima hasta los senderos o el teleférico (estación Momijidani)
@@ -1307,6 +1378,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 三好市・美馬市・那賀町 / Miyoshi, Mima and Naka / Miyoshi, Mima y Naka
 - 難易度: 初級
 - 分類: 百名山, ロープウェイ・リフト, 花
+- 標高: 山頂 1,955m
 - 時間: リフト西島駅から上り 約1時間 / From Nishijima lift station: about 1 h up / Desde la estación Nishijima del telesilla: 1 h aprox. de subida
 - 時期: 4月下旬〜11月
 - アクセス: JR貞光駅や三好市から見ノ越へ登山バスがありますが、日が限られます。車が便利です / Climbers' buses run to Minokoshi from JR Sadamitsu Station and Miyoshi on limited days. A car is easier / Hay autobuses de montaña a Minokoshi desde JR Sadamitsu y Miyoshi en días limitados. Es más cómodo el coche
@@ -1322,6 +1394,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 徳島・高知・愛媛・香川の4県 / Tokushima, Kōchi, Ehime and Kagawa / Tokushima, Kōchi, Ehime y Kagawa
 - 難易度: 上級
 - 分類: 歴史の道
+- 標高: いちばん高い札所 911m（66番 雲辺寺） / Highest temple 911 m (No. 66, Unpen-ji) / Templo más alto: 911 m (n.º 66, Unpen-ji)
 - 時間: 全長 約1,200km以上（何回かに分けて歩けます） / Over 1,200 km in total (can be split into short trips) / Más de 1.200 km en total (se puede dividir en etapas)
 - 時期: 3月〜5月、10月〜11月
 - アクセス（未確認）: 1番札所の霊山寺へは、JR高徳線の板東駅から歩いて行けます / Temple No. 1, Ryōzen-ji, is within walking distance of Bandō Station (JR Kōtoku Line) / El templo n.º 1, Ryōzen-ji, está a poca distancia a pie de la estación Bandō (línea JR Kōtoku)
@@ -1337,6 +1410,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 小豆島町 / Shōdoshima / Shōdoshima
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷, ロープウェイ・リフト
+- 標高: 最高地点 612m（ロープウェイ山頂駅） / Highest point 612 m (ropeway top station) / Punto más alto: 612 m (estación superior del teleférico)
 - 時間: 片道 約1時間・約2km
 - 時期: 3月〜12月上旬
 - アクセス: 高松港から土庄港へフェリーで約60分。土庄港からバスを乗り継いで約1時間。草壁港からは無料シャトルバスで約11分（季節運行） / Ferry from Takamatsu to Tonoshō (about 60 min). About 1 h by bus from Tonoshō with a change, or 11 min by free shuttle from Kusakabe Port (seasonal) / Ferri de Takamatsu a Tonoshō (unos 60 min). Aprox. 1 h en autobús desde Tonoshō con transbordo, u 11 min en lanzadera gratuita desde Kusakabe (de temporada)
@@ -1352,6 +1426,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 西条市・久万高原町 / Saijō and Kumakōgen / Saijō y Kumakōgen
 - 難易度: 中級
 - 分類: 百名山, 歴史の道, ロープウェイ・リフト
+- 標高: 最高峰 1,982m（天狗岳） / Highest peak 1,982 m (Mount Tengu) / Pico más alto: 1.982 m (monte Tengu)
 - 時間: 往復 成就から約5時間20分・8.5km、土小屋から約3時間50分・9.2km / Return: from Jōju about 5 h 20 min · 8.5 km; from Tsuchigoya about 3 h 50 min · 9.2 km / Ida y vuelta: desde Jōju 5 h 20 min aprox. · 8,5 km; desde Tsuchigoya 3 h 50 min aprox. · 9,2 km
 - 時期: 5月〜11月上旬
 - アクセス: JR伊予西条駅からバスで約54分の石鎚ロープウェイへ。車なら松山から約1時間30分 / About 54 min by bus from JR Iyo-Saijō Station to the Ishizuchi Ropeway, or 1 h 30 min by car from Matsuyama / Unos 54 min en autobús desde JR Iyo-Saijō al teleférico Ishizuchi, o 1 h 30 min en coche desde Matsuyama
@@ -1366,6 +1441,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 県: 高知
 - 場所: 津野町 / Tsuno / Tsuno
 - 難易度: 初級
+- 標高: 天狗の森 1,485m（四国カルストで一番高い所） / Tengu-no-mori 1,485 m (highest point of the Shikoku Karst) / Tengu-no-mori: 1.485 m (punto más alto del Karst de Shikoku)
 - 時間: 大引割・小引割まで 約2〜3時間 / To the Ōhikiwari and Kohikiwari fissures: about 2–3 h / Hasta las grietas Ōhikiwari y Kohikiwari: 2–3 h aprox.
 - 時期: 4月〜11月
 - アクセス（未確認）: 車で行きます。JR須崎駅から津野町を通って天狗高原へ / By car, from JR Susaki Station through Tsuno to Tengu Highlands / En coche, desde la estación JR Susaki por Tsuno hasta la meseta de Tengu
@@ -1379,6 +1455,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 太宰府市・筑紫野市 / Dazaifu and Chikushino / Dazaifu y Chikushino
 - 難易度: 中級
 - 分類: 歴史の道
+- 標高: 山頂 829m
 - 時間: 往復 約3時間50分・5.2km
 - 時期: 3月〜12月上旬
 - アクセス（未確認）: 西鉄の太宰府駅からコミュニティバス「まほろば号」で竈門神社へ / Mahoroba community bus from Nishitetsu Dazaifu Station to Kamado Shrine / Autobús municipal Mahoroba desde Nishitetsu Dazaifu al santuario Kamado
@@ -1408,6 +1485,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 雲仙市・島原市 / Unzen and Shimabara / Unzen y Shimabara
 - 難易度: 中級
 - 分類: 花, ロープウェイ・リフト
+- 標高: 山頂 1,359m
 - 時間: 一周 約3〜4時間
 - 時期: 4月〜11月
 - アクセス（未確認）: JR諫早駅からバスで雲仙へ、雲仙から乗合タクシーで仁田峠へ。仁田峠の道路は時間が決まっています（4〜10月は8時〜18時、11〜3月は8時〜17時） / Bus from JR Isahaya Station to Unzen, then a shared taxi to Nita Pass. The pass road has set hours (8:00–18:00 April to October, 8:00–17:00 November to March) / Autobús desde JR Isahaya a Unzen y taxi compartido al paso Nita. La carretera tiene horario (8:00–18:00 de abril a octubre; 8:00–17:00 de noviembre a marzo)
@@ -1425,6 +1503,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 阿蘇市 / Aso / Aso
 - 難易度: 初級
 - 分類: 百名山, 花
+- 標高: 山頂 1,326m
 - 時間: 上り 約35分、下り 約25分
 - 時期: 3月〜11月
 - アクセス（未確認）: JR阿蘇駅からバスで草千里へ / Bus from JR Aso Station to Kusasenri / Autobús desde JR Aso a Kusasenri
@@ -1442,6 +1521,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 九重町・竹田市 / Kokonoe and Taketa / Kokonoe y Taketa
 - 難易度: 中級
 - 分類: 百名山, 花
+- 標高: 山頂 1,791m（中岳） / Summit 1,791 m (Mount Naka) / Cima 1.791 m (monte Naka)
 - 時間: 往復 約5時間15分・11km
 - 時期: 4月〜11月
 - アクセス（未確認）: 別府や由布院の方から牧ノ戸峠を通るバスがあります。本数が少ないので、車が便利です / Buses from the Beppu and Yufuin side pass Makinoto Pass. They are few, so a car is easier / Hay autobuses desde Beppu y Yufuin que pasan por el paso Makinoto. Son pocos; es más cómodo el coche
@@ -1457,6 +1537,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 由布市・別府市 / Yufu and Beppu / Yufu y Beppu
 - 難易度: 中級
 - 分類: 花
+- 標高: 山頂 1,583m
 - 時間: 往復 約5〜6時間
 - 時期: 4月〜11月
 - アクセス（未確認）: JR別府駅からバスで約40分の「由布岳登山口」へ。由布院からもバスかタクシーで行けます / About 40 min by bus from JR Beppu Station to Yufudake-tozanguchi. Also by bus or taxi from Yufuin / Unos 40 min en autobús desde JR Beppu a Yufudake-tozanguchi. También en autobús o taxi desde Yufuin
@@ -1472,6 +1553,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: えびの市・小林市 / Ebino and Kobayashi / Ebino y Kobayashi
 - 難易度: 中級
 - 分類: 百名山, 湿原・湖・渓谷, 花
+- 標高: 山頂 1,700m
 - 時間: 韓国岳・大浪池 約6時間30分・9.7km、池めぐり 約2時間・5.5km / Karakuni and Ōnami Pond: about 6 h 30 min · 9.7 km; ponds walk: about 2 h · 5.5 km / Karakuni y laguna Ōnami: 6 h 30 min aprox. · 9,7 km; paseo de las lagunas: 2 h aprox. · 5,5 km
 - 時期: 4月〜11月
 - アクセス（未確認）: 九州自動車道のえびのICや、鹿児島空港から車でえびの高原へ / By car from Ebino IC or Kagoshima Airport to Ebino Plateau / En coche desde Ebino IC o el aeropuerto de Kagoshima a la meseta Ebino
@@ -1488,13 +1570,14 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 霧島市・宮崎県高原町・都城市 / Kirishima, Takaharu and Miyakonojō (Miyazaki) / Kirishima, Takaharu y Miyakonojō (Miyazaki)
 - 難易度: 中級
 - 分類: 歴史の道, 花
+- 標高: 山頂 1,573m
 - 時間: 往復 約3時間・6.8km
 - 時期: 4月〜11月
 - アクセス（未確認）: JR霧島神宮駅や霧島神宮から車で高千穂河原へ / By car from JR Kirishima-Jingū Station or the shrine to Takachihogawara / En coche desde la estación JR Kirishima-Jingū o el santuario a Takachihogawara
 - 注意: 近くの新燃岳が活動しています。火山の規制を出発の日に確認してください / Nearby Shinmoedake is active. Check volcano restrictions on the day / El cercano Shinmoedake está activo. Consulte las restricciones el mismo día
-- 日本語: 天孫降臨の神話の舞台で、標高1,574mの頂上に「天の逆鉾」が立ちます。高千穂河原から、赤い火口「御鉢」の縁を歩いて登ります。砂と石ですべりやすく、風の強い日は危険です。
-- English: The setting of the myth of the gods' descent to earth, with a sacred spear standing on the 1,574 m summit. From Takachihogawara you walk the rim of the red Ohachi crater. Loose gravel makes it slippery, and strong wind makes it dangerous.
-- Español: Escenario del mito del descenso de los dioses, con una lanza sagrada en la cima, a 1.574 m. Desde Takachihogawara se camina por el borde del cráter rojo Ohachi. La grava suelta resbala y con viento fuerte es peligroso.
+- 日本語: 天孫降臨の神話の舞台で、標高1,573mの頂上に「天の逆鉾」が立ちます。高千穂河原から、赤い火口「御鉢」の縁を歩いて登ります。砂と石ですべりやすく、風の強い日は危険です。
+- English: The setting of the myth of the gods' descent to earth, with a sacred spear standing on the 1,573 m summit. From Takachihogawara you walk the rim of the red Ohachi crater. Loose gravel makes it slippery, and strong wind makes it dangerous.
+- Español: Escenario del mito del descenso de los dioses, con una lanza sagrada en la cima, a 1.573 m. Desde Takachihogawara se camina por el borde del cráter rojo Ohachi. La grava suelta resbala y con viento fuerte es peligroso.
 - 公式サイト: https://www.env.go.jp/nature/nationalparks/list/kirishima-kinkowan/course/02/
 - リンク: kagoshima/kirishima-jingu, kagoshima/kirishima
 - 周辺: kagoshima/kirishima-onsen | 森に湯けむりが上がる温泉郷 / Hot spring area steaming in the forest / Zona termal humeante en el bosque
@@ -1504,6 +1587,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 指宿市 / Ibusuki / Ibusuki
 - 難易度: 中級
 - 分類: 百名山
+- 標高: 山頂 924m
 - 時間: 上り 約3時間、下り 約2時間30分
 - 時期: 3月〜5月、10月〜12月
 - アクセス（未確認）: JR指宿枕崎線の開聞駅から歩いて登山口（2合目）へ。車はかいもん山麓ふれあい公園に止めます / Walk from Kaimon Station (JR Ibusuki-Makurazaki Line) to the trailhead at the 2nd station. Drivers park at Kaimon Sanroku Fureai Park / A pie desde la estación Kaimon (línea JR Ibusuki-Makurazaki) al inicio en la 2.ª estación. En coche se aparca en el parque Kaimon Sanroku Fureai
@@ -1520,6 +1604,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 場所: 屋久島町 / Yakushima / Yakushima
 - 難易度: 初級
 - 分類: 湿原・湖・渓谷
+- 標高: 最高地点 1,050m（太鼓岩） / Highest point 1,050 m (Taiko-iwa Rock) / Punto más alto: 1.050 m (roca Taiko-iwa)
 - 時間: 弥生杉コース 約1時間、奉行杉コース 約3時間、太鼓岩コース 約4時間 / Yayoi-sugi course about 1 h; Bugyō-sugi about 3 h; Taiko-iwa about 4 h / Ruta Yayoi-sugi 1 h aprox.; Bugyō-sugi 3 h aprox.; Taiko-iwa 4 h aprox.
 - 時期: 3月〜11月
 - アクセス（未確認）: 鹿児島から高速船か飛行機で屋久島へ。宮之浦港からバスか車で行きます / Fast boat or plane from Kagoshima to Yakushima, then bus or car from Miyanoura Port / Barco rápido o avión de Kagoshima a Yakushima, y autobús o coche desde el puerto de Miyanoura
@@ -1535,6 +1620,7 @@ as_of: 2026年12月時点 / as of December 2026 / a diciembre de 2026
 - 県: 鹿児島
 - 場所: 屋久島町 / Yakushima / Yakushima
 - 難易度: 上級
+- 標高: 縄文杉 約1,300m / Jōmon Sugi cedar about 1,300 m / Cedro Jōmon Sugi: unos 1.300 m
 - 時間: 往復 約9〜10時間
 - 時期: 3月〜11月
 - アクセス: 屋久杉自然館前のバス停から「荒川登山バス」で荒川登山口へ（3月1日〜11月30日）。バス券は先に買っておきます / Arakawa Mountain Bus from the Yakusugi Museum stop to the Arakawa trailhead (1 March to 30 November). Buy tickets in advance / Autobús Arakawa desde la parada del Museo Yakusugi al inicio de Arakawa (del 1 de marzo al 30 de noviembre). Compre el billete con antelación

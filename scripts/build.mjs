@@ -862,6 +862,13 @@ function hikeTime(v) {
   const en = conv('en');
   return /[ぁ-んァ-ヶ一-龠]/.test(en) ? null : { ja: v, en, es: conv('es') };
 }
+// 「山頂 1,721m」「最高地点 約400m」の形なら英語・スペイン語を自動で作る
+function hikeElev(v) {
+  const m = v.match(/^(山頂|最高地点)\s*(約?)\s*([\d,]+)m$/);
+  if (!m) return null;
+  const top = m[1] === '山頂';
+  return { ja: v, en: `${top ? 'Summit' : 'Highest point'} ${m[2] ? 'about ' : ''}${m[3]} m`, es: `${top ? 'Cima' : 'Punto más alto:'} ${m[2] ? 'aprox. ' : ''}${m[3].replace(/,/g, '.')} m` };
+}
 // 「4月下旬〜11月」「3月〜5月、10月〜11月」「一年中」の形なら英語・スペイン語を自動で作る
 function hikeSeason(v) {
   if (v === '一年中') return { ja: v, en: 'All year', es: 'Todo el año' };
@@ -902,6 +909,7 @@ function readHiking(file) {
       else if (k === '場所') it.place = tri(v);
       else if (k === '難易度') { it.level = HIKE_LEVELS.find(t => t.ja === v); if (!it.level) errors.push(`${where}: 難易度「${v}」は使えません（${HIKE_LEVELS.map(t => t.ja).join('/')}）。`); }
       else if (k === '分類') it.tags = list().map(s => { const t = HIKE_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 分類「${s}」は使えません（${HIKE_TAGS.map(t => t.ja).join(', ')}）。`); return t?.k; }).filter(Boolean);
+      else if (k === '標高') it.elev = auto(hikeElev, '山頂 1,721m');
       else if (k === '時間') it.time = auto(hikeTime, '往復 約2時間30分・5km');
       else if (k === '時期') it.season = auto(hikeSeason, '4月下旬〜11月');
       else if (k === 'アクセス' || k === 'アクセス（未確認）') { it.access = tri(v); it.accessCheck = k !== 'アクセス'; }
@@ -913,7 +921,7 @@ function readHiking(file) {
         it.near.push({ key: isKey ? head : null, name: isKey ? null : tri(head), desc: i < 0 ? null : tri(v.slice(i + 1).trim()), where });
       }
       else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
-      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/難易度/分類/時間/時期/アクセス/アクセス（未確認）/注意/日本語/English/Español/公式サイト/リンク/周辺）。`);
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/難易度/分類/標高/時間/時期/アクセス/アクセス（未確認）/注意/日本語/English/Español/公式サイト/リンク/周辺）。`);
     }
   });
   for (const c of items) {
@@ -1608,6 +1616,7 @@ if (hiking && hiking.items.length) {
     const dl = [
       row({ ja: '場所', en: 'Location', es: 'Ubicación' }, t3({ ja: c.pref + (c.pref === '北海道' ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県') + ' ' + pl.ja, en: with_(pl.en), es: with_(pl.es) })),
       c.level ? row({ ja: '難易度', en: 'Level', es: 'Nivel' }, t3(c.level)) : '',
+      c.elev ? row({ ja: '標高', en: 'Elevation', es: 'Altitud' }, t3(c.elev)) : '',
       c.time ? row({ ja: '時間・距離（目安）', en: 'Time & distance (approx.)', es: 'Tiempo y distancia (aprox.)' }, t3(c.time)) : '',
       c.season ? row({ ja: '歩ける時期（目安）', en: 'Season (approx.)', es: 'Época (aprox.)' }, t3(c.season)) : '',
       c.access ? row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, t3(c.access) + (c.accessCheck ? `<small>${t3({ ja: '※公式サイトでは未確認です。出発前に確認してください。', en: 'Not confirmed on an official site. Check before you go.', es: 'Sin confirmar en una web oficial. Compruébelo antes de ir.' })}</small>` : '')) : '',
