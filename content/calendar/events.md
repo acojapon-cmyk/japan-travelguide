@@ -758,6 +758,36 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Se limpia la casa para el Año Nuevo y se come toshikoshi soba para una vida larga. Los templos tocan la campana 108 veces para alejar los deseos mundanos.
 - リンク: kyoto/chionin
 
+### 知恩院 除夜の鐘 / Chion-in New Year's Eve Bell / Campana de Nochevieja de Chion-in
+- 日付: 12月31日、夜10時20分ごろ〜午前0時15分ごろ（2026年） / 31 December, about 10:20 p.m.–12:15 a.m. (2026) / 31 de diciembre, de 22:20 a 0:15 aprox. (2026)
+- 種類: 祭り
+- 場所: 京都府京都市 / Kyoto / Kioto
+- 日本語: 重さ約70トンの大鐘を、17人の僧が力を合わせてつきます。見学だけで、自分でつくことはできません。2026年は有料の事前申込制（3,000円、小学生以下無料）で、当日の申込はできません。受付は12月24日までで、定員になり次第終わります。YouTubeの生中継もあります。12月27日午後2時からの「試し撞き」は申込なしで見られますが、混むと入場制限があります。
+- English: Seventeen monks together ring a huge bell weighing about 70 tonnes. Visitors watch only and cannot ring it. In 2026 advance booking is required (3,000 yen; free for elementary-school age and under), with no same-day entry; booking closes on 24 December or when full. It is also streamed live on YouTube. A trial ringing at 2 p.m. on 27 December needs no booking, but entry may be limited if it is crowded.
+- Español: Diecisiete monjes tocan juntos una enorme campana de unas 70 toneladas. El público solo mira. En 2026 hay que reservar antes (3.000 yenes; gratis hasta la edad de primaria) y no se admite inscripción el mismo día; el plazo acaba el 24 de diciembre o al completarse. También se emite en directo por YouTube. El ensayo del 27 de diciembre a las 14:00 no requiere reserva, pero puede limitarse la entrada.
+- 公式サイト: https://www.chion-in.or.jp/special/joya/
+- リンク: kyoto/chionin
+
+### 八坂神社 をけら詣り / Okera Mairi at Yasaka Shrine / Okera Mairi en el santuario Yasaka
+- 日付: 12月31日の夜7時30分ごろ〜1月1日の朝5時ごろ / from about 7:30 p.m. on 31 December to about 5 a.m. on 1 January / desde las 19:30 del 31 de diciembre hasta las 5:00 del 1 de enero aprox.
+- 種類: 祭り
+- 場所: 京都府京都市 / Kyoto / Kioto
+- 日本語: 薬草の「をけら」をたいた神聖な火を、縄に移して新年の無事を願う、京都の大晦日の行事です。火が消えないように縄を回しながら持ち帰り、燃え残りの縄は火事よけのお守りとして台所にまつります。知恩院から歩いてすぐです。火のついた縄を持って電車やバスに乗れるかは、確認できていません。
+- English: A Kyoto New Year's Eve custom: people light a rope from a sacred fire of the okera herb and pray for a safe year. They swing the rope to keep it glowing on the way home, then hang the burnt end in the kitchen as a charm against fire. It is a short walk from Chion-in. We could not confirm whether lit ropes are allowed on trains or buses.
+- Español: Costumbre de Nochevieja en Kioto: se enciende una cuerda en un fuego sagrado de la hierba okera y se pide un buen año. Se hace girar para que no se apague de camino a casa, y el resto se cuelga en la cocina como amuleto contra incendios. Está cerca de Chion-in. No hemos podido confirmar si se permite llevar la cuerda encendida en trenes o autobuses.
+- 公式サイト: https://www.yasaka-jinja.or.jp/event/shougatsu/
+- リンク: kyoto/yasaka-shrine-and-gion-festival, kyoto/gion-and-hanamikoji
+
+### 除夜の鐘をつける京都の寺（高台寺・永観堂・天龍寺・平等院） / Kyoto temples where you can ring the New Year's Eve bell / Templos de Kioto donde puede tocar la campana de Nochevieja
+- 日付: 12月31日の深夜 / late at night on 31 December / la noche del 31 de diciembre
+- 種類: 祭り
+- 場所: 京都府京都市・宇治市 / Kyoto & Uji / Kioto y Uji
+- 日本語: 参拝者も鐘をつける、よく知られた寺です。2026年の予定は次のとおりです。高台寺: 夜10時から整理券を先着順で配布、1組で1回。永観堂: 夜10時に開門、午前0時30分に閉門。無料、整理券なしの先着順。天龍寺: 夜11時30分から番号札を配布、先着108組、鐘は11時45分ごろから。平等院（宇治市）: 夜11時30分〜午前1時30分ごろ、無料、5〜6人ずつ。入口は南門だけで、鳳凰堂や庭園は見られません。
+- English: Well-known temples where visitors can ring the bell too. Plans for 2026: Kōdai-ji hands out numbered tickets from 10 p.m., first come, first served, one strike per group. Eikan-dō opens at 10 p.m. and closes at 12:30 a.m., free, no tickets, first come, first served. Tenryū-ji gives tags to the first 108 groups from 11:30 p.m., ringing from about 11:45. Byōdō-in (Uji) runs from 11:30 p.m. to about 1:30 a.m., free, 5–6 people at a time; enter by the south gate only, and the Phoenix Hall and garden are closed.
+- Español: Templos conocidos donde los visitantes también tocan la campana. Previsto para 2026: Kōdai-ji reparte números desde las 22:00 por orden de llegada, un toque por grupo. Eikan-dō abre a las 22:00 y cierra a las 0:30, gratis, sin números, por orden de llegada. Tenryū-ji da números a los primeros 108 grupos desde las 23:30 y empieza hacia las 23:45. Byōdō-in (Uji), de 23:30 a 1:30 aprox., gratis, de 5 a 6 personas por turno; solo se entra por la puerta sur y no se visitan el Pabellón del Fénix ni el jardín.
+- 公式サイト: https://www.kodaiji.com/saiji.html, https://www.eikando.or.jp/osirase.html, https://www.tenryuji.com/info/2026/12/2026.html, https://www.byodoin.or.jp/news/cat3/post-19/
+- リンク: kyoto/kodaiji, kyoto/eikando, kyoto/arashiyama, kyoto/uji
+
 ## 一年に何度もある花火 / Fireworks on many dates / Fuegos artificiales en muchas fechas
 
 ### 東京ディズニーリゾートの花火 / Tokyo Disney Resort fireworks / Fuegos artificiales de Tokyo Disney Resort
