@@ -1253,7 +1253,7 @@ title_es: Los mejores lugares para ver el otoño en Japón
 - 市町村: 箕面市 / Minoh
 - 見頃: 11月中旬〜12月上旬
 - 分類: 渓谷・滝
-- アクセス: 阪急 箕面駅から公園入口まで徒歩約5分。大滝へは川沿いの道を歩く / 5-min walk from Minoo Station (Hankyū) to the park entrance; follow the riverside path to the falls / A 5 min a pie de la estación de Minoo (Hankyū) hasta la entrada; siga el sendero junto al río hasta la cascada
+- アクセス: 阪急 箕面駅から公園入口まで徒歩約5分。大滝へは川沿いの道を歩く（2026年11月の火災で滝の周りに規制あり、公式サイトで要確認） / 5-min walk from Minoo Station (Hankyū) to the park entrance; follow the riverside path to the falls (restrictions after a fire in November 2026; check the official site) / A 5 min a pie de la estación de Minoo (Hankyū) hasta la entrada; siga el sendero junto al río hasta la cascada (restricciones tras un incendio en noviembre de 2026; consulte el sitio oficial)
 - 日本語: 箕面駅から川ぞいの道を約40分歩くと、落差33mの大滝に着きます。モミジの葉を揚げた「もみじの天ぷら」が名物。サルに食べ物を見せないようにしましょう。
 - English: A 40-minute riverside walk from Minoh Station leads to the 33 m falls. The local snack is deep-fried maple leaves. Keep food out of sight of the monkeys.
 - Español: Un paseo de 40 minutos junto al río, desde la estación de Minoh, lleva a la cascada de 33 m. El dulce local son las hojas de arce fritas. No enseñe comida a los monos.

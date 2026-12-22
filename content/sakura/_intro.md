@@ -6,7 +6,7 @@ title_es: Los mejores lugares para ver cerezos en Japón
 
 ## 日本語
 
-全国47都道府県の桜の名所を、北から南へ地域別にまとめました。それぞれに、例年の見頃、行き方、公式サイト、いっしょに回れる周辺観光をのせています。上のボタンで地域や種類ごとに絞り込めます。
+全国47都道府県の桜の名所を、北から南へ地域別・県別にまとめました。それぞれに、例年の見頃、行き方、公式サイト、いっしょに回れる周辺観光をのせています。上のボタンで地域や種類ごとに絞り込め、「県へ移動」で見たい県へすぐ進めます。
 
 - 見頃は「例年の目安」です。その年の気温で1〜2週間ずれることがあるので、出かける前に公式サイトや開花情報で確認してください。
 - 「行き方」は目安です。バスは季節や曜日で本数や運行日が変わるので、出かける前に公式サイトや乗換案内で確認してください。「要確認」と書いた所は、本数が少ない、運行日が限られる、またはバスの情報を確かめられなかった所です。
@@ -17,7 +17,7 @@ title_es: Los mejores lugares para ver cerezos en Japón
 
 ## English
 
-Cherry blossom spots in all 47 prefectures, grouped by region from north to south. Each entry gives the usual peak season, how to get there, the official website where we could confirm one, and nearby sights to combine with it. Use the buttons above to filter by region or type.
+Cherry blossom spots in all 47 prefectures, grouped by region and prefecture from north to south. Each entry gives the usual peak season, how to get there, the official website where we could confirm one, and nearby sights to combine with it. Use the buttons above to filter by region or type, or jump straight to a prefecture.
 
 - Peak dates are typical dates only. They can shift by a week or two depending on the weather, so check the official website or a bloom forecast before you go.
 - "Access" is a guide only. Bus times and operating days change with the season and day of the week, so check the official website or a route planner before you go. Where we say "check", services are limited or we could not confirm them.
@@ -28,7 +28,7 @@ Cherry blossom spots in all 47 prefectures, grouped by region from north to sout
 
 ## Español
 
-Lugares para ver cerezos en las 47 prefecturas, agrupados por región de norte a sur. Cada ficha indica la mejor época habitual, cómo llegar, el sitio oficial cuando pudimos confirmarlo y lugares cercanos para visitar. Use los botones de arriba para filtrar por región o tipo.
+Lugares para ver cerezos en las 47 prefecturas, agrupados por región y prefectura de norte a sur. Cada ficha indica la mejor época habitual, cómo llegar, el sitio oficial cuando pudimos confirmarlo y lugares cercanos para visitar. Use los botones de arriba para filtrar por región o tipo, o vaya directamente a una prefectura.
 
 - Las fechas son orientativas. Pueden variar una o dos semanas según el tiempo, así que consulte el sitio oficial o el pronóstico de floración antes de ir.
 - "Cómo llegar" es orientativo. Los horarios y días de los autobuses cambian según la temporada, así que consulte el sitio oficial o un planificador de rutas antes de ir. Donde pone "consulte", hay pocos servicios o no pudimos confirmarlos.
