@@ -192,6 +192,11 @@ p.tags .tag { margin: 0; }
 .ev.aw .abroad p { margin: .1em 0; }
 .ev.aw .place { background: #f3e5f5; border-left: 4px solid #8e24aa; border-radius: 6px; padding: .35em .6em; margin: .3em 0 .5em; font-size: .9em; }
 .ev.aw .place p { margin: .1em 0; }
+.ev.aw .place .places { margin-top: .45em; line-height: 2.1; }
+.place .places span { display: inline; margin-right: .5em; }
+.place .places .l-en, .place .places .l-es { font-size: .85em; color: var(--sub); }
+.place .places a { display: inline-block; margin-right: 6px; padding: 0 .7em; border: 1.5px solid #8e24aa; border-radius: 999px; background: #fff; color: #6a1b9a; font-size: .9em; line-height: 1.8; text-decoration: none; }
+.calfilter .themedesc { margin-top: 10px; }
 
 /* 宮崎駿ページへのボタン・別枠 */
 .animelinks { margin: .6em 0 .8em; }
