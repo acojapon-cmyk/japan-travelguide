@@ -18,14 +18,14 @@ title_es: Santuarios y templos de Japón
   - リンク: 観光スポットのフォルダ名/ファイル名（カンマ区切り。スポットの公式サイトもボタンで出ます）
   - 公式サイト: URL（リンク先スポットが無いときだけ）
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください（言語の区切りに使うため）。
-  - エリア: 鎌倉 / Kamakura / Kamakura（省略可。同じエリアは小見出しの下にまとまります）
+  - エリア: 鎌倉 / Kamakura / Kamakura（省略可。同じエリアは小見出しの下にまとまります。県名と同じエリアは県の見出しにまとまります）
 ・並び順は 地方 → 県（北から）→ このファイルに書いた順。
 -->
 
 ## はじめに / Introduction / Introducción
-- 日本語: 日本には神社が約8万、お寺が約7万6千あります（宗教法人の数）。神社は日本古来の神（カミ）をまつる神道の場所、お寺は仏さまをまつる仏教の場所です。ここでは全国の代表的な神社・寺を地方別に紹介します。名前を押すと、くわしい観光スポットのページが開きます。
-- English: Japan has about 80,000 Shinto shrines and about 76,000 Buddhist temples (registered religious corporations). A shrine (jinja) is a place for the native kami of Shinto; a temple (tera) is a place for Buddhas. Here are leading shrines and temples across Japan, by region. Tap a name to open its detailed spot page.
-- Español: Japón tiene unos 80.000 santuarios sintoístas y unos 76.000 templos budistas (corporaciones religiosas registradas). Un santuario (jinja) es el lugar de los kami del sintoísmo; un templo (tera) es el lugar de los budas. Aquí presentamos santuarios y templos destacados de todo Japón, por región. Toque un nombre para abrir la página detallada del lugar.
+- 日本語: 日本には神社が約8万、お寺が約7万6千あります（宗教法人の数）。神社は日本古来の神（カミ）をまつる神道の場所、お寺は仏さまをまつる仏教の場所です。ここでは全国の代表的な神社・寺を地域別・県別に紹介します。地域の名前を押すと一覧が開きます。名前を押すと、くわしい観光スポットのページが開きます。
+- English: Japan has about 80,000 Shinto shrines and about 76,000 Buddhist temples (registered religious corporations). A shrine (jinja) is a place for the native kami of Shinto; a temple (tera) is a place for Buddhas. Here are leading shrines and temples across Japan, by region and prefecture. Tap a region to open its list. Tap a name to open its detailed spot page.
+- Español: Japón tiene unos 80.000 santuarios sintoístas y unos 76.000 templos budistas (corporaciones religiosas registradas). Un santuario (jinja) es el lugar de los kami del sintoísmo; un templo (tera) es el lugar de los budas. Aquí presentamos santuarios y templos destacados de todo Japón, por región y prefectura. Toque una región para abrir su lista. Toque un nombre para abrir la página detallada del lugar.
 
 ## 神社とお寺の見分け方 / Shrine or temple? / ¿Santuario o templo?
 - 日本語: 神社: 入口に鳥居があり、しめ縄や狛犬が見られます。名前は「〇〇神社」「〇〇神宮」「〇〇大社」「〇〇宮」など。神職（神主）や巫女が仕えます。

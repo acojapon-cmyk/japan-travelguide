@@ -254,8 +254,6 @@ p.tags .tag { margin: 0; }
 .rlist section{scroll-margin-top:90px}
 /* 日本の神社仏閣 */
 .tag.t-jinja{background:#d23c2f}.tag.t-tera{background:#7b5e3b}.tag.t-seichi{background:#00897b}
-.shlist section{margin-top:14px}
-.shlist .events{border:2px solid #d9d4cc;border-radius:10px;background:#fff;padding:2px 10px}
 .ev.shr h3 a{color:inherit;text-decoration:none}.ev.shr h3 a span:first-child{text-decoration:underline;text-decoration-color:#d23c2f}
 .shg ul{margin:.3em 0 .6em;padding-left:1.2em}.shg li{margin:.25em 0;line-height:1.6;font-size:.92rem}
 .shg h2 span{display:block}.shg h2 .l-en,.shg h2 .l-es{font-size:.8rem;font-weight:400;color:#555}
@@ -319,7 +317,7 @@ table.trtl th.y .wa{white-space:normal}
 .prefnav a small { color: #666; font-size: .72rem; }
 .prefjump { width: 100%; max-width: 420px; padding: 9px 10px; border: 2px solid #999; border-radius: 10px; background: #fff; color: #222; font: inherit; font-size: 16px; }
 
-/* スキー場・名物料理・銘酒・桜・紅葉のページ: 地域ごとの折りたたみ */
+/* スキー場・名物料理・銘酒・桜・紅葉・登山・建物・神社仏閣のページ: 地域ごとの折りたたみ */
 .fold > summary { display: flex; align-items: center; gap: 10px; padding-right: 14px; cursor: pointer; list-style: none; }
 .fold > summary::-webkit-details-marker { display: none; }
 .fold > summary h2 { flex: 1; min-width: 0; }
