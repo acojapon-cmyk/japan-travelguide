@@ -307,3 +307,14 @@ table.trtl th.y .wa{white-space:normal}
 .near li > a .l-en, .near li > a .l-es, .near li > b .l-en, .near li > b .l-es { font-size: .9em; font-weight: normal; }
 .near .nd p { margin: .1em 0 0; }
 .near .nd .l-en, .near .nd .l-es { color: var(--sub); font-size: .94em; }
+
+/* 桜・紅葉のページ: 都道府県ごとの見出しと移動 */
+.prefg { scroll-margin-top: 90px; }
+.prefg + .prefg { margin-top: 1.4em; }
+.prefh { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .6em; margin: .5em -10px .2em; padding: .45em 48px .45em 10px; border-left: 6px solid var(--c); background: color-mix(in srgb, var(--c) 14%, #fff); color: #222; font-size: 1.12rem; }
+.prefh .l-en, .prefh .l-es { font-size: .74rem; font-weight: 400; color: #555; }
+.prefh .prefn { position: absolute; right: 10px; top: .75em; padding: 1px 8px; border-radius: 999px; background: var(--c); color: #fff; font-size: .74rem; font-style: normal; }
+.prefnav { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 0 4px; }
+.prefnav a { padding: 5px 10px; border: 1.5px solid var(--c); border-radius: 999px; background: #fff; color: #222; font-size: .84rem; text-decoration: none; }
+.prefnav a small { color: #666; font-size: .72rem; }
+.prefjump { width: 100%; max-width: 420px; padding: 9px 10px; border: 2px solid #999; border-radius: 10px; background: #fff; color: #222; font: inherit; font-size: 16px; }
