@@ -318,3 +318,21 @@ table.trtl th.y .wa{white-space:normal}
 .prefnav a { padding: 5px 10px; border: 1.5px solid var(--c); border-radius: 999px; background: #fff; color: #222; font-size: .84rem; text-decoration: none; }
 .prefnav a small { color: #666; font-size: .72rem; }
 .prefjump { width: 100%; max-width: 420px; padding: 9px 10px; border: 2px solid #999; border-radius: 10px; background: #fff; color: #222; font: inherit; font-size: 16px; }
+
+/* スキー場のページ: 地域ごとの折りたたみ */
+.fold > summary { display: flex; align-items: center; gap: 10px; padding-right: 14px; cursor: pointer; list-style: none; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary h2 { flex: 1; min-width: 0; }
+.fold > summary::after { content: "▼"; font-size: .8rem; }
+.fold[open] > summary::after { content: "▲"; }
+.fold:not([open]) > summary { border-radius: 10px; }
+.fold > summary:focus-visible { outline: 3px solid #222; outline-offset: 2px; }
+.foldn { flex: none; font-size: .9rem; }
+.foldn b { font-size: 1.15rem; }
+.era:has(> .fold:not([open])) { margin-bottom: 10px; }
+.foldbtns { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 12px; }
+.foldbtns button { padding: 8px 16px; border: 1.5px solid #999; border-radius: 999px; background: #fff; color: #222; font: inherit; font-size: .9rem; cursor: pointer; }
+.foldnm { display: block; line-height: 1.35; }
+.foldnm > span, .foldnm small { display: block; }
+.foldnm small { font-size: .78rem; font-weight: 400; opacity: .9; }
+.foldbtns small { font-size: .72rem; color: #555; opacity: 1; }
