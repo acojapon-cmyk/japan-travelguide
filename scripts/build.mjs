@@ -1879,36 +1879,46 @@ if (calendar) {
   const rbtn = (k, name, color) => regionButton(k, name, color, k === 'all' ? allEv.length : cnt(k), k === 'all');
   const regionNav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${rbtn('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555')}${rbtn('zenkoku', { ja: '全国', en: 'Nationwide', es: 'Todo Japón' }, '#2f5d8a')}${calAreas.map(a => rbtn(a.key, a, a.color)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: 'この地域の行事・祭りはまだ登録されていません。', en: 'No events registered for this region yet.', es: 'Aún no hay eventos registrados para esta región.' })}</p></div>`;
   const nameWithPlace = e => LANGS.map(l => `<span class="l-${l}" lang="${l}">${esc(e.name[l])}${e.place ? `<small class="place">（${esc(e.place[l])}）</small>` : ''}</span>`).join('');
-  const months = calendar.months.map((mo, i) => `<section class="era month" id="m${i + 1}" style="--c:${MCOL[i % 12]}"><div class="erahead"><h2>${t3(mo.name)}</h2></div>
-<div class="events">${mo.events.map(e => {
-    const ty = TYPE[e.type];
+  // 並び順: 月 → 県（全国の行事が先頭、県は北から南）→ 日付（ファイルに書いた順）。2つの県にまたがる行事は両方の県に出し、id は最初の1つだけに付ける
+  const monthGroups = mo => {
+    const gs = {};
+    for (const e of mo.events) for (const pf of e._prefs.length ? e._prefs : ['']) (gs[pf] ||= []).push(e);
+    return Object.entries(gs).map(([pf, items]) => pf
+      ? { id: prefByName[pf], r: calAreas.find(a => a.prefs.includes(pf)).key, name: prefName({ prefs: [prefByName[pf]], pref: prefShort(prefByName[pf]) }), items }
+      : { id: '00', r: 'zenkoku', name: { ja: '全国', en: 'Nationwide', es: 'Todo Japón' }, items }).sort((a, b) => Number(a.id) - Number(b.id));
+  };
+  const shown = new Set();
+  const eventCard = e => {
+    const ty = TYPE[e.type], first = !shown.has(e);
+    shown.add(e);
     const links = e.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/calendar/events.md: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
-    return `<article class="ev cal${ty ? ' t-' + ty.key : ''}" id="${e._id}" data-r="${e._areas.join(' ')}" data-p="${e._prefs.join(' ')}"><details class="wfold"><summary><div><h3>${ty ? `<em class="tag" title="${esc(ty.en + ' / ' + ty.es)}">${esc(ty.ja)}</em>` : ''}${nameWithPlace(e)}</h3>${e.date ? `<p class="date">${t3(e.date)}</p>` : ''}</div></summary><div class="evd">${LANGS.filter(l => e.desc[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(e.desc[l])}</p>`).join('')}</div>${officialButtons(e.urls)}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</details></article>`;
-  }).join('')}</div></section>`).join('');
-  // 地域を選んだときの県別の並び: 県の見出しだけ作っておき、行事（月ごとの一覧のカード）はページ上で写す。県の中は日付順
-  const prefViews = calAreas.map(a => {
-    const gs = a.prefs.map(pf => ({ pf, n: allEv.filter(e => e._prefs.includes(pf)).length, id: prefByName[pf] })).filter(g => g.n)
-      .sort((x, y) => Number(x.id) - Number(y.id)).map(g => ({ ...g, name: prefName({ prefs: [g.id], pref: prefShort(g.id) }) }));
-    if (!gs.length) return '';
-    return `<section class="era month relg calpref" data-r="${a.key}" style="--c:${a.color}" hidden><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
-<div class="events">${gs.length > 1 ? `<nav class="prefnav" aria-label="${esc(a.ja)}の都道府県">${gs.map(g => `<a href="#cal-p${g.id}"><b>${esc(g.name.short.ja)}</b> <small>${esc(g.name.short.en)}</small></a>`).join('')}</nav>` : ''}${gs.map(g => `<div class="prefg" id="cal-p${g.id}" data-p="${g.pf}">${a.prefs.length > 1 ? `<h3 class="prefh">${t3(g.name)}<i class="prefn">${g.n}</i></h3>` : ''}</div>`).join('')}</div></section>`;
-  }).join('\n');
+    return `<article class="ev cal${ty ? ' t-' + ty.key : ''}"${first ? ` id="${e._id}"` : ''}><details class="wfold"><summary><div><h3>${ty ? `<em class="tag" title="${esc(ty.en + ' / ' + ty.es)}">${esc(ty.ja)}</em>` : ''}${nameWithPlace(e)}</h3>${e.date ? `<p class="date">${t3(e.date)}</p>` : ''}</div></summary><div class="evd">${LANGS.filter(l => e.desc[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(e.desc[l])}</p>`).join('')}</div>${officialButtons(e.urls)}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</details></article>`;
+  };
+  const months = calendar.months.map((mo, i) => `<section class="era month" id="m${i + 1}" style="--c:${MCOL[i % 12]}"><div class="erahead"><h2>${t3(mo.name)}</h2></div>
+<div class="events">${monthGroups(mo).map(g => `<div class="prefg" data-r="${g.r}" data-p="${g.id}"><h3 class="prefh">${t3(g.name)}</h3>${g.items.map(eventCard).join('')}</div>`).join('')}</div></section>`).join('');
+  // 県で絞り込むボタン: 地域を選ぶと、その地域の県が出る（行事のある県だけ。県が1つの地域では出さない）
+  const prefBtns = calAreas.map(a => {
+    const gs = a.prefs.map(pf => ({ id: prefByName[pf], n: allEv.filter(e => e._prefs.includes(pf)).length })).filter(g => g.n).sort((x, y) => Number(x.id) - Number(y.id));
+    if (gs.length < 2) return '';
+    return `<div class="prefnav calprefs" data-r="${a.key}" style="--c:${a.color}" hidden>${gs.map(g => { const nm = prefName({ prefs: [g.id], pref: prefShort(g.id) }).short; return `<button type="button" data-p="${g.id}" aria-pressed="false"><b>${esc(nm.ja)}</b> <small>${esc(nm.en)}</small> <i>${g.n}</i></button>`; }).join('')}</div>`;
+  }).join('');
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
   write('calendar/index.html', layout({ depth: 1, title: `${calendar.title.ja} | ${calendar.title.en} | ${calendar.title.es}`, desc: calendar.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(calendar.title)}</h1>
 <p class="small legend"><em class="tag t-gyoji">${esc(TYPE['行事'].ja)}</em> ${t3({ ja: '全国の年中行事・祝日', en: 'Nationwide customs & holidays', es: 'Costumbres y festivos nacionales' })}　<em class="tag t-matsuri">${esc(TYPE['祭り'].ja)}</em> ${t3({ ja: '各地のお祭り・花火大会', en: 'Local festivals & fireworks', es: 'Festivales locales y fuegos artificiales' })}</p>
 <p class="small">${t3({ ja: '花火大会やお祭りは、天候などで中止・延期になったり、日程が変わったりすることがあります。出かける前に公式サイトで確認してください。', en: 'Fireworks and festivals may be cancelled, postponed or rescheduled. Check the official site before you go.', es: 'Los fuegos y festivales pueden cancelarse, aplazarse o cambiar de fecha. Consulte el sitio oficial antes de ir.' })}</p>
 ${regionNav}
+<div id="calprefs" class="calfilter" hidden><p class="cfh">${t3({ ja: '県で絞り込む', en: 'Filter by prefecture', es: 'Filtrar por prefectura' })}</p>${prefBtns}</div>
 <nav class="eranav">${nav}</nav>
 ${foldButtons()}
-${prefViews}
 ${months}
-<script>(function(){var bs=document.querySelectorAll('.regnav button'),none=document.querySelector('.cfnone'),mnav=document.querySelector('.eranav'),arts=[].slice.call(document.querySelectorAll('section.month:not(.calpref) article.ev'));
-function has(v,k){return v.split(' ').indexOf(k)>=0;}
-function fill(sec){if(sec.dataset.done)return;sec.dataset.done='1';sec.querySelectorAll('.prefg').forEach(function(g){arts.forEach(function(a){if(!has(a.dataset.p,g.dataset.p))return;var c=a.cloneNode(true);c.removeAttribute('id');c.hidden=false;c.firstElementChild.open=false;g.appendChild(c);});});}
-function go(r,push){var any=false,pv=document.querySelector('.calpref[data-r="'+r+'"]');bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});document.querySelectorAll('.calpref').forEach(function(s){s.hidden=s!==pv;});if(pv){fill(pv);any=true;}mnav.hidden=!!pv;
-document.querySelectorAll('section.month:not(.calpref)').forEach(function(sec){var n=0;sec.querySelectorAll('article.ev').forEach(function(a){var ok=!pv&&(r==='all'||has(a.dataset.r,r));a.hidden=!ok;if(ok)n++;});sec.hidden=!n;var l=document.querySelector('.eranav a[href="#'+sec.id+'"]');if(l)l.classList.toggle('off',!n);if(n)any=true;});none.hidden=any;if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);history.replaceState(null,'',u);}}
-bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,true);});});var r0=new URLSearchParams(location.search).get('r');if(r0&&document.querySelector('.regnav button[data-r="'+r0+'"]'))go(r0,false);})();</script>${WORK_FOLD_JS}` }));
+<script>(function(){var bs=document.querySelectorAll('.regnav button'),ps=document.querySelectorAll('.calprefs button'),box=document.getElementById('calprefs'),none=document.querySelector('.cfnone'),R='all',P='';
+function go(r,p,push){var any=false,row=false;R=r;P=p;bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===r?'true':'false');});
+document.querySelectorAll('.calprefs').forEach(function(d){d.hidden=d.dataset.r!==r;if(!d.hidden)row=true;});box.hidden=!row;ps.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===p?'true':'false');});
+document.querySelectorAll('section.month').forEach(function(sec){var n=0;sec.querySelectorAll('.prefg').forEach(function(g){var ok=(r==='all'||g.dataset.r===r)&&(!p||g.dataset.p===p);g.hidden=!ok;g.querySelectorAll('article.ev').forEach(function(a){a.hidden=!ok;});if(ok)n++;});sec.hidden=!n;var l=document.querySelector('.eranav a[href="#'+sec.id+'"]');if(l)l.classList.toggle('off',!n);if(n)any=true;});none.hidden=any;
+if(push){var u=new URL(location.href);if(r==='all')u.searchParams.delete('r');else u.searchParams.set('r',r);if(p)u.searchParams.set('p',p);else u.searchParams.delete('p');history.replaceState(null,'',u);}}
+bs.forEach(function(b){b.addEventListener('click',function(){go(b.dataset.r,'',true);});});ps.forEach(function(b){b.addEventListener('click',function(){go(R,b.dataset.p===P?'':b.dataset.p,true);});});
+var q=new URLSearchParams(location.search),r0=q.get('r'),p0=q.get('p')||'';if(r0&&document.querySelector('.regnav button[data-r="'+CSS.escape(r0)+'"]'))go(r0,document.querySelector('.calprefs[data-r="'+CSS.escape(r0)+'"] button[data-p="'+CSS.escape(p0)+'"]')?p0:'',false);})();</script>${WORK_FOLD_JS}` }));
 }
 
 // 日本の宗教ページ
