@@ -1453,6 +1453,29 @@ if (sakeAreas.some(a => a.items.length)) areaThemePage({ dir: 'sake', areas: sak
 // noRepeat: 同じ周辺観光は、ページの並び順で最初の名所にだけ出す（ユーザー要望）
 // 県の選択欄: 絞り込みで隠れている県なら「すべて」に戻してから移動する
 const PREF_JUMP_JS = `<script>(function(){var s=document.getElementById('prefjump');if(!s)return;s.addEventListener('change',function(){var g=s.value&&document.getElementById(s.value);if(!g)return;if(g.hidden||g.closest('section').hidden)document.querySelector('.regnav button[data-r="all"]').click();g.scrollIntoView({block:'start'});s.value='';});})();</script>`;
+// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物で共通）
+const prefName = c => {
+  const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', hk = c.pref === '北海道', ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
+  return { ja: c.pref + (hk ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県'), en: hk ? rm : `${rm} Prefecture`, es: hk ? rm : `Prefectura de ${ES[rm] || rm}`, short: { ja: c.pref, en: rm, es: ES[rm] || rm } };
+};
+// 地域の中を都道府県ごとにまとめる（items は県コード順に並んでいる）。もともと県が1つの地域（北海道・沖縄）は見出しを省く
+const prefGroups = a => {
+  const gs = [];
+  for (const c of a.items) {
+    const id = `pref-${c.prefs[0]}`;
+    let g = gs.find(g => g.id === id);
+    if (!g) gs.push(g = { id, name: prefName(c), items: [] });
+    g.items.push(c);
+  }
+  return gs;
+};
+const prefText = n => `${n.short.ja} ${n.short.en}${n.short.es !== n.short.en ? ` / ${n.short.es}` : ''}`;
+const prefJump = areas => `<p class="cfh" style="margin-top:10px"><label for="prefjump">${t3({ ja: '県へ移動', en: 'Go to a prefecture', es: 'Ir a una prefectura' })}</label></p><select id="prefjump" class="prefjump"><option value="">都道府県を選ぶ / Choose / Elegir</option>${areas.map(a => `<optgroup label="${esc(`${a.ja} / ${a.en}`)}">${prefGroups(a).map(g => `<option value="${g.id}">${esc(prefText(g.name))} (${g.items.length})</option>`).join('')}</optgroup>`).join('')}</select>`;
+const prefSections = (areas, card) => areas.map(a => {
+  const gs = prefGroups(a), many = a.prefs.length > 1, ba = btnAreas.find(b => b.key === a.key);
+  return `<section class="era month relg" id="${a.key}" style="--c:${ba?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
+<div class="events">${gs.length > 1 ? `<nav class="prefnav" aria-label="${esc(a.ja)}の都道府県">${gs.map(g => `<a href="#${g.id}"><b>${esc(g.name.short.ja)}</b> <small>${esc(g.name.short.en)}</small></a>`).join('')}</nav>` : ''}${gs.map(g => `<div class="prefg" id="${g.id}">${many ? `<h3 class="prefh">${t3(g.name)}<i class="prefn">${g.items.length}</i></h3>` : ''}${g.items.map(card).join('')}</div>`).join('')}</div></section>`;
+}).join('');
 function seasonalPage({ key, data, areas: allAreas, tags, icon, treesLabel, noRepeat }) {
   write(`assets/maps/${key}.svg`, icon);
   const intro = readIntro(`content/${key}/_intro.md`);
@@ -1464,12 +1487,7 @@ function seasonalPage({ key, data, areas: allAreas, tags, icon, treesLabel, noRe
   const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
   const row = (label, v) => v ? `<dt>${t3(label)}</dt><dd>${t3(v)}</dd>` : '';
   const areas = allAreas.filter(a => a.items.length);
-  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
   const cnt = k => data.items.filter(c => c.area === k || c.tags.includes(k)).length;
-  const prefName = c => {
-    const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', hk = c.pref === '北海道', ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
-    return { ja: c.pref + (hk ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県'), en: hk ? rm : `${rm} Prefecture`, es: hk ? rm : `Prefectura de ${ES[rm] || rm}`, short: { ja: c.pref, en: rm, es: ES[rm] || rm } };
-  };
   const place = c => {
     const p = prefName(c);
     return c.city ? { ja: `${p.ja} ${c.city.ja}`, en: `${c.city.en}, ${p.en}`, es: `${c.city.es}, ${p.es}` } : p;
@@ -1494,26 +1512,9 @@ function seasonalPage({ key, data, areas: allAreas, tags, icon, treesLabel, noRe
     const near = c.near.map(x => nearLi(c, x)).join('');
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}${near ? `<div class="near"><h4>${t3({ ja: '周辺観光', en: 'Nearby sights', es: 'Qué ver cerca' })}</h4><ul>${near}</ul></div>` : ''}</article>`;
   };
-  // 地域の中を都道府県ごとにまとめる（items は県コード順に並んでいる）。県が1つだけの地域（北海道・沖縄）は見出しを省く
-  const prefGroups = a => {
-    const gs = [];
-    for (const c of a.items) {
-      const id = `pref-${c.prefs[0]}`;
-      let g = gs.find(g => g.id === id);
-      if (!g) gs.push(g = { id, name: prefName(c), items: [] });
-      g.items.push(c);
-    }
-    return gs;
-  };
-  const prefText = n => `${n.short.ja} ${n.short.en}${n.short.es !== n.short.en ? ` / ${n.short.es}` : ''}`;
-  const jump = `<p class="cfh" style="margin-top:10px"><label for="prefjump">${t3({ ja: '県へ移動', en: 'Go to a prefecture', es: 'Ir a una prefectura' })}</label></p><select id="prefjump" class="prefjump"><option value="">都道府県を選ぶ / Choose / Elegir</option>${areas.map(a => `<optgroup label="${esc(`${a.ja} / ${a.en}`)}">${prefGroups(a).map(g => `<option value="${g.id}">${esc(prefText(g.name))} (${g.items.length})</option>`).join('')}</optgroup>`).join('')}</select>`;
   const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', data.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
-${jump}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${tags.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する名所はありません', en: 'No matching spots', es: 'No hay resultados' })}</p></div>`;
-  const secs = areas.map(a => {
-    const gs = prefGroups(a), many = gs.length > 1;
-    return `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
-<div class="events">${many ? `<nav class="prefnav" aria-label="${esc(a.ja)}の都道府県">${gs.map(g => `<a href="#${g.id}"><b>${esc(g.name.short.ja)}</b> <small>${esc(g.name.short.en)}</small></a>`).join('')}</nav>` : ''}${gs.map(g => `<div class="prefg" id="${g.id}">${many ? `<h3 class="prefh">${t3(g.name)}<i class="prefn">${g.items.length}</i></h3>` : ''}${g.items.map(card).join('')}</div>`).join('')}</div></section>`;
-  }).join('');
+${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${tags.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する名所はありません', en: 'No matching spots', es: 'No hay resultados' })}</p></div>`;
+  const secs = prefSections(areas, card);
   write(`${key}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/${key}.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
@@ -1569,30 +1570,29 @@ if (ski && ski.items.length) {
   const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
   const row = (l, v) => `<dt>${t3(l)}</dt><dd>${v}</dd>`;
   const areas = skiAreas.filter(a => a.items.length);
-  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
   const cnt = k => ski.items.filter(c => c.area === k || c.tags.includes(k)).length;
   const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', ski.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
-<p class="cfh" style="margin-top:10px">${t3({ ja: '特徴で絞り込む', en: 'Filter by feature', es: 'Filtrar por característica' })}</p><div class="regnav">${SKI_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当するスキー場はありません', en: 'No matching ski resorts', es: 'No hay estaciones' })}</p></div>`;
-  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
-<div class="events">${a.items.map(c => {
+${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '特徴で絞り込む', en: 'Filter by feature', es: 'Filtrar por característica' })}</p><div class="regnav">${SKI_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当するスキー場はありません', en: 'No matching ski resorts', es: 'No hay estaciones' })}</p></div>`;
+  const card = c => {
     c.links.forEach(k => { if (!spotBy[k]) errors.push(`content/ski/ski.md（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); });
-    const hk = c.pref === '北海道', rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '';
+    const pn = prefName(c);
     const pl = c.place || { ja: '', en: '', es: '' };
     const dl = [
-      row({ ja: '場所', en: 'Location', es: 'Ubicación' }, t3({ ja: c.pref + (hk ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県') + ' ' + pl.ja, en: [pl.en, rm].filter(Boolean).join(', '), es: [pl.es, rm].filter(Boolean).join(', ') })),
+      row({ ja: '場所', en: 'Location', es: 'Ubicación' }, t3({ ja: `${pn.ja} ${pl.ja}`.trim(), en: [pl.en, pn.short.en].filter(Boolean).join(', '), es: [pl.es, pn.short.es].filter(Boolean).join(', ') })),
       c.elev ? row({ ja: '標高', en: 'Elevation', es: 'Altitud' }, esc(c.elev.replace(/^〜/, '山頂 Top · Cima '))) : '',
       c.runs ? row({ ja: 'コース数', en: 'Runs', es: 'Pistas' }, esc(c.runs)) : '',
       c.access ? row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, t3(c.access)) : ''].join('');
     // 公式サイトが2つ以上のスキー場は、どちらのサイトか分かるようにドメイン名を付ける
     const off = c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })}${c.urls.length > 1 ? ` <small>(${esc(new URL(u).hostname.replace(/^www\./, ''))})</small>` : ''} ↗</a>`).join('');
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${SKI_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${off ? `<p class="offsite">${off}</p>` : ''}</article>`;
-  }).join('')}</div></section>`).join('');
+  };
+  const secs = prefSections(areas, card);
   write('ski/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/ski.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
 ${secs}
-${FILM_FILTER_JS}` }));
+${FILM_FILTER_JS}${PREF_JUMP_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
@@ -1607,12 +1607,11 @@ if (hiking && hiking.items.length) {
   const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
   const row = (l, v) => `<dt>${t3(l)}</dt><dd>${v}</dd>`;
   const areas = hikingAreas.filter(a => a.items.length);
-  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
   const keys = c => [c.area, c.level?.k, ...c.tags].filter(Boolean);
   const cnt = k => hiking.items.filter(c => keys(c).includes(k)).length;
   const btns = ts => `<div class="regnav">${ts.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div>`;
   const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', hiking.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
-<p class="cfh" style="margin-top:10px">${t3({ ja: '難易度で絞り込む', en: 'Filter by level', es: 'Filtrar por nivel' })}</p>${btns(HIKE_LEVELS)}
+${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '難易度で絞り込む', en: 'Filter by level', es: 'Filtrar por nivel' })}</p>${btns(HIKE_LEVELS)}
 <p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p>${btns(HIKE_TAGS)}<p class="cfnone small" hidden>${t3({ ja: '該当するコースはありません', en: 'No matching trails', es: 'No hay rutas' })}</p></div>`;
   // 同じ周辺観光は、ページの並び順で最初のコースにだけ出す（ユーザー要望: くり返さない）
   const seen = new Set();
@@ -1629,8 +1628,7 @@ if (hiking && hiking.items.length) {
     return lis ? `<div class="near"><h4>${t3({ ja: '周辺観光', en: 'Nearby sights', es: 'Qué ver cerca' })}</h4><ul>${lis}</ul></div>` : '';
   };
   const as = hiking.asOf, noticeL = { ja: `⚠️ 注意${as ? `（${as.ja}）` : ''}`, en: `Notice${as ? ` (${as.en})` : ''}`, es: `Aviso${as ? ` (${as.es})` : ''}` };
-  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
-<div class="events">${a.items.map(c => {
+  const card = c => {
     c.links.forEach(k => { if (!spotBy[k]) errors.push(`content/hiking/hiking.md（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); });
     const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', pl = c.place || { ja: '', en: '', es: '' };
     const with_ = v => [...new Set([v, rm])].filter(Boolean).join(', ');
@@ -1646,13 +1644,14 @@ if (hiking && hiking.items.length) {
     // 公式サイトが2つ以上のコースは、どちらのサイトか分かるようにドメイン名を付ける
     const off = c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })}${c.urls.length > 1 ? ` <small>(${esc(new URL(u).hostname.replace(/^www\./, ''))})</small>` : ''} ↗</a>`).join('');
     return `<article class="ev rel" id="${c.id}" data-k="${keys(c).join(' ')}"><h3>${t3(c.name)}</h3><p class="tags">${[c.level, ...HIKE_TAGS.filter(t => c.tags.includes(t.k))].filter(Boolean).map(tag).join('')}</p><dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${off ? `<p class="offsite">${off}</p>` : ''}${nearHtml(c)}${own.length ? `<p class="evlinks">→ ${own.join(' / ')}</p>` : ''}</article>`;
-  }).join('')}</div></section>`).join('');
+  };
+  const secs = prefSections(areas, card);
   write('hiking/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/hiking.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
 ${secs}
-${FILM_FILTER_JS}` }));
+${FILM_FILTER_JS}${PREF_JUMP_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
@@ -1837,10 +1836,9 @@ if (buildings && buildings.items.length) {
   // 英語とスペイン語が同じとき（人名・年など）は1回だけ出す
   const row = (l, v) => v ? `<dt>${t3(l)}</dt><dd>${LANGS.filter(k => v[k] && (k === 'ja' || (v[k] !== v.ja && (k !== 'es' || v.es !== v.en)))).map(k => `<span class="l-${k}" lang="${k}">${esc(v[k])}</span>`).join('')}</dd>` : '';
   const areas = buildingAreas.filter(a => a.items.length);
-  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
   const cnt = k => buildings.items.filter(c => c.area === k || c.tags.includes(k)).length;
   const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', buildings.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
-<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${BUILDING_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する建物はありません', en: 'No matching buildings', es: 'No hay edificios' })}</p></div>`;
+${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${BUILDING_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する建物はありません', en: 'No matching buildings', es: 'No hay edificios' })}</p></div>`;
   const place = c => {
     const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', pl = c.place || { ja: '', en: '', es: '' };
     const full = c.pref + (c.pref === '北海道' ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県');
@@ -1851,15 +1849,14 @@ if (buildings && buildings.items.length) {
     const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '設計・建築', en: 'Architect', es: 'Arquitecto' }, c.architect) + row({ ja: '完成', en: 'Completed', es: 'Construcción' }, c.year) + row({ ja: '見学', en: 'Visiting', es: 'Visita' }, c.visit) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access);
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
   };
-  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
-<div class="events">${a.items.map(card).join('')}</div></section>`).join('');
+  const secs = prefSections(areas, card);
   write('buildings/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/buildings.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
 <p class="animelinks">${castles ? `<a class="btn" href="../castles/">🏯 ${t3(readIntro('content/castles/_intro.md')?.title || castles.title)} →</a> ` : ''}${shrines ? `<a class="btn shr" href="../shrines/">⛩ ${t3(shrines.title)} →</a>` : ''}</p>
 ${secs}
-${FILM_FILTER_JS}` }));
+${FILM_FILTER_JS}${PREF_JUMP_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
