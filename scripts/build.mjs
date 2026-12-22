@@ -1529,7 +1529,7 @@ const FOLD_JS = `<script>(function(){var ds=[].slice.call(document.querySelector
 // 日本語の下に、英語とスペイン語を小さく1行で（同じなら1回だけ）
 const foldText = n => `<span class="foldnm"><span lang="ja">${esc(n.ja)}</span><small>${esc(n.en)}${n.es !== n.en ? ` / ${esc(n.es)}` : ''}</small></span>`;
 const foldButtons = () => `<p class="foldbtns"><button type="button" data-o="1">${foldText({ ja: 'すべて開く', en: 'Open all', es: 'Abrir todo' })}</button><button type="button" data-o="0">${foldText({ ja: 'すべて閉じる', en: 'Close all', es: 'Cerrar todo' })}</button></p>`;
-// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・神社仏閣・離島で共通）
+// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・神社仏閣・離島・城で共通）
 const prefShort = id => Object.keys(prefByName).filter(n => prefByName[n] === id).sort((a, b) => a.length - b.length)[0];
 const prefName = c => {
   const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', hk = c.pref === '北海道', ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
@@ -1625,24 +1625,24 @@ if (castles && castles.items.length) {
   const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
   const L = { alias: { ja: '別名', en: 'Also called', es: 'También llamado' }, built: { ja: '築城', en: 'Built', es: 'Construcción' }, keep: { ja: '天守', en: 'Keep', es: 'Torre' } };
   const areas = castleAreas.filter(a => a.items.length);
-  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
   const cnt = k => castles.items.filter(c => c.area === k || c.tags.includes(k)).length;
   const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', castles.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
-<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${CASTLE_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する城はありません', en: 'No matching castles', es: 'No hay castillos' })}</p></div>`;
-  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
-<div class="events">${a.items.map(c => {
+${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${CASTLE_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する城はありません', en: 'No matching castles', es: 'No hay castillos' })}</p></div>`;
+  const card = c => {
     const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/castles/castles.md（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
     const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '';
     const dl = [`<dt>${t3({ ja: '場所', en: 'Location', es: 'Ubicación' })}</dt><dd>${t3({ ja: c.pref + (c.pref === '北海道' ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県'), en: c.pref === '北海道' ? 'Hokkaido' : `${rm} Prefecture`, es: c.pref === '北海道' ? 'Hokkaido' : `Prefectura de ${({ Tokyo: 'Tokio', Kyoto: 'Kioto' })[rm] || rm}` })}</dd>`,
       c.alias ? `<dt>${t3(L.alias)}</dt><dd>${t3(c.alias)}</dd>` : '', c.built ? `<dt>${t3(L.built)}</dt><dd>${t3(c.built)}</dd>` : '', c.keep ? `<dt>${t3(L.keep)}</dt><dd>${t3(c.keep)}</dd>` : ''].join('');
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${CASTLE_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${(c.urls || []).length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
-  }).join('')}</div></section>`).join('');
+  };
+  const secs = prefSections(areas, card, { fold: true });
   write('castles/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/castles.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
+${foldButtons()}
 ${secs}
-${FILM_FILTER_JS}` }));
+${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 

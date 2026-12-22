@@ -6,7 +6,7 @@ title_es: Castillos de Japón
 
 ## 日本語
 
-全国の代表的な城を、北から南へ地域別にまとめました。江戸時代以前の天守が今も残る「現存12天守」、そのうち国宝の5城、世界遺産の城、日本城郭協会が選んだ「日本100名城」「続日本100名城」の中から、旅行で訪ねやすい城を選んでいます。上のボタンで地域や種類ごとに絞り込めます。
+全国の代表的な城を、北から南へ地域別・県別にまとめました。江戸時代以前の天守が今も残る「現存12天守」、そのうち国宝の5城、世界遺産の城、日本城郭協会が選んだ「日本100名城」「続日本100名城」の中から、旅行で訪ねやすい城を選んでいます。上のボタンで地域や種類ごとに絞り込め、「県へ移動」で見たい県へすぐ進めます。地域の名前を押すと、その地域の城が開きます。
 
 - 天守（てんしゅ）は城の中心に建つ一番高い建物。江戸時代以前のものが残る「現存天守」は全国に12だけで、多くは戦後にコンクリートなどで再建されたものです。
 - 国宝の天守は姫路城・松本城・犬山城・彦根城・松江城の5つ。
@@ -17,7 +17,7 @@ title_es: Castillos de Japón
 
 ## English
 
-Major castles across Japan, grouped by region from north to south. We picked easy-to-visit castles from the 12 castles with original keeps, the five whose keeps are National Treasures, World Heritage castles, and the "Top 100 Japanese Castles" and "Continued Top 100" chosen by the Japan Castle Foundation. Use the buttons above to filter by region or type.
+Major castles across Japan, grouped by region and prefecture from north to south. We picked easy-to-visit castles from the 12 castles with original keeps, the five whose keeps are National Treasures, World Heritage castles, and the "Top 100 Japanese Castles" and "Continued Top 100" chosen by the Japan Castle Foundation. Use the buttons above to filter by region or type, or jump straight to a prefecture. Tap a region name to open its list.
 
 - The tenshu (keep) is the tallest building at the heart of a castle. Only 12 keeps built before the end of the Edo period survive; most others were rebuilt after WWII, often in concrete.
 - The five keeps that are National Treasures: Himeji, Matsumoto, Inuyama, Hikone and Matsue.
@@ -28,7 +28,7 @@ Major castles across Japan, grouped by region from north to south. We picked eas
 
 ## Español
 
-Los principales castillos de Japón, agrupados por región de norte a sur. Elegimos castillos fáciles de visitar entre los 12 que conservan su torre original, los cinco cuya torre es Tesoro Nacional, los castillos Patrimonio Mundial y las listas "100 castillos de Japón" y su segunda lista, de la Fundación de Castillos de Japón. Use los botones de arriba para filtrar por región o tipo.
+Los principales castillos de Japón, agrupados por región y prefectura de norte a sur. Elegimos castillos fáciles de visitar entre los 12 que conservan su torre original, los cinco cuya torre es Tesoro Nacional, los castillos Patrimonio Mundial y las listas "100 castillos de Japón" y su segunda lista, de la Fundación de Castillos de Japón. Use los botones de arriba para filtrar por región o tipo, o vaya directamente a una prefectura. Toque el nombre de una región para abrir su lista.
 
 - El tenshu (torre del homenaje) es el edificio más alto, en el centro del castillo. Solo se conservan 12 torres anteriores al fin del período Edo; la mayoría de las demás se reconstruyeron tras la Segunda Guerra Mundial, a menudo en hormigón.
 - Las cinco torres que son Tesoro Nacional: Himeji, Matsumoto, Inuyama, Hikone y Matsue.

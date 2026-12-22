@@ -322,7 +322,7 @@ table.trtl th.y .wa{white-space:normal}
 .prefnav a small { color: #666; font-size: .72rem; }
 .prefjump { width: 100%; max-width: 420px; padding: 9px 10px; border: 2px solid #999; border-radius: 10px; background: #fff; color: #222; font: inherit; font-size: 16px; }
 
-/* スキー場・名物料理・銘酒・桜・紅葉・登山・建物・神社仏閣・離島のページ: 地域ごとの折りたたみ */
+/* スキー場・名物料理・銘酒・桜・紅葉・登山・建物・神社仏閣・離島・城のページ: 地域ごとの折りたたみ */
 .fold > summary { display: flex; align-items: center; gap: 10px; padding-right: 14px; cursor: pointer; list-style: none; }
 .fold > summary::-webkit-details-marker { display: none; }
 .fold > summary h2 { flex: 1; min-width: 0; }
