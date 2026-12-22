@@ -506,10 +506,11 @@ function readBuildings(file) {
       else if (k === '設計') it.architect = tri(v);
       else if (k === '完成') { const y = v.match(/^(\d{3,4})年$/); it.year = y ? { ja: v, en: y[1], es: y[1] } : tri(v); }
       else if (k === '見学') it.visit = tri(v);
+      else if (k === 'アクセス') it.access = tri(v);
       else if (k === '分類') it.tags = list().map(s => { const t = BUILDING_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 分類「${s}」は使えません（${BUILDING_TAGS.map(t => t.ja).join(', ')}）。`); return t?.k; }).filter(Boolean);
       else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = list();
       else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
-      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/設計/完成/分類/見学/日本語/English/Español/公式サイト/リンク）。`);
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/設計/完成/分類/見学/アクセス/日本語/English/Español/公式サイト/リンク）。`);
     }
   });
   for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
@@ -1184,7 +1185,7 @@ ${areaHtml}
     g.items.forEach((it, j) => add(religion.title, `religion/#g${i + 1}-${j + 1}`, it.name, it.f, it.desc)); });
   if (bwords) bwords.groups.forEach((g, i) => g.items.forEach((it, j) => add(bwords.title, `religion/words/#g${i + 1}-${j + 1}`, it.name, it.yomi, it.src, it.f)));
   if (shrines) for (const it of shrines.items) add(shrines.title, `shrines/#${it._id}`, it.name, it.area, it.deity, it.desc, it.prefs.map(id => map.prefs[id]?.ja));
-  if (buildings) for (const c of buildings.items) add(buildings.title, `buildings/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.architect, c.year, BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, '建築 建造物 architecture');
+  if (buildings) for (const c of buildings.items) add(buildings.title, `buildings/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.architect, c.year, BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, c.access, '建築 建造物 architecture');
   for (const [a, dir] of [[anime, 'anime/'], [miyazaki, 'anime/miyazaki/'], [pilgrimage, 'anime/pilgrimage/'], [film, 'film/']]) if (a)
     for (const e of a.eras) for (const w of e.works) add(a.title, `${dir}#${w._id}`, w.name, w.year, w.type, w.studio, w.director, w.cast, w.place, w.abroad, w.awards, w.desc);
   write('assets/themes-index.json', JSON.stringify(idx));
@@ -1676,7 +1677,7 @@ if (buildings && buildings.items.length) {
   };
   const card = c => {
     const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
-    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '設計・建築', en: 'Architect', es: 'Arquitecto' }, c.architect) + row({ ja: '完成', en: 'Completed', es: 'Construcción' }, c.year) + row({ ja: '見学', en: 'Visiting', es: 'Visita' }, c.visit);
+    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '設計・建築', en: 'Architect', es: 'Arquitecto' }, c.architect) + row({ ja: '完成', en: 'Completed', es: 'Construcción' }, c.year) + row({ ja: '見学', en: 'Visiting', es: 'Visita' }, c.visit) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access);
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
   };
   const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
