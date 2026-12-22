@@ -685,6 +685,7 @@ function readSeasonal(file, { tags, what, def }) {
       else if (k === '見頃') { it.season = sakuraSeason(v) || tri(v); if (!sakuraSeason(v) && !/\s\/\s/.test(v)) errors.push(`${where}: 見頃は「3月下旬〜4月上旬」の形か、「日本語 / 英語 / スペイン語」で書いてください。`); }
       else if (k === '本数') { it.trees = sakuraTrees(v) || tri(v); if (!sakuraTrees(v) && !/\s\/\s/.test(v)) errors.push(`${where}: 本数は「約1,000本」の形か、「日本語 / 英語 / スペイン語」で書いてください。`); }
       else if (k === '分類') it.tags = list(v).map(t0 => { const t = tags.find(t => t.ja === t0); if (!t) errors.push(`${where}: 分類「${t0}」は使えません（${tags.map(t => t.ja).join('/')}）。`); return t?.k; }).filter(Boolean);
+      else if (k === 'アクセス') { it.access = tri(v); if (v.split(' / ').length !== 3) errors.push(`${where}: アクセスは「日本語 / 英語 / スペイン語」で書いてください。`); }
       else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = list(v);
       else if (k === '周辺') {
         const [nm, ds, lnk] = v.split('|').map(t => t.trim());
@@ -693,7 +694,7 @@ function readSeasonal(file, { tags, what, def }) {
         it.near.push({ name: isKey ? null : tri(nm), desc: tri(ds), link: isKey ? nm : lnk || '', line: n });
       }
       else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(v); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
-      else errors.push(`${where}: 「${k}」はここでは使えません（県/市町村/見頃/本数/分類/日本語/English/Español/公式サイト/リンク/周辺）。`);
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/市町村/見頃/本数/分類/アクセス/日本語/English/Español/公式サイト/リンク/周辺）。`);
     }
   });
   for (const c of items) {
@@ -1263,8 +1264,8 @@ ${areaHtml}
   for (const a of foodAreas) for (const f of a.items) add(TT.food, `food/${a.key}/${f.slug}/`, f.name, [a.ja, a.en], f.topics);
   const sakeT = readIntro('content/sake/_intro.md')?.title || SAKE_TITLE;
   for (const a of sakeAreas) for (const f of a.items) add(sakeT, `sake/${a.key}/${f.slug}/`, f.name, [a.ja, a.en], f.topics);
-  if (sakura) for (const c of sakura.items) add(sakura.title, `sakura/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, SAKURA_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
-  if (koyo) for (const c of koyo.items) add(koyo.title, `koyo/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, KOYO_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
+  if (sakura) for (const c of sakura.items) add(sakura.title, `sakura/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, c.access, SAKURA_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
+  if (koyo) for (const c of koyo.items) add(koyo.title, `koyo/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, c.access, KOYO_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
   if (castles) { const ct = readIntro('content/castles/_intro.md')?.title || castles.title; for (const c of castles.items) add(ct, `castles/#${c.id}`, c.name, c.alias, c.pref, c.desc); }
   if (ski) for (const c of ski.items) add(ski.title, `ski/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, SKI_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc);
   if (hiking) for (const c of hiking.items) add(hiking.title, `hiking/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, [c.level, ...HIKE_TAGS.filter(t => c.tags.includes(t.k))].filter(Boolean).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(n => [n.name, n.desc]));
@@ -1476,7 +1477,7 @@ function seasonalPage({ key, data, areas: allAreas, tags, icon, treesLabel, noRe
   };
   const card = c => {
     const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
-    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '見頃（例年の目安）', en: 'Usual peak', es: 'Mejor época habitual' }, c.season) + row(treesLabel, c.trees);
+    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '見頃（例年の目安）', en: 'Usual peak', es: 'Mejor época habitual' }, c.season) + row(treesLabel, c.trees) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access);
     const near = c.near.map(x => nearLi(c, x)).join('');
     return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}${near ? `<div class="near"><h4>${t3({ ja: '周辺観光', en: 'Nearby sights', es: 'Qué ver cerca' })}</h4><ul>${near}</ul></div>` : ''}</article>`;
   };
