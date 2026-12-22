@@ -502,6 +502,16 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Unos 14.000 fuegos desde el parque Nakanoshima, en el puerto de Kisarazu, junto a su puente peatonal rojo. A unos 10 minutos a pie de la estación de Kisarazu. Se cancelan con mal tiempo.
 - 公式サイト: https://www.city.kisarazu.lg.jp/soshiki/keizai/kankoshinko/2/2/14381.html
 
+### 諏訪湖祭湖上花火大会 / Lake Suwa Fireworks Festival / Festival de fuegos artificiales del lago Suwa
+- 日付: 8月15日、夜7時から約2時間 / 15 August, about two hours from 7 p.m. / 15 de agosto, unas dos horas desde las 19:00
+- 種類: 祭り
+- 場所: 長野県諏訪市 / Suwa, Nagano / Suwa, Nagano
+- 日本語: 諏訪湖の上から打ち上げる、長野県を代表する大きな花火大会。湖の上に開く「水上スターマイン」が見どころで、まわりの山に音が響きます。上諏訪駅から歩いて約10分。雨でも行われますが、荒天の場合は中止になることがあります。
+- English: Nagano's best-known big fireworks show, launched from the middle of Lake Suwa. Look for the rapid-fire shells that burst on the water, while the sound echoes off the surrounding mountains. About 10 minutes' walk from Kami-Suwa Station. Held in rain, but may be cancelled in severe weather.
+- Español: El gran espectáculo de fuegos más conocido de Nagano, lanzado desde el propio lago Suwa. Destacan las ráfagas que estallan sobre el agua, mientras el sonido resuena en las montañas. A unos 10 minutos a pie de la estación de Kami-Suwa. Se celebra aunque llueva, pero puede cancelarse con muy mal tiempo.
+- 公式サイト: https://suwako-hanabi.com/kojyou/
+- リンク: nagano/suwa-taisha
+
 ### お盆 / Obon / Obon
 - 日付: 8月13日〜16日ごろ（地域により7月） / around 13–16 August (July in some areas) / del 13 al 16 de agosto aprox. (julio en algunas zonas)
 - 種類: 行事
@@ -595,6 +605,16 @@ title_es: Calendario de costumbres anuales y festivales
 - English: One of Kantō's largest shows: about 30,000 shells in two hours, with leading pyrotechnicians from across Japan competing. There is no station nearby, so check access on the official site. Cancelled in bad weather.
 - Español: Uno de los mayores espectáculos de Kantō: unos 30.000 fuegos en dos horas, con destacados pirotécnicos de todo Japón. No hay estación cerca: consulte el acceso en el sitio oficial. Se cancela con mal tiempo.
 - 公式サイト: https://www.sakai-hanabi.com/
+
+### 諏訪湖の新作花火（全国新作花火チャレンジカップ） / Lake Suwa New Fireworks Challenge Cup / Copa de nuevos fuegos artificiales del lago Suwa
+- 日付: 9月の土曜日に予選、10月に決勝（2026年は9月5日・12日・19日・26日、決勝は10月31日） / heats on Saturdays in September, final in October (2026: 5, 12, 19 and 26 September; final 31 October) / eliminatorias los sábados de septiembre y final en octubre (2026: 5, 12, 19 y 26 de septiembre; final, 31 de octubre)
+- 種類: 祭り
+- 場所: 長野県諏訪市 / Suwa, Nagano / Suwa, Nagano
+- 日本語: 全国の花火師が、新しく考えた花火の色や形を競う大会です。8月15日の大会とは別の催しで、秋の諏訪湖で楽しめます。
+- English: Pyrotechnicians from across Japan compete with newly designed colours and shapes. This is a separate event from the 15 August festival, held over Lake Suwa in autumn.
+- Español: Pirotécnicos de todo Japón compiten con fuegos de colores y formas nuevos. Es un evento distinto del festival del 15 de agosto y se celebra en otoño sobre el lago Suwa.
+- 公式サイト: https://suwako-hanabi.com/shinsaku/
+- リンク: nagano/suwa-taisha
 
 ### お月見（十五夜） / Tsukimi (moon viewing) / Tsukimi (contemplar la luna)
 - 日付: 9月中旬〜10月上旬ごろ（旧暦8月15日） / mid-September to early October (15th day of the 8th lunar month) / de mediados de septiembre a principios de octubre (día 15 del 8.º mes lunar)
@@ -826,3 +846,13 @@ title_es: Calendario de costumbres anuales y festivales
 - Español: Fuegos breves sobre el paisaje nocturno del puerto de Yokohama, lanzados desde el muelle Shinkō u Ōsanbashi según el día, y gratis desde los alrededores del puerto. Para enero-marzo de 2027 hay previstas unas diez noches, como el 30 de enero y el 6 de febrero. Consulte las fechas en el sitio oficial.
 - 公式サイト: https://www.yokohama-nightflowers.com/
 - リンク: yokohama/osanbashi, yokohama/yokohama-red-brick-warehouse
+
+### 諏訪湖サマーナイト花火 / Lake Suwa Summer Night Fireworks / Fuegos de las noches de verano del lago Suwa
+- 日付: 7月下旬〜8月下旬の毎晩、夜8時30分から約10分（2026年は7月24日〜8月23日、8月15日を除く） / every night from late July to late August, about 10 minutes from 8:30 p.m. (24 July–23 August in 2026, except 15 August) / todas las noches de finales de julio a finales de agosto, unos 10 minutos desde las 20:30 (del 24 de julio al 23 de agosto en 2026, salvo el 15 de agosto)
+- 種類: 祭り
+- 場所: 長野県諏訪市 / Suwa, Nagano / Suwa, Nagano
+- 日本語: 夏の間、諏訪湖でほぼ毎晩上がる短い花火です。湖のほとりの上諏訪温泉に泊まって、夕食のあとに楽しめます。8月15日の大きな大会に行けない人にもおすすめです。
+- English: Short fireworks over Lake Suwa almost every summer night. Stay at the lakeside Kami-Suwa hot springs and enjoy them after dinner; a good choice if you cannot make the big 15 August show.
+- Español: Fuegos breves sobre el lago Suwa casi todas las noches de verano. Puede alojarse en las termas de Kami-Suwa, a orillas del lago, y verlos después de cenar; buena opción si no puede ir al gran festival del 15 de agosto.
+- 公式サイト: https://suwako-hanabi.com/smmr/
+- リンク: nagano/suwa-taisha
