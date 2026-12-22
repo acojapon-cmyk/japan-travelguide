@@ -1,5 +1,5 @@
 ---
-title_ja: 全国のスキー場
+title_ja: 日本のスキー場
 title_en: Ski Resorts of Japan
 title_es: Estaciones de esquí de Japón
 ---

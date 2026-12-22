@@ -1,5 +1,5 @@
 ---
-title_ja: 全国のスキー場
+title_ja: 日本のスキー場
 title_en: Ski Resorts of Japan
 title_es: Estaciones de esquí de Japón
 ---
@@ -17,7 +17,7 @@ title_es: Estaciones de esquí de Japón
   - English: 説明
   - Español: 説明
   - 公式サイト: URL（省略可。複数はカンマ区切り）
-  - リンク: 観光スポット（例 nagano/hakuba。そのスポットのページに「全国のスキー場」ボタンが付きます。省略可）
+  - リンク: 観光スポット（例 nagano/hakuba。そのスポットのページに「日本のスキー場」ボタンが付きます。省略可）
   - 周辺: 周辺の観光地。何行でも書けます。書き方は2つ:
       周辺: nagano/matsumoto-castle | 日本語の一言 / 英語 / スペイン語 （このサイトの観光スポットへリンク。温泉ページは onsen/kusatsu-onsen）
       周辺: 名前 / 英語名 / スペイン語名 | 日本語の一言 / 英語 / スペイン語 （リンクなし）

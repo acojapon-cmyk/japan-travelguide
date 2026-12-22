@@ -650,7 +650,7 @@ const seasonalAreas = data => {
   data.items.forEach((c, i) => { c.id = `s${i + 1}`; });
   return areas;
 };
-const sakura = readSeasonal(path.join(ROOT, 'content/sakura/sakura.md'), { tags: SAKURA_TAGS, what: '桜の名所', def: { ja: '全国の桜の名所', en: 'Cherry Blossom Spots of Japan', es: 'Los mejores lugares para ver cerezos en Japón' } });
+const sakura = readSeasonal(path.join(ROOT, 'content/sakura/sakura.md'), { tags: SAKURA_TAGS, what: '桜の名所', def: { ja: '日本の桜の名所', en: 'Cherry Blossom Spots of Japan', es: 'Los mejores lugares para ver cerezos en Japón' } });
 const sakuraAreas = seasonalAreas(sakura);
 const sakuraLinked = new Set((sakura?.items || []).flatMap(x => x.links));
 
@@ -771,7 +771,7 @@ function readSki(file) {
     }
   });
   for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
-  return { title: { ja: meta.title_ja || '全国のスキー場', en: meta.title_en || 'Ski Resorts of Japan', es: meta.title_es || 'Estaciones de esquí de Japón' }, items };
+  return { title: { ja: meta.title_ja || '日本のスキー場', en: meta.title_en || 'Ski Resorts of Japan', es: meta.title_es || 'Estaciones de esquí de Japón' }, items };
 }
 const ski = readSki(path.join(ROOT, 'content/ski/ski.md'));
 const skiLinked = new Set((ski?.items || []).flatMap(x => x.links));
