@@ -344,3 +344,17 @@ table.trtl th.y .wa{white-space:normal}
 .foldnm > span, .foldnm small { display: block; }
 .foldnm small { font-size: .78rem; font-weight: 400; opacity: .9; }
 .foldbtns small { font-size: .72rem; color: #555; opacity: 1; }
+
+/* 宮崎駿・映画史のページ: 作品ごとの折りたたみ */
+.wfold > summary { display: flex; align-items: center; gap: 10px; margin: -12px -10px; padding: 12px 10px; cursor: pointer; list-style: none; }
+.wfold > summary::-webkit-details-marker { display: none; }
+.wfold > summary::after { content: "▼"; flex: none; margin-left: auto; color: var(--c); font-size: .8rem; }
+.wfold[open] > summary::after { content: "▲"; }
+.wfold[open] > summary { margin-bottom: 0; }
+.wfold > summary h3 { flex: 1; min-width: 0; margin: 0; display: grid; grid-template-columns: auto 1fr; column-gap: .6em; align-items: start; }
+.wfold > summary h3 > span[lang] { grid-column: 2; }
+.ev.aw .wfold > summary h3 .yr { grid-row: 1; margin: 0; min-width: 2.9em; text-align: center; }
+.wfold > summary:focus-visible { outline: 2px solid #222; outline-offset: -2px; border-radius: 6px; }
+.eradesc { margin: 10px 0 4px; border-left-color: var(--c); }
+.eradesc > summary { color: var(--c); text-transform: none; }
+.eradesc > summary small { color: var(--sub); font-size: .95em; letter-spacing: 0; }
