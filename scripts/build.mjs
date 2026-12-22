@@ -699,6 +699,70 @@ if (castles) {
   castles.items.forEach(c => { c.id = 'c' + (castles.items.indexOf(c) + 1); });
 }
 
+// ---------- 全国のスキー場 ----------
+// content/ski/ski.md（書き方はファイル先頭の説明を参照）。地域は「県」から自動（data/site.json の foodAreas）
+const SKI_TAGS = [
+  { k: 'large', ja: '大規模', en: 'Large resort', es: 'Estación grande', color: '#1565c0' },
+  { k: 'powder', ja: 'パウダー', en: 'Powder snow', es: 'Nieve polvo', color: '#0277bd' },
+  { k: 'juhyo', ja: '樹氷', en: 'Snow monsters', es: 'Árboles de hielo', color: '#5e35b1' },
+  { k: 'onsen', ja: '温泉', en: 'Hot springs', es: 'Aguas termales', color: '#c62828' },
+  { k: 'family', ja: '初心者・家族', en: 'Beginners & families', es: 'Principiantes y familias', color: '#2e7d32' },
+  { k: 'expert', ja: '上級者', en: 'Advanced', es: 'Expertos', color: '#424242' },
+  { k: 'train', ja: '駅から近い', en: 'Near a station', es: 'Cerca de la estación', color: '#00796b' },
+  { k: 'spring', ja: '春スキー', en: 'Spring skiing', es: 'Esquí de primavera', color: '#ad1457' },
+  { k: 'olympic', ja: '五輪', en: 'Olympic venue', es: 'Sede olímpica', color: '#8d6e00' },
+];
+function readSki(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+  const items = []; let it = null;
+  // コメントは行数を変えずに消す（エラーの行番号を合わせるため）
+  const text = raw.replace(/<!--[\s\S]*?-->/g, c => c.replace(/[^\n]/g, ''));
+  const skip = m ? raw.slice(0, raw.length - m[2].length).split('\n').length - 1 : 0;
+  text.split('\n').forEach((line, n) => {
+    if (n < skip) return;
+    let x;
+    const where = `${rel(file)} ${n + 1}行目`;
+    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], near: [], urls: [], line: n + 1 }; items.push(it); }
+    else if (/^##\s/.test(line)) errors.push(`${where}: スキー場は「### 名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
+    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
+      if (!it) { errors.push(`${where}: 「### スキー場の名前」より前に項目があります。`); return; }
+      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+      const list = () => v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      if (lk) it.desc[lk] = v;
+      else if (k === '県') { it.pref = v; it.prefs = prefIds(file, v); }
+      else if (k === '場所') it.place = tri(v);
+      else if (k === '標高') it.elev = v;
+      else if (k === 'コース') it.runs = v;
+      else if (k === 'アクセス') it.access = tri(v);
+      else if (k === '特徴') it.tags = list().map(s => { const t = SKI_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 特徴「${s}」は使えません（${SKI_TAGS.map(t => t.ja).join(', ')}）。`); return t?.k; }).filter(Boolean);
+      else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = list();
+      else if (k === '周辺') {
+        const i = v.search(/[|｜]/), head = (i < 0 ? v : v.slice(0, i)).trim();
+        const isKey = /^[a-z0-9-]+\/[a-z0-9-]+$/.test(head);
+        it.near.push({ key: isKey ? head : null, name: isKey ? null : tri(head), desc: i < 0 ? null : tri(v.slice(i + 1).trim()), where });
+      }
+      else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/標高/コース/特徴/アクセス/日本語/English/Español/公式サイト/リンク/周辺）。`);
+    }
+  });
+  for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
+  return { title: { ja: meta.title_ja || '全国のスキー場', en: meta.title_en || 'Ski Resorts of Japan', es: meta.title_es || 'Estaciones de esquí de Japón' }, items };
+}
+const ski = readSki(path.join(ROOT, 'content/ski/ski.md'));
+const skiLinked = new Set((ski?.items || []).flatMap(x => x.links));
+const skiAreas = ski ? (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: [] })) : [];
+if (ski) {
+  for (const c of ski.items) { const a = skiAreas.find(a => a.prefs.includes((c.prefs || [])[0])); c.area = a?.key; if (a) a.items.push(c); }
+  for (const a of skiAreas) a.items.sort((p, q) => (Number(p.prefs[0]) || 99) - (Number(q.prefs[0]) || 99));
+  ski.items.forEach((c, i) => { c.id = 'k' + (i + 1); });
+}
+
 // ---------- 日本のアニメ史 ----------
 // content/anime/history.md を読み込む（書き方はファイル先頭の説明を参照）
 function readAnime(file, def) {
@@ -927,6 +991,7 @@ const themeLis = up => `${timeline ? `<li><a href="${up}history/"><img src="${up
 ${sakeAreas.some(a => a.items.length) ? `<li><a href="${up}sake/"><img src="${up}assets/maps/sake.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/sake/_intro.md')?.title || SAKE_TITLE)}</span><span class="cnt">${sakeAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>` : ''}
 ${sakura && sakura.items.length ? `<li><a href="${up}sakura/"><img src="${up}assets/maps/sakura.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(sakura.title)}</span><span class="cnt">${sakura.items.length}</span></a></li>` : ''}
 ${castles && castles.items.length ? `<li><a href="${up}castles/"><img src="${up}assets/maps/castles.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/castles/_intro.md')?.title || castles.title)}</span><span class="cnt">${castles.items.length}</span></a></li>` : ''}
+${ski && ski.items.length ? `<li><a href="${up}ski/"><img src="${up}assets/maps/ski.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(ski.title)}</span><span class="cnt">${ski.items.length}</span></a></li>` : ''}
 <li><a href="${up}islands/"><img src="${up}assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
 ${calendar ? `<li><a href="${up}calendar/"><img src="${up}assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${religion ? `<li><a href="${up}religion/"><img src="${up}assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
@@ -1000,6 +1065,8 @@ ${areaHtml}
     t: [c.name.ja, c.name.en, c.name.es, c.pref, c.city?.ja || '', c.city?.en || '', '桜 さくら 花見 cherry blossom sakura hanami cerezos', ...Object.values(c.desc)].map(plain).join(' ') });
   if (castles) for (const c of castles.items) index.push({ u: `castles/#${c.id}`, n: c.name, k: 0, r: { ja: `城・${c.pref}`, en: 'Castle', es: 'Castillo' },
     t: [c.name.ja, c.name.en, c.name.es, c.alias?.ja || '', c.alias?.en || '', c.pref, '城 castle castillo', ...Object.values(c.desc)].map(plain).join(' ') });
+  if (ski) for (const c of ski.items) index.push({ u: `ski/#${c.id}`, n: c.name, k: 0, r: { ja: `スキー場・${c.pref}`, en: 'Ski resort', es: 'Estación de esquí' },
+    t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', 'スキー場 スノーボード ski snowboard esquí', ...Object.values(c.desc)].map(plain).join(' ') });
   write('assets/search-index.json', JSON.stringify(index));
 }
 
@@ -1022,6 +1089,7 @@ ${areaHtml}
   for (const a of sakeAreas) for (const f of a.items) add(sakeT, `sake/${a.key}/${f.slug}/`, f.name, [a.ja, a.en], f.topics);
   if (sakura) for (const c of sakura.items) add(sakura.title, `sakura/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, SAKURA_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
   if (castles) { const ct = readIntro('content/castles/_intro.md')?.title || castles.title; for (const c of castles.items) add(ct, `castles/#${c.id}`, c.name, c.alias, c.pref, c.desc); }
+  if (ski) for (const c of ski.items) add(ski.title, `ski/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, SKI_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(n => [n.name, n.desc, n.key?.startsWith('onsen/') ? onsen.find(o => `onsen/${o.slug}` === n.key)?.name : allSpots.find(s => `${s.region.key}/${s.slug}` === n.key)?.name]));
   for (const s of allSpots.filter(isIsland)) add(TT.islands, `spots/${s.region.key}/${s.slug}/`, s.name, s.region.name, s.meta.keywords, s.topics);
   if (calendar) for (const mo of calendar.months) for (const e of mo.events) add(calendar.title, `calendar/#${e._id}`, e.name, mo.name, e.place, e.date, e.desc);
   if (timeline) timeline.eras.forEach((e, i) => {
@@ -1099,6 +1167,7 @@ for (const r of regions) {
 <h1>${t3(s.name)}</h1>
 <p class="region">${t3(r.name)}</p>${recBadge(s)}${kidsBadge(s.kids)}</div>
 ${officialLinks(s)}
+${skiLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" href="${up}ski/">⛷ ${t3(ski.title)} →</a></p>` : ''}
 ${shrineLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn shr" href="${up}shrines/">⛩ ${t3(shrines.title)} →</a></p>` : ''}
 ${sakuraLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn skr" href="${up}sakura/">🌸 ${t3(sakura.title)} →</a></p>` : ''}
 ${topicSection(T.sights, s.topics.sights)}
@@ -1260,6 +1329,55 @@ if (castles && castles.items.length) {
   }).join('')}</div></section>`).join('');
   write('castles/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/castles.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+${nav}
+${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${secs}
+${FILM_FILTER_JS}` }));
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+}
+
+// 全国のスキー場ページ（content/ski/ski.md）
+if (ski && ski.items.length) {
+  write('assets/maps/ski.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#dff1fb"/><path d="M4 58 L26 16 L38 38 L44 28 L60 58z" fill="#5b8fb0"/><path d="M26 16 L18 31 L23 29 L27 33 L31 28 L35 32z M44 28 L39 37 L43 36 L46 39 L50 38z" fill="#fff"/><path d="M4 58 Q30 44 60 54 V58z" fill="#fff"/><path d="M14 54 L50 47 M18 58 L54 51" stroke="#d23c2f" stroke-width="2.5" stroke-linecap="round"/></svg>');
+  const intro = readIntro('content/ski/_intro.md');
+  const title = ski.title;
+  const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const onsenBy = Object.fromEntries(onsen.map(o => [`onsen/${o.slug}`, o]));
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
+  const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
+  const row = (l, v) => `<dt>${t3(l)}</dt><dd>${v}</dd>`;
+  const areas = skiAreas.filter(a => a.items.length);
+  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
+  const cnt = k => ski.items.filter(c => c.area === k || c.tags.includes(k)).length;
+  const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', ski.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
+<p class="cfh" style="margin-top:10px">${t3({ ja: '特徴で絞り込む', en: 'Filter by feature', es: 'Filtrar por característica' })}</p><div class="regnav">${SKI_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当するスキー場はありません', en: 'No matching ski resorts', es: 'No hay estaciones' })}</p></div>`;
+  const nearHtml = c => {
+    const lis = c.near.map(n => {
+      const t = n.key ? (n.key.startsWith('onsen/') ? onsenBy[n.key] : spotBy[n.key]) : null;
+      if (n.key && !t) { errors.push(`${n.where}（${c.name.ja}）: 周辺「${n.key}」のページが見つかりません。`); return ''; }
+      const nm = t ? `<a href="../${n.key.startsWith('onsen/') ? '' : 'spots/'}${n.key}/">${t3(t.name)}</a>` : `<b>${t3(n.name)}</b>`;
+      return `<li>${nm}${n.desc ? `<div class="nd">${para(n.desc)}</div>` : ''}</li>`;
+    }).join('');
+    return lis ? `<div class="near"><h4>${t3({ ja: '周辺観光', en: 'Nearby sights', es: 'Qué ver cerca' })}</h4><ul>${lis}</ul></div>` : '';
+  };
+  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
+<div class="events">${a.items.map(c => {
+    c.links.forEach(k => { if (!spotBy[k]) errors.push(`content/ski/ski.md（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); });
+    const hk = c.pref === '北海道', rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '';
+    const pl = c.place || { ja: '', en: '', es: '' };
+    const dl = [
+      row({ ja: '場所', en: 'Location', es: 'Ubicación' }, t3({ ja: c.pref + (hk ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県') + ' ' + pl.ja, en: [pl.en, rm].filter(Boolean).join(', '), es: [pl.es, rm].filter(Boolean).join(', ') })),
+      c.elev ? row({ ja: '標高', en: 'Elevation', es: 'Altitud' }, esc(c.elev.replace(/^〜/, '山頂 Top · Cima '))) : '',
+      c.runs ? row({ ja: 'コース数', en: 'Runs', es: 'Pistas' }, esc(c.runs)) : '',
+      c.access ? row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, t3(c.access)) : ''].join('');
+    const own = c.links.filter(k => spotBy[k] && !c.near.some(n => n.key === k)).map(k => `<a href="../spots/${k}/">${esc(spotBy[k].name.ja)}</a>`);
+    // 公式サイトが2つ以上のスキー場は、どちらのサイトか分かるようにドメイン名を付ける
+    const off = c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })}${c.urls.length > 1 ? ` <small>(${esc(new URL(u).hostname.replace(/^www\./, ''))})</small>` : ''} ↗</a>`).join('');
+    return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${SKI_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${off ? `<p class="offsite">${off}</p>` : ''}${nearHtml(c)}${own.length ? `<p class="evlinks">→ ${own.join(' / ')}</p>` : ''}</article>`;
+  }).join('')}</div></section>`).join('');
+  write('ski/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/ski.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
 ${secs}
