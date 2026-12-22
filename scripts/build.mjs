@@ -388,7 +388,7 @@ function readCalendar(file) {
     if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { mon = { name: tri(x[1]), events: [] }; months.push(mon); ev = null; }
     else if ((x = line.match(/^###\s+(.+?)\s*$/))) {
       if (!mon) { errors.push(`${rel(file)} ${n + 1}行目: 「## 月」より前に「###」があります。`); return; }
-      ev = { name: tri(x[1]), desc: {}, links: [] }; mon.events.push(ev);
+      ev = { name: tri(x[1]), desc: {}, links: [], urls: [] }; mon.events.push(ev);
     } else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/)) && ev) {
       const k = x[1].trim(), v = x[2].trim();
       if (/^(日付|Date|Fecha)$/i.test(k)) ev.date = tri(v);
@@ -396,7 +396,8 @@ function readCalendar(file) {
       else if (/^(種類|Type|Tipo)$/i.test(k)) ev.type = v;
       else if (k === '日本語') ev.desc.ja = v; else if (/^English$/i.test(k)) ev.desc.en = v; else if (/^Español$/i.test(k)) ev.desc.es = v;
       else if (/^(リンク|Link|Enlace)$/i.test(k)) ev.links = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
-      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」は使えません（日付/種類/場所/日本語/English/Español/リンク）。`);
+      else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { ev.urls = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean); ev.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(file)} ${n + 1}行目: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
+      else errors.push(`${rel(file)} ${n + 1}行目: 「${k}」は使えません（日付/種類/場所/日本語/English/Español/公式サイト/リンク）。`);
     }
   });
   return { title: { ja: meta.title_ja || '年中行事とお祭りカレンダー', en: meta.title_en || 'Calendar of Annual Events & Festivals', es: meta.title_es || 'Calendario de costumbres anuales y festivales' }, months };
@@ -1199,7 +1200,9 @@ function spotItem(s, up) {
 // スポットの公式サイト: front matter に「公式サイト: https://…」（複数はカンマ区切り）
 const OFFICIAL_T = { ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' };
 function officialLinks(s) {
-  const urls = String(s.meta['公式サイト'] || s.meta.website || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean);
+  return officialButtons(String(s.meta['公式サイト'] || s.meta.website || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean));
+}
+function officialButtons(urls) {
   if (!urls.length) return '';
   return `<p class="offsite" style="--c:#2e7d32">${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3(OFFICIAL_T)}${urls.length > 1 ? ` <small>(${esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, ''))})</small>` : ''} ↗</a>`).join('')}</p>`;
 }
@@ -1873,12 +1876,13 @@ if (calendar) {
 <div class="events">${mo.events.map(e => {
     const ty = TYPE[e.type];
     const links = e.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`content/calendar/events.md: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
-    return `<article class="ev cal${ty ? ' t-' + ty.key : ''}" id="${e._id}" data-r="${areaOf(e)}"><details class="wfold"><summary><div><h3>${ty ? `<em class="tag" title="${esc(ty.en + ' / ' + ty.es)}">${esc(ty.ja)}</em>` : ''}${nameWithPlace(e)}</h3>${e.date ? `<p class="date">${t3(e.date)}</p>` : ''}</div></summary><div class="evd">${LANGS.filter(l => e.desc[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(e.desc[l])}</p>`).join('')}</div>${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</details></article>`;
+    return `<article class="ev cal${ty ? ' t-' + ty.key : ''}" id="${e._id}" data-r="${areaOf(e)}"><details class="wfold"><summary><div><h3>${ty ? `<em class="tag" title="${esc(ty.en + ' / ' + ty.es)}">${esc(ty.ja)}</em>` : ''}${nameWithPlace(e)}</h3>${e.date ? `<p class="date">${t3(e.date)}</p>` : ''}</div></summary><div class="evd">${LANGS.filter(l => e.desc[l]).map(l => `<p class="l-${l}" lang="${l}">${esc(e.desc[l])}</p>`).join('')}</div>${officialButtons(e.urls)}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</details></article>`;
   }).join('')}</div></section>`).join('');
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
   write('calendar/index.html', layout({ depth: 1, title: `${calendar.title.ja} | ${calendar.title.en} | ${calendar.title.es}`, desc: calendar.title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(calendar.title)}</h1>
 <p class="small legend"><em class="tag t-gyoji">${esc(TYPE['行事'].ja)}</em> ${t3({ ja: '全国の年中行事・祝日', en: 'Nationwide customs & holidays', es: 'Costumbres y festivos nacionales' })}　<em class="tag t-matsuri">${esc(TYPE['祭り'].ja)}</em> ${t3({ ja: '各地のお祭り・花火大会', en: 'Local festivals & fireworks', es: 'Festivales locales y fuegos artificiales' })}</p>
+<p class="small">${t3({ ja: '花火大会やお祭りは、天候などで中止・延期になったり、日程が変わったりすることがあります。出かける前に公式サイトで確認してください。', en: 'Fireworks and festivals may be cancelled, postponed or rescheduled. Check the official site before you go.', es: 'Los fuegos y festivales pueden cancelarse, aplazarse o cambiar de fecha. Consulte el sitio oficial antes de ir.' })}</p>
 ${regionNav}
 <nav class="eranav">${nav}</nav>
 ${foldButtons()}
