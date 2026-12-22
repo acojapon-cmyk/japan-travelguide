@@ -21,6 +21,7 @@ title_es: Estaciones de esquí de Japón
   - 周辺: 周辺の観光地。何行でも書けます。書き方は2つ:
       周辺: nagano/matsumoto-castle | 日本語の一言 / 英語 / スペイン語 （このサイトの観光スポットへリンク。温泉ページは onsen/kusatsu-onsen）
       周辺: 名前 / 英語名 / スペイン語名 | 日本語の一言 / 英語 / スペイン語 （リンクなし）
+  - 同じ周辺観光は、ページで最初に出るスキー場にだけ書きます（くり返さない）。
 ・地域の中は都道府県の順（北から南）に自動で並びます。同じ県の中は書いた順です。
 ・料金や営業日は毎年変わるので書かず、公式サイトで見てもらいます。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
@@ -53,9 +54,7 @@ title_es: Estaciones de esquí de Japón
 - Español: Una de las mayores estaciones de Hokkaido, con 37 pistas en tres montañas: West, East e Isola. Es famosa por el esquí entre árboles, y sus hoteles y zonas de juego cubiertas la hacen ideal para familias.
 - 公式サイト: https://rusutsu.com/
 - 周辺: hokkaido/lake-toya | 冬も凍らない湖と湖畔の温泉街 / A lake that never freezes, with a hot spring town on its shore / Lago que no se congela, con un pueblo termal en la orilla
-- 周辺: onsen/lake-toya-onsen | 湖を見ながら入れる温泉 / Hot spring baths with lake views / Baños termales con vistas al lago
 - 周辺: hokkaido/mount-usu-showa-shinzan | 火山の活動を間近に見られる山 / See volcanic activity up close / Actividad volcánica vista de cerca
-- 周辺: hokkaido/niseko | 羊蹄山の眺めと、町に点在する温泉 / Views of Mount Yōtei and hot springs around town / Vistas del monte Yōtei y aguas termales en la zona
 
 ### キロロスノーワールド / Kiroro Snow World / Kiroro Snow World
 - 県: 北海道
@@ -68,9 +67,6 @@ title_es: Estaciones de esquí de Japón
 - English: Set where snow clouds from the Sea of Japan hit the mountains, Kiroro is known as one of Hokkaido's snowiest resorts. The season is long, and it combines well with a visit to Otaru.
 - Español: Situada donde las nubes del mar del Japón chocan con las montañas, es una de las estaciones con más nieve de Hokkaido. La temporada es larga y se combina bien con una visita a Otaru.
 - 公式サイト: https://www.kiroro.co.jp/
-- 周辺: hokkaido/otaru | 運河と石造倉庫、寿司、ガラス細工の港町。冬は「小樽雪あかりの路」も / Port town of canals, stone warehouses, sushi and glass; candle-lit snow festival in winter / Puerto de canales, almacenes de piedra, sushi y vidrio; festival de velas en la nieve en invierno
-- 周辺: hokkaido/yoichi | ウイスキーと果樹園、海の幸の町 / Town of whisky, orchards and seafood / Pueblo de whisky, huertos y marisco
-- 周辺: hokkaido/nikka-yoichi-distillery | 石炭直火蒸溜で知られるウイスキー蒸溜所 / Whisky distillery known for coal-fired pot stills / Destilería de whisky con alambiques calentados con carbón
 
 ### サッポロテイネ / Sapporo Teine / Sapporo Teine
 - 県: 北海道
@@ -86,7 +82,6 @@ title_es: Estaciones de esquí de Japón
 - 周辺: hokkaido/sapporo | 時計台、大通公園、味噌ラーメンやスープカレー / Clock Tower, Ōdōri Park, miso ramen and soup curry / Torre del Reloj, parque Ōdōri, ramen de miso y curry en sopa
 - 周辺: hokkaido/sapporo-snow-festival | 毎年2月上旬、大雪像が並ぶ冬の祭り / Giant snow sculptures in early February / Enormes esculturas de nieve a principios de febrero
 - 周辺: hokkaido/shiroi-koibito-park | お菓子作りを見学できるテーマパーク / Theme park where you can watch sweets being made / Parque temático donde se ve cómo se hacen los dulces
-- 周辺: hokkaido/otaru | 運河と石造倉庫、寿司、ガラス細工の港町。冬は「小樽雪あかりの路」も / Port town of canals, stone warehouses, sushi and glass; candle-lit snow festival in winter / Puerto de canales, almacenes de piedra, sushi y vidrio; festival de velas en la nieve en invierno
 
 ### 札幌国際スキー場 / Sapporo Kokusai Ski Resort / Estación Sapporo Kokusai
 - 県: 北海道
@@ -100,9 +95,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Está en el término de Sapporo pero en plena montaña, con buena nieve y una temporada larga. Muchas pistas son anchas, en los meses fríos hay árboles de hielo cerca de la cima, y Jōzankei Onsen queda de camino a la vuelta.
 - 公式サイト: https://www.sapporo-kokusai.jp/
 - 周辺: onsen/jozankei-onsen | 「札幌の奥座敷」と呼ばれる渓谷の温泉街 / Hot spring town in a valley near Sapporo / Pueblo termal en un valle cerca de Sapporo
-- 周辺: hokkaido/sapporo | 時計台、大通公園、味噌ラーメンやスープカレー / Clock Tower, Ōdōri Park, miso ramen and soup curry / Torre del Reloj, parque Ōdōri, ramen de miso y curry en sopa
-- 周辺: hokkaido/sapporo-snow-festival | 毎年2月上旬、大雪像が並ぶ冬の祭り / Giant snow sculptures in early February / Enormes esculturas de nieve a principios de febrero
-- 周辺: hokkaido/otaru | 運河と石造倉庫、寿司、ガラス細工の港町。冬は「小樽雪あかりの路」も / Port town of canals, stone warehouses, sushi and glass; candle-lit snow festival in winter / Puerto de canales, almacenes de piedra, sushi y vidrio; festival de velas en la nieve en invierno
 
 ### 富良野スキー場 / Furano Ski Resort / Estación de Furano
 - 県: 北海道
@@ -130,7 +122,6 @@ title_es: Estaciones de esquí de Japón
 - English: Twenty-nine runs on two mountains. A terrace for viewing frosted trees, an Ice Village and an indoor pool mean non-skiers can enjoy it too.
 - Español: Veintinueve pistas en dos montañas. Con una terraza para ver los árboles escarchados, una aldea de hielo y una piscina cubierta, también la disfrutan quienes no esquían.
 - 公式サイト: https://www.snowtomamu.jp/winter/
-- 周辺: hokkaido/furano-and-biei | 冬は一面の雪原。ワインやチーズの工房、美瑛の雪景色 / Wide snowfields in winter, wine and cheese makers, snowy Biei / Campos nevados, talleres de vino y queso, y el paisaje nevado de Biei
 - 周辺: hokkaido/obihiro-tokachi-food | 豚丼とスイーツ、屋台村 / Pork rice bowls, sweets and a food-stall village / Tazón de arroz con cerdo, dulces y puestos de comida
 - 周辺: onsen/tokachigawa-onsen | 植物由来の「モール温泉」 / Plant-based "moor" hot spring / Aguas termales "moor" de origen vegetal
 
@@ -145,8 +136,6 @@ title_es: Estaciones de esquí de Japón
 - English: In the often sunny Tokachi region. With many wide groomed runs and fewer crowds, it suits those who like to ski at an easy pace.
 - Español: En la soleada región de Tokachi. Con muchas pistas anchas y bien pisadas y menos gente, es ideal para esquiar con calma.
 - 公式サイト: https://sahoro-resort.com/
-- 周辺: hokkaido/obihiro-tokachi-food | 豚丼とスイーツ、屋台村 / Pork rice bowls, sweets and a food-stall village / Tazón de arroz con cerdo, dulces y puestos de comida
-- 周辺: onsen/tokachigawa-onsen | 植物由来の「モール温泉」 / Plant-based "moor" hot spring / Aguas termales "moor" de origen vegetal
 - 周辺: hokkaido/banei-tokachi | 大きな馬がそりを引く世界で唯一の競馬 / The world's only draft-horse sled racing / Las únicas carreras del mundo de caballos de tiro con trineo
 
 ### カムイスキーリンクス / Kamui Ski Links / Kamui Ski Links
@@ -159,9 +148,6 @@ title_es: Estaciones de esquí de Japón
 - English: A local favourite close to Asahikawa city. It has 26 runs, from groomed slopes to popular powder and tree areas.
 - Español: Una estación querida por los habitantes de Asahikawa, cerca de la ciudad. Tiene 26 pistas, desde las pisadas hasta zonas de nieve polvo y entre árboles.
 - 公式サイト: https://www.kamui-skilinks.com/
-- 周辺: hokkaido/asahikawa | 醤油ラーメンの街。大雪山の玄関口 / City of soy-sauce ramen, gateway to the Daisetsuzan mountains / Ciudad del ramen de soja, puerta a las montañas Daisetsuzan
-- 周辺: hokkaido/asahiyama-zoo | 冬はペンギンの散歩が人気の動物園 / Zoo famous for its winter penguin walk / Zoológico famoso por el paseo de los pingüinos en invierno
-- 周辺: hokkaido/furano-and-biei | 冬は一面の雪原。ワインやチーズの工房、美瑛の雪景色 / Wide snowfields in winter, wine and cheese makers, snowy Biei / Campos nevados, talleres de vino y queso, y el paisaje nevado de Biei
 
 ### 大雪山旭岳ロープウェイスキーコース / Asahidake Ropeway ski courses / Pistas del teleférico de Asahidake
 - 県: 北海道
@@ -173,9 +159,6 @@ title_es: Estaciones de esquí de Japón
 - English: A ropeway climbs partway up Asahidake, Hokkaido's highest mountain. There are few groomed runs: this is natural mountain terrain with fast-changing weather, for experienced skiers. Go with a guide on a first visit.
 - Español: Un teleférico sube a media ladera del Asahidake, la montaña más alta de Hokkaido. Hay pocas pistas pisadas: es terreno natural con tiempo muy cambiante, para esquiadores expertos. La primera vez, vaya con guía.
 - 公式サイト: https://asahidake.hokkaido.jp/ja/
-- 周辺: hokkaido/asahikawa | 醤油ラーメンの街。大雪山の玄関口 / City of soy-sauce ramen, gateway to the Daisetsuzan mountains / Ciudad del ramen de soja, puerta a las montañas Daisetsuzan
-- 周辺: hokkaido/asahiyama-zoo | 冬はペンギンの散歩が人気の動物園 / Zoo famous for its winter penguin walk / Zoológico famoso por el paseo de los pingüinos en invierno
-- 周辺: hokkaido/furano-and-biei | 冬は一面の雪原。ワインやチーズの工房、美瑛の雪景色 / Wide snowfields in winter, wine and cheese makers, snowy Biei / Campos nevados, talleres de vino y queso, y el paisaje nevado de Biei
 
 ### 青森スプリング・スキーリゾート / Aomori Spring Ski Resort / Aomori Spring Ski Resort
 - 県: 青森
@@ -234,8 +217,6 @@ title_es: Estaciones de esquí de Japón
 - English: A resort with fine views of Mount Iwate that hosted the 1993 Alpine World Ski Championships. It has a large ropeway, and the hotel at the base has hot springs.
 - Español: Con bellas vistas del monte Iwate, acogió el Campeonato Mundial de Esquí Alpino de 1993. Tiene un gran teleférico y el hotel de la base cuenta con aguas termales.
 - 公式サイト: https://www.princehotels.co.jp/ski/shizukuishi/winter/coursemap/
-- 周辺: iwate/koiwai-farm | 岩手山を望む歴史ある農場 / Historic farm with views of Mount Iwate / Granja histórica con vistas al monte Iwate
-- 周辺: iwate/morioka | わんこそば・冷麺・じゃじゃ麺の街 / City of wanko soba, cold noodles and jajamen / Ciudad del wanko soba, los fideos fríos y el jajamen
 - 周辺: akita/lake-tazawa | 日本一深い湖。湖畔に金色のたつこ像 / Japan's deepest lake, with the golden Tatsuko statue / El lago más profundo de Japón, con la estatua dorada de Tatsuko
 
 ### 夏油高原スキー場 / Getō Kōgen Ski Resort / Estación Getō Kōgen
@@ -251,7 +232,6 @@ title_es: Estaciones de esquí de Japón
 - 公式サイト: https://www.getokogen.com/
 - 周辺: iwate/hanamaki-miyazawa-kenji | 宮沢賢治のふるさとと花巻温泉郷 / Writer Miyazawa Kenji's hometown and hot springs / Tierra del escritor Miyazawa Kenji y sus termas
 - 周辺: iwate/hiraizumi-and-chuson-ji | 金色堂で知られる世界遺産の寺 / World Heritage temple with a golden hall / Templo Patrimonio Mundial con un pabellón dorado
-- 周辺: iwate/morioka | わんこそば・冷麺・じゃじゃ麺の街 / City of wanko soba, cold noodles and jajamen / Ciudad del wanko soba, los fideos fríos y el jajamen
 
 ### みやぎ蔵王えぼしリゾート / Miyagi Zaō Eboshi Resort / Miyagi Zaō Eboshi Resort
 - 県: 宮城
@@ -279,7 +259,6 @@ title_es: Estaciones de esquí de Japón
 - English: Akita's leading ski area, where you ski looking down on Japan's deepest lake. It has hosted international mogul events, and pairs well with Nyūtō Onsen and Kakunodate.
 - Español: La principal estación de Akita, donde se esquía con vistas al lago más profundo de Japón. Ha acogido pruebas internacionales de baches y se combina bien con Nyūtō Onsen y Kakunodate.
 - 公式サイト: https://www.tazawako-ski.com/
-- 周辺: akita/lake-tazawa | 日本一深い湖。湖畔に金色のたつこ像 / Japan's deepest lake, with the golden Tatsuko statue / El lago más profundo de Japón, con la estatua dorada de Tatsuko
 - 周辺: onsen/nyuto-onsenkyo | 雪見の露天風呂が人気の山の秘湯 / Rustic mountain baths, loved for snow views / Termas rústicas de montaña, famosas por el baño con nieve
 - 周辺: akita/kakunodate | 武家屋敷が並ぶ「みちのくの小京都」 / Samurai houses in the "little Kyoto" of the north / Casas samurái en la "pequeña Kioto" del norte
 
@@ -293,8 +272,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Uno de los tres grandes lugares de árboles de hielo, junto con Zaō y Hakkōda. Subiendo en telecabina, incluso quien no esquía puede acercarse a pie. Es una estación pequeña y tranquila.
 - 公式サイト: https://www.aniski.jp/
 - 周辺: akita/odate-places-linked-to-hachiko | 秋田犬に会える、忠犬ハチ公のふるさと / Hachikō's hometown, where you can meet Akita dogs / Tierra de Hachikō, donde se pueden ver perros akita
-- 周辺: akita/kakunodate | 武家屋敷が並ぶ「みちのくの小京都」 / Samurai houses in the "little Kyoto" of the north / Casas samurái en la "pequeña Kioto" del norte
-- 周辺: akita/lake-tazawa | 日本一深い湖。湖畔に金色のたつこ像 / Japan's deepest lake, with the golden Tatsuko statue / El lago más profundo de Japón, con la estatua dorada de Tatsuko
 
 ### 蔵王温泉スキー場 / Zaō Onsen Ski Resort / Estación Zaō Onsen
 - 県: 山形
@@ -325,7 +302,6 @@ title_es: Estaciones de esquí de Japón
 - 公式サイト: https://www.tengendai.jp/
 - 周辺: 白布温泉 / Shirabu Onsen / Shirabu Onsen | ロープウェイ乗り場近くの古い温泉地 / Old hot spring near the ropeway station / Antigua zona termal junto al teleférico
 - 周辺: yamagata/yonezawa | 上杉家の城下町。米沢牛が名物 / Uesugi clan's castle town, known for Yonezawa beef / Ciudad del clan Uesugi, famosa por la ternera de Yonezawa
-- 周辺: yamagata/yamadera | 約1,000段の石段を登る山の寺。冬は足元に注意 / Mountain temple up about 1,000 steps; slippery in winter / Templo de montaña con unos 1.000 escalones; resbaladizo en invierno
 
 ### 月山スキー場 / Gassan Ski Resort / Estación de Gassan
 - 県: 山形
@@ -337,8 +313,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Una rara estación de primavera y verano: hay tanta nieve que no puede abrir en invierno, y se esquía de abril a julio aproximadamente. En 2026 abrió el 10 de abril. El verde nuevo de los hayedos junto a la nieve es un atractivo especial.
 - 公式サイト: https://gassankk.co.jp/
 - 周辺: yamagata/dewa-sanzan | 月山・羽黒山・湯殿山の三つの霊山。羽黒山の五重塔が有名 / Three sacred mountains, with the famous pagoda on Mount Haguro / Tres montañas sagradas, con la famosa pagoda del monte Haguro
-- 周辺: yamagata/yamadera | 約1,000段の石段を登る山の寺。冬は足元に注意 / Mountain temple up about 1,000 steps; slippery in winter / Templo de montaña con unos 1.000 escalones; resbaladizo en invierno
-- 周辺: yamagata/ginzan-onsen | 雪とガス灯の夜景が美しい温泉街 / Hot spring street lovely in snow and gaslight / Calle termal preciosa con nieve y luz de gas
 
 ### 星野リゾート ネコマ マウンテン / Hoshino Resorts Nekoma Mountain / Hoshino Resorts Nekoma Mountain
 - 県: 福島
@@ -367,9 +341,7 @@ title_es: Estaciones de esquí de Japón
 - English: High in Urabandai, where light snow stays late. Many runs are long and gentle, good for beginners, and a hotel with hot springs is next door.
 - Español: En lo alto de Urabandai, donde la nieve ligera dura mucho. Muchas pistas son largas y suaves, buenas para principiantes, y al lado hay un hotel con aguas termales.
 - 公式サイト: https://grandecoresort.co.jp/
-- 周辺: fukushima/urabandai-goshikinuma | 色とりどりの沼。冬は桧原湖の氷上ワカサギ釣りも / Colourful ponds; ice fishing on Lake Hibara in winter / Lagunas de colores; pesca en el hielo en el lago Hibara en invierno
 - 周辺: fukushima/kitakata | 蔵の町並みと喜多方ラーメン / Old storehouses and Kitakata ramen / Antiguos almacenes y ramen de Kitakata
-- 周辺: fukushima/lake-inawashiro-and-mount-bandai | 冬は白鳥が飛来する湖 / Lake visited by swans in winter / Lago que visitan los cisnes en invierno
 
 ### 絶景・猪苗代スキー場 / Inawashiro Ski Resort / Estación de Inawashiro
 - 県: 福島
@@ -380,9 +352,7 @@ title_es: Estaciones de esquí de Japón
 - English: On the south slope of Mount Bandai, with views that make you feel you are skiing down into Lake Inawashiro. A long-established ski area for all levels.
 - Español: En la ladera sur del monte Bandai, con vistas que dan la sensación de bajar esquiando hacia el lago Inawashiro. Una estación con historia para todos los niveles.
 - 公式サイト: https://www.inawashiro-ski.com/
-- 周辺: fukushima/lake-inawashiro-and-mount-bandai | 冬は白鳥が飛来する湖 / Lake visited by swans in winter / Lago que visitan los cisnes en invierno
 - 周辺: fukushima/noguchi-hideyo-memorial-museum | 千円札の肖像にもなった医学者の生家と資料館 / Birthplace and museum of the doctor once on the ¥1,000 note / Casa natal y museo del médico que apareció en el billete de 1.000 yenes
-- 周辺: fukushima/aizu-wakamatsu-and-tsuruga-castle | 赤瓦の鶴ヶ城と城下町 / Castle with red roof tiles and its samurai town / Castillo de tejas rojas y su ciudad samurái
 
 ### ハンターマウンテン塩原 / Hunter Mountain Shiobara / Hunter Mountain Shiobara
 - 県: 栃木
@@ -426,7 +396,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Una estación tranquila y alta, con buena nieve, donde alojarse en las aguas sulfurosas blancas de Manza Onsen. Algunos días funcionan pocos remontes: consulte siempre los días de apertura en la web oficial.
 - 公式サイト: https://www.princehotels.co.jp/ski/manza/winter/
 - 周辺: 万座温泉 / Manza Onsen / Manza Onsen | 標高約1,800mの白い硫黄泉。宿から雪見風呂 / Milky sulfur baths at about 1,800 m, with snow views / Baños sulfurosos blancos a unos 1.800 m, con vistas a la nieve
-- 周辺: gunma/kusatsu-onsen | 湯畑と湯もみで知られる名湯 / Famous spa with its Yubatake hot-water field / Célebre balneario con su campo de agua caliente Yubatake
 - 周辺: nagano/karuizawa | 駅前のアウトレット、旧軽井沢の教会やカフェ / Outlet mall by the station, churches and cafés in the old town / Outlet junto a la estación, iglesias y cafés del casco antiguo
 
 ### 丸沼高原スキー場 / Marunuma Kōgen Ski Resort / Estación Marunuma Kōgen
@@ -441,7 +410,6 @@ title_es: Estaciones de esquí de Japón
 - Español: El teleférico del monte Nikkō-Shirane sube a 2.000 m para un descenso de unos 4 km. La nieve artificial ayuda a que la temporada sea larga.
 - 公式サイト: https://www.marunuma.jp/winter/
 - 周辺: 老神温泉 / Oigami Onsen / Oigami Onsen | 片品川沿いの静かな温泉。スキー帰りに寄りやすい / Quiet riverside hot spring, an easy stop after skiing / Termas tranquilas junto al río, buena parada tras esquiar
-- 周辺: tochigi/nikko-toshogu-and-the-shrines-and-temples-of-nikko | 徳川家康をまつる世界遺産の社寺 / World Heritage shrines honouring Tokugawa Ieyasu / Santuarios Patrimonio Mundial dedicados a Tokugawa Ieyasu
 - 周辺: gunma/tanigawadake-and-minakami | 温泉街と谷川岳の雪景色 / Hot spring town and snowy Mount Tanigawa / Pueblo termal y el nevado monte Tanigawa
 
 ### 川場スキー場 / Kawaba Ski Resort / Estación de Kawaba
@@ -455,9 +423,6 @@ title_es: Estaciones de esquí de Japón
 - English: High on Mount Hotaka and popular for some of the best snow in the Kantō region. The multi-storey car park is part of the centre house, handy for drivers, and the snowboard parks are good.
 - Español: En lo alto del monte Hotaka, apreciada por tener una de las mejores nieves de Kantō. El aparcamiento cubierto está en el mismo edificio de servicios, y tiene buenos parques de snowboard.
 - 公式サイト: https://www.kawaba.co.jp/snow/
-- 周辺: 老神温泉 / Oigami Onsen / Oigami Onsen | 片品川沿いの静かな温泉。スキー帰りに寄りやすい / Quiet riverside hot spring, an easy stop after skiing / Termas tranquilas junto al río, buena parada tras esquiar
-- 周辺: gunma/tanigawadake-and-minakami | 温泉街と谷川岳の雪景色 / Hot spring town and snowy Mount Tanigawa / Pueblo termal y el nevado monte Tanigawa
-- 周辺: onsen/ikaho-onsen | 365段の石段街 / Hot spring town built on 365 stone steps / Pueblo termal con 365 escalones de piedra
 
 ### ホワイトワールド尾瀬岩鞍 / White World Oze Iwakura / White World Oze Iwakura
 - 県: 群馬
@@ -470,9 +435,6 @@ title_es: Estaciones de esquí de Japón
 - English: One of Gunma's largest ski areas, near the Oze marshlands. With a longest run of 3.2 km and some steep slopes, it satisfies intermediate and advanced skiers.
 - Español: Una de las mayores estaciones de Gunma, cerca de los humedales de Oze. Con un descenso de hasta 3,2 km y laderas empinadas, gusta a los niveles medio y avanzado.
 - 公式サイト: https://www.oze-iwakura.co.jp/ski/
-- 周辺: 老神温泉 / Oigami Onsen / Oigami Onsen | 片品川沿いの静かな温泉。スキー帰りに寄りやすい / Quiet riverside hot spring, an easy stop after skiing / Termas tranquilas junto al río, buena parada tras esquiar
-- 周辺: gunma/tanigawadake-and-minakami | 温泉街と谷川岳の雪景色 / Hot spring town and snowy Mount Tanigawa / Pueblo termal y el nevado monte Tanigawa
-- 周辺: onsen/ikaho-onsen | 365段の石段街 / Hot spring town built on 365 stone steps / Pueblo termal con 365 escalones de piedra
 
 ### Mt.T by 星野リゾート（旧・谷川岳天神平スキー場） / Mt.T by Hoshino Resorts (formerly Tanigawadake Tenjindaira) / Mt.T by Hoshino Resorts (antes Tanigawadake Tenjindaira)
 - 県: 群馬
@@ -485,9 +447,7 @@ title_es: Estaciones de esquí de Japón
 - English: Reached by the Tanigawadake ropeway and covered only in natural snow. Deep snow and steep slopes make it popular with advanced skiers, while others can enjoy the scenery and snow play.
 - Español: Se sube en el teleférico del Tanigawadake y solo tiene nieve natural. La nieve profunda y las laderas empinadas atraen a los expertos; los demás pueden disfrutar del paisaje y jugar en la nieve.
 - 公式サイト: https://tanigawadake-joch.com/mt-t/
-- 周辺: gunma/tanigawadake-and-minakami | 温泉街と谷川岳の雪景色 / Hot spring town and snowy Mount Tanigawa / Pueblo termal y el nevado monte Tanigawa
 - 周辺: onsen/echigo-yuzawa-onsen | 小説『雪国』の舞台の温泉街 / Hot spring town from the novel "Snow Country" / Pueblo termal de la novela "País de nieve"
-- 周辺: onsen/ikaho-onsen | 365段の石段街 / Hot spring town built on 365 stone steps / Pueblo termal con 365 escalones de piedra
 
 ### ノルンみなかみスキー場 / Norn Minakami Ski Resort / Estación Norn Minakami
 - 県: 群馬
@@ -500,8 +460,6 @@ title_es: Estaciones de esquí de Japón
 - English: Close to the Minakami exit of the Kan-Etsu Expressway and good for beginners and families. It has a snow-play area and night skiing around weekends.
 - Español: Cerca de la salida Minakami de la autopista Kan-Etsu, buena para principiantes y familias. Tiene zona de juegos en la nieve y esquí nocturno los fines de semana.
 - 公式サイト: https://www.norn.co.jp/winter/
-- 周辺: gunma/tanigawadake-and-minakami | 温泉街と谷川岳の雪景色 / Hot spring town and snowy Mount Tanigawa / Pueblo termal y el nevado monte Tanigawa
-- 周辺: onsen/ikaho-onsen | 365段の石段街 / Hot spring town built on 365 stone steps / Pueblo termal con 365 escalones de piedra
 - 周辺: gunma/takasaki-daruma | だるま発祥の寺と、高崎だるまの町 / Home of the daruma doll / La cuna del muñeco daruma
 
 ### ふじてんスノーリゾート / Fujiten Snow Resort / Fujiten Snow Resort
@@ -562,9 +520,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Dos estaciones unidas en la cima que se pueden esquiar juntas. Goryū tiene una amplia ladera en la base y esquí nocturno; Hakuba47 gusta por sus pistas largas y sus parques.
 - 公式サイト: https://www.hakubagoryu.jp/?season=winter, https://www.hakuba47.co.jp/
 - リンク: nagano/hakuba
-- 周辺: nagano/hakuba | 1998年長野五輪のジャンプ台と、北アルプスの眺め / 1998 Olympic ski jumps and views of the Northern Alps / Trampolines olímpicos de 1998 y vistas de los Alpes del Norte
-- 周辺: 白馬八方温泉 / Hakuba Happō Onsen / Hakuba Happō Onsen | 強いアルカリ性の「美肌の湯」。日帰り湯が点在 / Strongly alkaline baths, with several day-use bathhouses / Aguas muy alcalinas, con varios baños públicos
-- 周辺: nagano/daio-wasabi-farm | 湧き水で育つ広いわさび田 / Large wasabi fields fed by spring water / Grandes campos de wasabi regados por manantiales
 - 周辺: nagano/matsumoto-castle | 国宝の黒い天守 / National Treasure castle with a black keep / Castillo Tesoro Nacional de torre negra
 
 ### 白馬岩岳マウンテンリゾート / Hakuba Iwatake Mountain Resort / Hakuba Iwatake Mountain Resort
@@ -578,9 +533,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Las pistas se abren en todas direcciones desde la cima, frente a los Alpes del Norte. La terraza, los cafés y el columpio gigante son muy populares, y quien no esquía puede subir en telecabina.
 - 公式サイト: https://iwatake-mountain-resort.com/winter
 - リンク: nagano/hakuba
-- 周辺: nagano/hakuba | 1998年長野五輪のジャンプ台と、北アルプスの眺め / 1998 Olympic ski jumps and views of the Northern Alps / Trampolines olímpicos de 1998 y vistas de los Alpes del Norte
-- 周辺: 白馬八方温泉 / Hakuba Happō Onsen / Hakuba Happō Onsen | 強いアルカリ性の「美肌の湯」。日帰り湯が点在 / Strongly alkaline baths, with several day-use bathhouses / Aguas muy alcalinas, con varios baños públicos
-- 周辺: nagano/zenkoji | 約1,400年の歴史を持つ寺と門前町 / Temple with some 1,400 years of history / Templo con unos 1.400 años de historia
 
 ### 白馬つがいけマウンテンリゾート / Hakuba Tsugaike Mountain Resort / Hakuba Tsugaike Mountain Resort
 - 県: 長野
@@ -594,9 +546,7 @@ title_es: Estaciones de esquí de Japón
 - Español: Su enorme y suave ladera, Kanenonaruoka ("colina de la campana"), es ideal para estrenarse en el esquí. Más arriba hay pistas largas de nieve natural.
 - 公式サイト: https://www.tsugaike.gr.jp/
 - リンク: nagano/hakuba
-- 周辺: nagano/hakuba | 1998年長野五輪のジャンプ台と、北アルプスの眺め / 1998 Olympic ski jumps and views of the Northern Alps / Trampolines olímpicos de 1998 y vistas de los Alpes del Norte
 - 周辺: 小谷温泉・来馬温泉 / Otari's hot springs / Termas de Otari | 雪深い小谷村に点在する静かな湯 / Quiet baths around the snowy village of Otari / Baños tranquilos en el nevado pueblo de Otari
-- 周辺: 白馬八方温泉 / Hakuba Happō Onsen / Hakuba Happō Onsen | 強いアルカリ性の「美肌の湯」。日帰り湯が点在 / Strongly alkaline baths, with several day-use bathhouses / Aguas muy alcalinas, con varios baños públicos
 
 ### 白馬コルチナスキー場 / Hakuba Cortina Ski Resort / Hakuba Cortina
 - 県: 長野
@@ -608,9 +558,6 @@ title_es: Estaciones de esquí de Japón
 - Español: En el extremo norte de la zona de Hakuba, conocida por sus grandes nevadas. Muchos expertos vienen por la nieve profunda entre los árboles, y en la base hay un gran hotel con aguas termales.
 - 公式サイト: https://www.hgp.co.jp/cortina/ski/
 - リンク: nagano/hakuba
-- 周辺: 小谷温泉・来馬温泉 / Otari's hot springs / Termas de Otari | 雪深い小谷村に点在する静かな湯 / Quiet baths around the snowy village of Otari / Baños tranquilos en el nevado pueblo de Otari
-- 周辺: nagano/hakuba | 1998年長野五輪のジャンプ台と、北アルプスの眺め / 1998 Olympic ski jumps and views of the Northern Alps / Trampolines olímpicos de 1998 y vistas de los Alpes del Norte
-- 周辺: 白馬八方温泉 / Hakuba Happō Onsen / Hakuba Happō Onsen | 強いアルカリ性の「美肌の湯」。日帰り湯が点在 / Strongly alkaline baths, with several day-use bathhouses / Aguas muy alcalinas, con varios baños públicos
 
 ### 志賀高原 / Shiga Kōgen / Shiga Kōgen
 - 県: 長野
@@ -621,10 +568,8 @@ title_es: Estaciones de esquí de Japón
 - English: One of Japan's largest ski regions: 18 ski areas with about 50 lifts and gondolas. It was a venue of the 1998 Nagano Olympics. The altitude keeps the snow good, and areas such as Yokoteyama and Kumanoyu run until late spring.
 - Español: Una de las mayores zonas de esquí de Japón: 18 estaciones con unos 50 remontes. Fue sede de los Juegos de Nagano 1998. La altitud conserva bien la nieve, y zonas como Yokoteyama y Kumanoyu abren hasta avanzada la primavera.
 - 公式サイト: https://www.shigakogen-ski.or.jp/
-- 周辺: nagano/jigokudani-snow-monkeys | 温泉に入る野生のサル。雪の冬が一番の見頃 / Wild monkeys bathing in hot water, best in snowy winter / Monos salvajes que se bañan en agua caliente; lo mejor, en invierno
-- 周辺: onsen/shibu-onsen-and-jigokudani-monkey-park | 九つの外湯をめぐる石畳の温泉街 / Stone-paved town with nine public baths / Pueblo empedrado con nueve baños públicos
+- 周辺: onsen/shibu-onsen-and-jigokudani-monkey-park | 九つの外湯をめぐる石畳の温泉街と、温泉に入る野生のサル / Stone-paved town with nine public baths, and wild monkeys bathing in hot water / Pueblo empedrado con nueve baños públicos y monos salvajes que se bañan en agua caliente
 - 周辺: nagano/obuse | 葛飾北斎の美術館と栗菓子の町 / Town of Hokusai art and chestnut sweets / Pueblo del arte de Hokusai y los dulces de castaña
-- 周辺: nagano/zenkoji | 約1,400年の歴史を持つ寺と門前町 / Temple with some 1,400 years of history / Templo con unos 1.400 años de historia
 
 ### 野沢温泉スキー場 / Nozawa Onsen Ski Resort / Estación Nozawa Onsen
 - 県: 長野
@@ -638,8 +583,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Un pueblo termal tradicional y una gran estación en un mismo lugar, muy apreciado por los visitantes extranjeros. Tras esquiar sus 44 pistas, se recorren los baños públicos. Acogió el biatlón de los Juegos de Nagano 1998.
 - 公式サイト: https://nozawaski.com/
 - 周辺: onsen/nozawa-onsen | 村人が守る13の外湯。1月15日は道祖神祭り / Thirteen village-run public baths; fire festival on 15 January / Trece baños públicos vecinales; festival del fuego el 15 de enero
-- 周辺: nagano/jigokudani-snow-monkeys | 温泉に入る野生のサル。雪の冬が一番の見頃 / Wild monkeys bathing in hot water, best in snowy winter / Monos salvajes que se bañan en agua caliente; lo mejor, en invierno
-- 周辺: nagano/obuse | 葛飾北斎の美術館と栗菓子の町 / Town of Hokusai art and chestnut sweets / Pueblo del arte de Hokusai y los dulces de castaña
 
 ### 斑尾高原スキー場 / Madarao Mountain Resort / Madarao Mountain Resort
 - 県: 長野
@@ -652,8 +595,6 @@ title_es: Estaciones de esquí de Japón
 - English: Famous for tree skiing, with deep snow nicknamed "MadaPow". Many of its 52 runs are ungroomed or in the trees, and there are beginner slopes too.
 - Español: Famosa por el esquí entre árboles y su nieve profunda, apodada "MadaPow". Muchas de sus 52 pistas están sin pisar o discurren entre árboles; también hay para principiantes.
 - 公式サイト: https://www.madarao.jp/ski
-- 周辺: onsen/nozawa-onsen | 村人が守る13の外湯。1月15日は道祖神祭り / Thirteen village-run public baths; fire festival on 15 January / Trece baños públicos vecinales; festival del fuego el 15 de enero
-- 周辺: nagano/obuse | 葛飾北斎の美術館と栗菓子の町 / Town of Hokusai art and chestnut sweets / Pueblo del arte de Hokusai y los dulces de castaña
 - 周辺: 赤倉温泉 / Akakura Onsen / Akakura Onsen | 江戸時代に開かれた、スキー場のふもとの温泉街 / Hot spring town from the Edo period, right below the slopes / Pueblo termal del período Edo, al pie de las pistas
 
 ### 竜王スキーパーク / Ryūō Ski Park / Ryūō Ski Park
@@ -667,9 +608,6 @@ title_es: Estaciones de esquí de Japón
 - English: A large ropeway climbs to SORA terrace at about 1,770 m, where a sea of clouds appears on good days. The upper part has steep slopes and powder, the lower part gentle runs.
 - Español: Un gran teleférico sube a SORA terrace, a unos 1.770 m, donde los días propicios se ve un mar de nubes. Arriba hay laderas empinadas y nieve polvo; abajo, pistas suaves.
 - 公式サイト: https://www.ryuoo.com/
-- 周辺: nagano/jigokudani-snow-monkeys | 温泉に入る野生のサル。雪の冬が一番の見頃 / Wild monkeys bathing in hot water, best in snowy winter / Monos salvajes que se bañan en agua caliente; lo mejor, en invierno
-- 周辺: onsen/shibu-onsen-and-jigokudani-monkey-park | 九つの外湯をめぐる石畳の温泉街 / Stone-paved town with nine public baths / Pueblo empedrado con nueve baños públicos
-- 周辺: nagano/obuse | 葛飾北斎の美術館と栗菓子の町 / Town of Hokusai art and chestnut sweets / Pueblo del arte de Hokusai y los dulces de castaña
 
 ### 菅平高原スノーリゾート / Sugadaira Kōgen Snow Resort / Sugadaira Kōgen Snow Resort
 - 県: 長野
@@ -683,7 +621,6 @@ title_es: Estaciones de esquí de Japón
 - 公式サイト: https://sugadaira-snowresort.com/
 - 周辺: nagano/ueda-castle | 真田氏の城跡 / Castle ruins of the Sanada clan / Ruinas del castillo del clan Sanada
 - 周辺: onsen/bessho-onsen | 国宝の八角三重塔がある古い温泉地 / Old hot spring with a National Treasure octagonal pagoda / Antiguas termas con una pagoda octogonal Tesoro Nacional
-- 周辺: nagano/zenkoji | 約1,400年の歴史を持つ寺と門前町 / Temple with some 1,400 years of history / Templo con unos 1.400 años de historia
 
 ### 軽井沢プリンスホテルスキー場 / Karuizawa Prince Hotel Ski Resort / Estación Karuizawa Prince Hotel
 - 県: 長野
@@ -697,9 +634,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Muy cerca de la estación de Karuizawa, en el Hokuriku Shinkansen. Gracias a la nieve artificial abre hacia finales de octubre o principios de noviembre; es ideal para quien no conoce la nieve. Al lado hay un gran outlet.
 - 公式サイト: https://www.princehotels.co.jp/ski/karuizawa/winter/coursemap/?tab=course
 - リンク: nagano/karuizawa
-- 周辺: nagano/karuizawa | 駅前のアウトレット、旧軽井沢の教会やカフェ / Outlet mall by the station, churches and cafés in the old town / Outlet junto a la estación, iglesias y cafés del casco antiguo
-- 周辺: nagano/ueda-castle | 真田氏の城跡 / Castle ruins of the Sanada clan / Ruinas del castillo del clan Sanada
-- 周辺: gunma/kusatsu-onsen | 湯畑と湯もみで知られる名湯 / Famous spa with its Yubatake hot-water field / Célebre balneario con su campo de agua caliente Yubatake
 
 ### 戸隠スキー場 / Togakushi Ski Resort / Estación de Togakushi
 - 県: 長野
@@ -712,8 +646,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Una estación tranquila, orgullosa de su nieve seca y de las vistas a los picos de Togakushi. Tiene pistas de todos los niveles en dos montañas, Menō y Kenashi. Para comer, soba de Togakushi.
 - 公式サイト: https://www.togakusi.com/
 - 周辺: nagano/togakushi-shrine | 戸隠そばと忍者の里。冬は雪が深く、奥社への参拝は難しい / Soba noodles and ninja lore; deep snow makes the upper shrine hard to reach in winter / Fideos soba y ninjas; en invierno la nieve dificulta llegar al santuario superior
-- 周辺: nagano/zenkoji | 約1,400年の歴史を持つ寺と門前町 / Temple with some 1,400 years of history / Templo con unos 1.400 años de historia
-- 周辺: nagano/obuse | 葛飾北斎の美術館と栗菓子の町 / Town of Hokusai art and chestnut sweets / Pueblo del arte de Hokusai y los dulces de castaña
 
 ### 車山高原SKYPARKスキー場 / Kurumayama Kōgen Sky Park / Kurumayama Kōgen Sky Park
 - 県: 長野
@@ -727,8 +659,6 @@ title_es: Estaciones de esquí de Japón
 - Español: En el monte Kuruma, el punto más alto de Kirigamine. Los días claros se ven a la vez el Fuji, el Yatsugatake y los Alpes. Suele hacer sol y es buena para principiantes y familias.
 - 公式サイト: https://winter.kurumayama-skypark.com/
 - 周辺: nagano/utsukushigahara-kirigamine | 雪の霧ヶ峰高原。ビーナスラインは冬に一部通行止め / Snowy Kirigamine highland; parts of the Venus Line road close in winter / El altiplano nevado de Kirigamine; parte de la carretera Venus Line cierra en invierno
-- 周辺: nagano/suwa-taisha | 諏訪大社と諏訪湖。湖が凍ると「御神渡り」が見られることも / Suwa shrines and lake, where ice ridges sometimes form in cold winters / Santuarios y lago Suwa, donde a veces se forman crestas de hielo
-- 周辺: nagano/matsumoto-castle | 国宝の黒い天守 / National Treasure castle with a black keep / Castillo Tesoro Nacional de torre negra
 
 ### 富士見パノラマリゾート / Fujimi Panorama Resort / Fujimi Panorama Resort
 - 県: 長野
@@ -740,9 +670,6 @@ title_es: Estaciones de esquí de Japón
 - English: From the gondola's top station you see Yatsugatake and, true to its name, Mount Fuji. It is loved for its long top-to-bottom run and is close to the Suwa-Minami exit of the Chūō Expressway.
 - Español: Desde lo alto de la telecabina se ven el Yatsugatake y, como indica su nombre, el monte Fuji. Gusta por su largo descenso de arriba abajo y está cerca de la salida Suwa-Minami de la autopista Chūō.
 - 公式サイト: https://www.fujimipanorama.com/snow/
-- 周辺: nagano/suwa-taisha | 諏訪大社と諏訪湖。湖が凍ると「御神渡り」が見られることも / Suwa shrines and lake, where ice ridges sometimes form in cold winters / Santuarios y lago Suwa, donde a veces se forman crestas de hielo
-- 周辺: yamanashi/kiyosato-yatsugatake | 八ヶ岳のふもとの高原。清泉寮のソフトクリーム / Highland at the foot of Yatsugatake, known for soft-serve ice cream / Altiplano al pie del Yatsugatake, conocido por su helado
-- 周辺: nagano/utsukushigahara-kirigamine | 雪の霧ヶ峰高原。ビーナスラインは冬に一部通行止め / Snowy Kirigamine highland; parts of the Venus Line road close in winter / El altiplano nevado de Kirigamine; parte de la carretera Venus Line cierra en invierno
 
 ### Mt.乗鞍スノーリゾート / Mt. Norikura Snow Resort / Mt. Norikura Snow Resort
 - 県: 長野
@@ -756,7 +683,6 @@ title_es: Estaciones de esquí de Japón
 - Español: En la ladera del monte Norikura, entre 1.500 y 2.000 m, con buena nieve y poca gente. El descenso más largo es de 5.000 m, y cerca hay posadas con aguas termales lechosas.
 - 公式サイト: https://brnorikura.jp/
 - 周辺: nagano/norikura | 白濁した湯と、冬に凍る善五郎の滝。畳平へのバスは冬は運休 / Milky baths and the frozen Zengorō Falls; no buses to Tatamidaira in winter / Baños lechosos y la cascada helada Zengorō; en invierno no hay autobús a Tatamidaira
-- 周辺: nagano/matsumoto-castle | 国宝の黒い天守 / National Treasure castle with a black keep / Castillo Tesoro Nacional de torre negra
 - 周辺: onsen/okuhida-onsen | 露天風呂の多い五つの温泉地 / Five hot spring areas rich in open-air baths / Cinco zonas termales con muchos baños al aire libre
 
 ### GALA湯沢スキー場 / GALA Yuzawa Snow Resort / GALA Yuzawa
@@ -771,7 +697,6 @@ title_es: Estaciones de esquí de Japón
 - Español: La estación del Shinkansen da directamente al centro de esquí, a solo 71 minutos de Tokio en el tren más rápido. Se alquila equipo y ropa, así que es fácil ir y volver en el día sin equipaje. Favorita de quienes ven la nieve por primera vez.
 - 公式サイト: https://gala.co.jp/winter/
 - リンク: niigata/echigo-yuzawa-naeba
-- 周辺: onsen/echigo-yuzawa-onsen | 小説『雪国』の舞台の温泉街 / Hot spring town from the novel "Snow Country" / Pueblo termal de la novela "País de nieve"
 - 周辺: ぽんしゅ館 越後湯沢驛店 / Ponshukan (Echigo-Yuzawa Station) / Ponshukan (estación Echigo-Yuzawa) | 駅の中で新潟の日本酒を飲み比べできる / Taste sake from all over Niigata inside the station / Cata de sake de todo Niigata dentro de la estación
 - 周辺: niigata/kiyotsu-gorge-tunnel | 峡谷とアートのトンネル。冬は休業や時間短縮がある / Gorge tunnel turned into art; may close or shorten hours in winter / Túnel artístico en un desfiladero; en invierno puede cerrar o reducir horario
 
@@ -787,9 +712,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Símbolo del auge del esquí en Japón, con las pistas frente a un enorme hotel. En 1973 acogió la primera Copa del Mundo de esquí alpino en Japón. Tiene zona de juegos y esquí nocturno.
 - 公式サイト: https://www.princehotels.co.jp/ski/naeba/winter/
 - リンク: niigata/echigo-yuzawa-naeba
-- 周辺: onsen/echigo-yuzawa-onsen | 小説『雪国』の舞台の温泉街 / Hot spring town from the novel "Snow Country" / Pueblo termal de la novela "País de nieve"
-- 周辺: ぽんしゅ館 越後湯沢驛店 / Ponshukan (Echigo-Yuzawa Station) / Ponshukan (estación Echigo-Yuzawa) | 駅の中で新潟の日本酒を飲み比べできる / Taste sake from all over Niigata inside the station / Cata de sake de todo Niigata dentro de la estación
-- 周辺: niigata/kiyotsu-gorge-tunnel | 峡谷とアートのトンネル。冬は休業や時間短縮がある / Gorge tunnel turned into art; may close or shorten hours in winter / Túnel artístico en un desfiladero; en invierno puede cerrar o reducir horario
 
 ### かぐらスキー場 / Kagura Ski Resort / Estación de Kagura
 - 県: 新潟
@@ -803,9 +725,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Tres zonas unidas: Mitsumata, Kagura y Tashiro. Alta y con mucha nieve, suele abrir desde finales de noviembre hasta mayo, y gusta por ofrecer nieve polvo cerca de Tokio.
 - 公式サイト: https://www.princehotels.co.jp/ski/kagura/
 - リンク: niigata/echigo-yuzawa-naeba
-- 周辺: onsen/echigo-yuzawa-onsen | 小説『雪国』の舞台の温泉街 / Hot spring town from the novel "Snow Country" / Pueblo termal de la novela "País de nieve"
-- 周辺: ぽんしゅ館 越後湯沢驛店 / Ponshukan (Echigo-Yuzawa Station) / Ponshukan (estación Echigo-Yuzawa) | 駅の中で新潟の日本酒を飲み比べできる / Taste sake from all over Niigata inside the station / Cata de sake de todo Niigata dentro de la estación
-- 周辺: niigata/kiyotsu-gorge-tunnel | 峡谷とアートのトンネル。冬は休業や時間短縮がある / Gorge tunnel turned into art; may close or shorten hours in winter / Túnel artístico en un desfiladero; en invierno puede cerrar o reducir horario
 
 ### 石打丸山スキー場 / Ishiuchi Maruyama Ski Resort / Estación Ishiuchi Maruyama
 - 県: 新潟
@@ -818,8 +737,6 @@ title_es: Estaciones de esquí de Japón
 - English: Broad slopes above the rice country of Uonuma. The main lift mixes chairs and gondola cabins, so non-skiers can enjoy the view too. Its large night-skiing area is well known.
 - Español: Laderas amplias sobre los arrozales de Uonuma. El remonte principal alterna sillas y cabinas, así que también suben quienes no esquían. Es conocida por su gran zona de esquí nocturno.
 - 公式サイト: https://ishiuchi.or.jp/
-- 周辺: onsen/echigo-yuzawa-onsen | 小説『雪国』の舞台の温泉街 / Hot spring town from the novel "Snow Country" / Pueblo termal de la novela "País de nieve"
-- 周辺: ぽんしゅ館 越後湯沢驛店 / Ponshukan (Echigo-Yuzawa Station) / Ponshukan (estación Echigo-Yuzawa) | 駅の中で新潟の日本酒を飲み比べできる / Taste sake from all over Niigata inside the station / Cata de sake de todo Niigata dentro de la estación
 - 周辺: 雲洞庵 / Untō-an temple / Templo Untō-an | 直江兼続が学んだと伝わる禅寺。冬の拝観は要確認 / Zen temple linked to the samurai Naoe Kanetsugu; check winter hours / Templo zen ligado al samurái Naoe Kanetsugu; consulte el horario de invierno
 - 周辺: niigata/echigo-tsumari-art-field | 里山に点在するアート作品 / Art scattered across the countryside / Obras de arte repartidas por el campo
 
@@ -834,9 +751,6 @@ title_es: Estaciones de esquí de Japón
 - English: Right by the Shiozawa-Ishiuchi exit of the Kan-Etsu Expressway. It has 26 runs, a children's snow park and a large hotel with hot springs, popular with families.
 - Español: Junto a la salida Shiozawa-Ishiuchi de la autopista Kan-Etsu. Tiene 26 pistas, un parque de nieve infantil y un gran hotel con aguas termales, muy apreciado por las familias.
 - 公式サイト: https://www.maiko-resort.com/
-- 周辺: onsen/echigo-yuzawa-onsen | 小説『雪国』の舞台の温泉街 / Hot spring town from the novel "Snow Country" / Pueblo termal de la novela "País de nieve"
-- 周辺: 雲洞庵 / Untō-an temple / Templo Untō-an | 直江兼続が学んだと伝わる禅寺。冬の拝観は要確認 / Zen temple linked to the samurai Naoe Kanetsugu; check winter hours / Templo zen ligado al samurái Naoe Kanetsugu; consulte el horario de invierno
-- 周辺: niigata/echigo-tsumari-art-field | 里山に点在するアート作品 / Art scattered across the countryside / Obras de arte repartidas por el campo
 
 ### 上越国際スキー場 / Jōetsu Kokusai Ski Resort / Estación Jōetsu Kokusai
 - 県: 新潟
@@ -849,9 +763,6 @@ title_es: Estaciones de esquí de Japón
 - English: The slopes start in front of a station that opens only in winter. It is a wide resort with 22 runs in four areas, and a hotel with a clock tower at the base.
 - Español: Las pistas empiezan frente a una estación que solo abre en invierno. Es una estación amplia, con 22 pistas en cuatro zonas y un hotel con torre de reloj en la base.
 - 公式サイト: https://www.jkokusai.co.jp/ski/
-- 周辺: onsen/echigo-yuzawa-onsen | 小説『雪国』の舞台の温泉街 / Hot spring town from the novel "Snow Country" / Pueblo termal de la novela "País de nieve"
-- 周辺: 雲洞庵 / Untō-an temple / Templo Untō-an | 直江兼続が学んだと伝わる禅寺。冬の拝観は要確認 / Zen temple linked to the samurai Naoe Kanetsugu; check winter hours / Templo zen ligado al samurái Naoe Kanetsugu; consulte el horario de invierno
-- 周辺: niigata/echigo-tsumari-art-field | 里山に点在するアート作品 / Art scattered across the countryside / Obras de arte repartidas por el campo
 
 ### アライマウンテンリゾート（ロッテアライリゾート） / Arai Mountain Resort (LOTTE Arai Resort) / Arai Mountain Resort (LOTTE Arai Resort)
 - 県: 新潟
@@ -865,7 +776,6 @@ title_es: Estaciones de esquí de Japón
 - 公式サイト: https://www.lottehotel.com/arai-resort/ja/
 - 周辺: niigata/takada-castle | 雪国の城下町・上越市の公園 / Castle park in snowy Jōetsu / Parque del castillo en la nevada Jōetsu
 - 周辺: niigata/kasugayama-castle | 上杉謙信の山城跡。冬は雪が深い / Uesugi Kenshin's hilltop castle ruins; deep snow in winter / Ruinas del castillo de Uesugi Kenshin; mucha nieve en invierno
-- 周辺: 赤倉温泉 / Akakura Onsen / Akakura Onsen | 江戸時代に開かれた、スキー場のふもとの温泉街 / Hot spring town from the Edo period, right below the slopes / Pueblo termal del período Edo, al pie de las pistas
 
 ### 赤倉温泉スキー場 / Akakura Onsen Ski Resort / Estación Akakura Onsen
 - 県: 新潟
@@ -878,9 +788,6 @@ title_es: Estaciones de esquí de Japón
 - English: Spreads right above the hot spring town, within walking distance of the inns. Many runs are wide and gentle, and it links with neighbouring Akakura Kankō Resort.
 - Español: Se extiende justo encima del pueblo termal, a un paseo de las posadas. Muchas pistas son anchas y suaves, y conecta con la vecina Akakura Kankō Resort.
 - 公式サイト: https://akakura-ski.com/
-- 周辺: 赤倉温泉 / Akakura Onsen / Akakura Onsen | 江戸時代に開かれた、スキー場のふもとの温泉街 / Hot spring town from the Edo period, right below the slopes / Pueblo termal del período Edo, al pie de las pistas
-- 周辺: onsen/nozawa-onsen | 村人が守る13の外湯。1月15日は道祖神祭り / Thirteen village-run public baths; fire festival on 15 January / Trece baños públicos vecinales; festival del fuego el 15 de enero
-- 周辺: niigata/takada-castle | 雪国の城下町・上越市の公園 / Castle park in snowy Jōetsu / Parque del castillo en la nevada Jōetsu
 
 ### 赤倉観光リゾートスキー場 / Akakura Kankō Resort / Akakura Kankō Resort
 - 県: 新潟
@@ -891,9 +798,6 @@ title_es: Estaciones de esquí de Japón
 - English: A historic ski area on Mount Myōkō, with a red-roofed hotel opened in 1937 halfway up. Ride the Myōkō Kōgen Sky Cable gondola and ski with views toward Lake Nojiri.
 - Español: Una estación histórica en el monte Myōkō, con un hotel de tejado rojo abierto en 1937 a media ladera. Se sube en la telecabina Sky Cable y se esquía con vistas hacia el lago Nojiri.
 - 公式サイト: https://www.akr-ski.com/
-- 周辺: 赤倉温泉 / Akakura Onsen / Akakura Onsen | 江戸時代に開かれた、スキー場のふもとの温泉街 / Hot spring town from the Edo period, right below the slopes / Pueblo termal del período Edo, al pie de las pistas
-- 周辺: onsen/nozawa-onsen | 村人が守る13の外湯。1月15日は道祖神祭り / Thirteen village-run public baths; fire festival on 15 January / Trece baños públicos vecinales; festival del fuego el 15 de enero
-- 周辺: nagano/togakushi-shrine | 戸隠そばと忍者の里。冬は雪が深く、奥社への参拝は難しい / Soba noodles and ninja lore; deep snow makes the upper shrine hard to reach in winter / Fideos soba y ninjas; en invierno la nieve dificulta llegar al santuario superior
 
 ### 妙高杉ノ原スキー場 / Myōkō Suginohara Ski Resort / Estación Myōkō Suginohara
 - 県: 新潟
@@ -906,9 +810,6 @@ title_es: Estaciones de esquí de Japón
 - English: With 1,124 m of vertical and a longest run of 8,500 m, it offers one of the longest descents in Japan, on wide groomed slopes for those who love to cruise.
 - Español: Con 1.124 m de desnivel y un descenso máximo de 8.500 m, ofrece una de las bajadas más largas de Japón, por pistas anchas y pisadas.
 - 公式サイト: https://www.princehotels.co.jp/ski/myoko/winter/
-- 周辺: 赤倉温泉 / Akakura Onsen / Akakura Onsen | 江戸時代に開かれた、スキー場のふもとの温泉街 / Hot spring town from the Edo period, right below the slopes / Pueblo termal del período Edo, al pie de las pistas
-- 周辺: nagano/togakushi-shrine | 戸隠そばと忍者の里。冬は雪が深く、奥社への参拝は難しい / Soba noodles and ninja lore; deep snow makes the upper shrine hard to reach in winter / Fideos soba y ninjas; en invierno la nieve dificulta llegar al santuario superior
-- 周辺: niigata/takada-castle | 雪国の城下町・上越市の公園 / Castle park in snowy Jōetsu / Parque del castillo en la nevada Jōetsu
 
 ### 立山山麓スキー場（極楽坂・らいちょうバレー） / Tateyama Sanroku Ski Resort (Gokurakuzaka, Raichō Valley) / Estación Tateyama Sanroku (Gokurakuzaka, Raichō Valley)
 - 県: 富山
@@ -952,8 +853,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Dos estaciones del mismo operador al pie del sagrado monte Hakusan. Ichirino tiene posadas termales en la base y Seymour, laderas amplias. Se puede ir y volver en el día desde Kanazawa.
 - 公式サイト: https://sam-hakusan.com/
 - 周辺: ishikawa/shirayama-hime-shrine | 全国の白山神社の総本宮 / Head shrine of Japan's Hakusan shrines / Santuario principal de los santuarios Hakusan de Japón
-- 周辺: ishikawa/kanazawa | 兼六園、茶屋街、近江町市場 / Kenroku-en garden, teahouse districts and Ōmichō Market / Jardín Kenroku-en, barrios de casas de té y mercado Ōmichō
-- 周辺: gifu/shirakawa-go | 雪の合掌造り集落（世界遺産）。冬のライトアップは予約制 / Thatched farmhouses in the snow (World Heritage); winter light-ups need booking / Casas de tejado de paja en la nieve (Patrimonio Mundial); iluminación invernal con reserva
 
 ### JAM福井勝山マウンテンリゾート（旧スキージャム勝山） / JAM Fukui Katsuyama Mountain Resort (formerly Ski Jam Katsuyama) / JAM Fukui Katsuyama (antes Ski Jam Katsuyama)
 - 県: 福井
@@ -981,7 +880,6 @@ title_es: Estaciones de esquí de Japón
 - Español: Una telecabina sube a 1.550 m para bajar hasta 4.900 m. Es una de las más populares del centro de Japón, conecta con la vecina Dynaland con un forfait común y tiene buenos parques de snowboard.
 - 公式サイト: https://www.takasu.gr.jp/
 - 周辺: gifu/gujo-hachiman | 水路のある城下町。食品サンプル作りも / Castle town of waterways; try making replica food / Ciudad de canales; taller de comida de imitación
-- 周辺: gifu/shirakawa-go | 雪の合掌造り集落（世界遺産）。冬のライトアップは予約制 / Thatched farmhouses in the snow (World Heritage); winter light-ups need booking / Casas de tejado de paja en la nieve (Patrimonio Mundial); iluminación invernal con reserva
 - 周辺: gifu/nagara-tourist-train | 長良川沿いを走る観光列車 / Sightseeing train along the Nagara River / Tren turístico a lo largo del río Nagara
 
 ### ダイナランド / Dynaland / Dynaland
@@ -994,9 +892,6 @@ title_es: Estaciones de esquí de Japón
 - English: Eighteen runs, the longest 3,200 m. In high season it often stays open late into the night. Linked with neighbouring Takasu Snow Park.
 - Español: Dieciocho pistas, la más larga de 3.200 m. En temporada alta suele abrir hasta muy tarde por la noche. Conecta con la vecina Takasu Snow Park.
 - 公式サイト: https://www.dynaland.co.jp/
-- 周辺: gifu/gujo-hachiman | 水路のある城下町。食品サンプル作りも / Castle town of waterways; try making replica food / Ciudad de canales; taller de comida de imitación
-- 周辺: gifu/shirakawa-go | 雪の合掌造り集落（世界遺産）。冬のライトアップは予約制 / Thatched farmhouses in the snow (World Heritage); winter light-ups need booking / Casas de tejado de paja en la nieve (Patrimonio Mundial); iluminación invernal con reserva
-- 周辺: gifu/nagara-tourist-train | 長良川沿いを走る観光列車 / Sightseeing train along the Nagara River / Tren turístico a lo largo del río Nagara
 
 ### 鷲ヶ岳スキー場 / Washigatake Ski Resort / Estación de Washigatake
 - 県: 岐阜
@@ -1009,9 +904,6 @@ title_es: Estaciones de esquí de Japón
 - English: Snowmaking usually lets it open in November, among the earliest in central Japan. It links with neighbouring Whitepia Takasu for 26 runs on a shared pass.
 - Español: Gracias a la nieve artificial suele abrir en noviembre, de las primeras del centro de Japón. Conecta con la vecina Whitepia Takasu: 26 pistas con un forfait común.
 - 公式サイト: http://ski.washigatake.jp/
-- 周辺: gifu/gujo-hachiman | 水路のある城下町。食品サンプル作りも / Castle town of waterways; try making replica food / Ciudad de canales; taller de comida de imitación
-- 周辺: gifu/shirakawa-go | 雪の合掌造り集落（世界遺産）。冬のライトアップは予約制 / Thatched farmhouses in the snow (World Heritage); winter light-ups need booking / Casas de tejado de paja en la nieve (Patrimonio Mundial); iluminación invernal con reserva
-- 周辺: gifu/nagara-tourist-train | 長良川沿いを走る観光列車 / Sightseeing train along the Nagara River / Tren turístico a lo largo del río Nagara
 
 ### めいほうスキー場 / Meihō Ski Resort / Estación de Meihō
 - 県: 岐阜
@@ -1024,8 +916,6 @@ title_es: Estaciones de esquí de Japón
 - English: One of the largest ski areas in western Japan, reaching 1,600 m. A long run drops from the top, with Mount Ontake and the Northern Alps visible on clear days. It is a drive from the castle town of Gujō Hachiman.
 - Español: Una de las mayores estaciones del oeste de Japón, con cima a 1.600 m. Una larga pista baja desde lo alto, y los días claros se ven el monte Ontake y los Alpes del Norte. Se llega en coche desde Gujō Hachiman.
 - 公式サイト: https://www.meihoski.co.jp/
-- 周辺: gifu/gujo-hachiman | 水路のある城下町。食品サンプル作りも / Castle town of waterways; try making replica food / Ciudad de canales; taller de comida de imitación
-- 周辺: gifu/nagara-tourist-train | 長良川沿いを走る観光列車 / Sightseeing train along the Nagara River / Tren turístico a lo largo del río Nagara
 - 周辺: gifu/takayama | 古い町並みと朝市、飛騨牛 / Old streets, morning markets and Hida beef / Calles antiguas, mercados matutinos y ternera de Hida
 
 ### 飛騨ほおのき平スキー場 / Hida Hōnokidaira Ski Resort / Estación Hida Hōnokidaira
@@ -1039,9 +929,6 @@ title_es: Estaciones de esquí de Japón
 - English: Between Takayama and Hirayu Onsen, with views of the Northern Alps. Slopes are mostly gentle, and it is easy to combine with Takayama's old town and the Okuhida hot springs.
 - Español: Entre Takayama y Hirayu Onsen, con vistas a los Alpes del Norte. Las laderas son en su mayoría suaves y se combina fácilmente con el casco antiguo de Takayama y las termas de Okuhida.
 - 公式サイト: http://hounoki-daira.com
-- 周辺: gifu/takayama | 古い町並みと朝市、飛騨牛 / Old streets, morning markets and Hida beef / Calles antiguas, mercados matutinos y ternera de Hida
-- 周辺: onsen/okuhida-onsen | 露天風呂の多い五つの温泉地 / Five hot spring areas rich in open-air baths / Cinco zonas termales con muchos baños al aire libre
-- 周辺: gifu/okuhida-onsen-shinhotaka-ropeway | 北アルプスを望むロープウェイ / Ropeway with views of the Northern Alps / Teleférico con vistas a los Alpes del Norte
 
 ### スノーパーク イエティ / Snow Park Yeti / Snow Park Yeti
 - 県: 静岡
@@ -1096,8 +983,6 @@ title_es: Estaciones de esquí de Japón
 - English: A laid-back ski area reached by gondola, overlooking northern Lake Biwa. The slopes are mostly gentle and good for children's snow play.
 - Español: Una estación tranquila a la que se sube en telecabina, con vistas al norte del lago Biwa. Las laderas son en su mayoría suaves, buenas para que jueguen los niños.
 - 公式サイト: https://www.hakodateyama.com/
-- 周辺: shiga/lake-biwa | 日本一大きな湖 / Japan's largest lake / El lago más grande de Japón
-- 周辺: shiga/shirahige-shrine | 琵琶湖に立つ赤い鳥居 / Red torii gate standing in Lake Biwa / Torii rojo en el lago Biwa
 
 ### グランスノー奥伊吹 / Gran Snow Okuibuki / Gran Snow Okuibuki
 - 県: 滋賀
@@ -1112,7 +997,6 @@ title_es: Estaciones de esquí de Japón
 - 公式サイト: https://www.okuibuki.co.jp/
 - 周辺: shiga/nagahama-kurokabe-square | ガラスの店が並ぶ黒壁スクエア。冬は盆梅展 / Glass shops in old black-walled houses; bonsai plum show in winter / Tiendas de vidrio en casas de muros negros; bonsáis de ciruelo en invierno
 - 周辺: shiga/hikone-castle | 国宝の天守とひこにゃん / National Treasure castle and its mascot Hikonyan / Castillo Tesoro Nacional y su mascota Hikonyan
-- 周辺: shiga/lake-biwa | 日本一大きな湖 / Japan's largest lake / El lago más grande de Japón
 
 ### 六甲山スノーパーク / Rokkōsan Snow Park / Rokkōsan Snow Park
 - 県: 兵庫
@@ -1181,7 +1065,6 @@ title_es: Estaciones de esquí de Japón
 - English: A ski area with high slopes near the Shimane–Hiroshima border, with a snow park about 1,000 m long. It was closed for a time and its size has changed, so check the official site for what is open now.
 - Español: Una estación con laderas altas cerca del límite entre Shimane e Hiroshima, con un parque de nieve de unos 1.000 m. Estuvo cerrada un tiempo y ha cambiado de tamaño: consulte en la web oficial qué está abierto.
 - 公式サイト: https://www.mizuhohighland.com/
-- 周辺: shimane/iwami-ginzan-silver-mine | 世界遺産の銀山跡と大森の町並み / World Heritage silver mine and old town / Mina de plata Patrimonio Mundial y su pueblo antiguo
 - 周辺: hiroshima/hiroshima-peace-memorial-park-and-atomic-bomb-dome | 平和を祈る公園と世界遺産の原爆ドーム / Peace park and the World Heritage Atomic Bomb Dome / Parque de la Paz y Cúpula de la Bomba, Patrimonio Mundial
 
 ### 恐羅漢スノーパーク / Osorakan Snow Park / Osorakan Snow Park
@@ -1196,7 +1079,6 @@ title_es: Estaciones de esquí de Japón
 - Español: En el monte Osorakan, el más alto de la prefectura de Hiroshima, con bastante nieve natural para el oeste de Japón. Algunas laderas son empinadas y gustan a los expertos.
 - 公式サイト: https://osorakan.co.jp/
 - 周辺: 三段峡 / Sandan-kyō Gorge / Desfiladero Sandan-kyō | 国の特別名勝の渓谷。冬は雪と凍結で歩けない区間がある / Nationally designated scenic gorge; parts are impassable in snow / Desfiladero protegido; en invierno hay tramos intransitables
-- 周辺: hiroshima/hiroshima-peace-memorial-park-and-atomic-bomb-dome | 平和を祈る公園と世界遺産の原爆ドーム / Peace park and the World Heritage Atomic Bomb Dome / Parque de la Paz y Cúpula de la Bomba, Patrimonio Mundial
 - 周辺: hiroshima/miyajima-and-itsukushima-shrine | 海に立つ大鳥居の世界遺産。冬はカキが旬 / World Heritage torii in the sea; oysters are in season in winter / Torii en el mar, Patrimonio Mundial; en invierno es temporada de ostras
 
 ### めがひらスキー場 / Megahira Ski Resort / Estación de Megahira
@@ -1209,9 +1091,6 @@ title_es: Estaciones de esquí de Japón
 - English: Close to the Yoshiwa exit of the Chūgoku Expressway, an easy day trip from Hiroshima City. It has snowmaking and a run of about 2,300 m. In winter 2026–27 the adjoining hot spring and lodge are closed.
 - Español: Cerca de la salida Yoshiwa de la autopista Chūgoku, a una excursión de un día desde Hiroshima. Tiene nieve artificial y una pista de unos 2.300 m. En el invierno de 2026-27 el balneario y el alojamiento contiguos están cerrados.
 - 公式サイト: https://megahira.co.jp/
-- 周辺: hiroshima/miyajima-and-itsukushima-shrine | 海に立つ大鳥居の世界遺産。冬はカキが旬 / World Heritage torii in the sea; oysters are in season in winter / Torii en el mar, Patrimonio Mundial; en invierno es temporada de ostras
-- 周辺: hiroshima/hiroshima-peace-memorial-park-and-atomic-bomb-dome | 平和を祈る公園と世界遺産の原爆ドーム / Peace park and the World Heritage Atomic Bomb Dome / Parque de la Paz y Cúpula de la Bomba, Patrimonio Mundial
-- 周辺: 三段峡 / Sandan-kyō Gorge / Desfiladero Sandan-kyō | 国の特別名勝の渓谷。冬は雪と凍結で歩けない区間がある / Nationally designated scenic gorge; parts are impassable in snow / Desfiladero protegido; en invierno hay tramos intransitables
 
 ### 久万スキーランド / Kuma Ski Land / Kuma Ski Land
 - 県: 愛媛
@@ -1241,7 +1120,6 @@ title_es: Estaciones de esquí de Japón
 - 公式サイト: https://www.ishizuchi.com/ski/
 - 周辺: 石鎚神社 中宮成就社 / Ishizuchi Shrine Jōju-sha / Santuario Ishizuchi Jōju-sha | 西日本最高峰・石鎚山をまつる、スキー場近くの社 / Shrine near the slopes, dedicated to western Japan's highest peak / Santuario junto a las pistas, dedicado al pico más alto del oeste de Japón
 - 周辺: 西条の「うちぬき」 / Uchinuki springs of Saijō / Manantiales Uchinuki de Saijō | 町のあちこちにわく石鎚山系の名水 / Natural spring water flowing all over the city / Agua de manantial que brota por toda la ciudad
-- 周辺: ehime/dogo-onsen | 日本最古といわれる温泉の一つ / One of Japan's oldest hot springs / Una de las termas más antiguas de Japón
 
 ### くじゅうスキー場 / Kujū Ski Resort / Estación de Kujū
 - 県: 大分
