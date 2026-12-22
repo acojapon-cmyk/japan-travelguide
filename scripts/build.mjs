@@ -494,7 +494,7 @@ function readBuildings(file) {
     if (n < skip) return;
     let x;
     const where = `${rel(file)} ${n + 1}行目`;
-    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], near: [], urls: [], line: n + 1 }; items.push(it); }
+    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], urls: [], line: n + 1 }; items.push(it); }
     else if (/^##\s/.test(line)) errors.push(`${where}: 建物は「### 名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
     else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
       if (!it) { errors.push(`${where}: 「### 建物の名前」より前に項目があります。`); return; }
@@ -508,13 +508,8 @@ function readBuildings(file) {
       else if (k === '見学') it.visit = tri(v);
       else if (k === '分類') it.tags = list().map(s => { const t = BUILDING_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 分類「${s}」は使えません（${BUILDING_TAGS.map(t => t.ja).join(', ')}）。`); return t?.k; }).filter(Boolean);
       else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = list();
-      else if (k === '周辺') {
-        const i = v.search(/[|｜]/), head = (i < 0 ? v : v.slice(0, i)).trim();
-        const isKey = /^[a-z0-9-]+\/[a-z0-9-]+$/.test(head);
-        it.near.push({ key: isKey ? head : null, name: isKey ? null : tri(head), desc: i < 0 ? null : tri(v.slice(i + 1).trim()), where });
-      }
       else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
-      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/設計/完成/分類/見学/日本語/English/Español/公式サイト/リンク/周辺）。`);
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/設計/完成/分類/見学/日本語/English/Español/公式サイト/リンク）。`);
     }
   });
   for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
@@ -1166,7 +1161,7 @@ ${areaHtml}
     g.items.forEach((it, j) => add(religion.title, `religion/#g${i + 1}-${j + 1}`, it.name, it.f, it.desc)); });
   if (bwords) bwords.groups.forEach((g, i) => g.items.forEach((it, j) => add(bwords.title, `religion/words/#g${i + 1}-${j + 1}`, it.name, it.yomi, it.src, it.f)));
   if (shrines) for (const it of shrines.items) add(shrines.title, `shrines/#${it._id}`, it.name, it.area, it.deity, it.desc, it.prefs.map(id => map.prefs[id]?.ja));
-  if (buildings) for (const c of buildings.items) add(buildings.title, `buildings/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.architect, c.year, BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, '建築 建造物 architecture', c.near.map(n => [n.name, n.desc, n.key?.startsWith('onsen/') ? onsen.find(o => `onsen/${o.slug}` === n.key)?.name : allSpots.find(s => `${s.region.key}/${s.slug}` === n.key)?.name]));
+  if (buildings) for (const c of buildings.items) add(buildings.title, `buildings/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.architect, c.year, BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, '建築 建造物 architecture');
   for (const [a, dir] of [[anime, 'anime/'], [miyazaki, 'anime/miyazaki/'], [pilgrimage, 'anime/pilgrimage/'], [film, 'film/']]) if (a)
     for (const e of a.eras) for (const w of e.works) add(a.title, `${dir}#${w._id}`, w.name, w.year, w.type, w.studio, w.director, w.cast, w.place, w.abroad, w.awards, w.desc);
   write('assets/themes-index.json', JSON.stringify(idx));
@@ -1631,7 +1626,6 @@ if (buildings && buildings.items.length) {
   const intro = readIntro('content/buildings/_intro.md');
   const title = buildings.title;
   const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
-  const onsenBy = Object.fromEntries(onsen.map(o => [`onsen/${o.slug}`, o]));
   const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
   const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
   // 英語とスペイン語が同じとき（人名・年など）は1回だけ出す
@@ -1641,20 +1635,6 @@ if (buildings && buildings.items.length) {
   const cnt = k => buildings.items.filter(c => c.area === k || c.tags.includes(k)).length;
   const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', buildings.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
 <p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${BUILDING_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する建物はありません', en: 'No matching buildings', es: 'No hay edificios' })}</p></div>`;
-  // 同じ周辺観光は、ページの並び順で最初の建物にだけ出す（ユーザー要望: くり返さない）
-  const seen = new Set();
-  const nearHtml = c => {
-    const lis = c.near.map(n => {
-      const t = n.key ? (onsenBy[n.key] || spotBy[n.key]) : null;
-      if (n.key && !t) { errors.push(`${n.where}（${c.name.ja}）: 周辺「${n.key}」のページが見つかりません。`); return ''; }
-      const nm = t ? t.name : n.name, ids = [n.key, nm.ja].filter(Boolean);
-      if (ids.some(k => seen.has(k))) return '';
-      ids.forEach(k => seen.add(k));
-      const h = t ? `<a href="../${n.key.startsWith('onsen/') ? '' : 'spots/'}${n.key}/">${t3(nm)}</a>` : `<b>${t3(nm)}</b>`;
-      return `<li>${h}${n.desc ? `<div class="nd">${para(n.desc)}</div>` : ''}</li>`;
-    }).join('');
-    return lis ? `<div class="near"><h4>${t3({ ja: '周辺観光', en: 'Nearby sights', es: 'Qué ver cerca' })}</h4><ul>${lis}</ul></div>` : '';
-  };
   const place = c => {
     const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', pl = c.place || { ja: '', en: '', es: '' };
     const full = c.pref + (c.pref === '北海道' ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県');
@@ -1663,7 +1643,7 @@ if (buildings && buildings.items.length) {
   const card = c => {
     const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
     const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '設計・建築', en: 'Architect', es: 'Arquitecto' }, c.architect) + row({ ja: '完成', en: 'Completed', es: 'Construcción' }, c.year) + row({ ja: '見学', en: 'Visiting', es: 'Visita' }, c.visit);
-    return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}${nearHtml(c)}</article>`;
+    return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
   };
   const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
 <div class="events">${a.items.map(card).join('')}</div></section>`).join('');
