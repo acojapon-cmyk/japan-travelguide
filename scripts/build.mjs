@@ -530,6 +530,65 @@ if (buildings) {
   buildings.items.forEach((c, i) => { c.id = 'b' + (i + 1); });
 }
 
+// ---------- 日本の庭園 ----------
+// content/gardens/gardens.md（書き方はファイル先頭の説明を参照）。地域は「県」から自動（data/site.json の foodAreas）
+const GARDEN_TAGS = [
+  { k: 'pond', ja: '池をめぐる庭', en: 'Pond gardens', es: 'Con estanque', color: '#1565c0' },
+  { k: 'dry', ja: '枯山水', en: 'Dry gardens', es: 'Jardines secos', color: '#616161' },
+  { k: 'daimyo', ja: '大名庭園', en: 'Daimyō gardens', es: 'De daimyō', color: '#6d4c41' },
+  { k: 'moss', ja: '苔の庭', en: 'Moss gardens', es: 'De musgo', color: '#558b2f' },
+  { k: 'borrowed', ja: '借景', en: 'Borrowed scenery', es: 'Paisaje prestado', color: '#00695c' },
+  { k: 'newer', ja: '明治以降の庭', en: 'Meiji era & later', es: 'Desde la era Meiji', color: '#a23b2a' },
+  { k: 'special', ja: '特別名勝', en: 'Special Places of Scenic Beauty', es: 'Lugar Especial de Belleza Escénica', color: '#8d6e00' },
+  { k: 'heritage', ja: '世界遺産', en: 'World Heritage', es: 'Patrimonio Mundial', color: '#2e7d32' },
+];
+function readGardens(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+  const items = []; let it = null;
+  // コメントは行数を変えずに消す（エラーの行番号を合わせるため）
+  const text = raw.replace(/<!--[\s\S]*?-->/g, c => c.replace(/[^\n]/g, ''));
+  const skip = m ? raw.slice(0, raw.length - m[2].length).split('\n').length - 1 : 0;
+  text.split('\n').forEach((line, n) => {
+    if (n < skip) return;
+    let x;
+    const where = `${rel(file)} ${n + 1}行目`;
+    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], urls: [], line: n + 1 }; items.push(it); }
+    else if (/^##\s/.test(line)) errors.push(`${where}: 庭園は「### 名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
+    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
+      if (!it) { errors.push(`${where}: 「### 庭園の名前」より前に項目があります。`); return; }
+      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+      const list = () => v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      if (lk) it.desc[lk] = v;
+      else if (k === '県') { it.pref = v; it.prefs = prefIds(file, v); }
+      else if (k === '場所') it.place = tri(v);
+      else if (k === '作庭') it.maker = tri(v);
+      else if (k === '時期') { const y = v.match(/^(\d{3,4})年$/); it.year = y ? { ja: v, en: y[1], es: y[1] } : tri(v); }
+      else if (k === '見学') it.visit = tri(v);
+      else if (k === 'アクセス') it.access = tri(v);
+      else if (k === '分類') it.tags = list().map(s => { const t = GARDEN_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 分類「${s}」は使えません（${GARDEN_TAGS.map(t => t.ja).join(', ')}）。`); return t?.k; }).filter(Boolean);
+      else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = list();
+      else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/作庭/時期/分類/見学/アクセス/日本語/English/Español/公式サイト/リンク）。`);
+    }
+  });
+  for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
+  return { title: { ja: meta.title_ja || '日本の庭園', en: meta.title_en || 'Japanese Gardens', es: meta.title_es || 'Jardines japoneses' }, items };
+}
+const gardens = readGardens(path.join(ROOT, 'content/gardens/gardens.md'));
+const gardenLinked = new Set((gardens?.items || []).flatMap(x => x.links));
+const gardenAreas = gardens ? (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: [] })) : [];
+if (gardens) {
+  for (const c of gardens.items) { const a = gardenAreas.find(a => a.prefs.includes((c.prefs || [])[0])); c.area = a?.key; if (a) a.items.push(c); }
+  for (const a of gardenAreas) a.items.sort((p, q) => (Number(p.prefs[0]) || 99) - (Number(q.prefs[0]) || 99));
+  gardens.items.forEach((c, i) => { c.id = 'gd' + (i + 1); });
+}
+
 // ---------- 仏教用語と派生語 ----------
 // content/religion/buddhist-words.md を読み込む（書き方はファイル先頭の説明を参照）
 function readBuddhistWords(file) {
@@ -1182,6 +1241,7 @@ ${religion ? `<li><a href="${up}religion/"><img src="${up}assets/maps/religion.s
 ${bwords ? `<li><a href="${up}religion/words/"><img src="${up}assets/maps/bwords.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(bwords.title)}</span><span class="cnt">${bwords.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
 ${shrines ? `<li><a href="${up}shrines/"><img src="${up}assets/maps/shrines.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(shrines.title)}</span><span class="cnt">${shrines.items.length}</span></a></li>` : ''}
 ${buildings && buildings.items.length ? `<li><a href="${up}buildings/"><img src="${up}assets/maps/buildings.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(buildings.title)}</span><span class="cnt">${buildings.items.length}</span></a></li>` : ''}
+${gardens && gardens.items.length ? `<li><a href="${up}gardens/"><img src="${up}assets/maps/gardens.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(gardens.title)}</span><span class="cnt">${gardens.items.length}</span></a></li>` : ''}
 ${anime ? `<li><a href="${up}anime/"><img src="${up}assets/maps/anime.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(anime.title)}</span><span class="cnt">${anime.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${miyazaki ? `<li><a href="${up}anime/miyazaki/"><img src="${up}assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${pilgrimage ? `<li><a href="${up}anime/pilgrimage/"><img src="${up}assets/maps/pilgrimage.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(pilgrimage.title)}</span><span class="cnt">${pilgrimage.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
@@ -1246,6 +1306,8 @@ ${areaHtml}
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '料理 food comida', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   if (buildings) for (const c of buildings.items) index.push({ u: `buildings/#${c.id}`, n: c.name, k: 0, r: { ja: `建物・${c.pref}`, en: 'Architecture', es: 'Arquitectura' },
     t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', c.architect?.ja || '', c.architect?.en || '', '建物 建築 建造物 architecture building arquitectura edificio', ...Object.values(c.desc)].map(plain).join(' ') });
+  if (gardens) for (const c of gardens.items) index.push({ u: `gardens/#${c.id}`, n: c.name, k: 0, r: { ja: `庭園・${c.pref}`, en: 'Japanese garden', es: 'Jardín japonés' },
+    t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', c.maker?.ja || '', c.maker?.en || '', '庭園 日本庭園 庭 japanese garden jardín japonés', ...Object.values(c.desc)].map(plain).join(' ') });
   for (const a of sakeAreas) for (const f of a.items) index.push({ u: `sake/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.sake.ja}・${a.ja}`, en: `${TH.sake.en} · ${a.en}`, es: `${TH.sake.es} · ${a.es || a.en}` },
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '地酒 お酒 sake drinks bebidas', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   if (sakura) for (const c of sakura.items) index.push({ u: `sakura/#${c.id}`, n: c.name, k: 0, r: { ja: `桜・${c.pref}`, en: 'Cherry blossoms', es: 'Cerezos' },
@@ -1294,6 +1356,7 @@ ${areaHtml}
   if (bwords) bwords.groups.forEach((g, i) => g.items.forEach((it, j) => add(bwords.title, `religion/words/#g${i + 1}-${j + 1}`, it.name, it.yomi, it.src, it.f)));
   if (shrines) for (const it of shrines.items) add(shrines.title, `shrines/#${it._id}`, it.name, it.area, it.deity, it.desc, it.prefs.map(id => map.prefs[id]?.ja));
   if (buildings) for (const c of buildings.items) add(buildings.title, `buildings/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.architect, c.year, BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, c.access, '建築 建造物 architecture');
+  if (gardens) for (const c of gardens.items) add(gardens.title, `gardens/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.maker, c.year, GARDEN_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, c.access, '日本庭園 japanese garden jardín japonés');
   for (const [a, dir] of [[anime, 'anime/'], [miyazaki, 'anime/miyazaki/'], [pilgrimage, 'anime/pilgrimage/'], [film, 'film/']]) if (a)
     for (const e of a.eras) for (const w of e.works) add(a.title, `${dir}#${w._id}`, w.name, w.year, w.type, w.studio, w.director, w.cast, w.place, w.abroad, w.awards, w.desc);
   write('assets/themes-index.json', JSON.stringify(idx));
@@ -1365,6 +1428,7 @@ ${skiLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" hr
 ${hikingLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" href="${up}hiking/">🥾 ${t3(hiking.title)} →</a></p>` : ''}
 ${shrineLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn shr" href="${up}shrines/">⛩ ${t3(shrines.title)} →</a></p>` : ''}
 ${buildingLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" href="${up}buildings/">🏛 ${t3(buildings.title)} →</a></p>` : ''}
+${gardenLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" href="${up}gardens/">🪨 ${t3(gardens.title)} →</a></p>` : ''}
 ${sakuraLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn skr" href="${up}sakura/">🌸 ${t3(sakura.title)} →</a></p>` : ''}
 ${koyoLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn kyo" href="${up}koyo/">🍁 ${t3(koyo.title)} →</a></p>` : ''}
 ${topicSection(T.sights, s.topics.sights)}
@@ -1465,7 +1529,7 @@ const FOLD_JS = `<script>(function(){var ds=[].slice.call(document.querySelector
 // 日本語の下に、英語とスペイン語を小さく1行で（同じなら1回だけ）
 const foldText = n => `<span class="foldnm"><span lang="ja">${esc(n.ja)}</span><small>${esc(n.en)}${n.es !== n.en ? ` / ${esc(n.es)}` : ''}</small></span>`;
 const foldButtons = () => `<p class="foldbtns"><button type="button" data-o="1">${foldText({ ja: 'すべて開く', en: 'Open all', es: 'Abrir todo' })}</button><button type="button" data-o="0">${foldText({ ja: 'すべて閉じる', en: 'Close all', es: 'Cerrar todo' })}</button></p>`;
-// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・名物料理・銘酒・神社仏閣で共通）
+// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・神社仏閣で共通）
 const prefShort = id => Object.keys(prefByName).filter(n => prefByName[n] === id).sort((a, b) => a.length - b.length)[0];
 const prefName = c => {
   const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', hk = c.pref === '北海道', ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
@@ -1880,6 +1944,43 @@ ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で�
 ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 <p class="animelinks">${castles ? `<a class="btn" href="../castles/">🏯 ${t3(readIntro('content/castles/_intro.md')?.title || castles.title)} →</a> ` : ''}${shrines ? `<a class="btn shr" href="../shrines/">⛩ ${t3(shrines.title)} →</a>` : ''}</p>
+${foldButtons()}
+${secs}
+${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+}
+
+// 日本の庭園ページ（content/gardens/gardens.md）
+if (gardens && gardens.items.length) {
+  write('assets/maps/gardens.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#eef5ea"/><circle cx="47" cy="15" r="6" fill="#d23c2f"/><path d="M4 40 Q18 34 32 40 T60 40 V60 H4z" fill="#9cc9e3"/><path d="M8 47 Q16 44 24 47M36 53 Q44 50 52 53M14 55 Q20 53 26 55" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M14 42 Q32 24 50 42" stroke="#a23b2a" stroke-width="4" fill="none"/><path d="M20 36v-5M32 32v-6M44 36v-5" stroke="#a23b2a" stroke-width="2.5"/><path d="M15 34 V20" stroke="#6d4c41" stroke-width="3"/><ellipse cx="15" cy="20" rx="11" ry="4.5" fill="#558b2f"/><ellipse cx="17" cy="13" rx="8" ry="4" fill="#6fa23c"/><path d="M4 60 V46 Q12 44 15 60zM60 60 V48 Q52 46 48 60z" fill="#6b7b6a"/></svg>');
+  const file = 'content/gardens/gardens.md';
+  const intro = readIntro('content/gardens/_intro.md');
+  const title = gardens.title;
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
+  const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
+  // 英語とスペイン語が同じとき（人名・年など）は1回だけ出す
+  const row = (l, v) => v ? `<dt>${t3(l)}</dt><dd>${LANGS.filter(k => v[k] && (k === 'ja' || (v[k] !== v.ja && (k !== 'es' || v.es !== v.en)))).map(k => `<span class="l-${k}" lang="${k}">${esc(v[k])}</span>`).join('')}</dd>` : '';
+  const areas = gardenAreas.filter(a => a.items.length);
+  const cnt = k => gardens.items.filter(c => c.area === k || c.tags.includes(k)).length;
+  const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', gardens.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
+${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav">${GARDEN_TAGS.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div><p class="cfnone small" hidden>${t3({ ja: '該当する庭園はありません', en: 'No matching gardens', es: 'No hay jardines' })}</p></div>`;
+  const place = c => {
+    const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', pl = c.place || { ja: '', en: '', es: '' };
+    const full = c.pref + (c.pref === '北海道' ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県');
+    return { ja: `${full} ${pl.ja}`.trim(), en: [pl.en, rm].filter(Boolean).join(', '), es: [pl.es, { Tokyo: 'Tokio', Kyoto: 'Kioto' }[rm] || rm].filter(Boolean).join(', ') };
+  };
+  const card = c => {
+    const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
+    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '作庭', en: 'Made by', es: 'Autor' }, c.maker) + row({ ja: 'つくられた時期', en: 'Period', es: 'Época' }, c.year) + row({ ja: '見学', en: 'Visiting', es: 'Visita' }, c.visit) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access);
+    return `<article class="ev rel" id="${c.id}" data-k="${c.area} ${c.tags.join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${GARDEN_TAGS.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+  };
+  const secs = prefSections(areas, card, { fold: true });
+  write('gardens/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/gardens.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+${nav}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
+<p class="animelinks">${koyo && koyo.items.length ? `<a class="btn kyo" href="../koyo/">🍁 ${t3(koyo.title)} →</a> ` : ''}${shrines ? `<a class="btn shr" href="../shrines/">⛩ ${t3(shrines.title)} →</a>` : ''}</p>
 ${foldButtons()}
 ${secs}
 ${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
