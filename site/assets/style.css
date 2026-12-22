@@ -29,6 +29,11 @@ h2 .l-en::before,h2 .l-es::before{content:" / "}
 .lb-ja{border-left-color:var(--ja)}.lb-en{border-left-color:var(--en)}.lb-es{border-left-color:var(--es)}
 .lt{font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
 .lb-ja .lt{color:var(--ja)}.lb-en .lt{color:var(--en)}.lb-es .lt{color:var(--es)}
+details.lb{padding:0 14px}details.lb[open]{padding-bottom:8px}
+.lb>summary{display:flex;justify-content:space-between;align-items:center;margin:0 -14px;padding:10px 14px;cursor:pointer;list-style:none}
+.lb>summary::-webkit-details-marker{display:none}
+.lb>summary::after{content:"▼";letter-spacing:0}.lb[open]>summary::after{content:"▲"}
+.lb>summary:focus-visible{outline:2px solid #222;outline-offset:-2px;border-radius:6px}
 .lb p{margin:.3em 0}.lb ul{margin:.3em 0;padding-left:1.2em}
 ul.spots,ul.regions{list-style:none;padding:0;margin:0}
 ul.spots li a{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0;text-decoration:none}
@@ -259,11 +264,11 @@ p.tags .tag { margin: 0; }
 .shg h2 span{display:block}.shg h2 .l-en,.shg h2 .l-es{font-size:.8rem;font-weight:400;color:#555}
 .shpref{margin:2px 0 6px;font-size:.85rem;color:#7a5c00}.shpref small{color:#777;margin-left:.3em}
 details.shg{margin:8px 0;border:2px solid #d9d4cc;border-radius:10px;background:#fff;padding:4px 12px}
-details.shg summary{cursor:pointer;list-style:none;position:relative;padding-right:1.6em}
-details.shg summary::-webkit-details-marker{display:none}
-details.shg summary::after{content:"＋";position:absolute;right:0;top:.5em;font-weight:700;color:#d23c2f}
-details.shg[open] summary::after{content:"－"}
-details.shg summary h2{margin:.4em 0;border:0;padding:0;font-size:1rem}
+details.shg>summary{cursor:pointer;list-style:none;position:relative;padding-right:1.6em}
+details.shg>summary::-webkit-details-marker{display:none}
+details.shg>summary::after{content:"＋";position:absolute;right:0;top:.5em;font-weight:700;color:#d23c2f}
+details.shg[open]>summary::after{content:"－"}
+details.shg>summary h2{margin:.4em 0;border:0;padding:0;font-size:1rem}
 .sharea{margin:10px -4px;border:2px solid #e3b4ae;border-radius:10px;background:#fffaf8;padding:0 10px 4px}
 .sharea-h{margin:0 -10px;padding:6px 12px;background:#fbe9e6;border-radius:8px 8px 0 0;font-weight:700;color:#8a2b22}
 .sharea-h span{margin-right:.5em}.sharea-h .l-en,.sharea-h .l-es{font-weight:400;font-size:.85em;color:#555}

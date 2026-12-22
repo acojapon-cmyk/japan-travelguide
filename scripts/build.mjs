@@ -1054,9 +1054,10 @@ function mapSvg(highlight = [], { links = null, title = '', marker: useMarker = 
 
 // ---------- ページ部品 ----------
 const t3 = (o, cls = '') => LANGS.filter(l => o?.[l]).map(l => `<span class="l-${l} ${cls}" lang="${l}">${esc(o[l])}</span>`).join('');
-function langBlocks(o) {
-  return LANGS.filter(l => o?.[l]).map(l =>
-    `<div class="lb lb-${l}" lang="${l}"><div class="lt">${LANG_LABEL[l]}</div>${md(o[l])}</div>`).join('');
+// 言語ごとの枠。見出し（日本語 / English / Español）を押すと開閉する。最初は開いておき、一覧ページの上の説明文だけ閉じておく（closed）
+const langBox = (l, html, closed) => `<details class="lb lb-${l}" lang="${l}"${closed ? '' : ' open'}><summary class="lt">${LANG_LABEL[l]}</summary>${html}</details>`;
+function langBlocks(o, { closed } = {}) {
+  return LANGS.filter(l => o?.[l]).map(l => langBox(l, md(o[l]), closed)).join('');
 }
 function topicSection(topic, o) {
   if (!o) return '';
@@ -1414,7 +1415,7 @@ const REGION_FILTER_JS = "<script>(function(){var bs=document.querySelectorAll('
   write('onsen/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/onsen.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${regionFilterNav(onsenGroups)}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 <div class="rlist">${onsenGroups.map(g => `<section data-r="${g.key}"><h2 class="withmap"><img src="../assets/maps/food-${g.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(g)}<span class="n">${g.items.length}</span></h2><ul class="regions">${g.items.map(onsenLi).join('')}</ul></section>`).join('')}</div>
 ${REGION_FILTER_JS}` }));
   onsen.forEach((o, i) => {
@@ -1444,7 +1445,7 @@ const areaThemePage = ({ dir, areas, defTitle, icon }) => {
   write(`${dir}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <h1>${t3(title)}</h1>
 ${foodNav.replace(/<\/div>$/, `${prefJump(prefAreas)}</div>`)}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 ${foldButtons()}
 <div class="rlist">${list}</div>
 ${REGION_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
@@ -1539,7 +1540,7 @@ ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で�
   write(`${key}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/${key}.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 ${foldButtons()}
 ${secs}
 ${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
@@ -1575,7 +1576,7 @@ if (castles && castles.items.length) {
   write('castles/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/castles.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 ${secs}
 ${FILM_FILTER_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
@@ -1612,7 +1613,7 @@ ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '特徴で�
   write('ski/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/ski.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 ${foldButtons()}
 ${secs}
 ${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
@@ -1672,7 +1673,7 @@ ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '難易度�
   write('hiking/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/hiking.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 ${foldButtons()}
 ${secs}
 ${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
@@ -1877,7 +1878,7 @@ ${prefJump(areas)}<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で�
   write('buildings/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/buildings.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
-${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 <p class="animelinks">${castles ? `<a class="btn" href="../castles/">🏯 ${t3(readIntro('content/castles/_intro.md')?.title || castles.title)} →</a> ` : ''}${shrines ? `<a class="btn shr" href="../shrines/">⛩ ${t3(shrines.title)} →</a>` : ''}</p>
 ${foldButtons()}
 ${secs}
@@ -1915,7 +1916,7 @@ if (shrines) {
     return `<div class="sharea"><p class="sharea-h">${t3(it.area)}<span class="n">${grp.length}</span></p>${grp.map(card).join('')}</div>`;
   }).join(''); };
   const guideHtml = shrines.guide.map((g, i) => {
-    const blk = l => { const a = g.lines[l]; if (!a.length) return ''; return a.length > 1 ? `<ul class="l-${l}" lang="${l}">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p class="l-${l}" lang="${l}">${esc(a[0])}</p>`; };
+    const blk = l => { const a = g.lines[l]; if (!a.length) return ''; return langBox(l, a.length > 1 ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(a[0])}</p>`, !i); };
     return i ? `<details class="topic shg"><summary><h2>${t3(g.name)}</h2></summary>${LANGS.map(blk).join('')}</details>` : `<section class="topic shg first"><h2>${t3(g.name)}</h2>${LANGS.map(blk).join('')}</section>`;
   }).join('');
   const kindBtns = `<div class="calfilter"><p class="cfh">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p><div class="regnav knav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', shrines.items.length, true)}${Object.entries(KT).map(([key, k]) => regionButton(key, k, key === 'jinja' ? '#d23c2f' : key === 'tera' ? '#7b5e3b' : '#00897b', shrines.items.filter(x => x.kind === key).length, false)).join('')}</div></div>`;
