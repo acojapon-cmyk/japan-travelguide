@@ -1723,7 +1723,7 @@ title_es: Cronología de la historia de Japón
 - 日本: 消費税（3%）が始まる。
 - Japan: The consumption tax (3%) is introduced.
 - Japón: Se introduce el impuesto al consumo (3 %).
-- 世界: 1989年　ベルリンの壁崩壊、中国で天安門事件。
+- 世界: 1989年　ベルリンの壁が崩壊。中国で天安門事件。
 - World: 1989: the Berlin Wall falls; the Tiananmen Square incident in China.
 - Mundo: 1989: cae el muro de Berlín; incidente de Tiananmén en China.
 
@@ -1732,190 +1732,259 @@ title_es: Cronología de la historia de Japón
 - 日本: 「1.57ショック」。前年の出生率が過去最低となり、少子化が社会問題に。
 - Japan: The '1.57 shock': the previous year's birth rate hits a record low, making the falling birthrate a national issue.
 - Japón: El «choque del 1,57»: la natalidad del año anterior marca un mínimo histórico y el descenso de nacimientos se vuelve un problema nacional.
+- 世界: 1990年　イラクがクウェートに侵攻。東西ドイツが統一。
+- World: 1990: Iraq invades Kuwait; East and West Germany are reunified.
+- Mundo: 1990: Irak invade Kuwait; se reunifican las dos Alemanias.
 
 ### 1991〜
 - 分類: 経済
 - 日本: バブル崩壊。株と土地の値段が大きく下がり、不良債権を抱えた銀行の経営難から長い不況（「失われた30年」）に入る。
 - Japan: The bubble bursts: stock and land prices crash, banks struggle with bad loans, and Japan enters a long slump ('the lost decades').
 - Japón: Estalla la burbuja: caen las acciones y el suelo, los bancos sufren por los préstamos incobrables y Japón entra en un largo estancamiento («las décadas perdidas»).
-- 世界: 1991年　ソ連解体。1993年　EU発足。
-- World: 1991: the Soviet Union dissolves; 1993: the EU is established.
-- Mundo: 1991: se disuelve la URSS; 1993: se establece la UE.
+- 世界: 1991年　湾岸戦争。ソ連が解体し、冷戦の時代が終わる。
+- World: 1991: the Gulf War; the Soviet Union dissolves, closing the Cold War era.
+- Mundo: 1991: guerra del Golfo; se disuelve la URSS y se cierra la era de la Guerra Fría.
 
 ### 1992
 - 表示: くわしくのみ
 - 日本: PKO協力法で自衛隊をカンボジアへ派遣。東海道新幹線に「のぞみ」登場。
 - Japan: Under the new PKO Act, the Self-Defense Forces go to Cambodia; the 'Nozomi' debuts on the Tōkaidō Shinkansen.
 - Japón: Con la nueva ley de PKO, las Fuerzas de Autodefensa van a Camboya; debuta el «Nozomi» en el Shinkansen Tōkaidō.
+- 世界: 1992年　ユーゴスラビアの解体が進み、ボスニア紛争が始まる。リオデジャネイロで地球サミット。
+- World: 1992: as Yugoslavia breaks up, war begins in Bosnia; the Earth Summit is held in Rio de Janeiro.
+- Mundo: 1992: Yugoslavia se desintegra y empieza la guerra de Bosnia; Cumbre de la Tierra en Río de Janeiro.
 
 ### 1993
 - 表示: くわしくのみ
 - 日本: 非自民の細川内閣が成立し55年体制が終わる。Jリーグ開幕。法隆寺・姫路城などが日本初の世界遺産に。
 - Japan: The non-LDP Hosokawa cabinet ends the '1955 system'; the J.League kicks off; Hōryū-ji, Himeji Castle and others become Japan's first World Heritage Sites.
 - Japón: El gabinete Hosokawa, sin el PLD, pone fin al «sistema de 1955»; arranca la J.League; Hōryū-ji, el castillo de Himeji y otros son los primeros Patrimonios Mundiales de Japón.
+- 世界: 1993年　イスラエルとパレスチナがオスロ合意。EU（欧州連合）が発足。
+- World: 1993: Israel and the Palestinians sign the Oslo Accords; the European Union is established.
+- Mundo: 1993: Israel y los palestinos firman los Acuerdos de Oslo; nace la Unión Europea.
 
 ### 1994
 - 表示: くわしくのみ
 - 日本: 衆議院に小選挙区比例代表並立制を導入。関西国際空港が開港。
 - Japan: Single-seat districts with proportional representation are adopted for the lower house; Kansai International Airport opens.
 - Japón: Se adoptan distritos uninominales con representación proporcional para la Cámara Baja; abre el aeropuerto de Kansai.
+- 世界: 1994年　南アフリカでマンデラが初の黒人大統領になる。ルワンダで大虐殺。
+- World: 1994: Nelson Mandela becomes South Africa's first Black president; the Rwandan genocide.
+- Mundo: 1994: Nelson Mandela es el primer presidente negro de Sudáfrica; genocidio de Ruanda.
 
 ### 1995
 - 日本: 阪神・淡路大震災。
 - Japan: The Great Hanshin-Awaji Earthquake.
 - Japón: El gran terremoto de Hanshin-Awaji.
-- 世界: 1994年　南アフリカでマンデラが初の黒人大統領になる。1995年　WTO（世界貿易機関）が発足。
-- World: 1994: Nelson Mandela becomes South Africa's first Black president; 1995: the World Trade Organization is founded.
-- Mundo: 1994: Nelson Mandela es el primer presidente negro de Sudáfrica; 1995: se funda la Organización Mundial del Comercio.
+- 世界: 1995年　WTO（世界貿易機関）が発足。和平合意でボスニア紛争が終わる。
+- World: 1995: the World Trade Organization is founded; a peace agreement ends the Bosnian War.
+- Mundo: 1995: se funda la Organización Mundial del Comercio; un acuerdo de paz pone fin a la guerra de Bosnia.
 
 ### 1996
 - 表示: くわしくのみ
 - 日本: ゲーム「ポケットモンスター」発売、のちに世界的なブームに。
 - Japan: The 'Pokémon' video games are released, later becoming a worldwide craze.
 - Japón: Salen los videojuegos «Pokémon», que luego causan furor en todo el mundo.
+- 世界: 1996年　イギリスでクローン羊「ドリー」が誕生。国連で包括的核実験禁止条約（CTBT）が採択される。
+- World: 1996: Dolly the cloned sheep is born in Britain; the UN adopts the Comprehensive Nuclear-Test-Ban Treaty.
+- Mundo: 1996: nace en Reino Unido la oveja clonada Dolly; la ONU adopta el Tratado de Prohibición Completa de los Ensayos Nucleares.
 
 ### 1997
 - 分類: 経済
 - 日本: 消費税が5%に。山一證券や北海道拓殖銀行が破綻する。
 - Japan: The consumption tax rises to 5%; Yamaichi Securities and Hokkaido Takushoku Bank collapse.
 - Japón: El impuesto al consumo sube al 5 %; quiebran Yamaichi Securities y el Hokkaido Takushoku Bank.
-- 世界: 1997年　アジア通貨危機。香港が中国に返還。
-- World: 1997: the Asian financial crisis; Hong Kong returns to China.
-- Mundo: 1997: crisis financiera asiática; Hong Kong vuelve a China.
+- 世界: 1997年　香港が中国に返還。アジア通貨危機。
+- World: 1997: Hong Kong returns to China; the Asian financial crisis.
+- Mundo: 1997: Hong Kong vuelve a China; crisis financiera asiática.
 
 ### 1998
 - 表示: くわしくのみ
 - 日本: 長野冬季オリンピック。明石海峡大橋が開通。
 - Japan: The Nagano Winter Olympics; the Akashi Kaikyō Bridge opens.
 - Japón: Juegos Olímpicos de Invierno de Nagano; abre el puente Akashi Kaikyō.
+- 世界: 1998年　北アイルランド紛争の和平合意。インドとパキスタンが核実験。
+- World: 1998: a peace agreement is reached in Northern Ireland; India and Pakistan conduct nuclear tests.
+- Mundo: 1998: acuerdo de paz en Irlanda del Norte; la India y Pakistán realizan ensayos nucleares.
 
 ### 1999
 - 表示: くわしくのみ
 - 日本: 携帯でネットが使える「iモード」開始。しまなみ海道が全通。
 - Japan: 'i-mode' brings the internet to mobile phones; the Shimanami Kaidō is completed.
 - Japón: El «i-mode» lleva internet a los móviles; se completa la Shimanami Kaidō.
+- 世界: 1999年　EUの11か国が共通通貨ユーロを導入。コソボ紛争でNATO軍がユーゴスラビアを空爆。パナマ運河がアメリカからパナマに返還。
+- World: 1999: 11 EU countries adopt the euro; NATO bombs Yugoslavia over Kosovo; the US hands the Panama Canal to Panama.
+- Mundo: 1999: 11 países de la UE adoptan el euro; la OTAN bombardea Yugoslavia por Kosovo; EE. UU. devuelve el canal a Panamá.
 
 ### 2000
 - 表示: くわしくのみ
 - 日本: 介護保険制度が始まる。
 - Japan: Long-term care insurance begins.
 - Japón: Comienza el seguro de cuidados de larga duración.
+- 世界: 2000年　韓国と北朝鮮が初の南北首脳会談。ロシアでプーチンが大統領に就任。メキシコで71年ぶりの政権交代。
+- World: 2000: the first summit between the two Koreas; Vladimir Putin becomes president of Russia; Mexico changes ruling party after 71 years.
+- Mundo: 2000: primera cumbre entre las dos Coreas; Vladímir Putin asume la presidencia de Rusia; en México, el PRI pierde el poder tras 71 años.
 
 ### 2001
 - 表示: くわしくのみ
 - 日本: 中央省庁が1府12省庁に再編。小泉内閣が成立。USJと東京ディズニーシーが開業。
 - Japan: Ministries are reorganized; the Koizumi cabinet takes office; USJ and Tokyo DisneySea open.
 - Japón: Se reorganizan los ministerios; asume el gabinete Koizumi; abren USJ y Tokyo DisneySea.
+- 世界: 2001年　アメリカ同時多発テロ。アメリカなどがアフガニスタンを攻撃。中国がWTOに加盟。
+- World: 2001: the September 11 attacks; the US and its allies attack Afghanistan; China joins the WTO.
+- Mundo: 2001: atentados del 11 de septiembre; EE. UU. y sus aliados atacan Afganistán; China entra en la OMC.
 
 ### 2002
 - 表示: くわしくのみ
 - 日本: 日朝首脳会談で北朝鮮が拉致を認め、被害者5人が帰国。日韓共催のサッカーW杯。
 - Japan: At the Japan–North Korea summit, the North admits abductions and five victims return; Japan and South Korea co-host the World Cup.
 - Japón: En la cumbre con Corea del Norte, esta admite los secuestros y vuelven cinco víctimas; Japón y Corea del Sur organizan el Mundial.
+- 世界: 2002年　ユーロの紙幣と硬貨の流通が始まる。東ティモールが独立。
+- World: 2002: euro notes and coins enter circulation; East Timor becomes independent.
+- Mundo: 2002: empiezan a circular los billetes y monedas de euro; se independiza Timor Oriental.
 
 ### 2003
 - 表示: くわしくのみ
 - 日本: 「ビジット・ジャパン」開始。『千と千尋の神隠し』がアカデミー賞。
 - Japan: The 'Visit Japan' campaign begins; 'Spirited Away' wins an Academy Award.
 - Japón: Empieza la campaña «Visit Japan»; «El viaje de Chihiro» gana un Óscar.
+- 世界: 2003年　アメリカなどがイラクを攻撃（イラク戦争）。ヒトゲノム（人の全遺伝情報）の解読完了を宣言。
+- World: 2003: the US-led invasion begins the Iraq War; the mapping of the human genome is declared complete.
+- Mundo: 2003: EE. UU. y sus aliados invaden Irak (guerra de Irak); se declara completado el genoma humano.
 
 ### 2004
 - 表示: くわしくのみ
 - 日本: 新潟県中越地震。自衛隊をイラクのサマワへ派遣。
 - Japan: The Niigata Chūetsu earthquake; the SDF are sent to Samawah, Iraq.
 - Japón: Terremoto de Niigata Chūetsu; las Fuerzas de Autodefensa van a Samawa (Irak).
+- 世界: 2004年　EUに東ヨーロッパなどの10か国が加わる。スマトラ島沖地震とインド洋大津波で20万人以上が犠牲に。
+- World: 2004: ten countries, mostly in Eastern Europe, join the EU; the Indian Ocean earthquake and tsunami kill more than 200,000 people.
+- Mundo: 2004: diez países, la mayoría de Europa del Este, entran en la UE; el terremoto y tsunami del Índico deja más de 200.000 muertos.
 
 ### 2005
 - 表示: くわしくのみ
 - 日本: 郵政選挙で小泉自民党が大勝。愛知万博（愛・地球博）。
 - Japan: Koizumi's LDP wins the 'postal election' by a landslide; Expo 2005 Aichi.
 - Japón: El PLD de Koizumi arrasa en las «elecciones postales»; Expo 2005 Aichi.
+- 世界: 2005年　温室効果ガスを減らす京都議定書が発効。ロンドンで同時爆破テロ。
+- World: 2005: the Kyoto Protocol on cutting greenhouse gases takes effect; bombings strike London.
+- Mundo: 2005: entra en vigor el Protocolo de Kioto para reducir los gases de efecto invernadero; atentados en Londres.
 
 ### 2007
 - 表示: くわしくのみ
 - 日本: 郵政民営化で日本郵政グループ発足。
 - Japan: Postal privatization: the Japan Post Group is launched.
 - Japón: Privatización de Correos: nace el grupo Japan Post.
+- 世界: 2006年　北朝鮮が初の核実験。2007年　アメリカで低所得者向け住宅ローン（サブプライムローン）の問題が広がる。
+- World: 2006: North Korea conducts its first nuclear test; 2007: the subprime mortgage crisis spreads in the US.
+- Mundo: 2006: Corea del Norte realiza su primer ensayo nuclear; 2007: se extiende en EE. UU. la crisis de las hipotecas «subprime».
 
 ### 2008
 - 分類: 経済
 - 日本: リーマンショックで輸出が急減し、派遣切りなど雇用不安が広がる。
 - Japan: After the Lehman shock, exports plunge and layoffs of temporary workers spread.
 - Japón: Tras la quiebra de Lehman, las exportaciones se desploman y se extienden los despidos de trabajadores temporales.
-- 世界: 2001年　アメリカ同時多発テロ。2008年　アメリカの投資銀行リーマン・ブラザーズが破綻し、世界金融危機に。
-- World: 2001: the September 11 attacks; 2008: the US investment bank Lehman Brothers collapses, triggering the global financial crisis.
-- Mundo: 2001: atentados del 11 de septiembre; 2008: quiebra el banco de inversión Lehman Brothers y estalla la crisis financiera mundial.
+- 世界: 2008年　アメリカの投資銀行リーマン・ブラザーズが破綻し、世界金融危機に。コソボが独立を宣言。
+- World: 2008: the US investment bank Lehman Brothers collapses, triggering the global financial crisis; Kosovo declares independence.
+- Mundo: 2008: quiebra el banco de inversión Lehman Brothers y estalla la crisis financiera mundial; Kosovo declara su independencia.
 
 ### 2009
 - 表示: くわしくのみ
 - 日本: 総選挙で民主党が大勝し政権交代、鳩山内閣が成立。裁判員制度が始まる。
 - Japan: The Democratic Party wins a landslide and takes power under Hatoyama; the lay-judge system begins.
 - Japón: El Partido Democrático arrasa y gobierna con Hatoyama; empieza el sistema de jueces legos.
+- 世界: 2009年　オバマがアメリカ初の黒人大統領に就任。新型インフルエンザが世界的に流行。
+- World: 2009: Barack Obama takes office as the first Black US president; the H1N1 influenza pandemic.
+- Mundo: 2009: Barack Obama asume como primer presidente negro de EE. UU.; pandemia de gripe A (H1N1).
 
 ### 2010
 - 表示: くわしくのみ
 - 日本: 中国のGDPが日本を抜き世界2位に。探査機「はやぶさ」が地球に帰還。
 - Japan: China's GDP overtakes Japan's to become the world's second largest; the 'Hayabusa' probe returns to Earth.
 - Japón: El PIB de China supera al de Japón y pasa a ser el segundo del mundo; la sonda «Hayabusa» vuelve a la Tierra.
+- 世界: 2010年　ハイチで大地震。ギリシャの財政問題からヨーロッパの債務危機が広がる。
+- World: 2010: a devastating earthquake in Haiti; Greece's debt troubles spread into a European debt crisis.
+- Mundo: 2010: devastador terremoto en Haití; los problemas de Grecia desatan la crisis de deuda europea.
 
 ### 2011
 - 日本: 東日本大震災と福島第一原発事故。
 - Japan: The Great East Japan Earthquake and the Fukushima Daiichi nuclear accident.
 - Japón: El gran terremoto del este de Japón y el accidente nuclear de Fukushima Daiichi.
-- 世界: 2010〜12年　中東・北アフリカで「アラブの春」。
-- World: 2010–12: the Arab Spring in the Middle East and North Africa.
-- Mundo: 2010–12: la Primavera Árabe en Oriente Medio y el norte de África.
+- 世界: 2010〜12年　中東・北アフリカで「アラブの春」。2011年　シリア内戦が始まる。南スーダンが独立。
+- World: 2010–12: the Arab Spring in the Middle East and North Africa; 2011: the Syrian civil war begins; South Sudan becomes independent.
+- Mundo: 2010–12: la Primavera Árabe en Oriente Medio y el norte de África; 2011: empieza la guerra civil siria; se independiza Sudán del Sur.
 
 ### 2012
 - 表示: くわしくのみ
 - 日本: 東京スカイツリー開業。第2次安倍内閣が成立。
 - Japan: Tokyo Skytree opens; the second Abe cabinet takes office.
 - Japón: Abre la Tokyo Skytree; asume el segundo gabinete Abe.
+- 世界: 2012年　ヨーロッパの研究所が、物に重さを与える「ヒッグス粒子」とみられる粒子を発見。中国で習近平が共産党のトップに。
+- World: 2012: Europe's CERN finds a particle believed to be the Higgs boson, which gives matter its mass; Xi Jinping becomes leader of China's Communist Party.
+- Mundo: 2012: el CERN halla una partícula que se cree el bosón de Higgs, que da masa a la materia; Xi Jinping pasa a dirigir el Partido Comunista de China.
 
 ### 2013
 - 表示: くわしくのみ
 - 日本: 富士山が世界遺産、和食が無形文化遺産に。2020年東京オリンピック開催が決まる。
 - Japan: Mt. Fuji becomes a World Heritage Site and washoku Intangible Cultural Heritage; Tokyo wins the 2020 Olympics.
 - Japón: El monte Fuji es Patrimonio Mundial y el washoku Patrimonio Inmaterial; Tokio gana los Juegos de 2020.
+- 世界: 2013年　アルゼンチン出身のフランシスコが、中南米から初めてのローマ教皇に。南アフリカのマンデラ元大統領が死去。
+- World: 2013: Francis of Argentina becomes the first pope from Latin America; former South African president Nelson Mandela dies.
+- Mundo: 2013: el argentino Francisco es el primer papa latinoamericano; muere el expresidente sudafricano Nelson Mandela.
 
 ### 2014
 - 分類: 経済
 - 日本: 消費税が8%に。
 - Japan: The consumption tax rises to 8%.
 - Japón: El impuesto al consumo sube al 8 %.
-- 世界: 2015年　パリ協定（気候変動）が採択される。
-- World: 2015: the Paris Agreement on climate change is adopted.
-- Mundo: 2015: se adopta el Acuerdo de París sobre el cambio climático.
+- 世界: 2014年　ロシアがウクライナのクリミア半島を一方的に併合。過激派組織「イスラム国（IS）」がイラクとシリアで勢力を広げる。
+- World: 2014: Russia annexes Ukraine's Crimean Peninsula; the extremist group Islamic State (IS) expands in Iraq and Syria.
+- Mundo: 2014: Rusia se anexiona la península ucraniana de Crimea; el grupo extremista Estado Islámico (EI) se expande en Irak y Siria.
 
 ### 2015
 - 表示: くわしくのみ
 - 日本: 安全保障関連法が成立。北陸新幹線が金沢まで開業。
 - Japan: Security legislation is passed; the Hokuriku Shinkansen reaches Kanazawa.
 - Japón: Se aprueban las leyes de seguridad; el Shinkansen Hokuriku llega a Kanazawa.
+- 世界: 2015年　アメリカとキューバが54年ぶりに国交を回復。気候変動対策のパリ協定が採択される。
+- World: 2015: the US and Cuba restore diplomatic relations after 54 years; the Paris Agreement on climate change is adopted.
+- Mundo: 2015: EE. UU. y Cuba restablecen relaciones diplomáticas tras 54 años; se adopta el Acuerdo de París sobre el cambio climático.
 
 ### 2016
 - 表示: くわしくのみ
 - 日本: 熊本地震。選挙権が18歳以上に。オバマ大統領が広島を訪問。
 - Japan: The Kumamoto earthquakes; the voting age drops to 18; President Obama visits Hiroshima.
 - Japón: Terremotos de Kumamoto; la edad para votar baja a 18 años; el presidente Obama visita Hiroshima.
+- 世界: 2016年　イギリスが国民投票でEU離脱を選ぶ。コロンビアで50年以上続いた内戦の和平合意。アメリカ大統領選挙でトランプが当選。
+- World: 2016: Britain votes to leave the EU; a peace deal is reached in Colombia after more than 50 years of conflict; Donald Trump is elected US president.
+- Mundo: 2016: el Reino Unido vota salir de la UE; acuerdo de paz en Colombia tras más de 50 años de conflicto; Donald Trump gana las elecciones de EE. UU.
 
 ### 2017
 - 表示: くわしくのみ
 - 日本: 天皇の退位を認める特例法が成立。
 - Japan: A special law allowing the emperor to abdicate is passed.
 - Japón: Se aprueba una ley especial que permite abdicar al emperador.
+- 世界: 2017年　国連で核兵器禁止条約が採択される。アメリカがパリ協定からの離脱を表明。
+- World: 2017: the UN adopts the Treaty on the Prohibition of Nuclear Weapons; the US announces it will leave the Paris Agreement.
+- Mundo: 2017: la ONU adopta el Tratado sobre la Prohibición de las Armas Nucleares; EE. UU. anuncia su salida del Acuerdo de París.
 
 ### 2018
 - 表示: くわしくのみ
 - 日本: 訪日外国人が3000万人を突破。西日本豪雨。
 - Japan: Foreign visitors top 30 million; deadly floods in western Japan.
 - Japón: Los visitantes extranjeros superan los 30 millones; inundaciones mortales en el oeste de Japón.
+- 世界: 2018年　シンガポールで史上初の米朝首脳会談。アメリカと中国が互いに関税をかけ合う貿易摩擦が激しくなる。
+- World: 2018: the first-ever US–North Korea summit is held in Singapore; the US and China impose tariffs on each other in a growing trade war.
+- Mundo: 2018: primera cumbre de la historia entre EE. UU. y Corea del Norte, en Singapur; EE. UU. y China se imponen aranceles en una creciente guerra comercial.
 
 ### 2019
 - 表示: くわしくのみ
 - 日本: 天皇が退位し、平成が終わる（4月30日）。
 - Japan: The emperor abdicates and the Heisei era ends (30 April).
 - Japón: El emperador abdica y termina la era Heisei (30 de abril).
+- 世界: 2019年4月　国際チームがブラックホールの撮影に初めて成功と発表。パリのノートルダム大聖堂で火災。
+- World: April 2019: an international team unveils the first-ever image of a black hole; fire ravages Notre-Dame Cathedral in Paris.
+- Mundo: Abril de 2019: un equipo internacional presenta la primera imagen de un agujero negro; incendio en la catedral de Notre-Dame de París.
 
 ## 令和時代 / Reiwa period / Período Reiwa
 期間: 2019〜 / 2019– / 2019–
