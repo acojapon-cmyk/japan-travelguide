@@ -1,5 +1,5 @@
 ---
-title_ja: 全国の桜の名所
+title_ja: 日本の桜の名所
 title_en: Cherry Blossom Spots of Japan
 title_es: Los mejores lugares para ver cerezos en Japón
 ---
