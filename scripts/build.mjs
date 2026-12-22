@@ -777,6 +777,100 @@ if (ski) {
   ski.items.forEach((c, i) => { c.id = 'k' + (i + 1); });
 }
 
+// ---------- 日本の登山・トレッキングコース ----------
+// content/hiking/hiking.md（書き方はファイル先頭の説明を参照）。地域は「県」から自動（data/site.json の foodAreas）
+const HIKE_LEVELS = [
+  { k: 'lv1', ja: '初級', en: 'Easy', es: 'Fácil', color: '#2e7d32' },
+  { k: 'lv2', ja: '中級', en: 'Moderate', es: 'Medio', color: '#c75b00' },
+  { k: 'lv3', ja: '上級', en: 'Hard', es: 'Difícil', color: '#b71c1c' },
+];
+const HIKE_TAGS = [
+  { k: 'hyaku', ja: '百名山', en: '100 Famous Mountains', es: '100 montañas famosas', color: '#5d4037' },
+  { k: 'kodo', ja: '歴史の道', en: 'Historic & pilgrim routes', es: 'Rutas históricas', color: '#6a1b9a' },
+  { k: 'mizu', ja: '湿原・湖・渓谷', en: 'Marshes, lakes & gorges', es: 'Humedales, lagos y gargantas', color: '#00695c' },
+  { k: 'lift', ja: 'ロープウェイ・リフト', en: 'Ropeway or lift', es: 'Teleférico o telesilla', color: '#1565c0' },
+  { k: 'hana', ja: '花', en: 'Flowers', es: 'Flores', color: '#ad1457' },
+];
+// 「往復 約2時間30分・5km」の形なら英語・スペイン語を自動で作る（ほかの言葉が残るときは null）
+function hikeTime(v) {
+  const words = { en: { 一周: 'Loop:', 往復: 'Round trip:', 片道: 'One way:', 上り: 'Up:', 下り: 'Down:', 約: 'about ' }, es: { 一周: 'Circuito:', 往復: 'Ida y vuelta:', 片道: 'Solo ida:', 上り: 'Subida:', 下り: 'Bajada:', 約: 'aprox. ' } };
+  const conv = l => {
+    let t = v.replace(/一周|往復|片道|上り|下り|約/g, w => words[l][w]).replace(/時間(?=\d)/g, ' h ').replace(/時間/g, ' h').replace(/分/g, ' min').replace(/(\d)km/g, '$1 km').replace(/、\s*/g, '; ').replace(/・/g, ' · ').replace(/〜/g, '–');
+    if (l === 'es') t = t.replace(/(\d)\.(\d)/g, '$1,$2');
+    return t.replace(/\s+/g, ' ').trim();
+  };
+  const en = conv('en');
+  return /[ぁ-んァ-ヶ一-龠]/.test(en) ? null : { ja: v, en, es: conv('es') };
+}
+// 「4月下旬〜11月」「3月〜5月、10月〜11月」「一年中」の形なら英語・スペイン語を自動で作る
+function hikeSeason(v) {
+  if (v === '一年中') return { ja: v, en: 'All year', es: 'Todo el año' };
+  const cap = t => t[0].toUpperCase() + t.slice(1), en = [], es = [];
+  for (const p of v.split(/、\s*/)) {
+    const m = p.match(/^(\d+)月([上中下]旬)?\s*[〜～]\s*(\d+)月([上中下]旬)?$/);
+    if (!m || +m[1] > 12 || +m[3] > 12) return null;
+    const e = (mo, d) => (d ? SK_PART[d].en + (d === '中旬' ? '-' : ' ') : '') + SK_MONTHS.en[mo - 1], s = (mo, d) => (d ? SK_PART[d].es + ' de ' : '') + SK_MONTHS.es[mo - 1];
+    en.push(`${e(m[1], m[2])} to ${e(m[3], m[4])}`); es.push(`de ${s(m[1], m[2])} a ${s(m[3], m[4])}`);
+  }
+  return { ja: v, en: cap(en.join(', ')), es: cap(es.join(' y ')) };
+}
+function readHiking(file) {
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  const meta = {};
+  (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
+  const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
+  const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
+  const items = []; let it = null;
+  // コメントは行数を変えずに消す（エラーの行番号を合わせるため）
+  const text = raw.replace(/<!--[\s\S]*?-->/g, c => c.replace(/[^\n]/g, ''));
+  const skip = m ? raw.slice(0, raw.length - m[2].length).split('\n').length - 1 : 0;
+  text.split('\n').forEach((line, n) => {
+    if (n < skip) return;
+    let x;
+    const where = `${rel(file)} ${n + 1}行目`;
+    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], near: [], urls: [], line: n + 1 }; items.push(it); }
+    else if (/^##\s/.test(line)) errors.push(`${where}: コースは「### 名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
+    else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
+      if (!it) { errors.push(`${where}: 「### コースの名前」より前に項目があります。`); return; }
+      const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
+      const list = () => v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
+      const auto = (fn, ex) => { const r = / \/ /.test(v) ? tri(v) : fn(v); if (!r) errors.push(`${where}: ${k}「${v}」は「${ex}」の形か、「日本語 / 英語 / スペイン語」で書いてください。`); return r; };
+      if (lk) it.desc[lk] = v;
+      else if (k === '県') { it.pref = v; it.prefs = prefIds(file, v); }
+      else if (k === '場所') it.place = tri(v);
+      else if (k === '難易度') { it.level = HIKE_LEVELS.find(t => t.ja === v); if (!it.level) errors.push(`${where}: 難易度「${v}」は使えません（${HIKE_LEVELS.map(t => t.ja).join('/')}）。`); }
+      else if (k === '分類') it.tags = list().map(s => { const t = HIKE_TAGS.find(t => t.ja === s); if (!t) errors.push(`${where}: 分類「${s}」は使えません（${HIKE_TAGS.map(t => t.ja).join(', ')}）。`); return t?.k; }).filter(Boolean);
+      else if (k === '時間') it.time = auto(hikeTime, '往復 約2時間30分・5km');
+      else if (k === '時期') it.season = auto(hikeSeason, '4月下旬〜11月');
+      else if (k === 'アクセス' || k === 'アクセス（未確認）') { it.access = tri(v); it.accessCheck = k !== 'アクセス'; }
+      else if (k === '注意') it.notice = tri(v);
+      else if (/^(リンク|Link|Enlace)$/i.test(k)) it.links = list();
+      else if (k === '周辺') {
+        const i = v.search(/[|｜]/), head = (i < 0 ? v : v.slice(0, i)).trim();
+        const isKey = /^[a-z0-9-]+\/[a-z0-9-]+$/.test(head);
+        it.near.push({ key: isKey ? head : null, name: isKey ? null : tri(head), desc: i < 0 ? null : tri(v.slice(i + 1).trim()), where });
+      }
+      else if (/^(公式サイト|Website|Sitio web)$/i.test(k)) { it.urls = list(); it.urls.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: 公式サイトのURL「${u}」は http:// か https:// で始めてください。`); }); }
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/難易度/分類/時間/時期/アクセス/アクセス（未確認）/注意/日本語/English/Español/公式サイト/リンク/周辺）。`);
+    }
+  });
+  for (const c of items) {
+    if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
+    if (!c.level) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 難易度:」がありません。`);
+  }
+  return { title: { ja: meta.title_ja || '日本の登山・トレッキングコース', en: meta.title_en || 'Hiking & Trekking Trails of Japan', es: meta.title_es || 'Rutas de senderismo y montaña de Japón' }, asOf: meta.as_of ? tri(meta.as_of) : null, items };
+}
+const hiking = readHiking(path.join(ROOT, 'content/hiking/hiking.md'));
+const hikingLinked = new Set((hiking?.items || []).flatMap(x => x.links));
+const hikingAreas = hiking ? (site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: [] })) : [];
+if (hiking) {
+  for (const c of hiking.items) { const a = hikingAreas.find(a => a.prefs.includes((c.prefs || [])[0])); c.area = a?.key; if (a) a.items.push(c); }
+  for (const a of hikingAreas) a.items.sort((p, q) => (Number(p.prefs[0]) || 99) - (Number(q.prefs[0]) || 99));
+  hiking.items.forEach((c, i) => { c.id = 'h' + (i + 1); });
+}
+
 // ---------- 日本のアニメ史 ----------
 // content/anime/history.md を読み込む（書き方はファイル先頭の説明を参照）
 function readAnime(file, def) {
@@ -1007,6 +1101,7 @@ ${sakura && sakura.items.length ? `<li><a href="${up}sakura/"><img src="${up}ass
 ${koyo && koyo.items.length ? `<li><a href="${up}koyo/"><img src="${up}assets/maps/koyo.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(koyo.title)}</span><span class="cnt">${koyo.items.length}</span></a></li>` : ''}
 ${castles && castles.items.length ? `<li><a href="${up}castles/"><img src="${up}assets/maps/castles.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/castles/_intro.md')?.title || castles.title)}</span><span class="cnt">${castles.items.length}</span></a></li>` : ''}
 ${ski && ski.items.length ? `<li><a href="${up}ski/"><img src="${up}assets/maps/ski.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(ski.title)}</span><span class="cnt">${ski.items.length}</span></a></li>` : ''}
+${hiking && hiking.items.length ? `<li><a href="${up}hiking/"><img src="${up}assets/maps/hiking.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(hiking.title)}</span><span class="cnt">${hiking.items.length}</span></a></li>` : ''}
 <li><a href="${up}islands/"><img src="${up}assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
 ${calendar ? `<li><a href="${up}calendar/"><img src="${up}assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${religion ? `<li><a href="${up}religion/"><img src="${up}assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
@@ -1084,6 +1179,8 @@ ${areaHtml}
     t: [c.name.ja, c.name.en, c.name.es, c.alias?.ja || '', c.alias?.en || '', c.pref, '城 castle castillo', ...Object.values(c.desc)].map(plain).join(' ') });
   if (ski) for (const c of ski.items) index.push({ u: `ski/#${c.id}`, n: c.name, k: 0, r: { ja: `スキー場・${c.pref}`, en: 'Ski resort', es: 'Estación de esquí' },
     t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', 'スキー場 スノーボード ski snowboard esquí', ...Object.values(c.desc)].map(plain).join(' ') });
+  if (hiking) for (const c of hiking.items) index.push({ u: `hiking/#${c.id}`, n: c.name, k: 0, r: { ja: `登山・トレッキング・${c.pref}`, en: 'Hiking trail', es: 'Ruta de senderismo' },
+    t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', '登山 トレッキング ハイキング hiking trekking trail mountain senderismo montaña', ...Object.values(c.desc)].map(plain).join(' ') });
   write('assets/search-index.json', JSON.stringify(index));
 }
 
@@ -1108,6 +1205,7 @@ ${areaHtml}
   if (koyo) for (const c of koyo.items) add(koyo.title, `koyo/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, KOYO_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
   if (castles) { const ct = readIntro('content/castles/_intro.md')?.title || castles.title; for (const c of castles.items) add(ct, `castles/#${c.id}`, c.name, c.alias, c.pref, c.desc); }
   if (ski) for (const c of ski.items) add(ski.title, `ski/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, SKI_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc);
+  if (hiking) for (const c of hiking.items) add(hiking.title, `hiking/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, [c.level, ...HIKE_TAGS.filter(t => c.tags.includes(t.k))].filter(Boolean).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(n => [n.name, n.desc]));
   for (const s of allSpots.filter(isIsland)) add(TT.islands, `spots/${s.region.key}/${s.slug}/`, s.name, s.region.name, s.meta.keywords, s.topics);
   if (calendar) for (const mo of calendar.months) for (const e of mo.events) add(calendar.title, `calendar/#${e._id}`, e.name, mo.name, e.place, e.date, e.desc);
   if (timeline) timeline.eras.forEach((e, i) => {
@@ -1186,6 +1284,7 @@ for (const r of regions) {
 <p class="region">${t3(r.name)}</p>${recBadge(s)}${kidsBadge(s.kids)}</div>
 ${officialLinks(s)}
 ${skiLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" href="${up}ski/">⛷ ${t3(ski.title)} →</a></p>` : ''}
+${hikingLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn" href="${up}hiking/">🥾 ${t3(hiking.title)} →</a></p>` : ''}
 ${shrineLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn shr" href="${up}shrines/">⛩ ${t3(shrines.title)} →</a></p>` : ''}
 ${sakuraLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn skr" href="${up}sakura/">🌸 ${t3(sakura.title)} →</a></p>` : ''}
 ${koyoLinked.has(`${r.key}/${s.slug}`) ? `<p class="animelinks"><a class="btn kyo" href="${up}koyo/">🍁 ${t3(koyo.title)} →</a></p>` : ''}
@@ -1396,6 +1495,65 @@ if (ski && ski.items.length) {
   }).join('')}</div></section>`).join('');
   write('ski/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/ski.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
+${nav}
+${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
+${secs}
+${FILM_FILTER_JS}` }));
+  if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
+}
+
+// 日本の登山・トレッキングコースのページ（content/hiking/hiking.md）
+if (hiking && hiking.items.length) {
+  write('assets/maps/hiking.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#e3f2e1"/><path d="M2 54 L24 14 L36 36 L43 25 L62 54z" fill="#4c7f52"/><path d="M24 14 L16.5 27.6 L21 26 L24 30 L28 25 L31 27z" fill="#fff"/><path d="M0 52 H64 V54 Q64 64 54 64 H10 Q0 64 0 54z" fill="#8bb174"/><path d="M30 62 Q22 56 32 52 T34 42" fill="none" stroke="#fff3c4" stroke-width="3" stroke-linecap="round"/><path d="M48 52 V38" stroke="#6d4c2f" stroke-width="2.5"/><path d="M48 38 H57 L60 41 L57 44 H48z" fill="#d23c2f"/></svg>');
+  const intro = readIntro('content/hiking/_intro.md');
+  const title = hiking.title;
+  const spotBy = Object.fromEntries(allSpots.map(s => [`${s.region.key}/${s.slug}`, s]));
+  const onsenBy = Object.fromEntries(onsen.map(o => [`onsen/${o.slug}`, o]));
+  const para = o => LANGS.filter(l => o[l]).map(l => `<p class="l-${l}" lang="${l}">${inline(o[l])}</p>`).join('');
+  const tag = t => `<em class="tag" style="background:${t.color}" title="${esc(t.en + ' / ' + t.es)}">${esc(t.ja)}</em>`;
+  const row = (l, v) => `<dt>${t3(l)}</dt><dd>${v}</dd>`;
+  const areas = hikingAreas.filter(a => a.items.length);
+  const ba = Object.fromEntries(btnAreas.map(b => [b.key, b]));
+  const keys = c => [c.area, c.level?.k, ...c.tags].filter(Boolean);
+  const cnt = k => hiking.items.filter(c => keys(c).includes(k)).length;
+  const btns = ts => `<div class="regnav">${ts.map(t => regionButton(t.k, t, t.color, cnt(t.k), false)).join('')}</div>`;
+  const nav = `<div class="calfilter"><p class="cfh">${t3({ ja: '地域で絞り込む', en: 'Filter by region', es: 'Filtrar por región' })}</p><div class="regnav">${regionButton('all', { ja: 'すべて', en: 'All', es: 'Todo' }, '#555', hiking.items.length, true)}${btnAreas.map(b => regionButton(b.key, b, b.color, cnt(b.key), false)).join('')}</div>
+<p class="cfh" style="margin-top:10px">${t3({ ja: '難易度で絞り込む', en: 'Filter by level', es: 'Filtrar por nivel' })}</p>${btns(HIKE_LEVELS)}
+<p class="cfh" style="margin-top:10px">${t3({ ja: '種類で絞り込む', en: 'Filter by type', es: 'Filtrar por tipo' })}</p>${btns(HIKE_TAGS)}<p class="cfnone small" hidden>${t3({ ja: '該当するコースはありません', en: 'No matching trails', es: 'No hay rutas' })}</p></div>`;
+  // 同じ周辺観光は、ページの並び順で最初のコースにだけ出す（ユーザー要望: くり返さない）
+  const seen = new Set();
+  const nearHtml = c => {
+    const lis = c.near.map(n => {
+      const t = n.key ? (onsenBy[n.key] || spotBy[n.key]) : null;
+      if (n.key && !t) { errors.push(`${n.where}（${c.name.ja}）: 周辺「${n.key}」のページが見つかりません。`); return ''; }
+      const ids = [n.key, (t || n).name.ja].filter(Boolean);
+      if (ids.some(k => seen.has(k))) return '';
+      ids.forEach(k => seen.add(k));
+      const nm = t ? `<a href="../${onsenBy[n.key] ? '' : 'spots/'}${n.key}/">${t3(t.name)}</a>` : `<b>${t3(n.name)}</b>`;
+      return `<li>${nm}${n.desc ? `<div class="nd">${para(n.desc)}</div>` : ''}</li>`;
+    }).join('');
+    return lis ? `<div class="near"><h4>${t3({ ja: '周辺観光', en: 'Nearby sights', es: 'Qué ver cerca' })}</h4><ul>${lis}</ul></div>` : '';
+  };
+  const as = hiking.asOf, noticeL = { ja: `⚠️ 注意${as ? `（${as.ja}）` : ''}`, en: `Notice${as ? ` (${as.en})` : ''}`, es: `Aviso${as ? ` (${as.es})` : ''}` };
+  const secs = areas.map(a => `<section class="era month relg" id="${a.key}" style="--c:${ba[a.key]?.color || '#777'}"><div class="erahead"><h2 class="withmap"><img src="../assets/maps/food-${a.key}.svg" alt="" width="48" height="48" loading="lazy">${t3(a)}</h2></div>
+<div class="events">${a.items.map(c => {
+    c.links.forEach(k => { if (!spotBy[k]) errors.push(`content/hiking/hiking.md（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); });
+    const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', pl = c.place || { ja: '', en: '', es: '' };
+    const with_ = v => [...new Set([v, rm])].filter(Boolean).join(', ');
+    const dl = [
+      row({ ja: '場所', en: 'Location', es: 'Ubicación' }, t3({ ja: c.pref + (c.pref === '北海道' ? '' : c.pref === '東京' ? '都' : /^(京都|大阪)$/.test(c.pref) ? '府' : '県') + ' ' + pl.ja, en: with_(pl.en), es: with_(pl.es) })),
+      c.level ? row({ ja: '難易度', en: 'Level', es: 'Nivel' }, t3(c.level)) : '',
+      c.time ? row({ ja: '時間・距離（目安）', en: 'Time & distance (approx.)', es: 'Tiempo y distancia (aprox.)' }, t3(c.time)) : '',
+      c.season ? row({ ja: '歩ける時期（目安）', en: 'Season (approx.)', es: 'Época (aprox.)' }, t3(c.season)) : '',
+      c.access ? row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, t3(c.access) + (c.accessCheck ? `<br><small>⚠️ ${t3({ ja: '公式サイトでは未確認です。出発前に確認してください。', en: 'Not confirmed on an official site. Check before you go.', es: 'Sin confirmar en una web oficial. Compruébelo antes de ir.' })}</small>` : '')) : '',
+      c.notice ? row(noticeL, t3(c.notice)) : ''].join('');
+    const own = c.links.filter(k => spotBy[k]).map(k => `<a href="../spots/${k}/">${esc(spotBy[k].name.ja)}</a>`);
+    // 公式サイトが2つ以上のコースは、どちらのサイトか分かるようにドメイン名を付ける
+    const off = c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })}${c.urls.length > 1 ? ` <small>(${esc(new URL(u).hostname.replace(/^www\./, ''))})</small>` : ''} ↗</a>`).join('');
+    return `<article class="ev rel" id="${c.id}" data-k="${keys(c).join(' ')}"><h3>${t3(c.name)}</h3><p class="tags">${[c.level, ...HIKE_TAGS.filter(t => c.tags.includes(t.k))].filter(Boolean).map(tag).join('')}</p><dl class="rdl">${dl}</dl><div class="evd">${para(c.desc)}</div>${off ? `<p class="offsite">${off}</p>` : ''}${nearHtml(c)}${own.length ? `<p class="evlinks">→ ${own.join(' / ')}</p>` : ''}</article>`;
+  }).join('')}</div></section>`).join('');
+  write('hiking/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
+<div class="head"><img class="minimap" src="../assets/maps/hiking.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
 ${secs}
