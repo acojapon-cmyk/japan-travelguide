@@ -1545,7 +1545,7 @@ if (hiking && hiking.items.length) {
       c.level ? row({ ja: '難易度', en: 'Level', es: 'Nivel' }, t3(c.level)) : '',
       c.time ? row({ ja: '時間・距離（目安）', en: 'Time & distance (approx.)', es: 'Tiempo y distancia (aprox.)' }, t3(c.time)) : '',
       c.season ? row({ ja: '歩ける時期（目安）', en: 'Season (approx.)', es: 'Época (aprox.)' }, t3(c.season)) : '',
-      c.access ? row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, t3(c.access) + (c.accessCheck ? `<br><small>⚠️ ${t3({ ja: '公式サイトでは未確認です。出発前に確認してください。', en: 'Not confirmed on an official site. Check before you go.', es: 'Sin confirmar en una web oficial. Compruébelo antes de ir.' })}</small>` : '')) : '',
+      c.access ? row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, t3(c.access) + (c.accessCheck ? `<small>${t3({ ja: '※公式サイトでは未確認です。出発前に確認してください。', en: 'Not confirmed on an official site. Check before you go.', es: 'Sin confirmar en una web oficial. Compruébelo antes de ir.' })}</small>` : '')) : '',
       c.notice ? row(noticeL, t3(c.notice)) : ''].join('');
     const own = c.links.filter(k => spotBy[k]).map(k => `<a href="../spots/${k}/">${esc(spotBy[k].name.ja)}</a>`);
     // 公式サイトが2つ以上のコースは、どちらのサイトか分かるようにドメイン名を付ける
