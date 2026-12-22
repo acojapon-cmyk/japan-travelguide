@@ -9,6 +9,7 @@ title_es: Rutas de senderismo y montaña de Japón
 気軽な散策路から百名山、熊野古道や中山道のような歴史の道まで、旅行で歩ける日本のコースを北から南へ地域別にまとめました。行き方、周辺の観光地と、確認できた公式サイトも載せています。上のボタンで地域、難易度、種類ごとに絞り込めます。
 
 - 難易度はこのサイトの目安です。初級は散策路や短い山道、中級は登山靴と地図が必要な山道、上級は長時間または岩場があり、経験者向けです。
+- 標高は、山は山頂、歩く道は一番高い所か、代表的な場所の高さです。確認できなかったコースには載せていません。
 - 時間、距離、時期は、雪がなく天気の良い日の目安です。休憩を含まないものが多いので、余裕を持ってください。
 - 通行止め、火山の規制、バスやロープウェイの運行は急に変わります。「注意」に書いた内容は2026年12月時点の情報です。出かける前に必ず公式サイトで確認してください。
 - 登山口へのバスは、春から秋だけ、または週末だけのことが多いです。行きと帰りの時刻を先に調べてください。
@@ -23,6 +24,7 @@ title_es: Rutas de senderismo y montaña de Japón
 Trails across Japan that you can walk on a trip, from easy nature paths to the "100 Famous Mountains" and historic routes such as the Kumano Kodo and the Nakasendō, grouped by region from north to south. Entries include how to get there, sights nearby and official websites we could confirm. Use the buttons above to filter by region, level or type.
 
 - Levels are this site's own guide. Easy: nature paths and short hikes. Moderate: mountain trails that need hiking boots and a map. Hard: long or rocky routes for experienced hikers.
+- Elevation is the summit for mountains, and the highest or a main point for trails. It is left out where we could not confirm it.
 - Times, distances and seasons are rough guides for snow-free days in good weather. Most times do not include breaks, so allow extra.
 - Closures, volcano restrictions, buses and ropeways can change suddenly. The "Notice" lines are as of December 2026. Always check the official site before you go.
 - Many buses to trailheads run only from spring to autumn or only at weekends. Check the times both ways before you set out.
@@ -37,6 +39,7 @@ Trails across Japan that you can walk on a trip, from easy nature paths to the "
 Rutas de todo Japón para recorrer durante un viaje, desde paseos fáciles hasta las "100 montañas famosas" y caminos históricos como el Kumano Kodo y el Nakasendō, agrupadas por región de norte a sur. Incluyen cómo llegar, lugares para visitar cerca y las webs oficiales que hemos podido confirmar. Use los botones de arriba para filtrar por región, nivel o tipo.
 
 - El nivel es una orientación de esta web. Fácil: paseos y rutas cortas. Medio: senderos de montaña que requieren botas y mapa. Difícil: rutas largas o rocosas para personas con experiencia.
+- La altitud es la de la cima en las montañas, y la del punto más alto o un lugar principal en los senderos. No aparece cuando no pudimos confirmarla.
 - Los tiempos, distancias y épocas son orientativos, para días sin nieve y con buen tiempo. La mayoría no incluye descansos; calcule tiempo de más.
 - Los cierres, las restricciones por volcanes, los autobuses y los teleféricos pueden cambiar de repente. Los "Avisos" son de diciembre de 2026. Consulte siempre la web oficial antes de ir.
 - Muchos autobuses a los inicios de ruta solo circulan de primavera a otoño o los fines de semana. Mire antes los horarios de ida y vuelta.
