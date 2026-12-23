@@ -1,0 +1,1133 @@
+<!--
+書き方:
+・「### 店名 / 英語 / スペイン語」で1店。その下に:
+  - 県: 東京 （都道府県名。「県」は付けない）→ 地域と県の見出しは自動で決まります
+  - 場所: 新宿区 / Shinjuku （市区町村名。スペイン語が英語と同じなら省略可）
+  - 種類: しょうゆ, 塩, みそ, とんこつ, 煮干し・魚介, 鶏, つけ麺, 担々麺・辛い, 牛骨・カレーなど （カンマ区切り）
+  - 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 予約できる, 朝9時までに開店, 夜10時以降も営業 （カンマ区切り。当てはまるものだけ。省略可）
+  - 選んだ理由: 受賞や公式観光サイトでの紹介など 日本語 / 英語 / スペイン語
+  - アクセス: 最寄り駅などからの行き方 日本語 / 英語 / スペイン語
+  - 営業時間: 時間と休み 日本語 / 英語 / スペイン語
+  - 支払い: 現金のみ、カード可など 日本語 / 英語 / スペイン語 （省略可）
+  - お知らせ: 予約の方法や休業など 日本語 / 英語 / スペイン語 （省略可）
+  - 日本語: 説明
+  - English: 説明
+  - Español: 説明
+  - 公式サイト: URL（省略可。複数はカンマ区切り）
+  - リンク: 観光スポット（例 tokyo/ginza。そのスポットのページにもこのページへのボタンが付きます。省略可）
+・同じ県の中は、書いた順に並びます。閉店したら、その「###」から次の「###」の前までを消してください。
+・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
+・ラーメン横丁やラーメン施設など、店が集まる場所は食べ歩きのページ（content/dining/）へ。
+・「食べログ ラーメン百名店」は毎年12月ごろに発表されます。新しい年の版が出たら見直してください。
+-->
+
+### 麺屋 彩未 / Menya Saimi
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄東豊線 美園駅から歩いて約3分 / About 3 min on foot from Misono Station (Tōhō subway line) / A unos 3 min a pie de la estación Misono (metro, línea Tōhō)
+- 営業時間: 11:00〜15:15、金・土 17:00〜19:30。月曜休み。ほかに月2回休み / 11:00–15:15, Fri–Sat 17:00–19:30; closed Mon; plus two irregular days a month / 11:00–15:15, vie–sáb 17:00–19:30; cierra lun; y dos días irregulares al mes
+- 支払い: 現金かQR決済（PayPayなど）。カードは不可 / Cash or QR payment (such as PayPay); no cards / Efectivo o pago QR (como PayPay); sin tarjeta
+- 日本語: 札幌みそラーメンの名店「すみれ」で修業した店主の店。みその香りとしょうがのきいたスープが人気で、開店前から列ができます。
+- English: Run by a chef who trained at the famed Sapporo miso ramen shop Sumire. Fans line up before opening for its fragrant miso soup with a touch of ginger.
+- Español: Su dueño se formó en Sumire, célebre casa de ramen de miso de Sapporo. Hay cola antes de abrir por su sopa aromática de miso con un toque de jengibre.
+- 公式サイト: https://www.menya-saimi.com/
+
+### すみれ 札幌中の島本店 / Sumire, Nakanoshima Main Shop / Sumire, local principal de Nakanoshima
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄南北線 中の島駅から歩いて約10分 / About 10 min on foot from Nakanoshima Station (Namboku subway line) / A unos 10 min a pie de la estación Nakanoshima (metro, línea Namboku)
+- 営業時間: 平日 10:00〜18:00、土日 10:00〜20:00。水曜休み / weekdays 10:00–18:00, weekends 10:00–20:00; closed Wed / laborables 10:00–18:00, fines de semana 10:00–20:00; cierra mié
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 1964年開業。表面をラードがおおい、最後まで熱い濃厚なみそスープは、札幌みそラーメンを代表する味の一つです。やけどに気をつけて。
+- English: Open since 1964. A layer of lard keeps the rich miso soup piping hot, one of the defining flavors of Sapporo miso ramen. Mind your tongue.
+- Español: Abierto desde 1964. Una capa de manteca mantiene muy caliente la intensa sopa de miso, uno de los sabores emblemáticos de Sapporo. Cuidado, quema.
+
+### えびそば一幻 総本店 / Ebisoba Ichigen, Main Shop / Ebisoba Ichigen, local principal
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: 煮干し・魚介, みそ, 塩, しょうゆ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 市電 東本願寺前停留場から歩いて約3分 / About 3 min on foot from Higashi-Honganji-mae tram stop / A unos 3 min a pie de la parada de tranvía Higashi-Honganji-mae
+- 営業時間: 11:00〜3:00。不定休 / 11:00–3:00; closed irregularly / 11:00–3:00; cierre irregular
+- 支払い: カードは使えません。現金を用意 / No cards; bring cash / No acepta tarjetas; lleve efectivo
+- 日本語: 甘えびの頭でとった、香り高いスープの「えびそば」。塩・みそ・しょうゆから選び、とんこつを合わせる割合も選べます。新千歳空港にも店があります。
+- English: Shrimp ramen with an aromatic broth made from sweet-shrimp heads. Choose salt, miso or soy, and how much pork broth to blend in. There is also a branch at New Chitose Airport.
+- Español: Ramen de gamba con un caldo aromático de cabezas de gamba dulce. Elija sal, miso o soja y cuánto caldo de cerdo mezclar. También tiene local en el aeropuerto New Chitose.
+- 公式サイト: https://www.ebisoba.com/
+- リンク: hokkaido/sapporo
+
+### 蜂屋 五条創業店 / Hachiya, Gojō Original Shop / Hachiya, local original de Gojō
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: しょうゆ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR旭川駅から歩いて約10分（目安） / About 10 min on foot from JR Asahikawa Station (approx.) / A unos 10 min a pie de la estación JR Asahikawa (aprox.)
+- 営業時間: 10:00〜19:00。木曜休み / 10:00–19:00; closed Thu / 10:00–19:00; cierra jue
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1947年創業の旭川ラーメンの老舗。焦がしたラードの香ばしさと、しょうゆ味のスープが特徴です。
+- English: A classic of Asahikawa ramen, founded in 1947 and known for the toasty aroma of scorched lard in its soy-sauce soup.
+- Español: Un clásico del ramen de Asahikawa, fundado en 1947 y conocido por el aroma tostado de la manteca en su sopa de soja.
+- リンク: hokkaido/asahikawa
+
+### 函館麺厨房あじさい 本店 / Ajisai, Main Shop / Ajisai, local principal
+- 県: 北海道
+- 場所: 函館市 / Hakodate
+- 種類: 塩
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 市電 五稜郭公園前停留場から歩いて約7分 / About 7 min on foot from Goryōkaku-kōen-mae tram stop / A unos 7 min a pie de la parada de tranvía Goryōkaku-kōen-mae
+- 営業時間: 11:00〜20:25。第4水曜休み / 11:00–20:25; closed 4th Wed / 11:00–20:25; cierra el 4.º mié
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 1930年創業。道南の昆布と、豚・鶏の骨でとった澄んだスープの函館塩ラーメン。五稜郭タワーのすぐ近くです。
+- English: Founded in 1930. Hakodate salt ramen in a clear broth of local kombu, pork and chicken bones, right by Goryōkaku Tower.
+- Español: Fundado en 1930. Ramen de sal al estilo de Hakodate, en un caldo claro de alga kombu, cerdo y pollo, junto a la torre Goryōkaku.
+- 公式サイト: http://www.ajisai.tv/
+- リンク: hokkaido/hakodate
+
+### ラーメン まるひら / Ramen Maruhira
+- 県: 北海道
+- 場所: 釧路市 / Kushiro
+- 種類: しょうゆ, 塩, 煮干し・魚介
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR釧路駅から約1.9km（タクシーが便利） / About 1.9 km from JR Kushiro Station; a taxi is handy / A unos 1,9 km de la estación JR Kushiro; lo más cómodo es un taxi
+- 営業時間: 9:30〜14:00。水曜・木曜休み。売り切れしだい終了 / 9:30–14:00; closed Wed, Thu; closes when sold out / 9:30–14:00; cierra mié, jue; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1959年から続く釧路ラーメンの店。魚介のきいた、あっさりしたスープが持ち味です。昼すぎには閉まるので早めに。
+- English: Serving Kushiro-style ramen since 1959, with a light soup flavored with seafood. It closes in the early afternoon, so come early.
+- Español: Ramen al estilo de Kushiro desde 1959, con una sopa ligera de pescado. Cierra a primera hora de la tarde; vaya temprano.
+
+### 味の大王 室蘭本店 / Aji no Daiō, Muroran Main Shop / Aji no Daiō, local principal de Muroran
+- 県: 北海道
+- 場所: 室蘭市 / Muroran
+- 種類: 牛骨・カレーなど
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR室蘭駅から歩いて約5分 / About 5 min on foot from JR Muroran Station / A unos 5 min a pie de la estación JR Muroran
+- 営業時間: 11:00〜15:00。火曜休み / 11:00–15:00; closed Tue / 11:00–15:00; cierra mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 室蘭名物「カレーラーメン」を代表する店。とろみのあるカレースープが、もちもちの自家製麺によくからみます。
+- English: A standard-bearer of Muroran curry ramen. The thick curry soup clings to chewy house-made noodles.
+- Español: Local de referencia del ramen de curry de Muroran. La sopa espesa se adhiere a los fideos caseros, elásticos.
+- 公式サイト: http://www.muroran-curryramen.com/?page_id=595
+
+### 中華そば ひらこ屋 / Chūka Soba Hirakoya
+- 県: 青森
+- 場所: 青森市 / Aomori
+- 種類: 煮干し・魚介, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR津軽新城駅から歩いて約8分（目安） / About 8 min on foot from JR Tsugaru-Shinjō Station (approx.) / A unos 8 min a pie de la estación JR Tsugaru-Shinjō (aprox.)
+- 営業時間: 10:30〜21:00。火曜休み。変わることがあるので行く前に確認を / 10:30–21:00; closed Tue; may change, so check before you go / 10:30–21:00; cierra mar; puede cambiar; consulte antes de ir
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 青森名物の煮干しラーメンの人気店。煮干しの香りが立つしょうゆ味のスープに、行列ができます。
+- English: A favorite for Aomori's signature dried-sardine ramen. People queue for its aromatic soy-based soup.
+- Español: Muy querido por el ramen de sardina seca típico de Aomori. Se forman colas por su aromática sopa de soja.
+- リンク: aomori/aomori-nebuta-festival
+
+### たかはし中華そば店 / Takahashi Chūka Soba
+- 県: 青森
+- 場所: 弘前市 / Hirosaki
+- 種類: 煮干し・魚介, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR撫牛子駅から歩いて約4分（目安） / About 4 min on foot from JR Naijōshi Station (approx.) / A unos 4 min a pie de la estación JR Naijōshi (aprox.)
+- 営業時間: 11:00〜16:00。水曜休み。売り切れしだい終了 / 11:00–16:00; closed Wed; closes when sold out / 11:00–16:00; cierra mié; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 津軽の濃い煮干しラーメンを代表する一軒。苦みもうまみもある、にごったスープが特徴です。
+- English: One of the leading shops for Tsugaru's intense dried-sardine ramen, with a cloudy soup that is both bitter and savory.
+- Español: Uno de los grandes del ramen intenso de sardina seca de Tsugaru, con una sopa turbia, amarga y sabrosa a la vez.
+- 公式サイト: https://www.takahashi-chuukasobaten.com/
+
+### らあめん サンド / Ramen Sando
+- 県: 岩手
+- 場所: 盛岡市 / Morioka
+- 種類: みそ, 担々麺・辛い, つけ麺
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: IGR青山駅から歩いて約14分（目安） / About 14 min on foot from Aoyama Station (IGR line) (approx.) / A unos 14 min a pie de la estación Aoyama (línea IGR) (aprox.)
+- 営業時間: 11:30〜15:00。水曜休み。第3火曜も休み / 11:30–15:00; closed Wed; also closed 3rd Tue / 11:30–15:00; cierra mié; también el 3.er mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 12席の小さな店。ラーメンとつけ麺のほか、ごまの代わりにヘーゼルナッツを使う担々麺など、季節の一杯が評判です。
+- English: A small 12-seat shop. Besides ramen and dipping noodles, it is known for seasonal bowls such as tantanmen made with hazelnut instead of sesame.
+- Español: Pequeño local de 12 asientos. Además de ramen y tsukemen, destacan sus platos de temporada, como un tantanmen con avellana en lugar de sésamo.
+- リンク: iwate/morioka
+
+### だし廊 仙台南町通り本店 / Dashirō, Sendai Minamimachi-dōri Main Shop / Dashirō, local principal de Sendai
+- 県: 宮城
+- 場所: 仙台市 / Sendai
+- 種類: 塩, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 青葉通一番町駅から歩いて約5分 / About 5 min on foot from Aoba-dōri Ichibanchō subway station / A unos 5 min a pie de la estación de metro Aoba-dōri Ichibanchō
+- 営業時間: 11:00〜21:00、金曜は22:00まで、土曜は21:30まで。決まった休みなし / 11:00–21:00, Fri until 22:00, Sat until 21:30; no regular closing day / 11:00–21:00, vie hasta las 22:00, sáb hasta las 21:30; sin día de cierre fijo
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: だしが主役のラーメン店。貝のうまみがしっかり出た、すっきりした塩味の「貝だし塩そば」が人気です。仙台駅からも歩けます。
+- English: Dashi is the star here. The favorite is the clam-broth salt ramen, full of flavor yet clean. Walkable from Sendai Station.
+- Español: Aquí manda el dashi. El favorito es el ramen de sal con caldo de almejas, sabroso y limpio. Se puede ir a pie desde la estación de Sendai.
+- 公式サイト: https://www.dashiro.com/
+
+### 元祖十文字中華そば マルタマ / Marutama, Original Jūmonji Chūka Soba / Marutama, el Jūmonji chūka soba original
+- 県: 秋田
+- 場所: 横手市 / Yokote
+- 種類: 煮干し・魚介, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: ご当地ラーメン「十文字中華そば」の発祥の店 / Known as the birthplace of a local style, Jūmonji chūka soba / Considerado la cuna de un estilo local, el Jūmonji chūka soba
+- アクセス: JR十文字駅から歩いて約10分 / About 10 min on foot from JR Jūmonji Station / A unos 10 min a pie de la estación JR Jūmonji
+- 営業時間: 11:00〜19:00。火曜休み。祝日の火曜は営業 / 11:00–19:00; closed Tue; open if Tue is a holiday / 11:00–19:00; cierra mar; abre si el mar es festivo
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1935年創業。ご当地ラーメン「十文字中華そば」の発祥の店といわれます。煮干しと焼き干しの和風スープに細いちぢれ麺、具に「ふ」やかまぼこがのります。
+- English: Founded in 1935 and said to be the birthplace of Jūmonji chūka soba, a local ramen style. Thin curly noodles in a light dried-fish broth, topped with wheat gluten and fish cake.
+- Español: Fundado en 1935 y considerado la cuna del Jūmonji chūka soba, el ramen local. Fideos finos y rizados en un caldo ligero de pescado seco, con gluten de trigo y pastel de pescado.
+- 公式サイト: https://marutama-jumonji.co.jp
+- リンク: akita/yokote-kamakura
+
+### 中華そば処 琴平荘 / Kompirasō
+- 県: 山形
+- 場所: 鶴岡市 / Tsuruoka
+- 種類: しょうゆ, 塩, 煮干し・魚介
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR三瀬駅から約1.4km。庄内交通バス「三瀬」から約350m / About 1.4 km from JR Sanze Station, or 350 m from the Sanze bus stop / A 1,4 km de la estación JR Sanze o 350 m de la parada de autobús Sanze
+- 営業時間: 11:00〜14:00。木曜休み。12月30日〜1月1日も休み / 11:00–14:00; closed Thu; also closed Dec 30–Jan 1 / 11:00–14:00; cierra jue; también cierra del 30 dic al 1 ene
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 営業は10月1日〜5月31日だけです / Open only from October 1 to May 31 / Abre solo del 1 de octubre al 31 de mayo
+- 日本語: 海辺の旅館が、10月から5月の間だけ開くラーメン店。しょうゆと塩の中華そばがあり、「あっさり」と「こってり」を選べます。
+- English: A seaside inn that turns into a ramen shop only from October to May. Soy or salt chūka soba, light or rich.
+- Español: Una posada junto al mar que sirve ramen solo de octubre a mayo. Chūka soba de soja o de sal, ligero o intenso.
+- 公式サイト: https://soba.sanze.jp
+
+### ケンチャンラーメン 山形 / Kenchan Ramen Yamagata
+- 県: 山形
+- 場所: 山形市 / Yamagata
+- 種類: しょうゆ, 煮干し・魚介
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR北山形駅から約1.5km（車が便利） / About 1.5 km from JR Kita-Yamagata Station; easiest by car / A 1,5 km de la estación JR Kita-Yamagata; mejor en coche
+- 営業時間: 11:00〜14:00。月曜休み。売り切れしだい終了 / 11:00–14:00; closed Mon; closes when sold out / 11:00–14:00; cierra lun; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 太くてちぢれた手打ち風の麺と、魚介と肉のだしがきいたしょうゆスープ。山形らしい力強い一杯です。
+- English: Thick, crinkly hand-kneaded noodles in a punchy soy soup of seafood and meat stock. A hearty Yamagata bowl.
+- Español: Fideos gruesos y rizados en una sopa de soja potente con caldo de pescado y carne. Un plato contundente de Yamagata.
+- 公式サイト: http://81sta.jp/
+
+### 坂内食堂 / Bannai Shokudō
+- 県: 福島
+- 場所: 喜多方市 / Kitakata
+- 種類: 塩, とんこつ
+- 目印: 朝9時までに開店
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR喜多方駅から歩いて約15分 / About 15 min on foot from JR Kitakata Station / A unos 15 min a pie de la estación JR Kitakata
+- 営業時間: 7:00〜18:00。水曜・木曜休み。祝日は営業 / 7:00–18:00; closed Wed, Thu; open on holidays / 7:00–18:00; cierra mié, jue; abre en festivos
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1958年開業。喜多方ラーメンを代表する店の一つです。麺が見えないほどチャーシューをのせた「肉そば」が名物。朝7時から開いていて「朝ラー」も楽しめます。
+- English: Open since 1958, one of the best-known Kitakata ramen shops. Its "niku soba" hides the noodles under slices of pork. It opens at 7 a.m., so try ramen for breakfast.
+- Español: Abierto desde 1958, es uno de los más conocidos de Kitakata. Su "niku soba" oculta los fideos bajo lonchas de cerdo. Abre a las 7:00: pruebe ramen para desayunar.
+- 公式サイト: http://www.bannaisyokudou.jp/
+- リンク: fukushima/kitakata
+
+### とら食堂 / Tora Shokudō
+- 県: 福島
+- 場所: 白河市 / Shirakawa
+- 種類: しょうゆ, 鶏
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR白河駅から車で約10分。バス停「双石」から歩いて2分 / About 10 min by car from JR Shirakawa Station, or 2 min on foot from the Futaishi bus stop / A unos 10 min en coche de la estación JR Shirakawa, o 2 min a pie de la parada de autobús Futaishi
+- 営業時間: 11:00〜14:30、16:00〜17:30。月曜休み / 11:00–14:30, 16:00–17:30; closed Mon / 11:00–14:30, 16:00–17:30; cierra lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 白河ラーメンを広めた名店。手打ちのちぢれ麺と澄んだしょうゆスープに、香ばしい焼豚がのります。田園の中にあり、遠くから客が訪れます。
+- English: The shop that made Shirakawa ramen famous. Hand-made wavy noodles, a clear soy soup and fragrant roast pork draw people from afar to its countryside location.
+- Español: El local que dio fama al ramen de Shirakawa. Fideos ondulados hechos a mano, sopa clara de soja y cerdo asado atraen a gente de lejos hasta el campo.
+- リンク: fukushima/shirakawa-komine-castle
+
+### 会津山塩ラーメン うえんで 本店 / Uende, Main Shop (Aizu mountain-salt ramen) / Uende, local principal (ramen de sal de montaña)
+- 県: 福島
+- 場所: 会津若松市 / Aizu-Wakamatsu
+- 種類: 塩
+- 目印: 駅・電停から歩いて10分以内, 朝9時までに開店
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 会津鉄道 芦ノ牧温泉駅から歩いて約5分 / About 5 min on foot from Ashinomaki-Onsen Station (Aizu Railway) / A unos 5 min a pie de la estación Ashinomaki-Onsen (Aizu Railway)
+- 営業時間: 9:00〜14:30。火曜休み。売り切れしだい終了 / 9:00–14:30; closed Tue; closes when sold out / 9:00–14:30; cierra mar; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 裏磐梯の温泉水から作る「会津山塩」を使った塩ラーメンが看板。太い手打ちちぢれ麺と、まろやかな塩味のスープが合います。
+- English: Its signature is salt ramen made with Aizu mountain salt from Kitashiobara village. Thick, curly hand-cut noodles in a mellow soup.
+- Español: Su especialidad es el ramen con sal de montaña de Aizu, de la aldea de Kitashiobara. Fideos gruesos y rizados cortados a mano en una sopa suave.
+- 公式サイト: https://uende.jp/
+- リンク: fukushima/aizu-wakamatsu-and-tsuruga-castle
+
+### 煮干中華ソバ イチカワ / Niboshi Chūka Soba Ichikawa
+- 県: 茨城
+- 場所: つくば市 / Tsukuba
+- 種類: 煮干し・魚介, 塩
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: つくば駅からバス「天久保二丁目」下車、歩いて約3分 / Bus from Tsukuba Station to Tenkubo 2-chōme, then about 3 min on foot / Autobús desde la estación de Tsukuba hasta Tenkubo 2-chōme y unos 3 min a pie
+- 営業時間: 11:30から売り切れまで。日曜・祝日休み（ほかに不定休あり） / From 11:30 until sold out; closed Sun, holidays and some other days / Desde las 11:30 hasta agotarse; cierra dom, festivos y algunos otros días
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: カウンター9席の煮干しラーメン専門店。濃い煮干しのスープに細い麺。残ったスープに「和え玉」（味付きの替え麺）を合わせるのも人気です。
+- English: A nine-seat counter devoted to dried-sardine ramen: thin noodles in an intense soup. Many add "aedama," an extra serving of seasoned noodles.
+- Español: Barra de nueve asientos dedicada al ramen de sardina seca: fideos finos en una sopa intensa. Muchos piden "aedama", una ración extra de fideos aliñados.
+- リンク: ibaraki/mount-tsukuba
+
+### 麺屋 ようすけ / Menya Yōsuke
+- 県: 栃木
+- 場所: 佐野市 / Sano
+- 種類: しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 東武佐野線 田島駅から歩いて約2分 / About 2 min on foot from Tajima Station (Tōbu Sano Line) / A unos 2 min a pie de la estación Tajima (línea Tōbu Sano)
+- 営業時間: 平日 11:00〜14:30、17:00〜21:00、土日 11:00〜21:00。決まった休みなし。売り切れしだい終了 / weekdays 11:00–14:30, 17:00–21:00, weekends 11:00–21:00; no regular closing day; closes when sold out / laborables 11:00–14:30, 17:00–21:00, fines de semana 11:00–21:00; sin día de cierre fijo; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 青竹で打つ麺で知られる佐野ラーメンの人気店。不ぞろいでつるりとした手打ち麺に、すっきりしたしょうゆスープ。餃子も一緒にどうぞ。
+- English: A popular Sano ramen shop, a style known for dough pressed with bamboo poles. Slippery, uneven hand-cut noodles in a light soy soup. Try the gyoza too.
+- Español: Popular local de ramen de Sano, estilo conocido por la masa prensada con caña de bambú. Fideos irregulares cortados a mano en sopa ligera de soja. Pruebe también las gyoza.
+
+### だるま大使 本店 / Daruma Taishi, Main Shop / Daruma Taishi, local principal
+- 県: 群馬
+- 場所: 高崎市 / Takasaki
+- 種類: とんこつ
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 高崎駅から群馬バス「金井淵入口」下車、歩いて約1分 / Gunma Bus from Takasaki Station to Kanaibuchi-iriguchi, then 1 min on foot / Autobús Gunma desde la estación de Takasaki hasta Kanaibuchi-iriguchi y 1 min a pie
+- 営業時間: 平日 11:30〜13:45、18:00〜20:45、土日 11:30〜14:30、17:30〜20:45。月曜・火曜休み / weekdays 11:30–13:45, 18:00–20:45, weekends 11:30–14:30, 17:30–20:45; closed Mon, Tue / laborables 11:30–13:45, 18:00–20:45, fines de semana 11:30–14:30, 17:30–20:45; cierra lun, mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 背脂の入った、とろりと濃いとんこつスープの店。「こってり」が好きな人に向く一杯で、替え玉も頼めます。
+- English: Thick, rich pork-bone soup with back fat, for those who like it "kotteri." You can order extra noodles (kaedama).
+- Español: Sopa espesa e intensa de hueso y grasa de cerdo, para amantes de lo "kotteri". Se puede pedir una ración extra de fideos (kaedama).
+- リンク: gunma/takasaki-daruma
+
+### 頑者 本店 / Ganja, Main Shop / Ganja, local principal
+- 県: 埼玉
+- 場所: 川越市 / Kawagoe
+- 種類: つけ麺, 煮干し・魚介, とんこつ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 西武新宿線 本川越駅から歩いて約1分 / About 1 min on foot from Hon-Kawagoe Station (Seibu Shinjuku Line) / A unos 1 min a pie de la estación Hon-Kawagoe (línea Seibu Shinjuku)
+- 営業時間: 11:30〜16:20。日曜休み。売り切れしだい終了 / 11:30–16:20; closed Sun; closes when sold out / 11:30–16:20; cierra dom; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 臨時休業があります。行く前に公式サイトを確認 / Sometimes closes temporarily; check the official site first / A veces cierra temporalmente; consulte antes el sitio oficial
+- 日本語: 極太麺を、魚粉をきかせた濃いとんこつ魚介のつけ汁で食べる、つけ麺の有名店。小江戸・川越の散策と合わせやすい場所です。
+- English: A famous dipping-noodle shop: extra-thick noodles with a rich pork-and-fish dip topped with fish powder. Easy to combine with a stroll in old Kawagoe.
+- Español: Célebre local de tsukemen: fideos muy gruesos para mojar en una salsa intensa de cerdo y pescado. Ideal con un paseo por el casco antiguo de Kawagoe.
+- 公式サイト: https://ganja.co.jp/
+- リンク: saitama/kawagoe
+
+### 中華蕎麦 とみ田 本店 / Chūka Soba Tomita, Main Shop / Chūka Soba Tomita, local principal
+- 県: 千葉
+- 場所: 松戸市 / Matsudo
+- 種類: つけ麺, とんこつ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 予約できる
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR松戸駅 東口から歩いて約4分 / About 4 min on foot from JR Matsudo Station (East Exit) / A unos 4 min a pie de la estación JR Matsudo (salida este)
+- 営業時間: 10:00〜15:00。水曜休み / 10:00–15:00; closed Wed / 10:00–15:00; cierra mié
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 全国に知られる濃厚つけ麺の店。もちもちの太い麺を、豚と魚介のとろりと濃いつけ汁で食べます。席は9つだけなので、予約が確実です。
+- English: Known nationwide for rich tsukemen: chewy thick noodles and a dense pork-and-seafood dip. With only nine seats, it is best to book.
+- Español: Famoso en todo Japón por su tsukemen intenso: fideos gruesos y elásticos con una salsa densa de cerdo y pescado. Solo hay nueve asientos; conviene reservar.
+- 公式サイト: http://www.tomita-cocoro.jp/
+
+### 創作麺工房 鳴龍 / Nakiryū
+- 県: 東京
+- 場所: 豊島区 / Toshima
+- 種類: 担々麺・辛い, しょうゆ, 塩
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
+- アクセス: 東京メトロ 新大塚駅から歩いて約5分 / About 5 min on foot from Shin-Ōtsuka Station (Tokyo Metro) / A unos 5 min a pie de la estación Shin-Ōtsuka (Tokyo Metro)
+- 営業時間: 11:00〜15:30。日曜・祝日休み / 11:00–15:30; closed Sun, holidays / 11:00–15:30; cierra dom, festivos
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 担々麺で世界に知られる店。ごまのコクに、ラー油の辛さと花椒の香りがきいています。12席の小さな店で、並ぶ時間も見込んで。
+- English: World-famous for tantanmen: creamy sesame, chili oil heat and a hint of Sichuan pepper. Only 12 seats, so allow time to queue.
+- Español: Mundialmente famoso por su tantanmen: sésamo cremoso, picante de aceite de chile y un toque de pimienta de Sichuan. Solo 12 asientos; cuente con la cola.
+
+### 銀座 八五 / Ginza Hachigō
+- 県: 東京
+- 場所: 中央区 / Chūō
+- 種類: 鶏
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 予約できる
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
+- アクセス: 地下鉄 東銀座駅・新富町駅から歩いて約3分 / About 3 min on foot from Higashi-Ginza or Shintomichō subway stations / A unos 3 min a pie de las estaciones de metro Higashi-Ginza o Shintomichō
+- 営業時間: 11:00からスープがなくなるまで。月曜・火曜休み / From 11:00 until the soup runs out; closed Mon, Tue / Desde las 11:00 hasta que se acabe la sopa; cierra lun, mar
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- お知らせ: 予約はTableCheckから。11時からは並んだ順に入れます / Book via TableCheck; walk-ins are seated in line order from 11:00 / Reserve por TableCheck; sin reserva, por orden de cola desde las 11:00
+- 日本語: フランス料理の経験をもつ店主が、しょうゆなどの「たれ」を使わず、だしの力だけで作る澄んだスープの中華そば。カウンター6席だけです。
+- English: Chūka soba from a chef with a French-cuisine background: a clear soup made without the usual seasoning sauce, relying on stock alone. Just six counter seats.
+- Español: Chūka soba de un chef formado en cocina francesa: sopa clara sin la salsa de base habitual, solo con la fuerza del caldo. Apenas seis asientos en barra.
+- 公式サイト: https://katsumoto-japan.com/ginza_hachigou.html
+- リンク: tokyo/ginza
+
+### Japanese Ramen 五感 / Japanese Ramen Gokan
+- 県: 東京
+- 場所: 豊島区 / Toshima
+- 種類: しょうゆ, 鶏
+- 目印: 予約できる
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
+- アクセス: 池袋駅 東口から歩いて約15分 / About 15 min on foot from Ikebukuro Station (East Exit) / A unos 15 min a pie de la estación Ikebukuro (salida este)
+- 営業時間: 11:30〜15:00。月曜・火曜休み / 11:30–15:00; closed Mon, Tue / 11:30–15:00; cierra lun, mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 予約制。毎週日曜10時に、次の水〜日曜分の受付が始まります（店のXで案内） / Reservation only. Slots for the next Wed–Sun open Sundays at 10:00 (see the shop's X account) / Solo con reserva. Los domingos a las 10:00 se abren las plazas de mié a dom siguientes (ver la cuenta de X)
+- 日本語: 鶏のうまみを生かした、しょうゆラーメンの店。カウンター8席で、完全予約制です。旅行の日が決まったら早めに予約を。
+- English: Soy-sauce ramen that brings out the flavor of chicken. Eight counter seats, by reservation only, so book as soon as your dates are set.
+- Español: Ramen de soja que resalta el sabor del pollo. Ocho asientos en barra y solo con reserva: resérvelo en cuanto tenga fechas.
+
+### 入鹿TOKYO 六本木 / Iruca Tokyo Roppongi
+- 県: 東京
+- 場所: 港区 / Minato
+- 種類: しょうゆ, 鶏
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
+- アクセス: 六本木駅 7番出口から歩いて約2分 / About 2 min on foot from Roppongi Station (Exit 7) / A unos 2 min a pie de la estación Roppongi (salida 7)
+- 営業時間: 11:00〜20:00。月曜休み / 11:00–20:00; closed Mon / 11:00–20:00; cierra lun
+- 支払い: キャッシュレスのみ（カード・電子マネー・QR） / Cashless only (card, e-money or QR) / Solo pago sin efectivo (tarjeta, electrónico o QR)
+- 日本語: ポルチーニ茸の香りを合わせた、しょうゆラーメンが名物。昼から夕方まで通して開いているので、観光の合間に寄りやすい店です。
+- English: Its hallmark is soy-sauce ramen scented with porcini mushrooms. Open straight through from late morning to evening, so it is easy to fit in.
+- Español: Su sello es el ramen de soja con aroma de boletus (porcini). Abre sin pausa de la mañana a la tarde, fácil de encajar en la visita.
+- 公式サイト: https://ameblo.jp/malbo666/
+- リンク: tokyo/roppongi
+
+### Japanese Soba Noodles 蔦 / Japanese Soba Noodles Tsuta
+- 県: 東京
+- 場所: 渋谷区 / Shibuya
+- 種類: しょうゆ, 塩
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 予約できる
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。ラーメン店で初めてミシュランの星を獲得（2016年） / Named in Tabelog's Top 100 Ramen Shops 2026. First ramen shop to win a Michelin star (2016) / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Primer local de ramen con estrella Michelin (2016)
+- アクセス: 代々木上原駅から歩いて約2分 / About 2 min on foot from Yoyogi-Uehara Station / A unos 2 min a pie de la estación Yoyogi-Uehara
+- 営業時間: 11:00〜15:00。月曜・火曜・水曜休み / 11:00–15:00; closed Mon, Tue, Wed / 11:00–15:00; cierra lun, mar, mié
+- 支払い: キャッシュレスのみ（カード・電子マネー・QR） / Cashless only (card, e-money or QR) / Solo pago sin efectivo (tarjeta, electrónico o QR)
+- お知らせ: 12月30日〜1月3日は予約なしの先着順 / First come, first served Dec 30–Jan 3 (no reservations) / Del 30 dic al 3 ene, sin reservas, por orden de llegada
+- 日本語: 2016年に、ラーメン店として世界で初めてミシュランの一つ星を得た店。だしとしょうゆを重ねた上品な味で、ラーメンの見方を変えました。
+- English: In 2016 it became the first ramen shop in the world to earn a Michelin star. Its refined layers of stock and soy sauce changed how people see ramen.
+- Español: En 2016 fue el primer local de ramen del mundo con una estrella Michelin. Sus refinadas capas de caldo y soja cambiaron la forma de ver el ramen.
+- 公式サイト: https://www.tsuta79.tokyo/
+
+### SOBA HOUSE 金色不如帰 新宿御苑本店 / Soba House Konjiki Hototogisu, Shinjuku Gyoen / Soba House Konjiki Hototogisu, Shinjuku Gyoen
+- 県: 東京
+- 場所: 新宿区 / Shinjuku
+- 種類: 塩, しょうゆ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 新宿御苑前駅から歩いて約3分 / About 3 min on foot from Shinjuku-gyoemmae subway station / A unos 3 min a pie de la estación de metro Shinjuku-gyoemmae
+- 営業時間: 11:00〜15:00、18:30〜21:00。日曜・月曜休み / 11:00–15:00, 18:30–21:00; closed Sun, Mon / 11:00–15:00, 18:30–21:00; cierra dom, lun
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: はまぐりと真鯛のだしがきいた塩そばで知られる店。イタリア料理やフランス料理を思わせる香りの重ね方が独特です。新宿御苑の散策の前後に。
+- English: Known for salt ramen with clam and sea-bream stock, layered with aromas that recall Italian and French cooking. Pair it with Shinjuku Gyoen garden.
+- Español: Conocido por su ramen de sal con caldo de almeja y besugo, y aromas que evocan la cocina italiana y francesa. Combínelo con el jardín Shinjuku Gyoen.
+- 公式サイト: https://sobahousekonjikihototogisu.com/
+- リンク: tokyo/shinjuku-gyoen
+
+### 六厘舎 東京ラーメンストリート店 / Rokurinsha, Tokyo Ramen Street
+- 県: 東京
+- 場所: 千代田区 / Chiyoda
+- 種類: つけ麺, とんこつ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 朝9時までに開店, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 東京駅 八重洲側の地下1階「東京ラーメンストリート」 / B1F on the Yaesu side of Tokyo Station, in Tokyo Ramen Street / Sótano 1 del lado Yaesu de la estación de Tokio, en Tokyo Ramen Street
+- 営業時間: 7:30〜9:45、10:00〜23:00。決まった休みなし / 7:30–9:45, 10:00–23:00; no regular closing day / 7:30–9:45, 10:00–23:00; sin día de cierre fijo
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- お知らせ: カードは不可。交通系ICカード（Suicaなど）は使えます / Credit cards not accepted; transit IC cards such as Suica are fine / No acepta tarjetas de crédito; sí tarjetas de transporte como Suica
+- 日本語: 濃厚なつけ汁と、もちもちの太麺のつけ麺で、東京駅でも特に列の長い店。朝7時半から「朝つけめん」があり、新幹線の前にも寄れます。
+- English: Rich dip, chewy thick noodles and one of the longest lines in Tokyo Station. Breakfast tsukemen from 7:30, handy before a Shinkansen ride.
+- Español: Salsa intensa, fideos gruesos y una de las colas más largas de la estación de Tokio. Tsukemen de desayuno desde las 7:30, práctico antes del Shinkansen.
+- 公式サイト: https://rokurinsha.com/
+- リンク: tokyo/tokyo-station
+
+### らぁ麺屋 飯田商店 / Iida Shōten
+- 県: 神奈川
+- 場所: 湯河原町 / Yugawara
+- 種類: しょうゆ, 塩, つけ麺, 鶏
+- 目印: カード・電子マネー可, 予約できる
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR湯河原駅から歩いて約11分 / About 11 min on foot from JR Yugawara Station / A unos 11 min a pie de la estación JR Yugawara
+- 営業時間: 11:00〜15:00。日曜・月曜・火曜休み / 11:00–15:00; closed Sun, Mon, Tue / 11:00–15:00; cierra dom, lun, mar
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- お知らせ: 予約サイトOMAKASEで、日曜16時から次の水〜土曜分を受付 / Book on OMAKASE; slots for the next Wed–Sat open Sundays at 16:00 / Reserve en OMAKASE; los domingos a las 16:00 se abren las plazas de mié a sáb
+- 日本語: 国産小麦の自家製麺と、うまみ調味料を使わないスープで、全国のラーメン好きが目指す店。温泉町・湯河原にあります。完全予約制です。
+- English: House-made noodles of Japanese wheat and a soup without added seasonings make this a pilgrimage for ramen fans, in the hot-spring town of Yugawara. Reservation only.
+- Español: Fideos caseros de trigo japonés y sopa sin potenciadores: lugar de peregrinación para los amantes del ramen, en la villa termal de Yugawara. Solo con reserva.
+- 公式サイト: https://r.iidashouten.com/
+
+### 家系総本山 吉村家 / Yoshimuraya
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: とんこつ, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 相鉄線 平沼橋駅から歩いて約5分（目安） / About 5 min on foot from Hiranumabashi Station (Sōtetsu Line) (approx.) / A unos 5 min a pie de la estación Hiranumabashi (línea Sōtetsu) (aprox.)
+- 営業時間: 11:00〜20:00。月曜休み / 11:00–20:00; closed Mon / 11:00–20:00; cierra lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 横浜で生まれた「家系ラーメン」の元祖。とんこつしょうゆの濃いスープに太い麺、のり・ほうれん草・チャーシューがのります。麺のかたさや味の濃さを選べます。
+- English: The original "Iekei" ramen of Yokohama: rich pork-and-soy soup, thick noodles, nori, spinach and roast pork. You can choose noodle firmness and strength of flavor.
+- Español: El original del ramen "Iekei" de Yokohama: sopa intensa de cerdo y soja, fideos gruesos, alga nori, espinacas y cerdo. Se elige la firmeza del fideo y la intensidad.
+
+### 支那そばや 本店 / Shinasobaya, Main Shop / Shinasobaya, local principal
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: しょうゆ, 塩, 鶏
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 戸塚駅から歩いて約5分 / About 5 min on foot from Totsuka Station / A unos 5 min a pie de la estación Totsuka
+- 営業時間: 11:00〜21:00。休みは行く前に確認を / 11:00–21:00; check closing days before you go / 11:00–21:00; consulte los días de cierre antes de ir
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 「ラーメンの鬼」と呼ばれた佐野実さんの店。名古屋コーチンなど、素材を選びぬいたスープと、なめらかな細い自家製麺で知られます。
+- English: The shop of the late Minoru Sano, nicknamed the "Demon of Ramen." Known for carefully chosen ingredients such as Nagoya Cochin chicken and silky thin noodles.
+- Español: El local del difunto Minoru Sano, apodado el "demonio del ramen". Conocido por ingredientes selectos, como el pollo Nagoya Cochin, y fideos finos y sedosos.
+- 公式サイト: https://shinasobaya.shop-pro.jp/
+
+### 厚木本丸亭 / Atsugi Honmarutei
+- 県: 神奈川
+- 場所: 厚木市 / Atsugi
+- 種類: 塩
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 小田急線 本厚木駅から歩いて約8分 / About 8 min on foot from Hon-Atsugi Station (Odakyū Line) / A unos 8 min a pie de la estación Hon-Atsugi (línea Odakyū)
+- 営業時間: 11:00〜15:00、18:00〜21:00。木曜休み / 11:00–15:00, 18:00–21:00; closed Thu / 11:00–15:00, 18:00–21:00; cierra jue
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 澄んだスープの塩ラーメンの有名店。平たいちぢれ麺に、春菊がのるのが特徴です。えびワンタンも人気。
+- English: Famous for clear salt ramen with flat, wavy noodles, topped with chrysanthemum greens. The shrimp wonton is also popular.
+- Español: Famoso por su ramen claro de sal con fideos planos y ondulados, coronado con hojas de crisantemo. También gustan los wonton de gamba.
+
+### 杭州飯店 / Kōshū Hanten
+- 県: 新潟
+- 場所: 燕市 / Tsubame
+- 種類: しょうゆ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR弥彦線 西燕駅から歩いて約10分 / About 10 min on foot from JR Nishi-Tsubame Station (Yahiko Line) / A unos 10 min a pie de la estación JR Nishi-Tsubame (línea Yahiko)
+- 営業時間: 11:00〜14:30、17:00〜19:50、土日 11:00〜19:50。月曜休み / 11:00–14:30, 17:00–19:50, weekends 11:00–19:50; closed Mon / 11:00–14:30, 17:00–19:50, fines de semana 11:00–19:50; cierra lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1933年創業。スープが見えないほど豚の背脂をふった「燕背脂ラーメン」の代表店。うどんのように太い麺に、刻んだ玉ねぎがよく合います。大きな餃子も名物。
+- English: Founded in 1933, the face of Tsubame "back-fat" ramen: a snowfall of pork fat, udon-thick noodles and chopped onion. The giant gyoza are famous too.
+- Español: Fundado en 1933, es el emblema del ramen "de grasa" de Tsubame: una nevada de grasa de cerdo, fideos gruesos como udon y cebolla picada. Sus enormes gyoza también son famosas.
+- リンク: niigata/tsubame-sanjo
+
+### らーめん いち井 / Ichii
+- 県: 新潟
+- 場所: 長岡市 / Nagaoka
+- 種類: 塩, 煮干し・魚介
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR宮内駅から歩いて約12分 / About 12 min on foot from JR Miyauchi Station / A unos 12 min a pie de la estación JR Miyauchi
+- 営業時間: 11:00〜14:00。不定休 / 11:00–14:00; closed irregularly / 11:00–14:00; cierre irregular
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 塩ラーメン一筋の小さな店。焼きあご（とびうお）などのだしがきいた、やさしい味です。昼だけの営業なので早めに。
+- English: A small shop devoted to salt ramen, gently flavored with stock from grilled flying fish. Open only for lunch, so come early.
+- Español: Pequeño local dedicado al ramen de sal, con un suave caldo de pez volador asado. Abre solo a mediodía; vaya temprano.
+
+### 中華蕎麦 うゑず / Chūka Soba Wezu
+- 県: 山梨
+- 場所: 昭和町 / Shōwa
+- 種類: つけ麺, とんこつ, 煮干し・魚介
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 甲府駅からバス「徳行」下車、歩いて約8分 / Bus from Kōfu Station to the Tokugyō stop, then about 8 min on foot / Autobús desde la estación de Kōfu hasta Tokugyō y unos 8 min a pie
+- 営業時間: 昼が中心。曜日により夜だけの日もあるので、店のサイトかSNSで確認を / Mainly lunchtime; some days evenings only. Check the shop's site or social media / Sobre todo a mediodía; algunos días solo por la noche. Consulte la web o redes del local
+- 支払い: 現金かQR決済（PayPayなど）。カードは不可 / Cash or QR payment (such as PayPay); no cards / Efectivo o pago QR (como PayPay); sin tarjeta
+- 日本語: 千葉の名店「とみ田」で修業した店主の、濃厚な豚骨魚介つけ麺。12席のカウンターに列ができる、山梨を代表する人気店です。
+- English: Rich pork-and-seafood tsukemen from an owner who trained at Tomita in Chiba. Lines form for the 12-seat counter of this Yamanashi favorite.
+- Español: Tsukemen intenso de cerdo y pescado, de un dueño formado en Tomita (Chiba). Se hace cola por las 12 plazas de este favorito de Yamanashi.
+- 公式サイト: https://sites.google.com/view/wez-kofu
+
+### 麺道 麒麟児 / Mendō Kirinji
+- 県: 長野
+- 場所: 長野市 / Nagano
+- 種類: しょうゆ, 鶏, つけ麺
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR篠ノ井駅から約1.3km（車が便利） / About 1.3 km from JR Shinonoi Station; easiest by car / A 1,3 km de la estación JR Shinonoi; mejor en coche
+- 営業時間: 平日 10:45〜14:00、17:30〜20:00、土日 10:00〜15:00。火曜休み / weekdays 10:45–14:00, 17:30–20:00, weekends 10:00–15:00; closed Tue / laborables 10:45–14:00, 17:30–20:00, fines de semana 10:00–15:00; cierra mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 2027年1月から営業時間が変わります。公式サイトで確認を / Hours change from January 2027; check the official site / El horario cambia a partir de enero de 2027; consulte el sitio oficial
+- 日本語: 鶏と鴨のだしのすっきりした中華そばが看板。白くにごった鶏のスープや、つけ麺もあります。
+- English: Its flagship is a clean chūka soba of chicken and duck stock. There is also creamy chicken ramen and tsukemen.
+- Español: Su plato estrella es un chūka soba limpio con caldo de pollo y pato. También hay ramen cremoso de pollo y tsukemen.
+- 公式サイト: https://kirinji-gp.com/
+
+### 小麦そば 池 / Komugi Soba Ike
+- 県: 長野
+- 場所: 松本市 / Matsumoto
+- 種類: 塩, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR松本駅から歩いて約5分（目安） / About 5 min on foot from JR Matsumoto Station (approx.) / A unos 5 min a pie de la estación JR Matsumoto (aprox.)
+- 営業時間: 11:00〜14:00、18:00〜20:30。不定休 / 11:00–14:00, 18:00–20:30; closed irregularly / 11:00–14:00, 18:00–20:30; cierre irregular
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2022年開店の新しい人気店。だしの香りを大切にした、きれいな塩そばが評判です。松本城の観光と合わせて歩いて行けます。
+- English: A newer favorite, opened in 2022 and praised for its elegant, fragrant salt ramen. Within walking distance when you visit Matsumoto Castle.
+- Español: Un favorito reciente, abierto en 2022 y elogiado por su elegante y aromático ramen de sal. Se llega a pie al visitar el castillo de Matsumoto.
+- リンク: nagano/matsumoto-castle
+
+### 西町大喜 西町本店 / Nishichō Taiki, Nishichō Main Shop / Nishichō Taiki, local principal
+- 県: 富山
+- 場所: 富山市 / Toyama
+- 種類: しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「富山ブラック」の元祖。富山市公式観光サイトのおすすめ10選に掲載 / The original Toyama Black, among ten picks on Toyama City's official tourism site / El original Toyama Black; entre las diez recomendaciones de la web oficial de turismo de Toyama
+- アクセス: 市電 グランドプラザ前から歩いて約1分 / About 1 min on foot from Grand Plaza-mae tram stop / A unos 1 min a pie de la parada de tranvía Grand Plaza-mae
+- 営業時間: 11:00〜20:00。水曜休み / 11:00–20:00; closed Wed / 11:00–20:00; cierra mié
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 富山駅の「とやマルシェ」にも店があり、そちらはカードも使えます / There is also a branch in Toyama Marché at Toyama Station, where cards are accepted / Hay otro local en Toyama Marché, en la estación de Toyama, que acepta tarjetas
+- 日本語: 1947年に始まった「富山ブラック」の元祖。黒いしょうゆスープに粗びきこしょうがきいた、とても塩からい味で、ごはんと一緒に食べるのが昔からの楽しみ方です。
+- English: The original "Toyama Black," begun in 1947: jet-black soy soup with coarse pepper. It is very salty, traditionally eaten with a bowl of rice.
+- Español: El original "Toyama Black", nacido en 1947: sopa negra de soja con pimienta gruesa. Es muy salado y tradicionalmente se come con arroz.
+- 公式サイト: https://www.nisicho-taiki.com/shop/
+
+### 自然派らーめん 神楽 / Kagura
+- 県: 石川
+- 場所: 金沢市 / Kanazawa
+- 種類: しょうゆ, 煮干し・魚介
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 北陸鉄道バス「寺町一丁目」から歩いて約3分 / About 3 min on foot from the Teramachi 1-chōme bus stop / A unos 3 min a pie de la parada de autobús Teramachi 1-chōme
+- 営業時間: 平日 11:30〜14:30、17:30〜19:15、土日 11:00〜14:30。月曜・火曜休み。売り切れしだい終了 / weekdays 11:30–14:30, 17:30–19:15, weekends 11:00–14:30; closed Mon, Tue; closes when sold out / laborables 11:30–14:30, 17:30–19:15, fines de semana 11:00–14:30; cierra lun, mar; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2000年開店。うまみ調味料を使わず、素材の味を生かした、体にやさしいしょうゆラーメンが人気。寺町の寺院めぐりの途中に寄れます。
+- English: Open since 2000. Popular for gentle soy-sauce ramen made without added seasonings. A good stop while touring the Teramachi temples.
+- Español: Abierto desde 2000. Gusta por su suave ramen de soja sin potenciadores. Buena parada al recorrer los templos de Teramachi.
+- リンク: ishikawa/teramachi-temple-district
+
+### まほろば 本店 / Mahoroba
+- 県: 福井
+- 場所: 福井市 / Fukui
+- 種類: 鶏, 煮干し・魚介
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 京福バス「JA福井基幹支店前」から歩いて約1分 / About 1 min on foot from the "JA Fukui Kikan Shiten-mae" bus stop / A unos 1 min a pie de la parada de autobús "JA Fukui Kikan Shiten-mae"
+- 営業時間: 11:00〜14:00、18:00〜21:00。火曜休み / 11:00–14:00, 18:00–21:00; closed Tue / 11:00–14:00, 18:00–21:00; cierra mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 地鶏と貝のだしを泡立てた、なめらかな「泡白湯（あわパイタン）」が看板。クリームスープのような口あたりです。
+- English: Its signature is a frothy white soup of free-range chicken and shellfish, as smooth as a cream soup.
+- Español: Su especialidad es una sopa blanca espumosa de pollo de corral y marisco, suave como una crema.
+
+### まさごそば / Masago Soba
+- 県: 岐阜
+- 場所: 高山市 / Takayama
+- 種類: しょうゆ, 鶏
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 高山ラーメンの元祖とされる、1938年創業の老舗 / Regarded as the origin of Takayama ramen, founded in 1938 / Considerado el origen del ramen de Takayama, fundado en 1938
+- アクセス: JR高山駅から歩いて約7分 / About 7 min on foot from JR Takayama Station / A unos 7 min a pie de la estación JR Takayama
+- 営業時間: 11:00〜15:50。水曜休み / 11:00–15:50; closed Wed / 11:00–15:50; cierra mié
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1938年創業で、高山ラーメンの元祖とされる店。スープとしょうゆだれを一緒に煮る高山ならではの作り方で、細いちぢれ麺によくなじみます。古い町並みの観光の途中に。
+- English: Founded in 1938 and regarded as the origin of Takayama ramen, in which the broth and soy seasoning are simmered together. Thin curly noodles; handy when visiting the old town.
+- Español: Fundado en 1938 y considerado el origen del ramen de Takayama, en el que caldo y soja se cuecen juntos. Fideos finos y rizados; a mano del casco antiguo.
+- リンク: gifu/takayama
+
+### らぁ麺 めん奏心 / Mensōshin
+- 県: 静岡
+- 場所: 島田市 / Shimada
+- 種類: 煮干し・魚介, 塩, しょうゆ
+- 目印: 駅・電停から歩いて10分以内, 朝9時までに開店
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 大井川鐵道 代官町駅から歩いて約7分 / About 7 min on foot from Daikanchō Station (Ōigawa Railway) / A unos 7 min a pie de la estación Daikanchō (Ōigawa Railway)
+- 営業時間: 9:00〜14:00。水曜・日曜休み / 9:00–14:00; closed Wed, Sun / 9:00–14:00; cierra mié, dom
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 濃い煮干しそばが人気の店。朝からラーメンを食べる「朝ラー」の文化がある地域で、朝9時に開きます。大井川鐵道の旅と合わせて。
+- English: Popular for intense dried-sardine noodles. This area has a morning-ramen tradition, and the shop opens at 9 a.m. Combine it with the Ōigawa Railway.
+- Español: Gusta por sus intensos fideos de sardina seca. En esta zona es tradición el ramen matutino y abre a las 9:00. Combínelo con el tren Ōigawa.
+- リンク: shizuoka/oigawa-railway-sumatakyo
+
+### 中国台湾料理 味仙 今池本店 / Misen, Imaike Main Shop / Misen, local principal de Imaike
+- 県: 愛知
+- 場所: 名古屋市 / Nagoya
+- 種類: 担々麺・辛い
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 夜10時以降も営業
+- 選んだ理由: 台湾ラーメンの元祖。名古屋市の公式観光サイトに掲載 / Originator of Taiwan ramen, featured on Nagoya's official tourism site / Creador del ramen Taiwán, en la web oficial de turismo de Nagoya
+- アクセス: 地下鉄 今池駅 9番出口から歩いて約1分 / About 1 min on foot from Imaike subway station (Exit 9) / A unos 1 min a pie de la estación de metro Imaike (salida 9)
+- 営業時間: 17:00ごろ〜深夜1:00ごろ。12月31日と1月1日は休み / Around 17:00 to around 1:00; closed Dec 31 and Jan 1 / De 17:00 a 1:00 aprox.; cierra el 31 dic y el 1 ene
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 名古屋名物「台湾ラーメン」の元祖。唐辛子とにんにくで炒めたひき肉がのり、とても辛い一杯です。辛さが苦手な人は、注文のとき控えめにできるか聞いてみましょう。
+- English: The birthplace of Nagoya's "Taiwan ramen," topped with minced meat fried with chili and garlic. It is very spicy; ask whether it can be made milder.
+- Español: Cuna del "ramen Taiwán" de Nagoya, con carne picada salteada con chile y ajo. Es muy picante; pregunte si pueden hacerlo más suave.
+- 公式サイト: http://www.misen.ne.jp/
+- リンク: aichi/nagoya-meshi
+
+### 萬珍軒 / Manchinken
+- 県: 愛知
+- 場所: 名古屋市 / Nagoya
+- 種類: とんこつ, しょうゆ, 塩
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 中村区役所駅 4番出口から歩いて約3分 / About 3 min on foot from Nakamura-kuyakusho subway station (Exit 4) / A unos 3 min a pie de la estación de metro Nakamura-kuyakusho (salida 4)
+- 営業時間: 17:00〜1:00。日曜休み。第3月曜も休み / 17:00–1:00; closed Sun; also closed 3rd Mon / 17:00–1:00; cierra dom; también el 3.er lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 12月31日〜1月5日は休み / Closed Dec 31–Jan 5 / Cierra del 31 dic al 5 ene
+- 日本語: 1966年創業。ふわふわの溶き卵が入る「玉子とじラーメン」が名物の中華料理店で、夜だけ開きます。
+- English: Open since 1966. This evening-only Chinese diner is known for "tamago-toji" ramen, with soft swirls of egg in the soup.
+- Español: Desde 1966. Este restaurante chino, solo de noche, es famoso por el ramen "tamago-toji", con huevo batido cuajado en la sopa.
+- 公式サイト: http://manchinken.com
+
+### 徳川町 如水 / Tokugawachō Josui
+- 県: 愛知
+- 場所: 名古屋市 / Nagoya
+- 種類: 塩, しょうゆ, つけ麺
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 名鉄瀬戸線 森下駅から歩いて約7分 / About 7 min on foot from Morishita Station (Meitetsu Seto Line) / A unos 7 min a pie de la estación Morishita (línea Meitetsu Seto)
+- 営業時間: 11:00〜14:30、17:30〜23:00。火曜休み / 11:00–14:30, 17:30–23:00; closed Tue / 11:00–14:30, 17:30–23:00; cierra mar
+- 支払い: 現金かQR決済（PayPayなど）。カードは不可 / Cash or QR payment (such as PayPay); no cards / Efectivo o pago QR (como PayPay); sin tarjeta
+- 日本語: 香り高い塩ラーメンで名古屋を代表する店。徳川園・徳川美術館の近くで、観光と合わせやすい場所です。
+- English: A Nagoya standout for fragrant salt ramen, near Tokugawa Garden and the Tokugawa Art Museum.
+- Español: Referente de Nagoya por su aromático ramen de sal, cerca del jardín Tokugawa y del Museo de Arte Tokugawa.
+- 公式サイト: http://josuiramen.jp/
+- リンク: aichi/tokugawa-art-museum
+
+### らーめん 鉢ノ葦葉 / Hachinoashiha
+- 県: 三重
+- 場所: 四日市市 / Yokkaichi
+- 種類: 塩, しょうゆ, 鶏, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 近鉄四日市駅 西口から歩いて約10分 / About 10 min on foot from Kintetsu-Yokkaichi Station (West Exit) / A unos 10 min a pie de la estación Kintetsu-Yokkaichi (salida oeste)
+- 営業時間: 11:00〜15:00。月曜休み。祝日の月曜は営業、翌火曜休み / 11:00–15:00; closed Mon; open if Mon is a holiday, then closed Tue / 11:00–15:00; cierra lun; si el lun es festivo abre y cierra el mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 鶏と魚介のうまみを重ねたスープに、風味のよい麺を合わせる、三重を代表する人気店。昼だけの営業です。
+- English: A Mie favorite that layers chicken and seafood stock and pairs it with flavorful noodles. Lunch only.
+- Español: Un favorito de Mie que combina caldo de pollo y pescado con fideos muy sabrosos. Solo a mediodía.
+
+### ラーメン にっこう / Ramen Nikkō
+- 県: 滋賀
+- 場所: 彦根市 / Hikone
+- 種類: 塩, 鶏
+- 目印: カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR河瀬駅 西口から歩いて約25分 / About 25 min on foot from JR Kawase Station (West Exit) / A unos 25 min a pie de la estación JR Kawase (salida oeste)
+- 営業時間: 平日 11:30〜14:30、17:30〜21:00、土日 11:30〜21:00。月曜休み / weekdays 11:30–14:30, 17:30–21:00, weekends 11:30–21:00; closed Mon / laborables 11:30–14:30, 17:30–21:00, fines de semana 11:30–21:00; cierra lun
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 塩ラーメンと、鶏の白いスープのラーメンが評判。彦根城からは車やタクシーが便利です。
+- English: Praised for salt ramen and creamy chicken ramen. From Hikone Castle, a car or taxi is easiest.
+- Español: Elogiado por su ramen de sal y su ramen cremoso de pollo. Desde el castillo de Hikone, mejor en coche o taxi.
+- 公式サイト: http://ameblo.jp/nikkou/
+
+### 本家 第一旭 本店 / Honke Daiichi Asahi, Main Shop / Honke Daiichi Asahi, local principal
+- 県: 京都
+- 場所: 京都市 / Kyoto / Kioto
+- 種類: しょうゆ, とんこつ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 朝9時までに開店, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 京都駅から歩いて約5分 / About 5 min on foot from Kyoto Station / A unos 5 min a pie de la estación de Kioto
+- 営業時間: 6:00〜1:00。木曜休み / 6:00–1:00; closed Thu / 6:00–1:00; cierra jue
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 1947年創業。九条ねぎと焼豚をたっぷりのせた、すっきりしたしょうゆラーメン。早朝から深夜まで開いていて、朝の新幹線や夜行バスの前後にも便利です。
+- English: Founded in 1947. Clean soy-sauce ramen piled with Kujō green onions and roast pork. Open from early morning until late, handy around early trains and night buses.
+- Español: Fundado en 1947. Ramen limpio de soja con mucha cebolleta Kujō y cerdo asado. Abre de madrugada a noche, práctico antes o después del tren o del autobús nocturno.
+- 公式サイト: http://www.honke-daiichiasahi.com/
+
+### 麺屋 極鶏 一乗寺本店 / Menya Gokkei, Ichijōji Main Shop / Menya Gokkei, local principal de Ichijōji
+- 県: 京都
+- 場所: 京都市 / Kyoto / Kioto
+- 種類: 鶏
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 叡山電鉄 一乗寺駅から歩いて約5分 / About 5 min on foot from Ichijōji Station (Eizan Railway) / A unos 5 min a pie de la estación Ichijōji (ferrocarril Eizan)
+- 営業時間: 11:30〜22:00。月曜休み / 11:30–22:00; closed Mon / 11:30–22:00; cierra lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 京都のラーメン激戦区・一乗寺の人気店。鶏を煮つめた、箸が立ちそうなほど濃いスープの「鶏だく」が名物です。
+- English: A star of Ichijōji, Kyoto's ramen battleground. Its "Toridaku" has a chicken soup so thick your chopsticks almost stand up.
+- Español: Estrella de Ichijōji, el barrio del ramen de Kioto. Su "Toridaku" tiene una sopa de pollo tan espesa que los palillos casi se sostienen solos.
+- 公式サイト: https://gokkei.co.jp/
+
+### 麺屋 猪一 離れ / Menya Inoichi Hanare
+- 県: 京都
+- 場所: 京都市 / Kyoto / Kioto
+- 種類: しょうゆ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 四条駅 5番出口から歩いて約8分 / About 8 min on foot from Shijō subway station (Exit 5) / A unos 8 min a pie de la estación de metro Shijō (salida 5)
+- 営業時間: 11:00〜14:30、17:30〜21:00。不定休 / 11:00–14:30, 17:30–21:00; closed irregularly / 11:00–14:30, 17:30–21:00; cierre irregular
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: だしを楽しむ、京都らしい上品なラーメン。白しょうゆなどの澄んだスープに、薄く削ったかつお節を合わせて食べます。
+- English: Elegant, very Kyoto ramen that celebrates dashi: clear soup, such as white soy, enjoyed with paper-thin shavings of dried bonito.
+- Español: Ramen elegante, muy de Kioto, centrado en el dashi: sopa clara, como la de soja blanca, con finísimas virutas de bonito seco.
+
+### カドヤ食堂 総本店 / Kadoya Shokudō, Main Shop / Kadoya Shokudō, local principal
+- 県: 大阪
+- 場所: 大阪市 / Osaka
+- 種類: しょうゆ, つけ麺
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 西長堀駅 4-A出口から歩いて約3分 / About 3 min on foot from Nishi-Nagahori subway station (Exit 4-A) / A unos 3 min a pie de la estación de metro Nishi-Nagahori (salida 4-A)
+- 営業時間: 10:00〜15:00。火曜・水曜休み / 10:00–15:00; closed Tue, Wed / 10:00–15:00; cierra mar, mié
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 大阪のラーメンを引っぱってきた店の一つ。ていねいなスープの中華そばと、麺の香りを楽しむつけ麺が人気です。
+- English: One of the shops that shaped Osaka's ramen scene, loved for its carefully made chūka soba and fragrant dipping noodles.
+- Español: Uno de los locales que marcaron el ramen de Osaka, querido por su cuidado chūka soba y su aromático tsukemen.
+
+### 燃えよ麺助 / Moeyo Mensuke
+- 県: 大阪
+- 場所: 大阪市 / Osaka
+- 種類: 煮干し・魚介, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR福島駅から歩いて約1分 / About 1 min on foot from JR Fukushima Station (Osaka) / A unos 1 min a pie de la estación JR Fukushima (Osaka)
+- 営業時間: 11:00〜15:00、18:00〜21:00、日曜は11:00〜16:00。月曜休み / 11:00–15:00, 18:00–21:00, Sun 11:00–16:00; closed Mon / 11:00–15:00, 18:00–21:00, dom 11:00–16:00; cierra lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 金色に澄んだ貝だしの「金色貝そば」と、鴨のだしのそばが二枚看板。カウンター9席だけで、よく列ができます。大阪駅から1駅です。
+- English: Two signatures: golden shellfish-broth ramen and duck-broth noodles. Just nine counter seats, often with a line, one stop from Osaka Station.
+- Español: Dos especialidades: ramen dorado con caldo de marisco y fideos con caldo de pato. Solo nueve asientos y suele haber cola, a una parada de la estación de Osaka.
+- リンク: osaka/umeda-sky-building-floating-garden-observatory
+
+### 麦と麺助 / Mugi to Mensuke
+- 県: 大阪
+- 場所: 大阪市 / Osaka
+- 種類: しょうゆ, 鶏
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 中津駅から歩いて約3分 / About 3 min on foot from Nakatsu subway station / A unos 3 min a pie de la estación de metro Nakatsu
+- 営業時間: 11:00〜15:30、土日 11:00〜16:00。火曜休み / 11:00–15:30, weekends 11:00–16:00; closed Tue / 11:00–15:30, fines de semana 11:00–16:00; cierra mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 「燃えよ麺助」の系列店。きじや地鶏のうまみがつまった、きれいなしょうゆラーメンで知られます。カウンター12席。
+- English: Sister shop of Moeyo Mensuke, known for refined soy-sauce ramen rich in pheasant and chicken flavor. Twelve counter seats.
+- Español: Local hermano de Moeyo Mensuke, conocido por su refinado ramen de soja con sabor a faisán y pollo. Doce asientos en barra.
+
+### ENISHI 総本店 / Enishi, Main Shop / Enishi, local principal
+- 県: 兵庫
+- 場所: 神戸市 / Kobe
+- 種類: 担々麺・辛い
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 阪神 岩屋駅から歩いて約1分 / About 1 min on foot from Iwaya Station (Hanshin Line) / A unos 1 min a pie de la estación Iwaya (línea Hanshin)
+- 営業時間: 11:00〜22:00。最終火曜は15時まで / 11:00–22:00; until 15:00 on the last Tue of the month / 11:00–22:00; el último mar del mes, hasta las 15:00
+- 支払い: 現金かQR決済（PayPayなど）。カードは不可 / Cash or QR payment (such as PayPay); no cards / Efectivo o pago QR (como PayPay); sin tarjeta
+- 日本語: 神戸ポークのひき肉と、20種以上のスパイスを使った自家製ラー油の担々麺が看板。兵庫県立美術館の近くです。
+- English: Its signature is dan dan noodles with Kobe pork mince and house chili oil made with over 20 spices. Near the Hyōgo Prefectural Museum of Art.
+- Español: Su especialidad son los fideos dan dan con cerdo de Kobe y aceite de chile casero con más de 20 especias. Cerca del Museo de Arte de la Prefectura de Hyōgo.
+- 公式サイト: https://omo-kansha.com/shop/enishi/
+- リンク: hyogo/kobe
+
+### ラーメン家 みつ葉 / Ramenya Mitsuba
+- 県: 奈良
+- 場所: 奈良市 / Nara
+- 種類: とんこつ, 鶏, しょうゆ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 近鉄 富雄駅から歩いて約6分 / About 6 min on foot from Tomio Station (Kintetsu Nara Line) / A unos 6 min a pie de la estación Tomio (línea Kintetsu Nara)
+- 営業時間: 平日10:30〜14:00、土曜10:00〜15:00。日曜・祝日休み / Weekdays 10:30–14:00, Sat 10:00–15:00; closed Sun, holidays / Laborables 10:30–14:00, sáb 10:00–15:00; cierra dom, festivos
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 鶏と豚のスープをなめらかに泡立てた、クリーミーなしょうゆラーメンの人気店。カウンター10席で、昼だけの営業です。
+- English: A favorite for creamy, whipped chicken-and-pork soup with soy sauce. Ten counter seats, open only around lunch.
+- Español: Muy querido por su sopa cremosa y batida de pollo y cerdo con soja. Diez asientos en barra, solo a mediodía.
+
+### 井出商店 / Ide Shōten
+- 県: 和歌山
+- 場所: 和歌山市 / Wakayama
+- 種類: とんこつ, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR和歌山駅 西口から歩いて約7分 / About 7 min on foot from JR Wakayama Station (West Exit) / A unos 7 min a pie de la estación JR Wakayama (salida oeste)
+- 営業時間: 11:30〜22:00。木曜休み / 11:30–22:00; closed Thu / 11:30–22:00; cierra jue
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1953年創業。とんこつしょうゆの「和歌山ラーメン」を全国に広めた店です。地元では、卓上の早ずし（さばの押しずし）と一緒に食べます。
+- English: Founded in 1953, the shop that made pork-and-soy Wakayama ramen famous nationwide. Locals eat it with "hayazushi," pressed mackerel sushi.
+- Español: Fundado en 1953, dio fama nacional al ramen de Wakayama, de cerdo y soja. Los locales lo acompañan con "hayazushi", sushi prensado de caballa.
+- 公式サイト: https://ideshoten.stores.jp/
+- リンク: wakayama/wakayama-castle
+
+### 満洲味 / Masumi
+- 県: 鳥取
+- 場所: 米子市 / Yonago
+- 種類: 牛骨・カレーなど, しょうゆ
+- 選んだ理由: 牛骨ラーメン発祥の店といわれ、山陰の公式観光サイトの特集にも掲載 / Said to be the birthplace of beef-bone ramen; featured on Shimane's official tourism site / Considerado la cuna del ramen de hueso de res; destacado en la web oficial de turismo de Shimane
+- アクセス: 米子市西福原9丁目。JR米子駅から車で約10分（目安） / Nishi-Fukuhara 9-chōme; about 10 min by car from JR Yonago Station (approx.) / Nishi-Fukuhara 9-chōme; a unos 10 min en coche de la estación JR Yonago (aprox.)
+- 営業時間: 11:00〜18:00。月曜休み。第3火曜も休み。麺がなくなりしだい終了 / 11:00–18:00; closed Mon; also closed 3rd Tue; closes when noodles run out / 11:00–18:00; cierra lun; también el 3.er mar; cierra al agotarse los fideos
+- 支払い: カードは使えません。現金を用意 / No cards; bring cash / No acepta tarjetas; lleve efectivo
+- 日本語: 1946年創業で、鳥取名物「牛骨ラーメン」発祥の店といわれます。牛の甘い香りがするしょうゆ味のスープに、中太のちぢれ麺です。
+- English: Founded in 1946 and said to be the birthplace of Tottori's beef-bone ramen: a soy soup with the sweet aroma of beef.
+- Español: Fundado en 1946 y considerado la cuna del ramen de hueso de res de Tottori: sopa de soja con dulce aroma a carne.
+
+### らーめん・とんてき 大翔 / Taishō
+- 県: 島根
+- 場所: 松江市 / Matsue
+- 種類: しょうゆ, 煮干し・魚介, 鶏
+- 目印: カード・電子マネー可
+- 選んだ理由: 食べログの松江のおすすめラーメン特集に掲載（百名店ではありません） / Featured in Tabelog's guide to ramen in Matsue (not a Top 100 shop) / Destacado en la guía de ramen de Matsue de Tabelog (no es de los 100 mejores)
+- アクセス: 松江城の南側、殿町。松江しんじ湖温泉駅から約1km / In Tonomachi, near Matsue Castle; about 1 km from Matsue-Shinjiko-Onsen Station / En Tonomachi, cerca del castillo de Matsue; a 1 km de la estación Matsue-Shinjiko-Onsen
+- 営業時間: 11:00〜14:00、17:30〜20:00。水曜休み / 11:00–14:00, 17:30–20:00; closed Wed / 11:00–14:00, 17:30–20:00; cierra mié
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 鶏のスープに魚のだしを合わせたしょうゆラーメンの店。宍道湖名物のしじみを使ったラーメンや、厚切り豚肉の「とんてき」もあります。
+- English: Soy-sauce ramen of chicken and fish stock, plus ramen with shijimi clams, a specialty of Lake Shinji, and thick-cut pork steak.
+- Español: Ramen de soja con caldo de pollo y pescado; también con almejas shijimi, típicas del lago Shinji, y un grueso filete de cerdo.
+- リンク: shimane/matsue-castle
+
+### 天神そば / Tenjin Soba
+- 県: 岡山
+- 場所: 岡山市 / Okayama
+- 種類: しょうゆ, 鶏
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 岡山電気軌道 城下電停から歩いて約1分 / About 1 min on foot from Shiroshita tram stop / A unos 1 min a pie de la parada de tranvía Shiroshita
+- 営業時間: 平日10:30〜14:30。土曜・日曜・祝日休み / Weekdays 10:30–14:30; closed Sat, Sun, holidays / Laborables 10:30–14:30; cierra sáb, dom, festivos
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1970年開業。鶏だしの澄んだしょうゆスープの、昔ながらの中華そば。8席だけの店で、岡山城・後楽園へ行く途中に寄れます。平日の昼だけです。
+- English: Open since 1970. Old-style chūka soba in a clear chicken-and-soy soup. Just eight seats, on the way to Okayama Castle and Kōrakuen. Weekday lunch only.
+- Español: Abierto desde 1970. Chūka soba a la antigua en sopa clara de pollo y soja. Solo ocho asientos, de camino al castillo de Okayama y Kōrakuen. Solo mediodías laborables.
+- リンク: okayama/okayama-castle
+
+### つたふじ / Tsutafuji
+- 県: 広島
+- 場所: 尾道市 / Onomichi
+- 種類: しょうゆ, 煮干し・魚介
+- 選んだ理由: 尾道ラーメンの老舗。「ミシュランガイド広島・愛媛2018」に掲載 / A classic of Onomichi ramen, listed in the 2018 Michelin Guide for Hiroshima and Ehime / Clásico del ramen de Onomichi, en la Guía Michelin 2018 de Hiroshima y Ehime
+- アクセス: JR尾道駅から歩いて約15分 / About 15 min on foot from JR Onomichi Station / A unos 15 min a pie de la estación JR Onomichi
+- 営業時間: 11:00〜16:00ごろ。火曜休み（月曜も休みのことがあります） / Around 11:00–16:00; closed Tue (sometimes Mon too) / 11:00–16:00 aprox.; cierra mar (a veces también lun)
+- 支払い: カードは使えません。現金を用意 / No cards; bring cash / No acepta tarjetas; lleve efectivo
+- お知らせ: 店内での撮影はできません / No photos inside the shop / No se permiten fotos en el interior
+- 日本語: 1949年ごろから続く尾道ラーメンの老舗。豚の背脂がうかぶ、甘みのあるしょうゆスープです。11席だけの昔ながらの店で、列ができます。
+- English: A classic of Onomichi ramen since around 1949: slightly sweet soy soup dotted with pork back fat. An old-style shop with 11 seats and frequent lines.
+- Español: Un clásico del ramen de Onomichi desde hacia 1949: sopa de soja algo dulce con trocitos de grasa de cerdo. Local a la antigua con 11 asientos y colas.
+- リンク: hiroshima/onomichi-and-the-shimanami-kaido
+
+### 中華そば 紅蘭 / Kōran
+- 県: 山口
+- 場所: 下松市 / Kudamatsu
+- 種類: 牛骨・カレーなど, しょうゆ
+- 選んだ理由: 山口県の公式観光サイト「山口県民が選ぶおすすめラーメン」（2026年）に掲載 / Picked by locals on Yamaguchi's official tourism site (2026) / Elegido por los vecinos en la web oficial de turismo de Yamaguchi (2026)
+- アクセス: 下松市駅南1丁目。JR下松駅の近く / Ekiminami 1-chōme, near JR Kudamatsu Station / Ekiminami 1-chōme, cerca de la estación JR Kudamatsu
+- 営業時間: 10:30〜15:00。水曜休み。第3木曜も休み / 10:30–15:00; closed Wed; also closed 3rd Thu / 10:30–15:00; cierra mié; también el 3.er jue
+- 支払い: カードは使えません。現金を用意 / No cards; bring cash / No acepta tarjetas; lleve efectivo
+- 日本語: 1952年創業で、「下松牛骨ラーメン」発祥の店といわれます。甘みのある牛のスープに、いなりずしを合わせるのが地元流です。
+- English: Founded in 1952 and said to be the birthplace of Kudamatsu beef-bone ramen. Locals pair the sweet, beefy soup with inari sushi.
+- Español: Fundado en 1952 y considerado la cuna del ramen de hueso de res de Kudamatsu. Los vecinos acompañan la sopa dulce con sushi inari.
+- 公式サイト: https://kouran1952.theshop.jp/
+
+### 中華そば 一久 宇部新川店 / Ikkyū, Ube-Shinkawa
+- 県: 山口
+- 場所: 宇部市 / Ube
+- 種類: とんこつ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 山口県の公式観光サイト「山口県民が選ぶおすすめラーメン」（2026年）に掲載 / Picked by locals on Yamaguchi's official tourism site (2026) / Elegido por los vecinos en la web oficial de turismo de Yamaguchi (2026)
+- アクセス: JR宇部新川駅から歩いて約2分 / About 2 min on foot from JR Ube-Shinkawa Station / A unos 2 min a pie de la estación JR Ube-Shinkawa
+- 営業時間: 昼から深夜まで。時間は行く前に確認を / From lunchtime until late; check before you go / Desde mediodía hasta tarde; consulte antes de ir
+- 支払い: カードは使えません。現金を用意 / No cards; bring cash / No acepta tarjetas; lleve efectivo
+- 日本語: 豚骨だけを炊いた、香りの強い濃いスープの宇部ラーメン。地元では「くさうま（くさいけれど、うまい）」と親しまれています。
+- English: Ube-style ramen with a pungent soup of nothing but pork bones, fondly called "kusa-uma" (smelly but delicious) by locals.
+- Español: Ramen de Ube con una sopa intensa solo de huesos de cerdo, que los vecinos llaman con cariño "kusa-uma" (huele, pero está rico).
+
+### いのたに 本店 / Inotani, Main Shop / Inotani, local principal
+- 県: 徳島
+- 場所: 徳島市 / Tokushima
+- 種類: とんこつ, しょうゆ
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR徳島駅から歩いて約15分 / About 15 min on foot from JR Tokushima Station / A unos 15 min a pie de la estación JR Tokushima
+- 営業時間: 10:30〜17:00。月曜休み。売り切れしだい終了 / 10:30–17:00; closed Mon; closes when sold out / 10:30–17:00; cierra lun; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1966年創業の徳島ラーメンの代表店。茶色い豚骨しょうゆスープに、甘辛い豚バラ肉と生卵をのせ、すき焼きのように食べます。
+- English: Founded in 1966, a leading Tokushima ramen shop. Brown pork-and-soy soup topped with sweet-savory pork belly and a raw egg, a bit like sukiyaki.
+- Español: Fundado en 1966, referente del ramen de Tokushima. Sopa marrón de cerdo y soja con panceta agridulce y huevo crudo, casi como un sukiyaki.
+- リンク: tokushima/awa-odori
+
+### 支那そば 王王軒 本店 / Wanwanken, Main Shop / Wanwanken, local principal
+- 県: 徳島
+- 場所: 藍住町 / Aizumi
+- 種類: とんこつ, しょうゆ
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: バス停「名田橋北」から歩いて約1分 / About 1 min on foot from the Nadabashi-kita bus stop / A unos 1 min a pie de la parada de autobús Nadabashi-kita
+- 営業時間: 10:15〜18:45。木曜休み。売り切れしだい終了 / 10:15–18:45; closed Thu; closes when sold out / 10:15–18:45; cierra jue; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 12月31日〜1月2日は休み / Closed Dec 31–Jan 2 / Cierra del 31 dic al 2 ene
+- 日本語: こくのある豚骨しょうゆスープに細い麺の徳島ラーメン。豚バラ肉と卵の「肉玉」が人気です。藍住インターから車で約5分。
+- English: Tokushima ramen with thin noodles in a full-bodied pork-and-soy soup. Order it "nikutama," with pork belly and egg. About 5 min by car from the Aizumi interchange.
+- Español: Ramen de Tokushima con fideos finos en una sopa con cuerpo de cerdo y soja. Pida "nikutama", con panceta y huevo. A unos 5 min en coche de la salida Aizumi.
+- 公式サイト: http://wanwanken.com/
+
+### はまんど / Hamando
+- 県: 香川
+- 場所: 三豊市 / Mitoyo
+- 種類: 煮干し・魚介, 鶏, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JRみの駅から歩いて約7分 / About 7 min on foot from JR Mino Station / A unos 7 min a pie de la estación JR Mino
+- 営業時間: 11:00〜15:00。水曜休み / 11:00–15:00; closed Wed / 11:00–15:00; cierra mié
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: うどんの県・香川で長く愛されるラーメン店。魚介や鶏のだしをきかせた「讃岐らーめん」が看板です。父母ヶ浜の観光と合わせて。
+- English: A long-loved ramen shop in the land of udon. Its flagship "Sanuki ramen" features seafood and chicken stock. Combine it with Chichibugahama Beach.
+- Español: Un local de ramen muy querido en la tierra del udon. Su "ramen Sanuki" lleva caldo de pescado y pollo. Combínelo con la playa Chichibugahama.
+- リンク: kagawa/chichibugahama-beach
+
+### 瓢太 / Hyōta
+- 県: 愛媛
+- 場所: 松山市 / Matsuyama
+- 種類: しょうゆ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 夜10時以降も営業
+- 選んだ理由: 食べログの松山のおすすめラーメン特集に掲載（百名店ではありません） / Featured in Tabelog's guide to ramen in Matsuyama (not a Top 100 shop) / Destacado en la guía de ramen de Matsuyama de Tabelog (no es de los 100 mejores)
+- アクセス: 伊予鉄 南堀端電停から歩いて約3分 / About 3 min on foot from Minami-Horibata tram stop / A unos 3 min a pie de la parada de tranvía Minami-Horibata
+- 営業時間: 11:30〜14:00、18:00〜23:00。日曜休み / 11:30–14:00, 18:00–23:00; closed Sun / 11:30–14:00, 18:00–23:00; cierra dom
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: 松山らしい、甘めのスープの中華そばで親しまれる老舗。とろりと煮た角煮をのせるのも人気です。松山城のふもとから歩けます。
+- English: A long-running favorite for chūka soba in the slightly sweet soup typical of Matsuyama, good with braised pork belly. Walkable from the foot of Matsuyama Castle.
+- Español: Un veterano querido por su chūka soba de sopa algo dulce, típica de Matsuyama; pruébelo con panceta estofada. A pie desde el castillo de Matsuyama.
+- リンク: ehime/matsuyama-castle
+
+### 橋本食堂 / Hashimoto Shokudō
+- 県: 高知
+- 場所: 須崎市 / Susaki
+- 種類: しょうゆ, 鶏
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 須崎名物「鍋焼きラーメン」を代表する店として、旅行ガイドで広く紹介 / Widely featured in travel guides as a leading shop for Susaki's nabeyaki ramen / Muy citado en guías de viaje como referente del nabeyaki ramen de Susaki
+- アクセス: JR土佐新荘駅から歩いて約10分 / About 10 min on foot from JR Tosa-Shinjō Station / A unos 10 min a pie de la estación JR Tosa-Shinjō
+- 営業時間: 11:00〜14:00。日曜・月曜・火曜・祝日休み / 11:00–14:00; closed Sun, Mon, Tue, holidays / 11:00–14:00; cierra dom, lun, mar, festivos
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 須崎名物「鍋焼きラーメン」の人気店。土鍋でぐつぐつ煮えたまま運ばれ、最後まで熱々です。生卵をくずし、残ったスープにごはんを入れるのが定番。
+- English: The place for Susaki's "nabeyaki ramen," served bubbling in a clay pot. Break the egg into the soup and finish by adding rice.
+- Español: El lugar para probar el "nabeyaki ramen" de Susaki, servido hirviendo en cazuela de barro. Rompa el huevo en la sopa y termine añadiendo arroz.
+
+### 博多一双 博多駅東本店 / Hakata Issō, Hakata-eki Higashi Main Shop / Hakata Issō, local principal
+- 県: 福岡
+- 場所: 福岡市 / Fukuoka
+- 種類: とんこつ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 博多駅から歩いて約6分 / About 6 min on foot from Hakata Station / A unos 6 min a pie de la estación Hakata
+- 営業時間: 11:00〜0:00。不定休 / 11:00–0:00; closed irregularly / 11:00–0:00; cierre irregular
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 表面が細かく泡立った、濃い博多とんこつラーメンの人気店。細い平打ち麺で、替え玉（麺のおかわり）もできます。
+- English: A hit for rich, frothy Hakata tonkotsu with thin flat noodles. Order "kaedama" for a second helping of noodles.
+- Español: Gran éxito por su tonkotsu de Hakata, intenso y espumoso, con fideos finos y planos. Pida "kaedama" para repetir de fideos.
+- 公式サイト: http://www.hakata-issou.com/
+- リンク: fukuoka/hakata-yatai-and-kushida-shrine
+
+### 元祖赤のれん 節ちゃんラーメン 天神本店 / Ganso Akanoren Setchan Ramen, Tenjin / Ganso Akanoren Setchan Ramen, Tenjin
+- 県: 福岡
+- 場所: 福岡市 / Fukuoka
+- 種類: とんこつ, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 天神駅から歩いて約3分 / About 3 min on foot from Tenjin subway station / A unos 3 min a pie de la estación de metro Tenjin
+- 営業時間: 11:00〜21:00。火曜休み / 11:00–21:00; closed Tue / 11:00–21:00; cierra mar
+- 支払い: カードは使えません。現金を用意 / No cards; bring cash / No acepta tarjetas; lleve efectivo
+- 日本語: 1946年創業。博多のとんこつラーメンの草分けの一つです。しょうゆのきいた茶色いスープに、とても細い平打ち麺。餃子や半チャーハンのセットもあります。
+- English: Founded in 1946, one of the pioneers of Hakata tonkotsu. Brown, soy-tinged soup with very thin flat noodles. Sets with gyoza and fried rice are available.
+- Español: Fundado en 1946, uno de los pioneros del tonkotsu de Hakata. Sopa marrón con un toque de soja y fideos planos muy finos. Hay menús con gyoza y arroz frito.
+- リンク: fukuoka/tenjin
+
+### 丸星ラーメン / Maruboshi Ramen
+- 県: 福岡
+- 場所: 久留米市 / Kurume
+- 種類: とんこつ
+- 目印: 朝9時までに開店
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 西鉄 宮の陣駅から歩いて約12分 / About 12 min on foot from Miyanojin Station (Nishitetsu) / A unos 12 min a pie de la estación Miyanojin (Nishitetsu)
+- 営業時間: 平日9:00〜20:40、土日8:00〜20:40。木曜休み / Weekdays 9:00–20:40, weekends 8:00–20:40; closed Thu / Laborables 9:00–20:40, fines de semana 8:00–20:40; cierra jue
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: とんこつラーメン発祥の地・久留米で、1958年から続く大衆的な店。昔ながらのとんこつの味を、気取らない食堂の雰囲気で楽しめます。
+- English: An unpretentious diner open since 1958 in Kurume, the birthplace of tonkotsu ramen. Come for old-school pork-bone flavor.
+- Español: Un comedor sin pretensiones abierto desde 1958 en Kurume, cuna del ramen tonkotsu. Sabor tradicional de hueso de cerdo.
+
+### ぎょらん亭 本店 / Gyorantei, Main Shop / Gyorantei, local principal
+- 県: 福岡
+- 場所: 北九州市 / Kitakyushu
+- 種類: とんこつ
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 北九州モノレール 片野駅から歩いて約12分 / About 12 min on foot from Katano Station (Kitakyūshū Monorail) / A unos 12 min a pie de la estación Katano (monorraíl de Kitakyūshū)
+- 営業時間: 平日 11:00〜15:30、17:00〜21:00、土日 11:00〜21:00。決まった休みなし / weekdays 11:00–15:30, 17:00–21:00, weekends 11:00–21:00; no regular closing day / laborables 11:00–15:30, 17:00–21:00, fines de semana 11:00–21:00; sin día de cierre fijo
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 濃厚な豚骨スープが自慢の小倉の人気店。さらにとろりと濃い「どろラーメン」もあります。小倉の中心、魚町にも店があります。
+- English: A Kokura favorite for rich tonkotsu, with an even thicker version called "Doro Ramen." There is also a branch in Uomachi, in central Kokura.
+- Español: Favorito de Kokura por su tonkotsu intenso, con una versión aún más espesa, el "Doro Ramen". También hay local en Uomachi, en el centro de Kokura.
+- 公式サイト: https://www.gyorantei.jp
+- リンク: fukuoka/kokura-castle-and-mt-sarakura
+
+### 佐賀ラーメン いちげん。 / Saga Ramen Ichigen
+- 県: 佐賀
+- 場所: 佐賀市 / Saga
+- 種類: とんこつ
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 佐賀駅バスセンターからバス約21分「西川副小学校前」下車、歩いて約3分 / About 21 min by bus from Saga Station to Nishi-Kawasoe Shōgakkō-mae, then 3 min on foot / Unos 21 min en autobús desde la estación de Saga hasta Nishi-Kawasoe Shōgakkō-mae y 3 min a pie
+- 営業時間: 11:00〜15:00、土日は17:30〜20:30も営業。火曜・水曜休み / 11:00–15:00, weekends also 17:30–20:30; closed Tue, Wed / 11:00–15:00, fines de semana también 17:30–20:30; cierra mar, mié
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: やわらかめの麺と、まろやかなとんこつスープの佐賀ラーメン。生の卵黄を落として食べるのが佐賀流です。
+- English: Saga-style ramen: soft noodles in a mellow pork-bone soup. The local way is to add a raw egg yolk.
+- Español: Ramen al estilo de Saga: fideos tiernos en una sopa suave de hueso de cerdo. Lo típico es añadir una yema cruda.
+- 公式サイト: https://sagaichigen.stores.jp/
+
+### 麺也 オールウェイズ 万屋店 / Menya Always, Yorozuya
+- 県: 長崎
+- 場所: 長崎市 / Nagasaki
+- 種類: とんこつ
+- 選んだ理由: 長崎市の人気ラーメン店の特集記事（2026年10月更新）に掲載（百名店ではありません） / Featured in a 2026 travel article on popular ramen in Nagasaki (not a Top 100 shop) / Destacado en un artículo de viajes de 2026 sobre ramen en Nagasaki (no es de los 100 mejores)
+- アクセス: 路面電車 思案橋電停から歩いて約6分 / About 6 min on foot from Shianbashi tram stop / A unos 6 min a pie de la parada de tranvía Shianbashi
+- 営業時間: 11:00〜22:00。水曜休み / 11:00–22:00; closed Wed / 11:00–22:00; cierra mié
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: ちゃんぽんの街・長崎で人気の、久留米系とんこつラーメンの店。レモンの輪切りを浮かべた、さわやかな「レモンとんこつ」が名物です。眼鏡橋の近く。
+- English: Kurume-style pork-bone ramen, popular in a city better known for champon. Try the refreshing lemon tonkotsu. Near Meganebashi Bridge.
+- Español: Ramen de hueso de cerdo al estilo de Kurume, popular en la ciudad del champon. Pruebe el refrescante tonkotsu con limón. Cerca del puente Meganebashi.
+- 公式サイト: http://www.menya-always.com/
+- リンク: nagasaki/meganebashi
+
+### 熊本ラーメン 黒亭 本店 / Kokutei, Main Shop / Kokutei, local principal
+- 県: 熊本
+- 場所: 熊本市 / Kumamoto
+- 種類: とんこつ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR熊本駅から歩いて約7分 / About 7 min on foot from JR Kumamoto Station / A unos 7 min a pie de la estación JR Kumamoto
+- 営業時間: 10:30〜20:30。決まった休みなし / 10:30–20:30; no regular closing day / 10:30–20:30; sin día de cierre fijo
+- 支払い: カードは使えません。現金を用意 / No cards; bring cash / No acepta tarjetas; lleve efectivo
+- 日本語: 1957年創業。まろやかなとんこつスープに、焦がしにんにくの黒い油をかけた熊本ラーメンの代表店。生の卵黄をのせた「玉子入り」が人気です。
+- English: Founded in 1957. A leading Kumamoto ramen shop: mellow pork-bone soup with black garlic oil. The version with raw egg yolks is the favorite.
+- Español: Fundado en 1957. Referente del ramen de Kumamoto: sopa suave de hueso de cerdo con aceite negro de ajo. La versión con yemas crudas es la favorita.
+- 公式サイト: http://www.kokutei.co.jp
+- リンク: kumamoto/kumamoto-castle
+
+### 火の国文龍 総本店 / Hinokuni Bunryū, Main Shop / Hinokuni Bunryū, local principal
+- 県: 熊本
+- 場所: 熊本市 / Kumamoto
+- 種類: とんこつ
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 熊本インターから約1.7km。バス停「下久保」から歩いて1分 / About 1.7 km from the Kumamoto interchange; 1 min from the Shimokubo bus stop / A 1,7 km de la salida Kumamoto de la autopista; a 1 min de la parada de autobús Shimokubo
+- 営業時間: 11:00〜15:00、17:30〜21:00。火曜休み。スープがなくなりしだい終了 / 11:00–15:00, 17:30–21:00; closed Tue; closes when the soup runs out / 11:00–15:00, 17:30–21:00; cierra mar; cierra al acabarse la sopa
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 大量の豚骨を大きな釜で炊いた、どろりと濃いスープで知られる店。「こってり」が好きな人に。阿蘇や空港へ向かう車の旅の途中に寄れます。
+- English: Known for a dense soup made from huge amounts of pork bone, for lovers of rich ramen. Handy on a drive toward Aso or the airport.
+- Español: Conocido por una sopa densa con enormes cantidades de hueso de cerdo, para amantes de lo intenso. Práctico en coche hacia Aso o el aeropuerto.
+- 公式サイト: https://www.bunryu.com/
+
+### ラーメン 白龍 / Hakuryū
+- 県: 大分
+- 場所: 佐伯市 / Saiki
+- 種類: とんこつ, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 大分県のサイト「edit Oita」の佐伯ラーメン5選に掲載 / One of five Saiki ramen picks on Ōita Prefecture's website "edit Oita" / Uno de los cinco locales elegidos por "edit Oita", web de la prefectura de Ōita
+- アクセス: JR佐伯駅から歩いて約1分 / About 1 min on foot from JR Saiki Station / A unos 1 min a pie de la estación JR Saiki
+- 営業時間: 11:40〜14:00、18:00〜20:30ごろ。休みは行く前に確認を / 11:40–14:00, 18:00–20:30 or so; check closing days before you go / 11:40–14:00, 18:00–20:30 aprox.; consulte los días de cierre antes de ir
+- 支払い: カードは使えません。現金を用意 / No cards; bring cash / No acepta tarjetas; lleve efectivo
+- 日本語: にんにくとこしょうがきいた、こい味の「佐伯ラーメン」の人気店。駅の目の前にあり、アレンジした「NEO佐伯ラーメン」も評判です。
+- English: A popular spot for Saiki ramen, a bold style with garlic and pepper, right in front of the station. Its "NEO Saiki Ramen" is a local talking point.
+- Español: Popular local de ramen de Saiki, de sabor fuerte con ajo y pimienta, justo delante de la estación. Su "NEO Saiki Ramen" da que hablar.
+- 公式サイト: https://www.lets-begin.info/saiki/hakuryu/
+
+### 拉麺男 / Rāmenman
+- 県: 宮崎
+- 場所: 宮崎市 / Miyazaki
+- 種類: とんこつ
+- 目印: 朝9時までに開店
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR蓮ケ池駅から歩いて約18分 / About 18 min on foot from JR Hasugaike Station / A unos 18 min a pie de la estación JR Hasugaike
+- 営業時間: 6:00〜21:00。木曜休み / 6:00–21:00; closed Thu / 6:00–21:00; cierra jue
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: くさみの少ない、あっさりしたとんこつラーメン。朝6時から11時までは「朝ラーメン」があり、地元の人の朝ごはんにもなっています。
+- English: Light pork-bone ramen with little odor. From 6 to 11 a.m. there is a special morning ramen, a local breakfast.
+- Español: Ramen ligero de hueso de cerdo, de aroma suave. De 6:00 a 11:00 sirven un ramen matutino, desayuno de los vecinos.
+- 公式サイト: http://www.rarmenman.com/index.html
+
+### ラーメン小金太 / Kokinta
+- 県: 鹿児島
+- 場所: 鹿児島市 / Kagoshima
+- 種類: とんこつ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 市電 天文館通電停から歩いて約7分 / About 7 min on foot from Tenmonkan-dōri tram stop / A unos 7 min a pie de la parada de tranvía Tenmonkan-dōri
+- 営業時間: 11:30〜15:00、18:00〜3:30。決まった休みなし / 11:30–15:00, 18:00–3:30; no regular closing day / 11:30–15:00, 18:00–3:30; sin día de cierre fijo
+- 支払い: 現金かQR決済（PayPayなど）。カードは不可 / Cash or QR payment (such as PayPay); no cards / Efectivo o pago QR (como PayPay); sin tarjeta
+- 日本語: 1990年開業。あっさりしたとんこつスープの鹿児島ラーメンの人気店です。繁華街・天文館にあり、深夜まで開いているので、夕食のあとの一杯にも。
+- English: Open since 1990 and popular for Kagoshima ramen with a light pork-bone soup. In the Tenmonkan district and open until the small hours.
+- Español: Abierto desde 1990 y popular por su ramen de Kagoshima, de sopa ligera de cerdo. En el barrio de Tenmonkan y abierto hasta la madrugada.
+- リンク: kagoshima/tenmonkan
+
+### 琉球新麺 通堂 小禄本店 / Ryūkyū Shinmen Tondō, Oroku Main Shop / Ryūkyū Shinmen Tondō, local principal de Oroku
+- 県: 沖縄
+- 場所: 那覇市 / Naha
+- 種類: とんこつ, 塩, 鶏
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 食べログの沖縄のおすすめラーメン特集（2026年11月更新）に掲載（百名店ではありません） / Featured in Tabelog's guide to ramen in Okinawa, updated Nov 2026 (not a Top 100 shop) / Destacado en la guía de ramen de Okinawa de Tabelog, actualizada en nov 2026 (no es de los 100 mejores)
+- アクセス: ゆいレール 小禄駅から歩いて約3分 / About 3 min on foot from Oroku Station (Yui Rail) / A unos 3 min a pie de la estación Oroku (Yui Rail)
+- 営業時間: 11:00〜0:00。元日とお盆は休み / 11:00–0:00; closed New Year's Day and Obon / 11:00–0:00; cierra en Año Nuevo y Obon
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 沖縄生まれのラーメン店。濃いとんこつの「おとこ味」と、久米島の鶏のあっさりした塩味「おんな味」の2つが看板です。那覇空港から近い場所にあります。
+- English: An Okinawa-born ramen shop with two signatures: "Otoko" (man), a rich pork-bone bowl, and "Onna" (woman), a light salt ramen with Kumejima chicken. Close to Naha Airport.
+- Español: Local nacido en Okinawa con dos especialidades: "Otoko" (hombre), intenso de hueso de cerdo, y "Onna" (mujer), ramen ligero de sal con pollo de Kumejima. Cerca del aeropuerto de Naha.
+- 公式サイト: https://www.ryoji-family.co.jp/store.php#a03
