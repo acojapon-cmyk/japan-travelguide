@@ -746,6 +746,19 @@
 - Español: Dos callejones de locales diminutos de oden de Shizuoka, cocido en caldo oscuro y espolvoreado con pescado y alga. Charlar con el dueño es parte del encanto.
 - リンク: shizuoka/sunpu-castle-park
 
+### 清水魚市場 河岸の市 / Shimizu Fish Market Kashi no Ichi / Mercado de pescado de Shimizu Kashi no Ichi
+- 県: 静岡
+- 場所: 静岡市 / Shizuoka
+- 種類: 市場・海鮮, ご当地グルメ
+- 規模: 2つの館に30店以上 / Over 30 shops and restaurants in two buildings / Más de 30 tiendas y restaurantes en dos edificios
+- アクセス: JR清水駅の東口から歩行者通路で約4分 / About 4 min by walkway from the east exit of JR Shimizu Station / A unos 4 min por la pasarela desde la salida este de la estación JR Shimizu
+- お知らせ: いちば館は9:30〜17:30。水曜休み（まぐろ館の一部を除く）で、火曜も休むことがあります。まぐろ館の時間は店ごとに違います / Ichiba-kan 9:30–17:30. Closed Wednesdays (except some Maguro-kan restaurants) and some Tuesdays. Maguro-kan hours vary by restaurant / Ichiba-kan 9:30–17:30. Cierra los miércoles (salvo algunos locales de Maguro-kan) y algunos martes. Horarios de Maguro-kan según el local
+- 日本語: 仲卸の人たちが直接売る、清水港の魚市場。「いちば館」には鮮魚、まぐろ、干物、総菜の店が並び、「まぐろ館」にはまぐろ丼や海鮮丼の食事処が集まります。いちば館は2025年4月に新しくなりました。
+- English: A fish market at Shimizu Port where wholesalers sell directly. Ichiba-kan has fresh fish, tuna, dried fish and deli stalls; Maguro-kan gathers restaurants for tuna and seafood bowls. Ichiba-kan was renewed in April 2025.
+- Español: Mercado del puerto de Shimizu donde los mayoristas venden directamente. Ichiba-kan tiene pescado fresco, atún, pescado seco y platos preparados; Maguro-kan reúne restaurantes de boles de atún y marisco. Ichiba-kan se renovó en abril de 2025.
+- 公式サイト: https://kashinoichi.com/
+- リンク: shizuoka/shimizu-kashi-no-ichi
+
 ### 沼津港 飲食店街 / Numazu Port Restaurants / Restaurantes del puerto de Numazu
 - 県: 静岡
 - 場所: 沼津市 / Numazu
