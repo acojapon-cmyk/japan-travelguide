@@ -638,7 +638,7 @@ const PLACE_THEMES = [
   {
     dir: 'dining', idp: 'dine', emoji: '🏮', what: { ja: '食べ歩き', en: 'Food walk', es: 'Paseo gastronómico' },
     title: { ja: '全国の食べ歩き', en: 'Food Walks across Japan', es: 'Paseos gastronómicos por Japón' },
-    more: [{ href: 'food/', emoji: '🍜', ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, { href: 'restaurants/kyoto/', emoji: '🍽', ja: '京都のおすすめレストラン', en: 'Where to eat in Kyoto', es: 'Dónde comer en Kioto' }],
+    more: [{ href: 'food/', emoji: '🍜', ja: '全国食べ歩き', en: 'Tasting Japan by Region', es: 'Sabores de Japón por región' }, { href: 'restaurants/kyoto/', emoji: '🍽', ja: '京都のおすすめレストラン', en: 'Where to eat in Kyoto', es: 'Dónde comer en Kioto' }],
     words: 'グルメエリア 飲食街 飲食店街 グルメ街 居酒屋 飲み屋街 横丁 屋台 市場 food street izakaya alley market restaurantes bares mercado',
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff3e6"/><path d="M4 12 Q32 20 60 12" fill="none" stroke="#5d4037" stroke-width="2.5"/><path d="M20 16v5M44 16v5" stroke="#5d4037" stroke-width="2.5"/><rect x="14" y="20" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="20" width="12" height="3.5" rx="1" fill="#333"/><ellipse cx="20" cy="33" rx="11" ry="11" fill="#d23c2f"/><ellipse cx="44" cy="33" rx="11" ry="11" fill="#d23c2f"/><path d="M10 29h20M9 33h22M10 37h20M34 29h20M33 33h22M34 37h20" stroke="#a02a20" stroke-width="1.2"/><rect x="14" y="43" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="43" width="12" height="3.5" rx="1" fill="#333"/><path d="M22 51h20q-1 8-7 9h-6q-6-1-7-9z" fill="#7a3b12"/></svg>',
     tags: [
@@ -655,7 +655,7 @@ const PLACE_THEMES = [
   {
     dir: 'ramen', idp: 'ramen', emoji: '🍜', what: { ja: 'ラーメン店', en: 'Ramen shop', es: 'Local de ramen' },
     title: { ja: '全国の人気ラーメン店', en: 'Popular Ramen Shops across Japan', es: 'Locales populares de ramen en Japón' },
-    more: [{ href: 'food/', emoji: '🍱', ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }],
+    more: [{ href: 'food/', emoji: '🍱', ja: '全国食べ歩き', en: 'Tasting Japan by Region', es: 'Sabores de Japón por región' }],
     words: 'ラーメン らーめん 拉麺 中華そば ramen noodles fideos',
     byCity: ['北海道'], // 市町村ごとの見出しを付ける県（「- 場所:」の市町村名でまとめる。県名を足せば、ほかの県にも付く）
     marks: { key: '目印', tags: RAMEN_MARKS, filter: { ja: '目印で絞り込む', en: 'Filter by feature', es: 'Filtrar por característica' }, head: { ja: '目印', en: 'Good to know', es: 'Datos útiles' }, help: { ja: '地域・種類・目印は組み合わせて選べます。もう一度押すと外れます。', en: 'You can combine region, type and features. Tap again to clear.', es: 'Puede combinar región, tipo y características. Pulse otra vez para quitar el filtro.' } },
@@ -1365,7 +1365,7 @@ for (const a of [anime, miyazaki, pilgrimage, film]) if (a) a.eras.forEach((e, i
 const THEMES_T = { ja: 'テーマ別', en: 'By theme', es: 'Por tema' };
 const themeLis = up => `${timeline ? `<li><a href="${up}history/"><img src="${up}assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 <li><a href="${up}onsen/"><img src="${up}assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
-<li><a href="${up}food/"><img src="${up}assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '地域の名物料理', en: 'Regional specialty foods', es: 'Gastronomía regional' })}</span><span class="cnt">${foodAll.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
+<li><a href="${up}food/"><img src="${up}assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国食べ歩き', en: 'Tasting Japan by Region', es: 'Sabores de Japón por región' })}</span><span class="cnt">${foodAll.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
 ${sakeAreas.some(a => a.items.length) ? `<li><a href="${up}sake/"><img src="${up}assets/maps/sake.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/sake/_intro.md')?.title || SAKE_TITLE)}</span><span class="cnt">${sakeAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>` : ''}
 ${sakura && sakura.items.length ? `<li><a href="${up}sakura/"><img src="${up}assets/maps/sakura.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(sakura.title)}</span><span class="cnt">${sakura.items.length}</span></a></li>` : ''}
 ${koyo && koyo.items.length ? `<li><a href="${up}koyo/"><img src="${up}assets/maps/koyo.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(koyo.title)}</span><span class="cnt">${koyo.items.length}</span></a></li>` : ''}
@@ -1473,7 +1473,7 @@ ${areaHtml}
   const add = (theme, u, n, ...t) => idx.push({ th: theme, u, n: T(n), t: txt(n, ...t) });
   const TT = {
     onsen: { ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' },
-    food: { ja: '地域の名物料理', en: 'Regional specialty foods', es: 'Gastronomía regional' },
+    food: { ja: '全国食べ歩き', en: 'Tasting Japan by Region', es: 'Sabores de Japón por región' },
     islands: { ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' },
   };
   for (const o of onsen) add(TT.onsen, `onsen/${o.slug}/`, o.name, o.topics);
@@ -1711,7 +1711,7 @@ const prefSections = (areas, card, { ul, fold, cards, up = '../' } = {}) => area
   return `<section class="era month relg" id="${a.key}" data-r="${a.key}" style="--c:${ba.color || '#777'}">${fold ? '<details class="fold"><summary class="erahead">' : '<div class="erahead">'}<h2 class="withmap"><img src="${up}assets/maps/food-${a.map || a.key}.svg" alt="" width="48" height="48" loading="lazy">${fold ? foldText(ba) : t3(a)}</h2>${fold ? `<span class="foldn"><b>${a.count ?? a.items.length}</b>件</span></summary>` : '</div>'}
 <div class="events">${gs.length > 1 ? `<nav class="prefnav" aria-label="${esc(a.ja)}の都道府県">${gs.map(g => `<a href="#${g.id}"><b>${esc(g.name.short.ja)}</b> <small>${esc(g.name.short.en)}</small></a>`).join('')}</nav>` : ''}${gs.map(g => `<div class="prefg" id="${g.id}">${many ? `<h3 class="prefh">${t3(g.name)}<i class="prefn">${g.items.length}</i></h3>` : ''}${ul ? `<ul class="spots">${g.items.map(c => card(c, a)).join('')}</ul>` : cards ? cards(g.items, g.name) : g.items.map(card).join('')}</div>`).join('')}</div>${fold ? '</details>' : ''}</section>`;
 }).join('');
-areaThemePage({ dir: 'food', areas: foodAll, defTitle: { ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, icon: 'Food' });
+areaThemePage({ dir: 'food', areas: foodAll, defTitle: { ja: '全国食べ歩き', en: 'Tasting Japan by Region', es: 'Sabores de Japón por región' }, icon: 'Food' });
 if (sakeAreas.some(a => a.items.length)) areaThemePage({ dir: 'sake', areas: sakeAreas, defTitle: SAKE_TITLE, icon: 'Sake' });
 
 // 桜・紅葉の名所ページ（content/<key>/<key>.md）
