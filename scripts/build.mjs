@@ -621,8 +621,8 @@ const PLACE_THEMES = [
     ],
   },
   {
-    dir: 'dining', idp: 'dine', emoji: '🏮', what: { ja: 'グルメ', en: 'Where to eat', es: 'Dónde comer' },
-    title: { ja: '全国のグルメ', en: 'Where to Eat across Japan', es: 'Dónde comer en Japón' },
+    dir: 'dining', idp: 'dine', emoji: '🏮', what: { ja: 'グルメエリア', en: 'Dining area', es: 'Zona gastronómica' },
+    title: { ja: '全国のグルメエリア', en: 'Dining Areas across Japan', es: 'Zonas gastronómicas de Japón' },
     more: [{ href: 'food/', emoji: '🍜', ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, { href: 'restaurants/kyoto/', emoji: '🍽', ja: '京都のおすすめレストラン', en: 'Where to eat in Kyoto', es: 'Dónde comer en Kioto' }],
     words: '飲食街 飲食店街 グルメ街 居酒屋 飲み屋街 横丁 屋台 市場 food street izakaya alley market restaurantes bares mercado',
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff3e6"/><path d="M4 12 Q32 20 60 12" fill="none" stroke="#5d4037" stroke-width="2.5"/><path d="M20 16v5M44 16v5" stroke="#5d4037" stroke-width="2.5"/><rect x="14" y="20" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="20" width="12" height="3.5" rx="1" fill="#333"/><ellipse cx="20" cy="33" rx="11" ry="11" fill="#d23c2f"/><ellipse cx="44" cy="33" rx="11" ry="11" fill="#d23c2f"/><path d="M10 29h20M9 33h22M10 37h20M34 29h20M33 33h22M34 37h20" stroke="#a02a20" stroke-width="1.2"/><rect x="14" y="43" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="43" width="12" height="3.5" rx="1" fill="#333"/><path d="M22 51h20q-1 8-7 9h-6q-6-1-7-9z" fill="#7a3b12"/></svg>',

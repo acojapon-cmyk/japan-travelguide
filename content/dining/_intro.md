@@ -1,7 +1,7 @@
 ---
-title_ja: 全国のグルメ
-title_en: Where to Eat across Japan
-title_es: Dónde comer en Japón
+title_ja: 全国のグルメエリア
+title_en: Dining Areas across Japan
+title_es: Zonas gastronómicas de Japón
 ---
 
 ## 日本語
