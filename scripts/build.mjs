@@ -650,6 +650,7 @@ const PLACE_THEMES = [
     title: { ja: '全国の人気ラーメン店', en: 'Popular Ramen Shops across Japan', es: 'Locales populares de ramen en Japón' },
     more: [{ href: 'food/', emoji: '🍱', ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }],
     words: 'ラーメン らーめん 拉麺 中華そば ramen noodles fideos',
+    byCity: ['北海道'], // 市町村ごとの見出しを付ける県（「- 場所:」の市町村名でまとめる。県名を足せば、ほかの県にも付く）
     marks: { key: '目印', tags: RAMEN_MARKS, filter: { ja: '目印で絞り込む', en: 'Filter by feature', es: 'Filtrar por característica' }, head: { ja: '目印', en: 'Good to know', es: 'Datos útiles' }, help: { ja: '地域・種類・目印は組み合わせて選べます。もう一度押すと外れます。', en: 'You can combine region, type and features. Tap again to clear.', es: 'Puede combinar región, tipo y características. Pulse otra vez para quitar el filtro.' } },
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff3e6"/><path d="M40 6 27 32M47 8 33 32" stroke="#7a3b12" stroke-width="3" stroke-linecap="round"/><ellipse cx="32" cy="32" rx="25" ry="8" fill="#f3c26b"/><path d="M12 32q5-5 10 0t10 0 10 0 10 0" fill="none" stroke="#c98a2b" stroke-width="2"/><circle cx="21" cy="31" r="5" fill="#fff"/><circle cx="21" cy="31" r="2.4" fill="#f59f1a"/><path d="M7 32h50q-1 17-14 23H21Q8 49 7 32z" fill="#d23c2f"/><path d="M12 41h40" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 4"/></svg>',
     tags: [
@@ -2192,6 +2193,13 @@ ${group('w', th.marks?.filter || { ja: '客層の目安で絞り込む', en: 'Fi
     const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '規模', en: 'Size', es: 'Tamaño' }, c.size) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access) + row({ ja: '営業時間', en: 'Hours', es: 'Horario' }, c.hours) + row({ ja: '支払い', en: 'Payment', es: 'Pago' }, c.pay) + row({ ja: '選んだ理由', en: 'Why it is listed', es: 'Por qué está aquí' }, c.reason) + row({ ja: 'お知らせ', en: 'Notice', es: 'Aviso' }, c.note);
     return `<article class="ev rel pl" id="${c.id}" data-k="${[c.area, ...c.tags, ...c.who].join(' ')}"><details class="wfold"><summary><div><h3>${t3(c.name)}</h3>${c.place ? `<p class="small wplace">📍 ${esc(c.place.ja)}${c.place.en !== c.place.ja ? ` / ${esc(c.place.en)}` : ''}</p>` : ''}${c.tags.length ? `<p class="tags">${th.tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}</div></summary><div class="evd">${para(c.desc)}</div>${c.who.length ? `<div class="whobox"><p class="whoh">${t3(th.marks?.head || { ja: '客層の目安', en: 'Who it suits', es: 'Público' })}</p><p class="tags">${whoTags(th).filter(t => c.who.includes(t.k)).map(who).join('')}</p>${c.hint ? para(c.hint) : ''}</div>` : ''}<dl class="rdl">${dl}</dl>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${c.shops.length ? `<p class="offsite">${c.shops.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '店舗一覧', en: 'Find a branch', es: 'Buscar un local' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</details></article>`;
   };
+  // byCity の県は、市町村ごとに見出しを付ける（市の順番は、原稿で最初に出てくる順）。枠は県と同じ .prefg なので、絞り込みで件数も変わる
+  const cards = items => {
+    if (!th.byCity?.includes(items[0].pref)) return items.map(card).join('');
+    const cs = [];
+    for (const c of items) { const k = c.place?.ja || ''; let g = cs.find(g => g.k === k); if (!g) cs.push(g = { k, name: c.place || PREF_NONE, id: `city-${c.prefs[0]}-${cs.length + 1}`, items: [] }); g.items.push(c); }
+    return `<nav class="prefnav" aria-label="${esc(items[0].pref)}の市町村">${cs.map(g => `<a href="#${g.id}"><b>${esc(g.name.ja)}</b> <small>${esc(g.name.en)}</small></a>`).join('')}</nav>${cs.map(g => `<div class="prefg" id="${g.id}"><h3 class="prefh">${t3(g.name)}<i class="prefn">${g.items.length}</i></h3>${g.items.map(card).join('')}</div>`).join('')}`;
+  };
   const others = placeThemes.filter(o => o !== th).map(o => `<a class="btn" href="../${o.dir}/">${o.emoji} ${t3(o.title)} →</a>`).concat((th.more || []).map(m => `<a class="btn" href="../${m.href}">${m.emoji} ${t3(m)} →</a>`)).join(' ');
   write(`${th.dir}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/${th.dir}.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
@@ -2199,7 +2207,7 @@ ${nav}
 ${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
 ${others ? `<p class="animelinks">${others}</p>` : ''}
 ${foldButtons()}
-${prefSections(areas, card, { fold: true })}
+${prefSections(areas, card, { fold: true, cards })}
 ${CROSS_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}${WORK_FOLD_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
