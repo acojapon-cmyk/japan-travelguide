@@ -1417,14 +1417,15 @@ ${film ? `<li><a href="${up}film/"><img src="${up}assets/maps/film.svg" alt="" w
     if (r.parent) continue;
     for (const id of r.prefs) if (!links[id]) links[id] = { href: `regions/${r.key}/`, color: areaColor[r.meta.area] };
   }
+  // トップページの地域一覧は折りたたまない（ユーザー要望 2026-12-23）
   const areaHtml = site.areas.map(a => {
     const rs = topRegions.filter(r => r.meta.area === a.key);
     if (!rs.length) return '';
-    return foldSection({ id: `area-${a.key}`, cls: 'month area', color: a.color, name: a, n: rs.length, unit: '' }, `<ul class="regions">` +
+    return `<section class="area"><h2 style="border-color:${a.color}">${t3(a)}</h2><ul class="regions">` +
       rs.map(r => {
         const n = r.spots.length + children(r).reduce((x, c) => x + c.spots.length, 0);
         return `<li><a href="regions/${r.key}/"><img src="assets/maps/${r.key}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(r.name)}</span><span class="cnt">${n}</span></a></li>`;
-      }).join('') + '</ul>');
+      }).join('') + '</ul></section>';
   }).join('');
   // 都道府県プルダウン（地図でタップしにくい県用）
   const ROMA = 'Hokkaido,Aomori,Iwate,Miyagi,Akita,Yamagata,Fukushima,Ibaraki,Tochigi,Gunma,Saitama,Chiba,Tokyo,Kanagawa,Niigata,Toyama,Ishikawa,Fukui,Yamanashi,Nagano,Gifu,Shizuoka,Aichi,Mie,Shiga,Kyoto,Osaka,Hyogo,Nara,Wakayama,Tottori,Shimane,Okayama,Hiroshima,Yamaguchi,Tokushima,Kagawa,Ehime,Kochi,Fukuoka,Saga,Nagasaki,Kumamoto,Oita,Miyazaki,Kagoshima,Okinawa'.split(',');
@@ -1452,10 +1453,8 @@ ${film ? `<li><a href="${up}film/"><img src="${up}assets/maps/film.svg" alt="" w
 <section class="bigmap">${mapSvg([], { links, title: 'Japan' })}
 <p class="small">${t3({ ja: '地図をタップして地域を選べます', en: 'Tap the map to choose a region', es: 'Toque el mapa para elegir una región' })}</p>
 ${prefSelect}</section>
-${foldButtons()}
 ${areaHtml}
 </div>
-${FOLD_JS}
 <script src="assets/search.js?v=${assetVer('search.js')}" defer></script>`;
   write('index.html', layout({ depth: 0, title: `${site.title.ja} | ${site.title.en} | ${site.title.es}`, body, desc: site.title.en }));
   const index = allSpots.map(s => ({
