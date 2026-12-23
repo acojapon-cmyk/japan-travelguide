@@ -593,6 +593,7 @@ if (gardens) {
 // ---------- 街歩きのテーマページ（ショッピングスポットなど） ----------
 // content/<dir>/<dir>.md を読み、地域・種類・客層で絞り込める一覧ページを作る（書き方は各ファイルの先頭）。
 // 同じ作りのページを増やすときは、PLACE_THEMES に1つ足して、原稿（<dir>.md と _intro.md）を置く
+// 地域ごとに加えて、場所1件ごとにも折りたたむ（閉じた行には名前・市町村・種類が出る）
 // 客層の目安（どのページでも同じ区分を使う）
 const AUDIENCE_TAGS = [
   { k: 'w-young', ja: '10代・20代', en: 'Teens & 20s', es: 'Jóvenes (10–29)', color: '#d81b60' },
@@ -1633,7 +1634,7 @@ const PREF_JUMP_JS = `<script>(function(){var s=document.getElementById('prefjum
 const FOLD_JS = `<script>(function(){var ds=[].slice.call(document.querySelectorAll('details.fold'));function all(o){ds.forEach(function(d){d.open=o;});}function sync(){var on=document.querySelector('.regnav button[aria-pressed="true"]:not([data-r="all"])');ds.forEach(function(d){if(!d.querySelector('article.ev'))return;var ids={};d.querySelectorAll('article.ev:not([hidden])').forEach(function(a){ids[a.dataset.w||a.id]=1;});d.querySelector('.foldn b').textContent=Object.keys(ids).length;});all(!!on);}function hash(){var id=decodeURIComponent(location.hash.slice(1)),t=id&&document.getElementById(id);if(!t)return;if(t.closest('[hidden]')){document.querySelectorAll('.regnav button[data-r="all"]').forEach(function(b){b.click();});}var d=t.closest('details.fold')||t.querySelector('details.fold');if(d){d.open=true;t.scrollIntoView({block:'start'});}}document.querySelectorAll('.regnav button').forEach(function(b){b.addEventListener('click',sync);});document.querySelectorAll('.foldbtns button').forEach(function(b){b.addEventListener('click',function(){all(b.dataset.o==='1');});});window.addEventListener('hashchange',hash);sync();hash();})();</script>`;
 // 日本語の下に、英語とスペイン語を小さく1行で（同じなら1回だけ）
 const foldText = n => `<span class="foldnm"><span lang="ja">${esc(n.ja)}</span><small>${esc(n.en)}${n.es !== n.en ? ` / ${esc(n.es)}` : ''}</small></span>`;
-// 作品・行事ごとの折りたたみ（宮崎駿・映画史・年中行事カレンダー）: 最初は閉じる。検索などから項目へ直接来たときは、それを開く（絞り込みで隠れていれば「すべて」に戻す）
+// 作品・行事・場所ごとの折りたたみ（宮崎駿・映画史・年中行事カレンダー・飲食街・ショッピング）: 最初は閉じる。検索などから項目へ直接来たときは、それを開く（絞り込みで隠れていれば「すべて」に戻す）
 const WORK_FOLD_JS = `<script>(function(){document.querySelectorAll('.foldbtns button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('details.wfold').forEach(function(d){d.open=b.dataset.o==='1';});});});function hash(){var id=decodeURIComponent(location.hash.slice(1)),t=id&&document.getElementById(id),d=t&&t.querySelector(':scope > details.wfold');if(!d)return;if(t.hidden){var al=document.querySelector('.regnav button[data-r="all"]');if(al)al.click();}d.open=true;t.scrollIntoView({block:'start'});}window.addEventListener('hashchange',hash);hash();})();</script>`;
 const foldButtons = () => `<p class="foldbtns"><button type="button" data-o="1">${foldText({ ja: 'すべて開く', en: 'Open all', es: 'Abrir todo' })}</button><button type="button" data-o="0">${foldText({ ja: 'すべて閉じる', en: 'Close all', es: 'Cerrar todo' })}</button></p>`;
 // 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・神社仏閣・離島・城・アニメの聖地で共通）
@@ -2157,7 +2158,7 @@ ${group('w', { ja: '客層の目安で絞り込む', en: 'Filter by who it suits
   const card = c => {
     const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
     const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '規模', en: 'Size', es: 'Tamaño' }, c.size) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access) + row({ ja: 'お知らせ', en: 'Notice', es: 'Aviso' }, c.note);
-    return `<article class="ev rel" id="${c.id}" data-k="${[c.area, ...c.tags, ...c.who].join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${th.tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<div class="evd">${para(c.desc)}</div>${c.who.length ? `<div class="whobox"><p class="whoh">${t3({ ja: '客層の目安', en: 'Who it suits', es: 'Público' })}</p><p class="tags">${AUDIENCE_TAGS.filter(t => c.who.includes(t.k)).map(who).join('')}</p>${c.hint ? para(c.hint) : ''}</div>` : ''}<dl class="rdl">${dl}</dl>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
+    return `<article class="ev rel pl" id="${c.id}" data-k="${[c.area, ...c.tags, ...c.who].join(' ')}"><details class="wfold"><summary><div><h3>${t3(c.name)}</h3>${c.place ? `<p class="small wplace">📍 ${esc(c.place.ja)}${c.place.en !== c.place.ja ? ` / ${esc(c.place.en)}` : ''}</p>` : ''}${c.tags.length ? `<p class="tags">${th.tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}</div></summary><div class="evd">${para(c.desc)}</div>${c.who.length ? `<div class="whobox"><p class="whoh">${t3({ ja: '客層の目安', en: 'Who it suits', es: 'Público' })}</p><p class="tags">${AUDIENCE_TAGS.filter(t => c.who.includes(t.k)).map(who).join('')}</p>${c.hint ? para(c.hint) : ''}</div>` : ''}<dl class="rdl">${dl}</dl>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</details></article>`;
   };
   const others = placeThemes.filter(o => o !== th).map(o => `<a class="btn" href="../${o.dir}/">${o.emoji} ${t3(o.title)} →</a>`).concat((th.more || []).map(m => `<a class="btn" href="../${m.href}">${m.emoji} ${t3(m)} →</a>`)).join(' ');
   write(`${th.dir}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
@@ -2167,7 +2168,7 @@ ${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</s
 ${others ? `<p class="animelinks">${others}</p>` : ''}
 ${foldButtons()}
 ${prefSections(areas, card, { fold: true })}
-${CROSS_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
+${CROSS_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}${WORK_FOLD_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 }
 
