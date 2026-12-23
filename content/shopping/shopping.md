@@ -1618,6 +1618,20 @@
 - 公式サイト: https://sakuramachi-kumamoto.jp/
 - リンク: kumamoto/kumamon
 
+### 府内五番街商店街 / Funai Gobangai Shopping Street, Ōita / Calle comercial Funai Gobangai, Ōita
+- 県: 大分
+- 場所: 大分市 / Ōita
+- 種類: 商店街・アーケード, ショッピング通り・街
+- 規模: 約110店（2018年の資料） / About 110 businesses (2018 report) / Unos 110 negocios (informe de 2018)
+- 客層: 30代以上, シニア
+- 客層の手がかり: 国の商店街の事例集（2018年）に、客は30代と60代の会社員や主婦が中心とあります / A 2018 government report on shopping streets says customers are mainly office workers and homemakers in their 30s and 60s / Un informe público de 2018 sobre calles comerciales dice que predominan oficinistas y amas de casa de treinta y tantos y sesenta y tantos años
+- アクセス: JR大分駅から北へ歩いて約5分 / About 5 min on foot north of JR Ōita Station / A unos 5 min a pie al norte de la estación JR Ōita
+- お知らせ: 毎日12:00〜翌5:00は歩行者天国です / Closed to cars daily from 12:00 to 5:00 the next morning / Cerrada al tráfico todos los días de 12:00 a 5:00 del día siguiente
+- 日本語: 大分市の中心部にある石畳の商店街。セレクトショップ、雑貨、美容の店に、カフェや居酒屋もまじります。名前は、大分の古い呼び名「府内」とニューヨークの五番街にちなみます。
+- English: A stone-paved shopping street in central Ōita, with select shops, gifts and beauty salons alongside cafés and izakaya. The name joins Funai, an old name for Ōita, with New York's Fifth Avenue.
+- Español: Calle comercial empedrada en el centro de Ōita, con tiendas de moda, regalos y belleza junto a cafés e izakaya. El nombre une Funai, antiguo nombre de Ōita, y la Quinta Avenida de Nueva York.
+- 公式サイト: https://funai5ave.com/
+
 ### 湯の坪街道 / Yunotsubo Kaidō / Yunotsubo Kaidō
 - 県: 大分
 - 場所: 由布市 / Yufu
