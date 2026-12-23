@@ -541,6 +541,20 @@
 - English: Opposite Sunshine 60, this street has shops for anime goods, fan-made comics and cosplay outfits. The huge Animate Ikebukuro flagship store is nearby.
 - Español: Frente a Sunshine 60, esta calle reúne tiendas de artículos de anime, cómics de aficionados y trajes de cosplay. Cerca está la enorme tienda Animate Ikebukuro.
 
+### ONE PIECE 麦わらストア（東京の5店） / ONE PIECE Mugiwara Store (5 stores in Tokyo) / ONE PIECE Mugiwara Store (5 tiendas en Tokio)
+- 県: 東京
+- 場所: 渋谷・原宿・池袋・お台場・東京駅 / Shibuya, Harajuku, Ikebukuro, Odaiba, Tokyo Station / Shibuya, Harajuku, Ikebukuro, Odaiba, estación de Tokio
+- 種類: みやげ・特産品, 専門店の街
+- 規模: 都内に5店 / 5 stores in Tokyo / 5 tiendas en Tokio
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 【渋谷本店】JR渋谷駅ハチ公口からすぐ、MAGNET by SHIBUYA109の6階。【原宿】地下鉄 明治神宮前駅からすぐ、東急プラザ原宿「ハラカド」のGF。【池袋店】JR池袋駅東口から徒歩約10分、サンシャインシティ アルパの2階。【お台場店】りんかい線 東京テレポート駅から徒歩約3分、ダイバーシティ東京 プラザの2階。【東京駅店】東京駅八重洲側の地下1階、東京キャラクターストリート。 / [Shibuya flagship] Right by the Hachikō Exit of JR Shibuya Station, MAGNET by SHIBUYA109, 6th floor. [Harajuku] Right by Meiji-jingumae subway station, Tokyu Plaza Harajuku "Harakado", floor GF. [Ikebukuro] About 10 min on foot from the east exit of JR Ikebukuro Station, Sunshine City ALPA, 2nd floor. [Odaiba] About 3 min on foot from Tokyo Teleport Station (Rinkai Line), DiverCity Tokyo Plaza, 2nd floor. [Tokyo Station] Tokyo Character Street, basement 1 on the Yaesu side of the station. / [Shibuya, tienda principal] Junto a la salida Hachikō de la estación JR Shibuya, MAGNET by SHIBUYA109, 6.ª planta. [Harajuku] Junto a la estación de metro Meiji-jingumae, Tokyu Plaza Harajuku "Harakado", planta GF. [Ikebukuro] A unos 10 min a pie de la salida este de la estación JR Ikebukuro, Sunshine City ALPA, 2.ª planta. [Odaiba] A unos 3 min a pie de la estación Tokyo Teleport (línea Rinkai), DiverCity Tokyo Plaza, 2.ª planta. [Estación de Tokio] Tokyo Character Street, sótano 1, lado Yaesu.
+- 日本語: 漫画・アニメ『ONE PIECE（ワンピース）』の公式グッズ専門店。ここでしか買えない限定品もそろいます。店ごとに飾られるキャラクターが違い、渋谷本店では等身大のフィギュアと写真を撮れます。原宿の店では、光る大きな「ギア5」のルフィが迎えてくれます。
+- English: The official goods store for the manga and anime ONE PIECE, with items sold only here. Each store features different characters. The Shibuya flagship has life-size figures to take photos with, and a large glowing Gear 5 Luffy greets you in Harajuku.
+- Español: La tienda oficial del manga y anime ONE PIECE, con artículos exclusivos. Cada tienda está decorada con personajes distintos. En la de Shibuya hay figuras de tamaño real para hacerse fotos, y en Harajuku recibe un gran Luffy Gear 5 luminoso.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: tokyo/shibuya, tokyo/harajuku-and-takeshita-street, tokyo/odaiba-and-toyosu
+
 ### 神田神保町古書店街 / Jinbōchō Book Town / Barrio de librerías de Jinbōchō
 - 県: 東京
 - 場所: 千代田区 / Chiyoda
@@ -979,6 +993,19 @@
 - 公式サイト: https://osu.nagoya/
 - リンク: aichi/osu-shopping-street
 
+### ONE PIECE 麦わらストア（名古屋店） / ONE PIECE Mugiwara Store (Nagoya) / ONE PIECE Mugiwara Store (Nagoya)
+- 県: 愛知
+- 場所: 名古屋市・栄 / Sakae, Nagoya
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 地下鉄 矢場町駅からすぐ。名古屋PARCO 西館の8階 / Right by Yabachō subway station, on the 8th floor of Nagoya PARCO West Building / Junto a la estación de metro Yabachō, 8.ª planta del edificio oeste de Nagoya PARCO
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ専門店。買い物の街・栄のファッションビルにあり、大須商店街へも歩いて行けます。限定品や、名古屋らしいデザインのグッズもあります。
+- English: The official ONE PIECE goods store, in a fashion building in the Sakae shopping district and within walking distance of Ōsu. It sells exclusive items, including Nagoya-themed goods.
+- Español: La tienda oficial de ONE PIECE, en un edificio de moda del barrio comercial de Sakae y a un paseo de Ōsu. Vende artículos exclusivos, también con motivos de Nagoya.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: aichi/osu-shopping-street
+
 ### ジェイアール名古屋タカシマヤ / JR Nagoya Takashimaya / JR Nagoya Takashimaya
 - 県: 愛知
 - 場所: 名古屋市 / Nagoya
@@ -1083,6 +1110,19 @@
 - 公式サイト: https://www.shinkyogoku.or.jp/
 - リンク: kyoto/nishiki-market
 
+### ONE PIECE 麦わらストア（MINI 京都四条河原町） / ONE PIECE Mugiwara Store (MINI, Kyoto Shijō-Kawaramachi) / ONE PIECE Mugiwara Store (MINI, Kioto Shijō-Kawaramachi)
+- 県: 京都
+- 場所: 京都市中京区 / Nakagyō, Kyoto / Nakagyō, Kioto
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 阪急 京都河原町駅から徒歩約3分。キデイランド京都四条河原町店の1階 / About 3 min on foot from Kyoto-kawaramachi Station (Hankyū Line), 1st floor of the Kiddy Land toy store / A unos 3 min a pie de la estación Kyoto-kawaramachi (línea Hankyū), planta baja de la juguetería Kiddy Land
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ店の小型店。キャラクターグッズの店「キデイランド」の中にあり、新京極や錦市場を歩くついでに寄れます。
+- English: A small version of the official ONE PIECE goods store, inside the Kiddy Land character shop. Easy to combine with a walk through Shinkyōgoku and Nishiki Market.
+- Español: Versión pequeña de la tienda oficial de ONE PIECE, dentro de la tienda de personajes Kiddy Land. Fácil de visitar durante un paseo por Shinkyōgoku y el mercado Nishiki.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: kyoto/nishiki-market
+
 ### 京都髙島屋S.C. / Kyoto Takashimaya S.C. / Kyoto Takashimaya S.C.
 - 県: 京都
 - 場所: 京都市 / Kyōto / Kioto
@@ -1146,6 +1186,20 @@
 - Español: Uno de los mayores barrios de electrónica y cultura otaku del oeste de Japón, con figuras, cartas y videojuegos usados. La zona más animada es Otaroad.
 - 公式サイト: https://www.nippombashi.jp/
 - リンク: osaka/shinsaibashi-amerika-mura-and-nipponbashi
+
+### ONE PIECE 麦わらストア（大阪の2店） / ONE PIECE Mugiwara Store (2 stores in Osaka) / ONE PIECE Mugiwara Store (2 tiendas en Osaka)
+- 県: 大阪
+- 場所: 大阪市・梅田、あべの / Umeda and Abeno, Osaka / Umeda y Abeno, Osaka
+- 種類: みやげ・特産品, 専門店の街
+- 規模: 大阪市内に2店 / 2 stores in Osaka City / 2 tiendas en la ciudad de Osaka
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 【梅田店】JR大阪駅中央口から徒歩約1分、LUCUA SOUTHの13階。【あべの店】JR・地下鉄 天王寺駅から徒歩約5分、あべのキューズモールの3階 / [Umeda] About 1 min on foot from the Central Exit of JR Osaka Station, LUCUA SOUTH, 13th floor. [Abeno] About 5 min on foot from Tennōji Station (JR and subway), Abeno Q's Mall, 3rd floor / [Umeda] A 1 min a pie de la salida central de la estación JR Osaka, LUCUA SOUTH, 13.ª planta. [Abeno] A unos 5 min a pie de la estación Tennōji (JR y metro), Abeno Q's Mall, 3.ª planta
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ専門店。梅田店は2026年4月に開いた新しい店で、大阪駅のすぐそば。あべの店は、あべのハルカスや通天閣の観光と合わせて寄れます。
+- English: The official ONE PIECE goods store. The Umeda store, opened in April 2026, is right by Osaka Station, while the Abeno store combines well with Abeno Harukas and Tsūtenkaku.
+- Español: La tienda oficial de ONE PIECE. La de Umeda, abierta en abril de 2026, está junto a la estación de Osaka; la de Abeno se combina bien con Abeno Harukas y Tsūtenkaku.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: osaka/abeno-harukas, osaka/umeda-sky-building-floating-garden-observatory
 
 ### 千日前道具屋筋商店街 / Sennichimae Dōguyasuji / Sennichimae Dōguyasuji
 - 県: 大阪
@@ -1485,6 +1539,20 @@
 - 公式サイト: https://www.tenchika.com/
 - リンク: fukuoka/tenjin
 
+### ONE PIECE 麦わらストア（福岡店） / ONE PIECE Mugiwara Store (Fukuoka) / ONE PIECE Mugiwara Store (Fukuoka)
+- 県: 福岡
+- 場所: 福岡市・天神 / Tenjin, Fukuoka
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 地下鉄 天神駅から直結。福岡PARCOの7階（2027年2月28日まで） / Directly connected to Tenjin subway station, 7th floor of Fukuoka PARCO (until February 28, 2027) / Conectada con la estación de metro Tenjin, 7.ª planta de Fukuoka PARCO (hasta el 28 de febrero de 2027)
+- お知らせ: 福岡PARCOの閉館にともない、2027年2月28日で今の場所での営業を終え、2027年春に博多駅前の博多マルイへ移る予定です。開店日は公式サイトで確認してください。 / Fukuoka PARCO is closing, so the store will leave this location after February 28, 2027 and reopen in Hakata Marui, by Hakata Station, in spring 2027. Check the official site for the opening date. / Fukuoka PARCO cierra, por lo que la tienda dejará este local tras el 28 de febrero de 2027 y reabrirá en Hakata Marui, junto a la estación de Hakata, en primavera de 2027. Consulte la fecha en el sitio oficial.
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ専門店。九州一の繁華街・天神にあり、限定品や、福岡らしいデザインのグッズもあります。
+- English: The official ONE PIECE goods store, in Tenjin, the busiest shopping district in Kyushu. It sells exclusive items, including Fukuoka-themed goods.
+- Español: La tienda oficial de ONE PIECE, en Tenjin, la zona comercial más animada de Kyushu. Vende artículos exclusivos, también con motivos de Fukuoka.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: fukuoka/tenjin
+
 ### キャナルシティ博多 / Canal City Hakata / Canal City Hakata
 - 県: 福岡
 - 場所: 福岡市 / Fukuoka
@@ -1617,6 +1685,19 @@
 - Español: Gran complejo unido a la terminal de autobuses. Desde el jardín de la azotea se ve el castillo de Kumamoto, y espera una gran estatua de Kumamon.
 - 公式サイト: https://sakuramachi-kumamoto.jp/
 - リンク: kumamoto/kumamon
+
+### ONE PIECE 麦わらストア（熊本店） / ONE PIECE Mugiwara Store (Kumamoto) / ONE PIECE Mugiwara Store (Kumamoto)
+- 県: 熊本
+- 場所: 熊本市・熊本駅 / Kumamoto Station, Kumamoto / Estación de Kumamoto
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: JR熊本駅からすぐ。アミュプラザくまもとの6階 / Right by JR Kumamoto Station, on the 6th floor of AMU PLAZA Kumamoto / Junto a la estación JR Kumamoto, 6.ª planta de AMU PLAZA Kumamoto
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ専門店。熊本は作者・尾田栄一郎さんのふるさとで、県庁の前にはルフィの像も立っています。新幹線の駅のすぐそばなので、旅の行き帰りに寄れます。
+- English: The official ONE PIECE goods store. Kumamoto is the home prefecture of its creator, Eiichiro Oda, and a statue of Luffy stands in front of the prefectural office. The store is right by the Shinkansen station.
+- Español: La tienda oficial de ONE PIECE. Kumamoto es la tierra natal de su autor, Eiichiro Oda, y ante la sede de la prefectura hay una estatua de Luffy. La tienda está junto a la estación del Shinkansen.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: kumamoto/kumamoto-castle
 
 ### 府内五番街商店街 / Funai Gobangai Shopping Street, Ōita / Calle comercial Funai Gobangai, Ōita
 - 県: 大分
