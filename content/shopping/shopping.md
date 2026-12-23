@@ -728,6 +728,20 @@
 - 公式サイト: https://sun-road.or.jp/
 - リンク: tokyo/kichijoji
 
+### 吉祥寺の古着屋通り（七井橋通り・西二条通り） / Kichijōji Vintage Clothing Streets (Nanaibashi & Nishi-Nijō Streets) / Calles de ropa vintage de Kichijōji (Nanaibashi y Nishi-Nijō)
+- 県: 東京
+- 場所: 武蔵野市・吉祥寺 / Kichijōji, Musashino
+- 種類: ショッピング通り・街, 専門店の街
+- 規模: 七井橋通りは約200m / Nanaibashi Street is about 200 m / La calle Nanaibashi mide unos 200 m
+- 客層: 10代・20代
+- 客層の手がかり: 学生の多い街で、手ごろな古着から年代物までそろいます。西二条通りは大人っぽい品ぞろえの店が多めです。 / A student area with everything from affordable used clothes to vintage pieces. Shops on Nishi-Nijō Street lean toward a more grown-up style. / Zona de estudiantes con ropa usada económica y piezas de época. En la calle Nishi-Nijō predomina un estilo más adulto.
+- アクセス: 【七井橋通り】JR・京王井の頭線の吉祥寺駅南口から徒歩約3分。井ノ頭通りを渡り、マルイ吉祥寺店の脇から井の頭公園へ向かう道です。【西二条通り】吉祥寺駅北口から徒歩約8分。東急百貨店の裏手で、中道通りと五日市街道を結ぶ道です。 / [Nanaibashi Street] About 3 min on foot from the south exit of Kichijōji Station (JR, Keiō Inokashira Line). Cross Inokashira-dōri and take the street beside the Marui store toward Inokashira Park. [Nishi-Nijō Street] About 8 min on foot from the north exit, behind the Tokyu department store, linking Nakamichi-dōri and Itsukaichi-kaidō. / [Calle Nanaibashi] A unos 3 min a pie de la salida sur de la estación Kichijōji (JR, línea Keiō Inokashira). Cruce la avenida Inokashira y tome la calle junto a los almacenes Marui hacia el parque Inokashira. [Calle Nishi-Nijō] A unos 8 min a pie de la salida norte, detrás de los almacenes Tokyu, entre Nakamichi-dōri e Itsukaichi-kaidō.
+- 日本語: 古着屋が集まる、吉祥寺の2つの通り。駅の南の七井橋通りは井の頭公園へ続くれんが道で、「SAFARI なない橋店」などの古着屋に、雑貨店やカフェが交じります。2階にある店も見のがせません。駅の北の西二条通りには、落ち着いた雰囲気の店が並びます。昼ごろに開く店が多いので、午後に歩くのがおすすめです。
+- English: Two streets in Kichijōji where vintage clothing shops gather. South of the station, brick-paved Nanaibashi Street leads to Inokashira Park, with vintage shops such as SAFARI Nanaibashi mixed with gift shops and cafés. Look upstairs too, as some shops are on the 2nd floor. North of the station, Nishi-Nijō Street has a calmer feel. Many shops open around noon, so go in the afternoon.
+- Español: Dos calles de Kichijōji donde se concentran las tiendas de ropa vintage. Al sur de la estación, la calle Nanaibashi, de ladrillo, lleva al parque Inokashira y mezcla tiendas como SAFARI Nanaibashi con tiendas de regalos y cafés. Mire también en los pisos superiores. Al norte, la calle Nishi-Nijō es más tranquila. Muchas tiendas abren hacia el mediodía, así que conviene ir por la tarde.
+- 公式サイト: https://kichijoji.me/column/guide/street-info0205/
+- リンク: tokyo/kichijoji
+
 ### 横浜元町ショッピングストリート / Yokohama Motomachi Shopping Street / Calle comercial Motomachi, Yokohama
 - 県: 神奈川
 - 場所: 横浜市 / Yokohama
