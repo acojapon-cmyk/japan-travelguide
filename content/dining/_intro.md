@@ -6,7 +6,7 @@ title_es: Paseos gastronómicos por Japón
 
 ## 日本語
 
-飲食店が集まる街・横丁・屋台街・中華街・食の市場を、北から南へ、地域と都道府県ごとにまとめました。1つ1つの店ではなく「歩いて店を選べる場所」の案内です。料理から探すときは「地域の名物料理」のページをご覧ください。地域の名前を押すと開きます。上のボタンで、地域・種類・客層を組み合わせて絞り込めます。
+飲食店が集まる街・横丁・屋台街・中華街・食の市場を、北から南へ、地域と都道府県ごとにまとめました。1つ1つの店ではなく「歩いて店を選べる場所」の案内です。料理から探すときは「全国食べ歩き」のページをご覧ください。地域の名前を押すと開きます。上のボタンで、地域・種類・客層を組み合わせて絞り込めます。
 
 - **客層の目安**: 公式サイトの言語、キッズスペース、観光サイトの紹介など、手がかりがある所だけに付けました。印がない所も、その人たちに向かないという意味ではありません。
 - **夜・お酒中心**: 居酒屋やバーが多い所です。日本では、お酒は20歳になってからです。子ども連れなら、「市場・海鮮」「参道・買い食い」「ご当地グルメ」の昼の時間が行きやすいでしょう。
@@ -22,7 +22,7 @@ title_es: Paseos gastronómicos por Japón
 
 ## English
 
-Streets, alleys, stall villages, Chinatowns and food markets where restaurants cluster, grouped by region and prefecture from north to south. This is a guide to places where you can wander and choose, not to single restaurants. To browse by dish, see the "Regional Specialty Foods" page. Tap a region to open it, and combine the buttons above to filter by region, type and audience.
+Streets, alleys, stall villages, Chinatowns and food markets where restaurants cluster, grouped by region and prefecture from north to south. This is a guide to places where you can wander and choose, not to single restaurants. To browse by dish, see the "Tasting Japan by Region" page. Tap a region to open it, and combine the buttons above to filter by region, type and audience.
 
 - **Who it suits**: shown only where there is a clue, such as the languages of the official site, a kids' space or a description on a tourism site. No label does not mean a place is unsuitable.
 - **Evening & drinks**: mostly izakaya and bars. The legal drinking age in Japan is 20. With children, try "Markets & seafood," "Snack streets" or "Local specialties" in the daytime.
@@ -38,7 +38,7 @@ Hours, numbers of shops and access were checked in December 2026; times marked "
 
 ## Español
 
-Calles, callejones, puestos, barrios chinos y mercados donde se concentran los restaurantes, agrupados por región y prefectura de norte a sur. Es una guía de lugares para pasear y elegir, no de restaurantes concretos. Para buscar por plato, vea la página "Gastronomía regional". Toque una región para abrirla y combine los botones de arriba para filtrar por región, tipo y público.
+Calles, callejones, puestos, barrios chinos y mercados donde se concentran los restaurantes, agrupados por región y prefectura de norte a sur. Es una guía de lugares para pasear y elegir, no de restaurantes concretos. Para buscar por plato, vea la página "Sabores de Japón por región". Toque una región para abrirla y combine los botones de arriba para filtrar por región, tipo y público.
 
 - **Público**: solo se indica cuando hay alguna pista, como los idiomas del sitio oficial, una zona infantil o la descripción de una web de turismo. Que no haya etiqueta no significa que el lugar no sea adecuado.
 - **Noche y copas**: sobre todo izakaya y bares. En Japón la edad mínima para beber alcohol es de 20 años. Con niños, pruebe de día "Mercados y marisco", "Calles para picar" o "Especialidades locales".

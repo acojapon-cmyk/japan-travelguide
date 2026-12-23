@@ -10,7 +10,7 @@ title_es: Locales populares de ramen en Japón
 
 - **選び方**: 多くは、利用者の評価で選ばれる「食べログ ラーメン百名店2026」（2026年12月発表）の店です。その店がない県などは、公式観光サイトや旅行ガイドで紹介されている店、ご当地ラーメンの元祖とされる店を選びました。理由は店ごとに「選んだ理由」に書いてあります。順位ではありません。
 - **全国（チェーン）**: 各地に店がある人気チェーンは、最初の「全国（チェーン）」にまとめました。人気投票や調査の結果をもとに選んでいます。
-- **ラーメン横丁やラーメン施設**は「全国の食べ歩き」、**ご当地ラーメンの由来**は「地域の名物料理」のページをご覧ください。
+- **ラーメン横丁やラーメン施設**は「全国の食べ歩き」、**ご当地ラーメンの由来**は「全国食べ歩き」のページをご覧ください。
 
 店に行くときのヒント:
 
@@ -28,7 +28,7 @@ Popular ramen shops in all 47 prefectures, grouped by region and prefecture from
 
 - **How they were chosen**: most are in "Tabelog Top 100 Ramen Shops 2026," a list based on user ratings and announced in December 2026. Elsewhere, we chose shops featured on official tourism sites or in travel guides, or regarded as the origin of a local style. Each entry says why it is listed. This is not a ranking.
 - **Nationwide chains**: popular chains with branches in many areas come first, under "Nationwide chains." They were chosen from popularity polls and surveys.
-- For **ramen alleys and ramen halls**, see "Food Walks across Japan." For the **story behind local ramen styles**, see "Regional Specialty Foods."
+- For **ramen alleys and ramen halls**, see "Food Walks across Japan." For the **story behind local ramen styles**, see "Tasting Japan by Region."
 
 Tips for your visit:
 
@@ -46,7 +46,7 @@ Locales populares de ramen de las 47 prefecturas, agrupados por región y prefec
 
 - **Cómo se eligieron**: la mayoría figura en "los 100 mejores locales de ramen 2026 de Tabelog", lista basada en valoraciones de usuarios y anunciada en diciembre de 2026. En los demás casos elegimos locales destacados en webs oficiales de turismo o guías de viaje, o considerados el origen de un estilo local. Cada ficha explica el motivo. No es una clasificación.
 - **Cadenas nacionales**: las cadenas populares con locales en muchas zonas van al principio, en "Cadenas nacionales". Se eligieron según encuestas de popularidad.
-- Para **callejones y centros de ramen**, vea "Paseos gastronómicos por Japón". Para el **origen de los estilos locales**, vea "Gastronomía regional".
+- Para **callejones y centros de ramen**, vea "Paseos gastronómicos por Japón". Para el **origen de los estilos locales**, vea "Sabores de Japón por región".
 
 Consejos para la visita:
 

@@ -1,7 +1,7 @@
 ---
-title_ja: 地域の名物料理
-title_en: Regional Specialty Foods
-title_es: Gastronomía regional
+title_ja: 全国食べ歩き
+title_en: Tasting Japan by Region
+title_es: Sabores de Japón por región
 ---
 
 ## 日本語
