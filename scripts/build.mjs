@@ -1364,12 +1364,13 @@ if (shrines) shrines.items.forEach((it, i) => { it._id = `sh${i + 1}`; });
 for (const a of [anime, miyazaki, pilgrimage, film]) if (a) a.eras.forEach((e, i) => e.works.forEach((w, j) => { w._id = `w${i + 1}-${j + 1}`; }));
 const THEMES_T = { ja: 'テーマ別', en: 'By theme', es: 'Por tema' };
 const placeLi = up => th => `<li><a href="${up}${th.dir}/"><img src="${up}assets/maps/${th.dir}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(th.title)}</span><span class="cnt">${th.items.length}</span></a></li>`
-// 並び順: 「全国食べ歩き」(/dining/) は「全国の食事」のすぐ下（2列表示の左列）に来るよう、銘酒の次に置く（ユーザー要望 2026-12-23）。検索結果の並びも同じにする
+// 並び順（ユーザー要望 2026-12-23）: 銘酒の次に「全国食べ歩き」「全国の人気ラーメン店」を置く。2列表示では、食べ歩きが「全国の食事」の真下、ラーメン店がその右隣に来る。検索結果の並びも同じにする
+const isFoodTheme = th => ['dining', 'ramen'].includes(th.dir);
 const themeLis = up => `${timeline ? `<li><a href="${up}history/"><img src="${up}assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 <li><a href="${up}onsen/"><img src="${up}assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
 <li><a href="${up}food/"><img src="${up}assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の食事', en: 'Regional Dishes of Japan', es: 'Platos regionales de Japón' })}</span><span class="cnt">${foodAll.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
 ${sakeAreas.some(a => a.items.length) ? `<li><a href="${up}sake/"><img src="${up}assets/maps/sake.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/sake/_intro.md')?.title || SAKE_TITLE)}</span><span class="cnt">${sakeAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>` : ''}
-${placeThemes.filter(th => th.dir === 'dining').map(placeLi(up)).join('')}
+${placeThemes.filter(isFoodTheme).map(placeLi(up)).join('')}
 ${sakura && sakura.items.length ? `<li><a href="${up}sakura/"><img src="${up}assets/maps/sakura.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(sakura.title)}</span><span class="cnt">${sakura.items.length}</span></a></li>` : ''}
 ${koyo && koyo.items.length ? `<li><a href="${up}koyo/"><img src="${up}assets/maps/koyo.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(koyo.title)}</span><span class="cnt">${koyo.items.length}</span></a></li>` : ''}
 ${castles && castles.items.length ? `<li><a href="${up}castles/"><img src="${up}assets/maps/castles.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/castles/_intro.md')?.title || castles.title)}</span><span class="cnt">${castles.items.length}</span></a></li>` : ''}
@@ -1382,7 +1383,7 @@ ${bwords ? `<li><a href="${up}religion/words/"><img src="${up}assets/maps/bwords
 ${shrines ? `<li><a href="${up}shrines/"><img src="${up}assets/maps/shrines.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(shrines.title)}</span><span class="cnt">${shrines.items.length}</span></a></li>` : ''}
 ${buildings && buildings.items.length ? `<li><a href="${up}buildings/"><img src="${up}assets/maps/buildings.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(buildings.title)}</span><span class="cnt">${buildings.items.length}</span></a></li>` : ''}
 ${gardens && gardens.items.length ? `<li><a href="${up}gardens/"><img src="${up}assets/maps/gardens.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(gardens.title)}</span><span class="cnt">${gardens.items.length}</span></a></li>` : ''}
-${placeThemes.filter(th => th.dir !== 'dining').map(placeLi(up)).join('')}
+${placeThemes.filter(th => !isFoodTheme(th)).map(placeLi(up)).join('')}
 ${anime ? `<li><a href="${up}anime/"><img src="${up}assets/maps/anime.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(anime.title)}</span><span class="cnt">${anime.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${miyazaki ? `<li><a href="${up}anime/miyazaki/"><img src="${up}assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${pilgrimage ? `<li><a href="${up}anime/pilgrimage/"><img src="${up}assets/maps/pilgrimage.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(pilgrimage.title)}</span><span class="cnt">${pilgrimage.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
@@ -1484,7 +1485,7 @@ ${areaHtml}
   const sakeT = readIntro('content/sake/_intro.md')?.title || SAKE_TITLE;
   for (const a of sakeAreas) for (const f of a.items) add(sakeT, `sake/${a.key}/${f.slug}/`, f.name, [a.ja, a.en], f.topics);
   const addPlaces = ths => { for (const th of ths) for (const c of th.items) add(th.title, `${th.dir}/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, [...th.tags, ...whoTags(th)].filter(t => c.tags.includes(t.k) || c.who.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.hint, c.reason, c.access, c.note, th.words); };
-  addPlaces(placeThemes.filter(th => th.dir === 'dining'));
+  addPlaces(placeThemes.filter(isFoodTheme));
   if (sakura) for (const c of sakura.items) add(sakura.title, `sakura/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, c.access, SAKURA_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
   if (koyo) for (const c of koyo.items) add(koyo.title, `koyo/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, c.access, KOYO_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
   if (castles) { const ct = readIntro('content/castles/_intro.md')?.title || castles.title; for (const c of castles.items) add(ct, `castles/#${c.id}`, c.name, c.alias, c.pref, c.desc); }
@@ -1502,7 +1503,7 @@ ${areaHtml}
   if (shrines) for (const it of shrines.items) add(shrines.title, `shrines/#${it._id}`, it.name, it.area, it.deity, it.desc, it.prefs.map(id => map.prefs[id]?.ja));
   if (buildings) for (const c of buildings.items) add(buildings.title, `buildings/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.architect, c.year, BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, c.access, '建築 建造物 architecture');
   if (gardens) for (const c of gardens.items) add(gardens.title, `gardens/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.maker, c.year, GARDEN_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, c.access, '日本庭園 japanese garden jardín japonés');
-  addPlaces(placeThemes.filter(th => th.dir !== 'dining'));
+  addPlaces(placeThemes.filter(th => !isFoodTheme(th)));
   for (const [a, dir] of [[anime, 'anime/'], [miyazaki, 'anime/miyazaki/'], [pilgrimage, 'anime/pilgrimage/'], [film, 'film/']]) if (a)
     for (const e of a.eras) for (const w of e.works) add(a.title, `${dir}#${w._id}`, w.name, w.year, w.type, w.studio, w.director, w.cast, w.places.map(p => [p.ja, p.en, p.es, map.prefs[p.id]?.ja, PREF_ROMA[Number(p.id) - 1]]), w.abroad, w.awards, w.desc);
   write('assets/themes-index.json', JSON.stringify(idx));
@@ -1659,7 +1660,7 @@ const areaThemePage = ({ dir, areas, defTitle, icon }) => {
 <h1>${t3(title)}</h1>
 ${foodNav.replace(/<\/div>$/, `${prefJump(prefAreas)}</div>`)}
 ${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
-${dir === 'food' ? placeThemes.filter(th => ['dining', 'ramen'].includes(th.dir)).map(th => `<p class="animelinks"><a class="btn" href="../${th.dir}/">${th.emoji} ${t3(th.title)} →</a></p>`).join('') : ''}
+${dir === 'food' ? placeThemes.filter(isFoodTheme).map(th => `<p class="animelinks"><a class="btn" href="../${th.dir}/">${th.emoji} ${t3(th.title)} →</a></p>`).join('') : ''}
 ${foldButtons()}
 <div class="rlist">${list}</div>
 ${REGION_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
