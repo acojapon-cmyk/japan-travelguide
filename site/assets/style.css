@@ -369,3 +369,13 @@ table.trtl th.y .wa{white-space:normal}
 .ev.cal .wfold > summary h3 { display: block; }
 .ev.cal .wfold > summary .date { margin: 6px 0 0; }
 .ev.cal .evd { margin-top: 4px; }
+
+/* 客層の目安（ショッピングスポットなど） */
+.whobox { margin: 10px 0; padding: 8px 12px; border-left: 4px solid #d9a066; background: #fff8ef; border-radius: 0 8px 8px 0; }
+.whobox p { margin: 2px 0; font-size: .85rem; }
+.whobox .whoh { font-weight: 700; }
+.whobox .whoh span { display: inline; margin-right: .5em; }
+.whobox .whoh .l-en, .whobox .whoh .l-es { font-weight: 400; color: #666; font-size: .78rem; }
+.whobox .tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 5px 0; }
+.tag.who { display: inline-flex; flex-direction: column; align-items: center; background: #fff; color: var(--c); border: 1.5px solid var(--c); border-radius: 8px; line-height: 1.2; padding: 2px 8px; font-style: normal; }
+.tag.who small { font-size: .62rem; font-weight: 400; color: #555; }
