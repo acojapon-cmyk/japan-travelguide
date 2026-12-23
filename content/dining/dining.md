@@ -282,6 +282,29 @@
 - 公式サイト: https://www.nakaminato-osakanaichiba.jp/
 - リンク: ibaraki/nakaminato-fish-market
 
+### 水戸 宮下銀座 / Miyashita Ginza, Mito / Miyashita Ginza, Mito
+- 県: 茨城
+- 場所: 水戸市 / Mito
+- 種類: 横丁・路地, 夜・お酒中心
+- 規模: 飲食店を中心に約40店 / About 40 businesses, mostly eateries / Unos 40 locales, sobre todo de comida
+- アクセス: JR水戸駅から歩いて約5分。赤い鳥居が目印 / About 5 min on foot from Mito Station; look for the red torii gate / A unos 5 min a pie de la estación Mito; busque el torii rojo
+- 日本語: 水戸東照宮のふもとにある、昭和の雰囲気が残るアーケード街。もつ焼き、寿司、とんかつ、イタリアン、パブなど、小さな店が集まります。
+- English: A retro covered arcade at the foot of Mito Tōshōgū shrine, packed with small places: grilled offal, sushi, tonkatsu, Italian food and a pub.
+- Español: Galería cubierta de aire retro al pie del santuario Mito Tōshōgū, con locales pequeños: casquería a la brasa, sushi, tonkatsu, cocina italiana y un pub.
+- 公式サイト: https://miyagin.fun/
+- リンク: ibaraki/mito-and-kairaku-en
+
+### 笠間稲荷 門前通り / Kasama Inari Monzen-dōri / Kasama Inari Monzen-dōri
+- 県: 茨城
+- 場所: 笠間市 / Kasama
+- 種類: 参道・買い食い, ご当地グルメ
+- アクセス: JR笠間駅から歩いて約20分、または「かさま周遊バス」で約10分「稲荷神社」下車（月曜運休） / About 20 min on foot from Kasama Station, or about 10 min on the Kasama loop bus to Inari Jinja (no buses on Mondays) / A unos 20 min a pie de la estación Kasama, o unos 10 min en el autobús turístico hasta Inari Jinja (no circula los lunes)
+- 日本語: 笠間稲荷神社の門前町。ご飯の代わりにそばを詰めた「そばいなり」や、くるみ入りのいなり寿司、胡桃まんじゅうが名物です。
+- English: The street in front of Kasama Inari Shrine. Try inari-zushi filled with soba instead of rice, a walnut version, and walnut buns.
+- Español: La calle frente al santuario Kasama Inari. Pruebe el inari-zushi relleno de soba en vez de arroz, el de nueces y los bollos de nuez.
+- 公式サイト: https://www.kasama.or.jp/
+- リンク: ibaraki/kasama
+
 ### 宇都宮餃子（来らっせ本店） / Utsunomiya Gyoza (Kirasse Main Store) / Gyoza de Utsunomiya (Kirasse)
 - 県: 栃木
 - 場所: 宇都宮市 / Utsunomiya
@@ -297,6 +320,30 @@
 - 公式サイト: https://www.gyozakai.com/
 - リンク: tochigi/utsunomiya-gyoza-and-oya
 
+### 宇都宮屋台横丁 / Utsunomiya Yatai Yokochō / Utsunomiya Yatai Yokochō
+- 県: 栃木
+- 場所: 宇都宮市 / Utsunomiya
+- 種類: 屋台・屋台村, 横丁・路地, 夜・お酒中心
+- 規模: 23店 / 23 stalls / 23 puestos
+- アクセス: 東武宇都宮駅から歩いて約10分、JR宇都宮駅から歩いて約20分。バスは「二荒山前」から約3分 / About 10 min on foot from Tōbu-Utsunomiya Station or 20 min from JR Utsunomiya Station; 3 min from the Futaarasan-mae bus stop / A unos 10 min a pie de la estación Tōbu-Utsunomiya o 20 min de JR Utsunomiya; a 3 min de la parada Futaarasan-mae
+- 日本語: 細い路地に小さな屋台が並ぶ横丁。宇都宮餃子、焼き鳥、おでん、台湾料理などを、少しずつはしごして楽しめます。
+- English: Tiny stalls along a narrow lane. Hop between Utsunomiya gyoza, yakitori, oden and Taiwanese food.
+- Español: Pequeños puestos en un callejón estrecho, para ir probando gyoza de Utsunomiya, yakitori, oden y comida taiwanesa.
+- 公式サイト: https://www.utsunomiya-yataiyokocho.com/
+- リンク: tochigi/utsunomiya-gyoza-and-oya
+
+### 宇都宮 オリオン通り / Orion-dōri, Utsunomiya / Orion-dōri, Utsunomiya
+- 県: 栃木
+- 場所: 宇都宮市 / Utsunomiya
+- 種類: 繁華街, ご当地グルメ
+- 規模: 全長約280m、100店近く / About 280 m long, nearly 100 businesses / Unos 280 m y casi 100 locales
+- アクセス: 東武宇都宮駅前からすぐ。JR宇都宮駅からバスで約5分 / Starts by Tōbu-Utsunomiya Station; about 5 min by bus from JR Utsunomiya Station / Empieza junto a la estación Tōbu-Utsunomiya; a unos 5 min en autobús de JR Utsunomiya
+- 日本語: 雨の日も歩きやすい、市の中心のアーケード商店街。老舗のカレー店や、17店が入る屋内の「夜市横丁」があり、餃子の来らっせ本店もあります。
+- English: The covered arcade in the city center, easy to walk even in the rain. It has a veteran curry shop, the indoor Yoichi Yokochō with 17 eateries, and the Kirasse gyoza hall.
+- Español: La galería cubierta del centro, cómoda incluso con lluvia. Tiene una veterana casa de curry, el Yoichi Yokochō interior con 17 locales y la sala de gyoza Kirasse.
+- 公式サイト: https://www.utsunomiya-cvb.org/spot/detail_10030.html
+- リンク: tochigi/utsunomiya-gyoza-and-oya
+
 ### 草津温泉 西の河原通り / Sainokawara-dōri, Kusatsu Onsen / Sainokawara-dōri, Kusatsu Onsen
 - 県: 群馬
 - 場所: 草津町 / Kusatsu
@@ -307,6 +354,29 @@
 - Español: La calle principal de Kusatsu, del Yubatake al parque Sainokawara. Bollos al vapor, pudines y dulces karintō para picar entre baño y baño.
 - 公式サイト: https://www.kusatsu-onsen.ne.jp/
 - リンク: gunma/kusatsu-onsen
+
+### 伊香保温泉 石段街 / Ikaho Onsen Stone Steps / Escalinata de Ikaho Onsen
+- 県: 群馬
+- 場所: 渋川市 / Shibukawa
+- 種類: 参道・買い食い
+- 規模: 石段365段、長さ約300m / 365 steps over about 300 m / 365 escalones en unos 300 m
+- アクセス: JR渋川駅からバスで約25分の終点「伊香保温泉」から歩いて約5分 / About 25 min by bus from Shibukawa Station to the last stop, Ikaho Onsen, then 5 min on foot / A unos 25 min en autobús de la estación Shibukawa hasta la última parada, Ikaho Onsen, y 5 min a pie
+- 日本語: 伊香保神社へ続く石段の両側に、宿や店が並ぶ温泉街。黒糖の皮の「湯の花まんじゅう」やプリン、ソフトクリームを、足湯で休みながら楽しめます。
+- English: Inns and shops line the steps up to Ikaho Shrine. Snack on brown-sugar hot-spring buns, puddings and soft-serve, with a footbath for a rest.
+- Español: Posadas y tiendas bordean la escalinata al santuario Ikaho. Bollos de azúcar moreno, pudines y helado, con un baño de pies para descansar.
+- 公式サイト: https://www.ikaho-kankou.com/
+- リンク: gunma/ikaho-onsen-and-the-stone-step-street
+
+### 前橋 呑龍横丁 / Donryū Yokochō, Maebashi / Donryū Yokochō, Maebashi
+- 県: 群馬
+- 場所: 前橋市 / Maebashi
+- 種類: 横丁・路地, 夜・お酒中心
+- 規模: 十数店 / A dozen or so eateries / Algo más de diez locales
+- アクセス: 上毛電鉄 中央前橋駅から歩いて約6分、JR前橋駅から歩いて約15分 / About 6 min on foot from Chūō-Maebashi Station (Jōmō Railway) or 15 min from JR Maebashi Station / A unos 6 min a pie de la estación Chūō-Maebashi (ferrocarril Jōmō) o 15 min de JR Maebashi
+- 日本語: 戦後まもない1947年に生まれた「呑竜仲店」を、昭和の雰囲気を残して改装した屋根付きの横丁。焼き鳥、ラーメン居酒屋、韓国料理、ワインバーなどが並びます。
+- English: A covered alley born in 1947 as a sign of postwar recovery and renovated with its retro look intact. Yakitori, a ramen pub, Korean food and wine bars.
+- Español: Callejón cubierto nacido en 1947, símbolo de la recuperación de posguerra, y renovado sin perder su aire retro. Yakitori, ramen, cocina coreana y bares de vino.
+- 公式サイト: https://donryu-yokocho.com/
 
 ### 川越 菓子屋横丁 / Kashiya Yokochō (Candy Alley), Kawagoe / Kashiya Yokochō (callejón de los dulces), Kawagoe
 - 県: 埼玉
