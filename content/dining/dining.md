@@ -1263,6 +1263,20 @@
 - Español: Calle de izakaya, bares, soba y boutiques en casas y almacenes antiguos reformados. Tranquila de día y animada de noche.
 - 公式サイト: https://kumamoto-guide.jp/spots/detail/101
 
+### 府内五番街商店街 / Funai Gobangai Shopping Street, Ōita / Calle comercial Funai Gobangai, Ōita
+- 県: 大分
+- 場所: 大分市 / Ōita
+- 種類: 繁華街
+- 規模: 約110店のうち飲食店が約40店（2018年の資料） / About 40 of some 110 businesses serve food and drink (2018 report) / Unos 40 de los 110 negocios son de comida y bebida (informe de 2018)
+- 客層: 30代以上, シニア
+- 客層の手がかり: 国の商店街の事例集（2018年）に、客は30代と60代の会社員や主婦が中心とあります / A 2018 government report on shopping streets says customers are mainly office workers and homemakers in their 30s and 60s / Un informe público de 2018 sobre calles comerciales dice que predominan oficinistas y amas de casa de treinta y tantos y sesenta y tantos años
+- アクセス: JR大分駅から北へ歩いて約5分 / About 5 min on foot north of JR Ōita Station / A unos 5 min a pie al norte de la estación JR Ōita
+- お知らせ: 毎日12:00〜翌5:00は歩行者天国です / Closed to cars daily from 12:00 to 5:00 the next morning / Cerrada al tráfico todos los días de 12:00 a 5:00 del día siguiente
+- 日本語: ヨーロッパ風の町並みをイメージした石畳の通り。焼き鳥、焼き肉、餃子、おでんの店やカフェ、立ち飲みのある酒屋が、服や雑貨の店と並びます。秋には「府内バル」やジャズの催しも開かれます。
+- English: A stone-paved street with a European-style look. Yakitori, grilled meat, gyoza, oden, cafés and a liquor shop with a standing bar sit among clothing and gift shops. Autumn brings the Funai Bar food event and street jazz.
+- Español: Calle empedrada de aire europeo. Yakitori, carne a la parrilla, gyoza, oden, cafés y una licorería con barra de pie conviven con tiendas de ropa y regalos. En otoño se celebran el evento gastronómico Funai Bar y conciertos de jazz.
+- 公式サイト: https://funai5ave.com/
+
 ### 由布院 湯の坪街道 / Yunotsubo Kaidō, Yufuin / Yunotsubo Kaidō, Yufuin
 - 県: 大分
 - 場所: 由布市 / Yufu
