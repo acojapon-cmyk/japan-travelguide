@@ -387,3 +387,14 @@ table.trtl th.y .wa{white-space:normal}
 .whobox .tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 5px 0; }
 .tag.who { display: inline-flex; flex-direction: column; align-items: center; background: #fff; color: var(--c); border: 1.5px solid var(--c); border-radius: 8px; line-height: 1.2; padding: 2px 8px; font-style: normal; }
 .tag.who small { font-size: .62rem; font-weight: 400; color: #555; }
+
+/* 見出しの下の期間（年表・流行ページの折りたたみ） */
+.foldspan { display: block; margin-top: 3px; font-size: .78rem; font-weight: 400; opacity: .95; }
+.foldspan span { margin-right: .7em; }
+/* 宗教・仏教用語のまとまりの説明 */
+.gabout { padding: 2px 0 6px; }
+.gabout .eradesc .rf:first-of-type { margin-top: 0; }
+/* 年表・時代・流行ページの折りたたみ */
+.histera, .trends tr { scroll-margin-top: 90px; }
+.histera .eramore { margin: 8px 0; }
+.histera .eramore a { border: 1.5px solid var(--c); }
