@@ -144,6 +144,8 @@ table.tl tr.cat-econ td:not(.w){background:#fffaeb!important}table.tl tr.cat-soc
 
 /* おすすめモデルコース */
 .course .evd p { margin: .3em 0; }
+.coursenote { padding: 4px 10px; }
+.coursenote .lb p { margin: .3em 0 .7em; line-height: 1.7; }
 .ev.day h3 span { display: block; }
 .ev.day h3 .l-en, .ev.day h3 .l-es { font-size: .8em; font-weight: 500; color: var(--sub); }
 ol.tl { list-style: none; margin: .6em 0; padding: 0 0 0 .2em; }
