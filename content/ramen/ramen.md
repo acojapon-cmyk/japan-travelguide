@@ -172,6 +172,166 @@
 - 公式サイト: https://www.ebisoba.com/
 - リンク: hokkaido/sapporo
 
+### 味の三平 / Aji no Sanpei
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 札幌みそラーメン発祥の店とされる。「食べログ ラーメン百名店2026」に選出 / Regarded as the birthplace of Sapporo miso ramen. Named in Tabelog's Top 100 Ramen Shops 2026 / Considerado la cuna del ramen de miso de Sapporo. Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 大通駅から歩いて約5分。文具店「大丸藤井セントラル」の4階 / About 5 min on foot from Ōdōri Station (subway), on 4F of the Daimaru Fujii Central stationery store / A unos 5 min a pie de la estación Ōdōri (metro), en la 4.ª planta de la papelería Daimaru Fujii Central
+- 営業時間: 11:00〜15:30、17:00〜18:20。月曜、第2・第4火曜休み。ほかに休む日もあり / 11:00–15:30, 17:00–18:20; closed Mon and 2nd & 4th Tue; other irregular closures / 11:00–15:30, 17:00–18:20; cierra lun y 2.º y 4.º mar; otros cierres irregulares
+- 日本語: みそラーメンを生んだ店として知られる老舗。文具店のビルの中にある、カウンター中心の小さな店です。炒めたもやしやひき肉の入った、やさしいみそ味が今も受け継がれています。
+- English: The long-running shop known for creating miso ramen: a small counter hidden inside a stationery store. Its gentle miso soup with stir-fried bean sprouts and ground pork has been handed down to this day.
+- Español: El veterano local conocido por crear el ramen de miso: una pequeña barra dentro de una papelería. Conserva su suave sopa de miso con brotes de soja salteados y carne picada.
+- リンク: hokkaido/sapporo
+
+### さっぽろ純連 札幌店 / Sapporo Junren, Sapporo Shop / Sapporo Junren, local de Sapporo
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄南北線 澄川駅から歩いて約5分 / About 5 min on foot from Sumikawa Station (Namboku subway line) / A unos 5 min a pie de la estación Sumikawa (metro, línea Namboku)
+- 営業時間: 11:00〜21:00。月曜休み / 11:00–21:00; closed Mon / 11:00–21:00; cierra lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1964年創業。ラードの膜で熱さを閉じこめた、こくのある濃厚なみそスープは、「すみれ」と同じ家族から始まった味です。しょうがのきいた後味で、最後まで食べられます。
+- English: Founded in 1964, with roots in the same family as Sumire. A film of lard seals in the heat of the rich miso soup, and ginger keeps the finish light.
+- Español: Fundado en 1964, con origen en la misma familia que Sumire. Una capa de manteca conserva el calor de la intensa sopa de miso, y el jengibre aligera el final.
+- リンク: hokkaido/sapporo
+
+### けやき すすきの本店 / Keyaki, Susukino Main Shop / Keyaki, local principal de Susukino
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 すすきの駅から歩いて約3分 / About 3 min on foot from Susukino Station (subway) / A unos 3 min a pie de la estación Susukino (metro)
+- 営業時間: 10:30〜翌2:00。決まった休みなし / 10:30–2:00; no regular closing day / 10:30–2:00; sin día de cierre fijo
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1999年開業のみそラーメン専門店。豚骨・鶏・野菜をじっくり煮たスープに、炒めた野菜をたっぷりのせます。すすきのの真ん中にあり、夜遅くまで列ができます。
+- English: A miso ramen specialist open since 1999. The slow-simmered pork, chicken and vegetable soup is topped with plenty of stir-fried vegetables. In the heart of Susukino, with lines late into the night.
+- Español: Especialista en ramen de miso desde 1999. Caldo de cerdo, pollo y verduras a fuego lento, cubierto de verduras salteadas. En pleno Susukino, con cola hasta tarde.
+- 公式サイト: https://www.sapporo-keyaki.jp/
+- リンク: hokkaido/sapporo
+
+### らーめん信玄 南6条店 / Ramen Shingen, Minami 6-jō / Ramen Shingen, Minami 6-jō
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ, しょうゆ, 塩, とんこつ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 市電 東本願寺前停留場から歩いて約2分 / About 2 min on foot from Higashi-Honganji-mae tram stop / A unos 2 min a pie de la parada de tranvía Higashi-Honganji-mae
+- 営業時間: 11:00〜翌1:00。不定休 / 11:00–1:00; closed irregularly / 11:00–1:00; cierre irregular
+- 支払い: カードは不可。PayPayは使えます / No cards; PayPay accepted / No acepta tarjeta; sí PayPay
+- 日本語: 豚骨と野菜を50時間以上煮込んだスープが自慢。こくのあるみそ味「信州」が一番人気で、どの味も「あっさり」と「こってり」から選べます。昼も夜も行列の店です。
+- English: Proud of its broth of pork bones and vegetables simmered over 50 hours. The rich miso "Shinshū" is the favorite, and every flavor comes light or rich. Expect a line day and night.
+- Español: Presume de un caldo de cerdo y verduras cocido más de 50 horas. El favorito es el miso intenso "Shinshū"; todos los sabores se piden ligeros o intensos. Hay cola de día y de noche.
+- リンク: hokkaido/sapporo
+
+### 狼スープ / Ōkami Soup
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄南北線 中島公園駅から歩いて約5分 / About 5 min on foot from Nakajima-kōen Station (Namboku subway line) / A unos 5 min a pie de la estación Nakajima-kōen (metro, línea Namboku)
+- 営業時間: 11:00〜15:00、17:00〜19:30。火曜・水曜休み（木曜も休むことあり）。スープがなくなりしだい終了 / 11:00–15:00, 17:00–19:30; closed Tue, Wed (sometimes Thu); closes when the soup runs out / 11:00–15:00, 17:00–19:30; cierra mar, mié (a veces jue); cierra al agotarse la sopa
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2000年開業のみそラーメン専門店。澄んだまろやかなスープに、にんにく・しょうがなどの根菜とスパイスをきかせた、個性のあるみそ味です。
+- English: A miso ramen specialist open since 2000. The clear, mellow soup gets its character from garlic, ginger, other root vegetables and spices.
+- Español: Especialista en ramen de miso desde 2000. Su sopa clara y suave tiene carácter propio gracias al ajo, el jengibre, otras raíces y especias.
+- 公式サイト: http://www.ohkami-soup.net/
+- リンク: hokkaido/sapporo
+
+### 麺屋 雪風 すすきの店 / Menya Yukikaze, Susukino / Menya Yukikaze, Susukino
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ, 煮干し・魚介, 鶏
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 すすきの駅から歩いて約8分 / About 8 min on foot from Susukino Station (subway) / A unos 8 min a pie de la estación Susukino (metro)
+- 営業時間: 11:00〜14:30、18:00〜翌3:00ごろ（日曜は0:30ごろまで）。変わることがあるので行く前に確認を / 11:00–14:30, 18:00 to about 3:00 (Sun to about 0:30); may change, so check before you go / 11:00–14:30, 18:00 a 3:00 aprox. (dom hasta 0:30 aprox.); puede cambiar; consulte antes de ir
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2003年開業。白みそと赤みそを合わせたたれに、豚骨・鶏・煮干しなどのスープを重ねた「濃厚味噌らーめん」が看板。すすきので夜中まで食べられる人気店です。
+- English: Open since 2003. The signature rich miso ramen blends white and red miso with a pork, chicken and dried-fish broth. A popular late-night stop in Susukino.
+- Español: Abierto desde 2003. Su ramen de miso intenso mezcla miso blanco y rojo con caldo de cerdo, pollo y pescado seco. Muy popular de madrugada en Susukino.
+- 公式サイト: http://menyayukikaze.com/
+- リンク: hokkaido/sapporo
+
+### 喜来登 / Kiraito
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ, しょうゆ, 塩
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 大通駅・すすきの駅から歩いて約5分 / About 5 min on foot from Ōdōri or Susukino Station (subway) / A unos 5 min a pie de las estaciones Ōdōri o Susukino (metro)
+- 営業時間: 11:40〜20:00。木曜休み。スープがなくなりしだい終了 / 11:40–20:00; closed Thu; closes when the soup runs out / 11:40–20:00; cierra jue; cierra al agotarse la sopa
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 丼から山のように盛り上がった、細切りのねぎが名物のみそラーメン。白みそのあっさりしたスープに、黄色いちぢれ麺がよく合います。狸小路の商店街の近くです。
+- English: Known for miso ramen under a mountain of shredded green onion. The light white-miso soup goes well with curly yellow noodles. Near the Tanukikōji shopping arcade.
+- Español: Famoso por su ramen de miso bajo una montaña de cebolleta en tiras. La sopa ligera de miso blanco va muy bien con los fideos rizados. Cerca de la galería Tanukikōji.
+- リンク: hokkaido/sapporo
+
+### ラーメン札幌 一粒庵 / Ramen Sapporo Ichiryūan
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ, しょうゆ, 塩
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 予約できる
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 さっぽろ駅 23番出口の上、ホクレンビル地下1階。JR札幌駅からも歩いて約5分 / B1F of the Hokuren Building by exit 23 of Sapporo Station (subway), about 5 min on foot from JR Sapporo Station / Sótano 1 del edificio Hokuren, junto a la salida 23 de la estación Sapporo (metro); a unos 5 min a pie de la estación JR Sapporo
+- 営業時間: 11:00〜15:00、17:00〜21:00（月曜は11:00〜16:00、土日は通し）。火曜休み / 11:00–15:00, 17:00–21:00 (Mon 11:00–16:00, weekends all day); closed Tue / 11:00–15:00, 17:00–21:00 (lun 11:00–16:00, fines de semana sin pausa); cierra mar
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- お知らせ: 2026年12月24日・31日、2027年1月1日〜3日は休業 / Closed Dec 24 and 31, 2026, and Jan 1–3, 2027 / Cierra el 24 y 31 de diciembre de 2026 y del 1 al 3 de enero de 2027
+- 日本語: 行者にんにくと北海道産の豚ひき肉を卵でとじた「元気のでるみそラーメン」が看板。麺も北海道産小麦100%です。札幌駅に近く、ネットで予約もできます。
+- English: The signature "energizing miso ramen" has wild garlic and Hokkaido ground pork bound with egg, on noodles of 100% Hokkaido wheat. Close to Sapporo Station, and you can book online.
+- Español: Su plato estrella es un ramen de miso "energético" con ajo silvestre y cerdo picado de Hokkaido con huevo, y fideos de trigo 100 % de Hokkaido. Cerca de la estación de Sapporo; se puede reservar en línea.
+- 公式サイト: https://www.ichiryuan.com/
+- リンク: hokkaido/sapporo
+
+### らーめん五丈原 本店 / Ramen Gojōgen, Main Shop / Ramen Gojōgen, local principal
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: 塩, とんこつ, みそ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 市電 東本願寺前停留場から歩いて約3分 / About 3 min on foot from Higashi-Honganji-mae tram stop / A unos 3 min a pie de la parada de tranvía Higashi-Honganji-mae
+- 営業時間: 11:00〜翌2:00ごろ。火曜休み（水曜も休むことあり） / 11:00 to about 2:00; closed Tue (sometimes Wed) / 11:00 a 2:00 aprox.; cierra mar (a veces mié)
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1994年開業。道産の豚骨を20時間以上煮込んだ白いスープの「とんしおらーめん」が名物です。みその多い札幌で、塩とんこつを食べたい時に。
+- English: Open since 1994. Famous for "ton-shio," salt ramen in a white broth of Hokkaido pork bones simmered over 20 hours. A good change from miso.
+- Español: Abierto desde 1994. Famoso por el "ton-shio", ramen de sal en un caldo blanco de huesos de cerdo de Hokkaido cocidos más de 20 horas. Buena alternativa al miso.
+- リンク: hokkaido/sapporo
+
+### 札幌 凡の風 / Sapporo Bon no Kaze
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: 塩, しょうゆ, みそ, つけ麺, 鶏, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 市電 西線9条旭山公園通停留場から歩いて約3分 / About 3 min on foot from Nishisen-ku-jō Asahiyama-kōen-dōri tram stop / A unos 3 min a pie de la parada de tranvía Nishisen-ku-jō Asahiyama-kōen-dōri
+- 営業時間: 11:00〜15:00、18:00〜20:00。水曜、第2・第4木曜休み。スープがなくなりしだい終了 / 11:00–15:00, 18:00–20:00; closed Wed and 2nd & 4th Thu; closes when the soup runs out / 11:00–15:00, 18:00–20:00; cierra mié y 2.º y 4.º jue; cierra al agotarse la sopa
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- 日本語: 鶏・煮干し・かつおの3種類のだしを、味ごとに組み合わせる店。創業のころから評判の塩ラーメンをはじめ、しょうゆ・みそ・つけ麺もそろいます。
+- English: Blends three stocks (chicken, dried sardine and bonito) differently for each flavor. The salt ramen has been a favorite since the early days; soy, miso and tsukemen are also served.
+- Español: Combina tres caldos (pollo, sardina seca y bonito) según el sabor. Su ramen de sal gusta desde los inicios; también hay soja, miso y tsukemen.
+- 公式サイト: https://bon-no-kaze-sugimura.com/
+- リンク: hokkaido/sapporo
+
+### MEN-EIJI HIRAGISHI BASE / Men-Eiji Hiragishi Base
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: 煮干し・魚介, とんこつ, しょうゆ, 塩, つけ麺
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄南北線 平岸駅か南平岸駅から歩いて約10分 / About 10 min on foot from Hiragishi or Minami-Hiragishi Station (Namboku subway line) / A unos 10 min a pie de las estaciones Hiragishi o Minami-Hiragishi (metro, línea Namboku)
+- 営業時間: 11:00〜15:00、17:00〜21:00。水曜休み / 11:00–15:00, 17:00–21:00; closed Wed / 11:00–15:00, 17:00–21:00; cierra mié
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 豚骨と魚介を合わせたスープに、全粒粉の麺と地元の食材を使う、新しいタイプの札幌ラーメン。つけ麺や台湾まぜそばもあります。
+- English: A newer style of Sapporo ramen: pork-and-seafood broth, whole-wheat noodles and local ingredients. Tsukemen and Taiwan-style mazesoba are also on the menu.
+- Español: Un estilo más nuevo de ramen de Sapporo: caldo de cerdo y pescado, fideos integrales e ingredientes locales. También hay tsukemen y mazesoba al estilo Taiwán.
+- 公式サイト: https://men-eiji.jp/
+- リンク: hokkaido/sapporo
+
 ### 蜂屋 五条創業店 / Hachiya, Gojō Original Shop / Hachiya, local original de Gojō
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
@@ -184,6 +344,134 @@
 - 日本語: 1947年創業の旭川ラーメンの老舗。焦がしたラードの香ばしさと、しょうゆ味のスープが特徴です。
 - English: A classic of Asahikawa ramen, founded in 1947 and known for the toasty aroma of scorched lard in its soy-sauce soup.
 - Español: Un clásico del ramen de Asahikawa, fundado en 1947 y conocido por el aroma tostado de la manteca en su sopa de soja.
+- リンク: hokkaido/asahikawa
+
+### 旭川らぅめん青葉 本店 / Asahikawa Ramen Aoba, Main Shop / Asahikawa Ramen Aoba, local principal
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: しょうゆ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 1947年創業。旭川ラーメンを代表する老舗として旅行ガイドで紹介 / Founded in 1947; featured in travel guides as a classic of Asahikawa ramen / Fundado en 1947; destacado en guías de viaje como un clásico del ramen de Asahikawa
+- アクセス: JR旭川駅から歩いて約7分 / About 7 min on foot from JR Asahikawa Station / A unos 7 min a pie de la estación JR Asahikawa
+- 営業時間: 9:30〜14:00、15:00〜17:00ごろ。水曜休み。なくなりしだい終了 / 9:30–14:00, 15:00 to about 17:00; closed Wed; closes when sold out / 9:30–14:00, 15:00 a 17:00 aprox.; cierra mié; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 2026年8月に2条通から4条通8丁目へ移転しました。古い地図に注意 / Moved in August 2026 from 2-jō to 4-jō-dōri 8-chōme; beware of old maps / Se trasladó en agosto de 2026 a 4-jō-dōri 8-chōme; cuidado con los mapas antiguos
+- 日本語: 屋台から始まった、旭川ラーメンの草分けの一つ。豚骨・鶏がらに魚介や昆布のだしを合わせた、澄んだしょうゆ味のスープです。午前中から開いています。
+- English: One of the pioneers of Asahikawa ramen, which began as a street stall. A clear soy-sauce soup of pork, chicken, seafood and kombu. Open from mid-morning.
+- Español: Uno de los pioneros del ramen de Asahikawa, que empezó como puesto callejero. Sopa clara de soja con cerdo, pollo, pescado y alga kombu. Abre desde media mañana.
+- リンク: hokkaido/asahikawa
+
+### らーめんや天金 四条店 / Ramen-ya Tenkin, 4-jō / Ramen-ya Tenkin, 4-jō
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: しょうゆ, とんこつ, みそ, 塩
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR旭川駅から歩いて約8分 / About 8 min on foot from JR Asahikawa Station / A unos 8 min a pie de la estación JR Asahikawa
+- 営業時間: 11:00〜20:30（注文は20:00まで）。不定休 / 11:00–20:30 (last order 20:00); closed irregularly / 11:00–20:30 (último pedido 20:00); cierre irregular
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- 日本語: 1952年創業。豚骨をもとにした濃いめの「正油」スープに、中太のちぢれ麺がよくからみます。ラードの膜で、寒い冬でも最後まで熱々です。
+- English: Founded in 1952. The robust pork-based soy-sauce soup clings to medium-thick curly noodles, and a film of lard keeps it hot even in midwinter.
+- Español: Fundado en 1952. Su sopa de soja, intensa y a base de cerdo, se adhiere a los fideos rizados; una capa de manteca la mantiene caliente incluso en pleno invierno.
+- 公式サイト: http://www.tenkin-asahikawa.jp/
+- リンク: hokkaido/asahikawa
+
+### 梅光軒 旭川本店 / Baikōken, Asahikawa Main Shop / Baikōken, local principal de Asahikawa
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: しょうゆ, 煮干し・魚介, みそ, 塩
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: ミシュランガイド北海道に掲載（公式サイトによる）。旭川ラーメンの代表店として旅行ガイドで紹介 / Listed in the Michelin Guide Hokkaido, according to its official site; featured in travel guides / Incluido en la Guía Michelin Hokkaido, según su web oficial; destacado en guías de viaje
+- アクセス: JR旭川駅から歩いて約3分 / About 3 min on foot from JR Asahikawa Station / A unos 3 min a pie de la estación JR Asahikawa
+- 営業時間: 11:00〜15:30、17:00〜21:00。不定休 / 11:00–15:30, 17:00–21:00; closed irregularly / 11:00–15:30, 17:00–21:00; cierre irregular
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- 日本語: 1969年創業。豚骨・鶏がらのスープと、煮干し・昆布のスープを合わせた「Wスープ」のしょうゆラーメン。買物公園のビルの地下にあり、駅から近くて便利です。
+- English: Founded in 1969. Its soy-sauce ramen uses a "double soup" of pork and chicken plus dried fish and kombu. In a basement on the Kaimono Kōen pedestrian street, handy from the station.
+- Español: Fundado en 1969. Su ramen de soja usa una "doble sopa" de cerdo y pollo con pescado seco y kombu. En un sótano de la calle peatonal Kaimono Kōen, cerca de la estación.
+- 公式サイト: https://www.baikohken.com/
+- リンク: hokkaido/asahikawa
+
+### らーめん山頭火 旭川本店 / Ramen Santōka, Asahikawa Main Shop / Ramen Santōka, local principal de Asahikawa
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: 塩, とんこつ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 海外にも広がった旭川生まれの店。地域の公式観光サイトで紹介 / An Asahikawa-born name now known overseas; featured on the area's official tourism site / Nacido en Asahikawa y conocido en el extranjero; destacado en la web oficial de turismo de la zona
+- アクセス: JR旭川駅から歩いて約2分 / About 2 min on foot from JR Asahikawa Station / A unos 2 min a pie de la estación JR Asahikawa
+- 営業時間: 11:00〜22:00（注文は21:30まで）。木曜休み（祝日は営業）。スープがなくなりしだい終了 / 11:00–22:00 (last order 21:30); closed Thu (open on holidays); closes when the soup runs out / 11:00–22:00 (último pedido 21:30); cierra jue (abre en festivos); cierra al agotarse la sopa
+- 日本語: 1988年に旭川で創業。白くまろやかな豚骨スープの「しおらーめん」に、小さな梅干しをのせるのが目印です。旭川駅のすぐ前にあります。
+- English: Founded in Asahikawa in 1988. The trademark is salt ramen in a mild, milky pork broth, topped with a small pickled plum. Right in front of Asahikawa Station.
+- Español: Fundado en Asahikawa en 1988. Su sello es el ramen de sal en un caldo de cerdo blanco y suave, con una pequeña ciruela encurtida. Justo frente a la estación de Asahikawa.
+- 公式サイト: https://www.santouka.co.jp/shop-jp/hokkaido/area01-001
+- リンク: hokkaido/asahikawa
+
+### 味特 本店 / Ajitoku, Main Shop / Ajitoku, local principal
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: しょうゆ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR旭川駅から歩いて約6分 / About 6 min on foot from JR Asahikawa Station / A unos 6 min a pie de la estación JR Asahikawa
+- 営業時間: 17:00〜翌1:00。月曜休み / 17:00–1:00; closed Mon / 17:00–1:00; cierra lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 夕方から深夜まで開く、旭川の飲み屋街「さんろく」近くの店。細めのちぢれ麺のしょうゆラーメンは、お酒のあとの一杯としても親しまれています。
+- English: Open from evening until late near Sanroku, Asahikawa's nightlife district. Its soy-sauce ramen with thin curly noodles is a favorite way to end a night out.
+- Español: Abre desde la tarde hasta la madrugada cerca de Sanroku, la zona de ocio de Asahikawa. Su ramen de soja con fideos finos y rizados es un clásico para cerrar la noche.
+- リンク: hokkaido/asahikawa
+
+### ラーメン専門 つるや / Ramen Tsuruya
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: しょうゆ, 煮干し・魚介, とんこつ, みそ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR旭川四条駅から歩いて約5分 / About 5 min on foot from JR Asahikawa-Yojō Station / A unos 5 min a pie de la estación JR Asahikawa-Yojō
+- 営業時間: 11:00〜16:00（注文は15:30まで）。月曜休み（祝日なら翌日）。早く閉まることあり / 11:00–16:00 (last order 15:30); closed Mon (or the next day if a holiday); may close early / 11:00–16:00 (último pedido 15:30); cierra lun (o el día siguiente si es festivo); puede cerrar antes
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1972年創業。豚骨と魚介を合わせた、王道の旭川しょうゆラーメン。味のしみた厚切りのチャーシューも評判です。
+- English: Founded in 1972. Classic Asahikawa soy-sauce ramen in a pork-and-seafood soup, with well-seasoned thick-cut chāshū.
+- Español: Fundado en 1972. Ramen de soja clásico de Asahikawa en caldo de cerdo y pescado, con chāshū grueso y muy sabroso.
+- リンク: hokkaido/asahikawa
+
+### ラーメン専門 ひまわり / Ramen Himawari
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: みそ, しょうゆ, 塩, 担々麺・辛い
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR新旭川駅から歩いて約5分（目安） / About 5 min on foot from JR Shin-Asahikawa Station (approx.) / A unos 5 min a pie de la estación JR Shin-Asahikawa (aprox.)
+- 営業時間: 11:00〜14:30ごろ。水曜休み。土日・祝日は早く売り切れることあり / 11:00 to about 14:30; closed Wed; often sells out early on weekends and holidays / 11:00 a 14:30 aprox.; cierra mié; suele agotarse antes en fines de semana y festivos
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 香ばしく焼いたみそ味の豚ホルモンをどっさりのせた「モルメン」の店。みそをもとにした「辛いの」が人気で、力強い味です。
+- English: Home of "moru-men," ramen piled with grilled miso-flavored pork offal. The spicy miso version is the favorite: bold and filling.
+- Español: La casa del "moru-men", ramen cubierto de casquería de cerdo a la parrilla con miso. La versión picante es la favorita: intensa y contundente.
+- リンク: hokkaido/asahikawa
+
+### 生姜ラーメン みづの / Shōga Ramen Mizuno
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: しょうゆ
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR旭川駅から歩いて約15分 / About 15 min on foot from JR Asahikawa Station / A unos 15 min a pie de la estación JR Asahikawa
+- 営業時間: 11:00〜14:00。水曜休み、ほかに休む日もあり。スープがなくなりしだい終了 / 11:00–14:00; closed Wed, plus irregular closures; closes when the soup runs out / 11:00–14:00; cierra mié y otros días irregulares; cierra al agotarse la sopa
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1967年創業。すりおろしたしょうがをスープにたっぷり溶かした、体の温まるラーメン。寒い日の昼にぴったりです。
+- English: Founded in 1967. Plenty of grated ginger is stirred into the soup for a bowl that warms you through. Perfect for lunch on a cold day.
+- Español: Fundado en 1967. Con abundante jengibre rallado disuelto en la sopa, es un ramen que reconforta. Perfecto para comer en un día frío.
+- リンク: hokkaido/asahikawa
+
+### みそラーメンのよし乃 本店 / Miso Ramen Yoshino, Main Shop / Miso Ramen Yoshino, local principal
+- 県: 北海道
+- 場所: 旭川市 / Asahikawa
+- 種類: みそ, 担々麺・辛い
+- 選んだ理由: 1968年創業。旭川のみそラーメンの代表店として旅行ガイドで紹介 / Founded in 1968; featured in travel guides as Asahikawa's leading miso ramen shop / Fundado en 1968; destacado en guías de viaje como referencia del ramen de miso en Asahikawa
+- アクセス: JR旭川駅から車で約10分。駐車場20台 / About 10 min by car from JR Asahikawa Station; 20 parking spaces / A unos 10 min en coche de la estación JR Asahikawa; 20 plazas de aparcamiento
+- 営業時間: 11:00〜18:00ごろ。木曜休み。売り切れしだい終了 / 11:00 to about 18:00; closed Thu; closes when sold out / 11:00 a 18:00 aprox.; cierra jue; cierra al agotarse
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: しょうゆ味の多い旭川で、創業からみそラーメンひとすじの店。何種類ものみそを合わせたピリ辛のスープに、もやしがたっぷりのります。
+- English: In a city known for soy-sauce ramen, this shop has made miso its specialty from the start. The mildly spicy soup blends several kinds of miso and is piled with bean sprouts.
+- Español: En una ciudad de ramen de soja, este local se dedica al miso desde el principio. Su sopa ligeramente picante mezcla varios tipos de miso y lleva muchos brotes de soja.
+- 公式サイト: https://misoramen-yoshino.com/index.html
 - リンク: hokkaido/asahikawa
 
 ### 函館麺厨房あじさい 本店 / Ajisai, Main Shop / Ajisai, local principal
@@ -201,6 +489,35 @@
 - 公式サイト: http://www.ajisai.tv/
 - リンク: hokkaido/hakodate
 
+### 滋養軒 / Jiyōken
+- 県: 北海道
+- 場所: 函館市 / Hakodate
+- 種類: 塩
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 市電 函館駅前停留場から歩いて約4分 / About 4 min on foot from Hakodate-ekimae tram stop / A unos 4 min a pie de la parada de tranvía Hakodate-ekimae
+- 営業時間: 11:00〜13:30。火曜・水曜・木曜休み。スープがなくなりしだい終了 / 11:00–13:30; closed Tue, Wed, Thu; closes when the soup runs out / 11:00–13:30; cierra mar, mié, jue; cierra al agotarse la sopa
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1947年創業。黄金色に澄んだスープと自家製の麺で、昔ながらの函館塩ラーメンを出す店です。昼の短い時間だけなので、早めに並びましょう。
+- English: Founded in 1947. Old-style Hakodate salt ramen in a clear golden soup with house-made noodles. Open only briefly at lunch, so line up early.
+- Español: Fundado en 1947. Ramen de sal tradicional de Hakodate, con sopa dorada y clara y fideos caseros. Solo abre un rato al mediodía; vaya temprano.
+- リンク: hokkaido/hakodate
+
+### らーめん初代 小樽本店 / Ramen Shodai, Otaru Main Shop / Ramen Shodai, local principal de Otaru
+- 県: 北海道
+- 場所: 小樽市 / Otaru
+- 種類: しょうゆ, みそ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR南小樽駅から歩いて約4分 / About 4 min on foot from JR Minami-Otaru Station / A unos 4 min a pie de la estación JR Minami-Otaru
+- 営業時間: 11:00〜18:30（月曜は15:00まで、土日・祝日は19:00まで）。火曜休み。午後に1時間ほど休憩あり / 11:00–18:30 (Mon to 15:00, weekends and holidays to 19:00); closed Tue; about an hour's break in the afternoon / 11:00–18:30 (lun hasta 15:00, fines de semana y festivos hasta 19:00); cierra mar; pausa de una hora por la tarde
+- 支払い: カードは不可。PayPayは使えます / No cards; PayPay accepted / No acepta tarjeta; sí PayPay
+- 日本語: 1994年開業。半日煮込んで一晩寝かせたスープに、出す前にもう一度だしを加えて香りを立てます。小樽の街歩きの途中に寄れる人気店です。
+- English: Open since 1994. The soup is simmered for half a day, rested overnight and refreshed with more stock before serving. A popular stop while exploring Otaru.
+- Español: Abierto desde 1994. La sopa se cuece medio día, reposa una noche y se refuerza con más caldo antes de servir. Una parada popular al pasear por Otaru.
+- 公式サイト: https://syodai.jp/
+- リンク: hokkaido/otaru
+
 ### ラーメン まるひら / Ramen Maruhira
 - 県: 北海道
 - 場所: 釧路市 / Kushiro
@@ -212,6 +529,19 @@
 - 日本語: 1959年から続く釧路ラーメンの店。魚介のきいた、あっさりしたスープが持ち味です。昼すぎには閉まるので早めに。
 - English: Serving Kushiro-style ramen since 1959, with a light soup flavored with seafood. It closes in the early afternoon, so come early.
 - Español: Ramen al estilo de Kushiro desde 1959, con una sopa ligera de pescado. Cierra a primera hora de la tarde; vaya temprano.
+
+### らーめん工房 魚一 / Ramen Kōbō Uocchi
+- 県: 北海道
+- 場所: 釧路市 / Kushiro
+- 種類: 煮干し・魚介, しょうゆ
+- 目印: 朝9時までに開店
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 釧路市幸町の「くしろ丹頂市場」の中 / Inside Kushiro Tanchō Market in Saiwaichō, Kushiro / Dentro del mercado Kushiro Tanchō, en Saiwaichō (Kushiro)
+- 営業時間: 8:00ごろ〜夕方。水曜休み。時間と休みは変わることがあるので行く前に確認を / About 8:00 to late afternoon; closed Wed; hours and closing days may change, so check before you go / De 8:00 aprox. a última hora de la tarde; cierra mié; puede cambiar; consulte antes de ir
+- 日本語: 市場の中にある、釧路の魚を生かしたラーメンの店。スープは「あっさり」と「こってり」から選べます。朝から食べられるのも市場ならではです。
+- English: A market ramen shop that makes the most of Kushiro's seafood. Choose a light or rich soup, and enjoy it from the morning.
+- Español: Un local de ramen dentro del mercado que aprovecha el pescado de Kushiro. Elija sopa ligera o intensa; abre desde la mañana.
+- リンク: hokkaido/kushiro-washo-market-nusamai
 
 ### 味の大王 室蘭本店 / Aji no Daiō, Muroran Main Shop / Aji no Daiō, local principal de Muroran
 - 県: 北海道
