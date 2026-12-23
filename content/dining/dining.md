@@ -535,6 +535,32 @@
 - Español: El barrio de bares más conocido de Yokohama, al otro lado de la estación desde Minato Mirai. Izakaya antiguas, jazz, bares de pie y coctelerías en calles pequeñas.
 - リンク: yokohama/sakuragicho-noge
 
+### 横浜みなとみらい / Minato Mirai, Yokohama / Minato Mirai, Yokohama
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: 繁華街
+- 客層: 子ども連れ
+- 客層の手がかり: 赤レンガ倉庫の公式サイトに「お子さま連れ歓迎」とあり、MARK ISには子どもの遊び場があります / The Red Brick Warehouse site says children are welcome, and MARK IS has an indoor play area / La web de los Almacenes de Ladrillo Rojo da la bienvenida a los niños y MARK IS tiene una zona de juegos infantil
+- アクセス: みなとみらい線 みなとみらい駅からすぐ。赤レンガ倉庫は馬車道駅から約6分（目安） / Right by Minatomirai Station (Minatomirai line). The Red Brick Warehouse is about 6 min on foot from Bashamichi Station (approx.) / Junto a la estación Minatomirai (línea Minatomirai). Los Almacenes de Ladrillo Rojo están a unos 6 min a pie de la estación Bashamichi (aprox.)
+- 日本語: 海と夜景を楽しみながら食事ができる港の街。ランドマークプラザ、MARK IS、横浜赤レンガ倉庫、横浜ハンマーヘッドなどに、レストランやカフェが集まっています。ランドマークプラザには、地元ゆかりの3つのバルが並ぶ「ヨコバル」もあります。
+- English: A harbor district for eating with sea and night views. Restaurants and cafés gather in Landmark Plaza, MARK IS, the Red Brick Warehouse and Yokohama Hammerhead. Landmark Plaza also has Yokobaru, a set of three bars with local ties.
+- Español: Zona portuaria para comer con vistas al mar y a la noche iluminada. Hay restaurantes y cafés en Landmark Plaza, MARK IS, los Almacenes de Ladrillo Rojo y Yokohama Hammerhead. Landmark Plaza tiene además Yokobaru, tres bares vinculados a la zona.
+- 公式サイト: https://minatomirai21.com/
+- リンク: yokohama/minato-mirai-21, yokohama/yokohama-red-brick-warehouse, yokohama/yokohama-hammerhead
+
+### 横浜駅西口（五番街・狸小路） / Yokohama Station West Side (Gobangai & Tanuki Kōji) / Lado oeste de la estación de Yokohama (Gobangai y Tanuki Kōji)
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: 繁華街, 横丁・路地, 夜・お酒中心
+- 規模: 狸小路は約25mの路地に約15軒 / Tanuki Kōji: about 15 bars along a 25 m lane / Tanuki Kōji: unos 15 bares en un callejón de 25 m
+- 客層: 10代・20代, 女性
+- 客層の手がかり: 旅行雑誌の記事（2025年）に、狸小路は以前より若者や女性が増え、一人で訪れる女性も多いとあります / A 2025 travel magazine article says Tanuki Kōji now draws more young people and women, including many women on their own / Un artículo de 2025 de una revista de viajes dice que Tanuki Kōji atrae ahora a más jóvenes y mujeres, muchas de ellas solas
+- アクセス: 五番街は横浜駅みなみ西口を出てすぐ、狸小路は横浜駅から歩いて約2分 / Gobangai is just outside the South-West Exit (Minami-Nishiguchi) of Yokohama Station; Tanuki Kōji is about 2 min on foot from the station / Gobangai está junto a la salida suroeste (Minami-Nishiguchi) de la estación de Yokohama; Tanuki Kōji, a unos 2 min a pie de la estación
+- 日本語: 駅前のにぎやかな繁華街。1961年に開業した「西口五番街」には居酒屋や喫茶店、立ち食いそばの店が並びます。すぐ近くの「狸小路」は、昭和26年（1951年）ごろに生まれた「く」の字の細い路地で、昔ながらの小さな酒場が集まっています。
+- English: A lively area right by the station. Nishiguchi Gobangai, opened in 1961, is lined with izakaya, coffee shops and stand-up soba counters. Nearby Tanuki Kōji, a narrow bent lane dating from around 1951, is packed with small old-style bars.
+- Español: Zona animada junto a la estación. Nishiguchi Gobangai, abierta en 1961, reúne izakaya, cafeterías y puestos de soba para comer de pie. Muy cerca, Tanuki Kōji, un callejón en ángulo nacido hacia 1951, está lleno de pequeños bares tradicionales.
+- 公式サイト: https://www.city.yokohama.lg.jp/nishi/shokai/kanko/spot/tekuteku/tekutekusketch9.html
+
 ### 新横浜ラーメン博物館 / Shin-Yokohama Ramen Museum / Museo del Ramen de Shin-Yokohama
 - 県: 神奈川
 - 場所: 横浜市 / Yokohama
