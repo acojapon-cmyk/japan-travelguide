@@ -621,10 +621,10 @@ const PLACE_THEMES = [
     ],
   },
   {
-    dir: 'dining', idp: 'dine', emoji: '🏮', what: { ja: '飲食街', en: 'Food district', es: 'Zona gastronómica' },
-    title: { ja: '全国の飲食街', en: 'Food Streets & Dining Districts of Japan', es: 'Calles y barrios gastronómicos de Japón' },
+    dir: 'dining', idp: 'dine', emoji: '🏮', what: { ja: 'グルメ', en: 'Where to eat', es: 'Dónde comer' },
+    title: { ja: '全国のグルメ', en: 'Where to Eat across Japan', es: 'Dónde comer en Japón' },
     more: [{ href: 'food/', emoji: '🍜', ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, { href: 'restaurants/kyoto/', emoji: '🍽', ja: '京都のおすすめレストラン', en: 'Where to eat in Kyoto', es: 'Dónde comer en Kioto' }],
-    words: '飲食店街 グルメ街 居酒屋 飲み屋街 横丁 屋台 市場 food street izakaya alley market restaurantes bares mercado',
+    words: '飲食街 飲食店街 グルメ街 居酒屋 飲み屋街 横丁 屋台 市場 food street izakaya alley market restaurantes bares mercado',
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff3e6"/><path d="M4 12 Q32 20 60 12" fill="none" stroke="#5d4037" stroke-width="2.5"/><path d="M20 16v5M44 16v5" stroke="#5d4037" stroke-width="2.5"/><rect x="14" y="20" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="20" width="12" height="3.5" rx="1" fill="#333"/><ellipse cx="20" cy="33" rx="11" ry="11" fill="#d23c2f"/><ellipse cx="44" cy="33" rx="11" ry="11" fill="#d23c2f"/><path d="M10 29h20M9 33h22M10 37h20M34 29h20M33 33h22M34 37h20" stroke="#a02a20" stroke-width="1.2"/><rect x="14" y="43" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="43" width="12" height="3.5" rx="1" fill="#333"/><path d="M22 51h20q-1 8-7 9h-6q-6-1-7-9z" fill="#7a3b12"/></svg>',
     tags: [
       { k: 'yokocho', ja: '横丁・路地', en: 'Yokochō alleys', es: 'Callejones yokochō', color: '#a23b2a' },
@@ -1634,7 +1634,7 @@ const PREF_JUMP_JS = `<script>(function(){var s=document.getElementById('prefjum
 const FOLD_JS = `<script>(function(){var ds=[].slice.call(document.querySelectorAll('details.fold'));function all(o){ds.forEach(function(d){d.open=o;});}function sync(){var on=document.querySelector('.regnav button[aria-pressed="true"]:not([data-r="all"])');ds.forEach(function(d){if(!d.querySelector('article.ev'))return;var ids={};d.querySelectorAll('article.ev:not([hidden])').forEach(function(a){ids[a.dataset.w||a.id]=1;});d.querySelector('.foldn b').textContent=Object.keys(ids).length;});all(!!on);}function hash(){var id=decodeURIComponent(location.hash.slice(1)),t=id&&document.getElementById(id);if(!t)return;if(t.closest('[hidden]')){document.querySelectorAll('.regnav button[data-r="all"]').forEach(function(b){b.click();});}var d=t.closest('details.fold')||t.querySelector('details.fold');if(d){d.open=true;t.scrollIntoView({block:'start'});}}document.querySelectorAll('.regnav button').forEach(function(b){b.addEventListener('click',sync);});document.querySelectorAll('.foldbtns button').forEach(function(b){b.addEventListener('click',function(){all(b.dataset.o==='1');});});window.addEventListener('hashchange',hash);sync();hash();})();</script>`;
 // 日本語の下に、英語とスペイン語を小さく1行で（同じなら1回だけ）
 const foldText = n => `<span class="foldnm"><span lang="ja">${esc(n.ja)}</span><small>${esc(n.en)}${n.es !== n.en ? ` / ${esc(n.es)}` : ''}</small></span>`;
-// 作品・行事・場所ごとの折りたたみ（宮崎駿・映画史・年中行事カレンダー・飲食街・ショッピング）: 最初は閉じる。検索などから項目へ直接来たときは、それを開く（絞り込みで隠れていれば「すべて」に戻す）
+// 作品・行事・場所ごとの折りたたみ（宮崎駿・映画史・年中行事カレンダー・グルメ・ショッピング）: 最初は閉じる。検索などから項目へ直接来たときは、それを開く（絞り込みで隠れていれば「すべて」に戻す）
 const WORK_FOLD_JS = `<script>(function(){document.querySelectorAll('.foldbtns button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('details.wfold').forEach(function(d){d.open=b.dataset.o==='1';});});});function hash(){var id=decodeURIComponent(location.hash.slice(1)),t=id&&document.getElementById(id),d=t&&t.querySelector(':scope > details.wfold');if(!d)return;if(t.hidden){var al=document.querySelector('.regnav button[data-r="all"]');if(al)al.click();}d.open=true;t.scrollIntoView({block:'start'});}window.addEventListener('hashchange',hash);hash();})();</script>`;
 const foldButtons = () => `<p class="foldbtns"><button type="button" data-o="1">${foldText({ ja: 'すべて開く', en: 'Open all', es: 'Abrir todo' })}</button><button type="button" data-o="0">${foldText({ ja: 'すべて閉じる', en: 'Close all', es: 'Cerrar todo' })}</button></p>`;
 // 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・神社仏閣・離島・城・アニメの聖地で共通）
