@@ -3,7 +3,7 @@
 ・「### 名前 / 英語 / スペイン語」で1か所。その下に:
   - 県: 東京 （都道府県名。「県」は付けない）→ 地域と県の見出しは自動で決まります
   - 場所: 新宿区 / Shinjuku （市区町村名。スペイン語が英語と同じなら省略可）
-  - 種類: 横丁・路地, 屋台・屋台村, 繁華街, 市場・海鮮, 中華街・各国料理, ご当地グルメ, 食べ歩き・参道, 夜・お酒中心 （カンマ区切り）
+  - 種類: 横丁・路地, 屋台・屋台村, 繁華街, 市場・海鮮, 中華街・各国料理, ご当地グルメ, 参道・買い食い, 夜・お酒中心 （カンマ区切り）
   - 規模: 約80店 / About 80 places / Unos 80 locales （省略可）
   - 客層: 10代・20代, 30代以上, シニア, 子ども連れ, 女性, 男性, 海外からの旅行者 （カンマ区切り。手がかりがあるときだけ。省略可）
   - 客層の手がかり: そう考えた理由 日本語 / 英語 / スペイン語 （公式サイトの言語、キッズスペースなど。省略可）
@@ -300,7 +300,7 @@
 ### 草津温泉 西の河原通り / Sainokawara-dōri, Kusatsu Onsen / Sainokawara-dōri, Kusatsu Onsen
 - 県: 群馬
 - 場所: 草津町 / Kusatsu
-- 種類: 食べ歩き・参道
+- 種類: 参道・買い食い
 - アクセス: 草津温泉の湯畑からすぐ。JR長野原草津口駅からバスで約25分（目安）の草津温泉バスターミナルから歩いて約5分 / Starts at the Yubatake; about 5 min on foot from Kusatsu Onsen Bus Terminal, which is about 25 min by bus from Naganohara-Kusatsuguchi Station (approx.) / Empieza en el Yubatake; a unos 5 min a pie de la terminal de autobuses, a unos 25 min en autobús de la estación Naganohara-Kusatsuguchi (aprox.)
 - 日本語: 湯畑から西の河原公園へ続く、草津のメインストリート。温泉まんじゅう、プリン、かりんとうなど、湯めぐりの合間の食べ歩きに向いた店が並びます。
 - English: Kusatsu's main street, from the Yubatake to Sainokawara Park. Hot-spring buns, puddings and karintō sweets make good snacks between baths.
@@ -311,7 +311,7 @@
 ### 川越 菓子屋横丁 / Kashiya Yokochō (Candy Alley), Kawagoe / Kashiya Yokochō (callejón de los dulces), Kawagoe
 - 県: 埼玉
 - 場所: 川越市 / Kawagoe
-- 種類: 横丁・路地, 食べ歩き・参道
+- 種類: 横丁・路地, 参道・買い食い
 - 規模: 20数軒 / A little over 20 shops / Algo más de 20 tiendas
 - 客層: 子ども連れ
 - 客層の手がかり: 駄菓子やおもちゃの店が中心です / Mostly old-fashioned sweets and toy shops / Sobre todo dulces tradicionales y juguetes
@@ -324,7 +324,7 @@
 ### 成田山表参道（うなぎの町） / Naritasan Omotesandō, the Eel Street / Naritasan Omotesandō, la calle de la anguila
 - 県: 千葉
 - 場所: 成田市 / Narita
-- 種類: 食べ歩き・参道, ご当地グルメ
+- 種類: 参道・買い食い, ご当地グルメ
 - 規模: うなぎを出す店が約60軒 / About 60 places serving eel / Unos 60 locales con anguila
 - 客層: 海外からの旅行者
 - 客層の手がかり: 市の観光協会のサイトが多言語で案内しています / The city tourism association's site is multilingual / La web de la asociación de turismo de la ciudad es multilingüe
@@ -381,7 +381,7 @@
 ### 新大久保 コリアンタウン / Shin-Ōkubo Korea Town / Barrio coreano de Shin-Ōkubo
 - 県: 東京
 - 場所: 新宿区 / Shinjuku
-- 種類: 中華街・各国料理, 食べ歩き・参道
+- 種類: 中華街・各国料理, 参道・買い食い
 - 客層: 10代・20代, 海外からの旅行者
 - 客層の手がかり: K-POPファンが多く訪れる街で、東京の公式観光サイトが多言語で紹介しています / Popular with K-pop fans; Tokyo's official tourism site covers it in several languages / Muy visitado por fans del K-pop; la web oficial de turismo de Tokio lo presenta en varios idiomas
 - アクセス: JR山手線 新大久保駅からすぐ / Right by Shin-Ōkubo Station (JR Yamanote line) / Junto a la estación Shin-Ōkubo (línea JR Yamanote)
@@ -456,7 +456,7 @@
 ### 築地場外市場 / Tsukiji Outer Market / Mercado exterior de Tsukiji
 - 県: 東京
 - 場所: 中央区 / Chūō
-- 種類: 市場・海鮮, 食べ歩き・参道
+- 種類: 市場・海鮮, 参道・買い食い
 - 客層: 海外からの旅行者, 子ども連れ
 - 客層の手がかり: 公式サイトに英語・中国語のページがあり、案内所でベビーカーを預けられます / The official site has English and Chinese pages, and the information center can look after strollers / El sitio oficial tiene páginas en inglés y chino, y en la oficina de información guardan los cochecitos
 - アクセス: 地下鉄日比谷線 築地駅、または都営大江戸線 築地市場駅から歩いて約1分 / 1 min on foot from Tsukiji Station (Hibiya line) or Tsukijishijō Station (Ōedo line) / A 1 min a pie de las estaciones Tsukiji (línea Hibiya) o Tsukijishijō (línea Ōedo)
@@ -470,7 +470,7 @@
 ### 豊洲 千客万来 / Toyosu Senkyaku Banrai / Toyosu Senkyaku Banrai
 - 県: 東京
 - 場所: 江東区 / Kōtō
-- 種類: 市場・海鮮, 食べ歩き・参道
+- 種類: 市場・海鮮, 参道・買い食い
 - 客層: 子ども連れ, 海外からの旅行者
 - 客層の手がかり: キッズエリアがあり、公式サイトが英語・中国語・韓国語でも読めます / There is a kids' area, and the official site is also in English, Chinese and Korean / Hay zona infantil y el sitio oficial está también en inglés, chino y coreano
 - アクセス: ゆりかもめ 市場前駅から歩いて約4分 / About 4 min on foot from Shijō-mae Station (Yurikamome line) / A unos 4 min a pie de la estación Shijō-mae (línea Yurikamome)
@@ -529,7 +529,7 @@
 ### 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama
 - 県: 神奈川
 - 場所: 横浜市 / Yokohama
-- 種類: 中華街・各国料理, 食べ歩き・参道
+- 種類: 中華街・各国料理, 参道・買い食い
 - アクセス: みなとみらい線 元町・中華街駅から歩いてすぐ、JR石川町駅から約5分（目安） / A short walk from Motomachi-Chūkagai Station (Minatomirai line), or about 5 min from JR Ishikawachō (approx.) / A pocos pasos de la estación Motomachi-Chūkagai (línea Minatomirai) o a unos 5 min de JR Ishikawachō (aprox.)
 - 日本語: 色あざやかな門と関帝廟のある、日本最大級の中華街。広東・上海・四川などの料理店と、肉まんや焼き小籠包の店が並びます。
 - English: One of Japan's largest Chinatowns, with colorful gates and the Kanteibyō temple. Cantonese, Shanghai and Sichuan restaurants mix with steamed-bun and fried-dumpling stands.
@@ -630,7 +630,7 @@
 ### 甲州夢小路 / Kōshū Yume Kōji / Kōshū Yume Kōji
 - 県: 山梨
 - 場所: 甲府市 / Kōfu
-- 種類: 食べ歩き・参道, ご当地グルメ
+- 種類: 参道・買い食い, ご当地グルメ
 - アクセス: JR甲府駅北口から歩いて約3分 / About 3 min on foot from the north exit of JR Kōfu Station / A unos 3 min a pie de la salida norte de la estación JR Kōfu
 - 日本語: 明治から昭和初めの甲府の城下町を再現した小さな街。県産の食材を使う食事の店、ワインや地酒、果物のスイーツ、みやげの店が並びます。
 - English: A small quarter recreating old castle-town Kōfu, with restaurants using local ingredients, wine and sake, fruit sweets and souvenirs.
@@ -641,7 +641,7 @@
 ### 松本 縄手通り / Nawate-dōri, Matsumoto / Nawate-dōri, Matsumoto
 - 県: 長野
 - 場所: 松本市 / Matsumoto
-- 種類: 食べ歩き・参道
+- 種類: 参道・買い食い
 - アクセス: JR松本駅から歩いて約10分、松本城から約5分 / About 10 min on foot from JR Matsumoto Station, 5 min from the castle / A unos 10 min a pie de la estación JR Matsumoto y 5 min del castillo
 - 日本語: 女鳥羽川沿いの、長屋のような店が並ぶ歩行者の通り。たい焼き、パン、骨董の店などがあり、カエルの像が目印です。松本城の見学と合わせて歩けます。
 - English: A pedestrian lane of row-house shops along the Metoba River, with fish-shaped taiyaki cakes, a bakery and antiques. Look for the frog statues. Easy to pair with the castle.
@@ -762,7 +762,7 @@
 ### 沼津港 飲食店街 / Numazu Port Restaurants / Restaurantes del puerto de Numazu
 - 県: 静岡
 - 場所: 沼津市 / Numazu
-- 種類: 市場・海鮮, 食べ歩き・参道
+- 種類: 市場・海鮮, 参道・買い食い
 - 規模: 約70店 / About 70 restaurants and shops / Unos 70 restaurantes y tiendas
 - 客層: 子ども連れ
 - 客層の手がかり: 子ども連れ向けの店や子どものメニューが公式サイトで紹介されています / The official site points out family-friendly restaurants and children's menus / El sitio oficial señala restaurantes para familias y menús infantiles
@@ -775,7 +775,7 @@
 ### 富士宮 お宮横丁 / Omiya Yokochō, Fujinomiya / Omiya Yokochō, Fujinomiya
 - 県: 静岡
 - 場所: 富士宮市 / Fujinomiya
-- 種類: 食べ歩き・参道, ご当地グルメ
+- 種類: 参道・買い食い, ご当地グルメ
 - アクセス: 富士山本宮浅間大社の前。JR富士宮駅から歩いて約10分（目安） / In front of Fujisan Hongū Sengen Taisha; about 10 min on foot from JR Fujinomiya Station (approx.) / Frente al santuario Fujisan Hongū Sengen Taisha; a unos 10 min a pie de la estación JR Fujinomiya (aprox.)
 - 日本語: 富士山の神社の前にある小さな横丁。コシの強い麺の「富士宮やきそば」やだんごなどを、約50席の外のテーブルで食べられます。昼の時間に行きましょう。
 - English: A small lane in front of Mt. Fuji's main shrine. Eat chewy Fujinomiya yakisoba and dumplings at about 50 outdoor seats. Go in the daytime.
@@ -797,7 +797,7 @@
 ### 伊勢 おかげ横丁・おはらい町 / Okage Yokochō and Oharai-machi, Ise / Okage Yokochō y Oharai-machi, Ise
 - 県: 三重
 - 場所: 伊勢市 / Ise
-- 種類: 食べ歩き・参道, ご当地グルメ
+- 種類: 参道・買い食い, ご当地グルメ
 - 客層: 海外からの旅行者
 - 客層の手がかり: 公式サイトと絵地図に英語版があります / The official site and illustrated map have English versions / El sitio oficial y el mapa ilustrado tienen versión en inglés
 - アクセス: 近鉄 宇治山田駅からバスで約20分「神宮会館前」下車、歩いて約1分。内宮の宇治橋から歩いて約5分 / About 20 min by bus from Ujiyamada Station (Kintetsu) to Jingū Kaikan-mae, then 1 min on foot; 5 min on foot from the Uji Bridge of the Inner Shrine / A unos 20 min en autobús de la estación Ujiyamada (Kintetsu) hasta Jingū Kaikan-mae y 1 min a pie; a 5 min a pie del puente Uji del Santuario Interior
@@ -811,7 +811,7 @@
 ### 彦根 夢京橋キャッスルロード / Yume-Kyōbashi Castle Road, Hikone / Yume-Kyōbashi Castle Road, Hikone
 - 県: 滋賀
 - 場所: 彦根市 / Hikone
-- 種類: 食べ歩き・参道
+- 種類: 参道・買い食い
 - アクセス: JR彦根駅から歩いて約15〜20分 / About 15–20 min on foot from JR Hikone Station / A unos 15–20 min a pie de la estación JR Hikone
 - 日本語: 白壁と黒い格子の町家風の店が並ぶ、彦根城のお堀のそばの通り。近江牛の店、そば、和菓子、お茶の店があり、城の見学と合わせて歩けます。
 - English: A street of white-walled, black-latticed townhouse-style shops by Hikone Castle's moat. Ōmi beef, soba, sweets and tea, easy to combine with the castle.
@@ -893,7 +893,7 @@
 ### 大阪 黒門市場 / Kuromon Market, Osaka / Mercado Kuromon de Osaka
 - 県: 大阪
 - 場所: 大阪市 / Osaka
-- 種類: 市場・海鮮, 食べ歩き・参道
+- 種類: 市場・海鮮, 参道・買い食い
 - 規模: 約150店 / About 150 shops / Unos 150 puestos
 - 客層: 海外からの旅行者
 - 客層の手がかり: 公式サイトに英語・中国語のページがあります / The official site has English and Chinese pages / El sitio oficial tiene páginas en inglés y chino
@@ -954,7 +954,7 @@
 ### 大阪 鶴橋・大阪コリアタウン / Tsuruhashi and Osaka Korea Town / Tsuruhashi y el barrio coreano de Osaka
 - 県: 大阪
 - 場所: 大阪市 / Osaka
-- 種類: 中華街・各国料理, ご当地グルメ, 食べ歩き・参道
+- 種類: 中華街・各国料理, ご当地グルメ, 参道・買い食い
 - アクセス: 焼肉の街はJR・近鉄・地下鉄 鶴橋駅からすぐ。コリアタウンは駅から歩いて約15分（目安） / The yakiniku streets are right by Tsuruhashi Station (JR, Kintetsu, subway); Korea Town is about 15 min on foot (approx.) / Las calles de yakiniku están junto a la estación Tsuruhashi (JR, Kintetsu, metro); el barrio coreano, a unos 15 min a pie (aprox.)
 - 日本語: 駅を降りると焼肉の香りがする街。迷路のような市場の先のコリアタウンには、キムチの専門店が20店以上あり、韓国の惣菜やスイーツを食べ歩けます。
 - English: You can smell the grilled meat as you leave the station. Beyond the maze-like market, Korea Town has more than 20 kimchi specialists plus Korean snacks and sweets.
@@ -964,7 +964,7 @@
 ### 神戸 南京町 / Nankinmachi (Kobe Chinatown) / Nankinmachi (barrio chino de Kobe)
 - 県: 兵庫
 - 場所: 神戸市 / Kobe
-- 種類: 中華街・各国料理, 食べ歩き・参道
+- 種類: 中華街・各国料理, 参道・買い食い
 - アクセス: JR・阪神 元町駅から歩いて約5分、地下鉄 旧居留地・大丸前駅から約2分 / About 5 min on foot from Motomachi Station (JR, Hanshin) or 2 min from Kyūkyoryūchi-Daimaru-mae subway station / A unos 5 min a pie de la estación Motomachi (JR, Hanshin) o 2 min de la estación de metro Kyūkyoryūchi-Daimaru-mae
 - 日本語: 中央の広場を囲むように中国料理の店と屋台が並ぶ中華街。豚まん、北京ダック、焼き小籠包などを、少しずつ味わえます。
 - English: A compact Chinatown of restaurants and street stalls around a central square. Sample pork buns, Peking duck and fried dumplings.
@@ -1022,7 +1022,7 @@
 ### 出雲大社 神門通り / Shinmon-dōri, Izumo Taisha / Shinmon-dōri, Izumo Taisha
 - 県: 島根
 - 場所: 出雲市 / Izumo
-- 種類: 食べ歩き・参道, ご当地グルメ
+- 種類: 参道・買い食い, ご当地グルメ
 - アクセス: 一畑電車 出雲大社前駅からすぐ。JR出雲市駅からはバスも便利 / Right by Izumo Taisha-mae Station (Ichibata Railway); buses also run from JR Izumoshi Station / Junto a la estación Izumo Taisha-mae (ferrocarril Ichibata); también hay autobuses desde la estación JR Izumoshi
 - 日本語: 出雲大社へ続く参道。殻ごとひいた黒っぽい「出雲そば」と、発祥の地といわれる「ぜんざい（甘い小豆の汁）」の店が並びます。
 - English: The approach to Izumo Taisha, lined with shops for dark, whole-buckwheat Izumo soba and zenzai, a sweet red-bean soup said to have originated here.
@@ -1091,7 +1091,7 @@
 ### 下関 唐戸市場 / Karato Market, Shimonoseki / Mercado Karato de Shimonoseki
 - 県: 山口
 - 場所: 下関市 / Shimonoseki
-- 種類: 市場・海鮮, 食べ歩き・参道
+- 種類: 市場・海鮮, 参道・買い食い
 - アクセス: JR下関駅からバスで約10分「唐戸」下車、歩いて約6分 / About 10 min by bus from JR Shimonoseki Station to Karato, then 6 min on foot / A unos 10 min en autobús de la estación JR Shimonoseki hasta Karato y 6 min a pie
 - お知らせ: 寿司の屋台「活きいき馬関街」は金・土10:00〜15:00、日祝8:00〜15:00 / Sushi stalls (Iki-iki Bakangai): Fri and Sat 10:00–15:00, Sun and holidays 8:00–15:00 / Puestos de sushi (Iki-iki Bakangai): vie y sáb 10:00–15:00, dom y festivos 8:00–15:00
 - 日本語: フグで有名な下関の市場。週末と祝日は、にぎり寿司やフグ汁の屋台が並び、好きなものを選んで関門海峡を見ながら食べられます。
@@ -1113,7 +1113,7 @@
 ### 高松 北浜alley / Kitahama Alley, Takamatsu / Kitahama Alley, Takamatsu
 - 県: 香川
 - 場所: 高松市 / Takamatsu
-- 種類: 食べ歩き・参道
+- 種類: 参道・買い食い
 - アクセス: JR高松駅から歩いて約15分 / About 15 min on foot from JR Takamatsu Station / A unos 15 min a pie de la estación JR Takamatsu
 - お知らせ: 10:00〜20:00ごろ（店により異なる） / About 10:00–20:00 (varies by shop) / Aprox. 10:00–20:00 (varía según el local)
 - 日本語: 海のそばにある昭和初めの倉庫を生かした一角。カフェや食事の店、雑貨店が集まり、瀬戸内の島へ渡る前後にも寄れます。
@@ -1125,7 +1125,7 @@
 ### 松山 道後ハイカラ通り / Dōgo Haikara-dōri, Matsuyama / Dōgo Haikara-dōri, Matsuyama
 - 県: 愛媛
 - 場所: 松山市 / Matsuyama
-- 種類: 食べ歩き・参道
+- 種類: 参道・買い食い
 - アクセス: JR松山駅から路面電車で約25分「道後温泉」下車すぐ / About 25 min by tram from JR Matsuyama Station to Dōgo Onsen, then right there / A unos 25 min en tranvía de la estación JR Matsuyama hasta Dōgo Onsen
 - 日本語: 道後温泉駅から道後温泉本館へ続くアーケードの商店街。じゃこ天、坊っちゃん団子、みかんのジュースやスイーツを、湯上がりに楽しめます。
 - English: The covered street from Dōgo Onsen tram stop to the famous bathhouse. After a soak, try jakoten fish cakes, Botchan dango and mandarin juice and sweets.
@@ -1186,7 +1186,7 @@
 ### 呼子の朝市 / Yobuko Morning Market / Mercado matutino de Yobuko
 - 県: 佐賀
 - 場所: 唐津市 / Karatsu
-- 種類: 市場・海鮮, 食べ歩き・参道
+- 種類: 市場・海鮮, 参道・買い食い
 - 客層: 海外からの旅行者
 - 客層の手がかり: 唐津の公式観光サイトに英語の案内があります / Karatsu's official tourism site has information in English / La web oficial de turismo de Karatsu tiene información en inglés
 - アクセス: 唐津の大手口バスセンターからバスで約30分「呼子」下車、歩いて約1分 / About 30 min by bus from Ōteguchi Bus Center in Karatsu to Yobuko, then 1 min on foot / A unos 30 min en autobús desde Ōteguchi, en Karatsu, hasta Yobuko, y 1 min a pie
@@ -1200,7 +1200,7 @@
 ### 長崎新地中華街 / Nagasaki Shinchi Chinatown / Barrio chino Shinchi de Nagasaki
 - 県: 長崎
 - 場所: 長崎市 / Nagasaki
-- 種類: 中華街・各国料理, 食べ歩き・参道
+- 種類: 中華街・各国料理, 参道・買い食い
 - 規模: 約40店 / About 40 shops / Unos 40 locales
 - アクセス: 路面電車 新地中華街電停から歩いて約2分（目安） / About 2 min on foot from Shinchi Chūkagai tram stop (approx.) / A unos 2 min a pie de la parada de tranvía Shinchi Chūkagai (aprox.)
 - 日本語: 十字の通りに中国料理と菓子、雑貨の店が集まる中華街。長崎名物のちゃんぽん、皿うどん、角煮まんじゅうを味わえます。冬のランタンフェスティバルの会場です。
@@ -1241,7 +1241,7 @@
 ### 熊本 桜の馬場 城彩苑「桜の小路」 / Sakura no Kōji, Josaien, Kumamoto / Sakura no Kōji, Josaien, Kumamoto
 - 県: 熊本
 - 場所: 熊本市 / Kumamoto
-- 種類: 食べ歩き・参道, ご当地グルメ
+- 種類: 参道・買い食い, ご当地グルメ
 - 客層: 海外からの旅行者
 - 客層の手がかり: 公式サイトが英語・中国語・韓国語でも読めます / The official site is also in English, Chinese and Korean / El sitio oficial está también en inglés, chino y coreano
 - アクセス: 市電 熊本城・市役所前電停から歩いて約7分（目安） / About 7 min on foot from Kumamoto Castle/City Hall tram stop (approx.) / A unos 7 min a pie de la parada de tranvía Kumamotojō/Shiyakusho-mae (aprox.)
@@ -1266,7 +1266,7 @@
 ### 由布院 湯の坪街道 / Yunotsubo Kaidō, Yufuin / Yunotsubo Kaidō, Yufuin
 - 県: 大分
 - 場所: 由布市 / Yufu
-- 種類: 食べ歩き・参道
+- 種類: 参道・買い食い
 - アクセス: JR由布院駅から歩いて約5分 / About 5 min on foot from JR Yufuin Station / A unos 5 min a pie de la estación JR Yufuin
 - 日本語: 由布院駅の近くから金鱗湖の方へ続く通り。コロッケ、プリン、ロールケーキなどの食べ歩きの店と、雑貨の店が並びます。昼の時間が中心です。
 - English: The street leading from near Yufuin Station toward Lake Kinrin, with croquettes, puddings, roll cakes and craft shops. Mainly a daytime street.
