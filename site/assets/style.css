@@ -351,7 +351,7 @@ table.trtl th.y .wa{white-space:normal}
 .foldnm small { font-size: .78rem; font-weight: 400; opacity: .9; }
 .foldbtns small { font-size: .72rem; color: #555; opacity: 1; }
 
-/* 宮崎駿・映画史・年中行事カレンダーのページ: 作品・行事ごとの折りたたみ */
+/* 作品・行事・場所ごとの折りたたみ（宮崎駿・映画史・年中行事カレンダー・飲食街・ショッピング） */
 .wfold > summary { display: flex; align-items: center; gap: 10px; margin: -12px -10px; padding: 12px 10px; cursor: pointer; list-style: none; }
 .wfold > summary::-webkit-details-marker { display: none; }
 .wfold > summary::after { content: "▼"; flex: none; margin-left: auto; color: var(--c); font-size: .8rem; }
@@ -369,6 +369,12 @@ table.trtl th.y .wa{white-space:normal}
 .ev.cal .wfold > summary h3 { display: block; }
 .ev.cal .wfold > summary .date { margin: 6px 0 0; }
 .ev.cal .evd { margin-top: 4px; }
+/* 飲食街・ショッピングのページ: 場所ごとの折りたたみ */
+.ev.pl { scroll-margin-top: 90px; }
+.ev.pl .wfold > summary > div { flex: 1; min-width: 0; }
+.ev.pl .wfold > summary h3 { display: block; }
+.ev.pl .wfold > summary p { margin: 5px 0 0; }
+.ev.pl .wfold > .evd { margin-top: 12px; }
 
 /* 客層の目安（ショッピングスポットなど） */
 .whobox { margin: 10px 0; padding: 8px 12px; border-left: 4px solid #d9a066; background: #fff8ef; border-radius: 0 8px 8px 0; }
