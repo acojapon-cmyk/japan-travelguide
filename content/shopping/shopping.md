@@ -541,6 +541,33 @@
 - English: Opposite Sunshine 60, this street has shops for anime goods, fan-made comics and cosplay outfits. The huge Animate Ikebukuro flagship store is nearby.
 - Español: Frente a Sunshine 60, esta calle reúne tiendas de artículos de anime, cómics de aficionados y trajes de cosplay. Cerca está la enorme tienda Animate Ikebukuro.
 
+### ONE PIECE 麦わらストア（東京の5店） / ONE PIECE Mugiwara Store (5 stores in Tokyo) / ONE PIECE Mugiwara Store (5 tiendas en Tokio)
+- 県: 東京
+- 場所: 渋谷・原宿・池袋・お台場・東京駅 / Shibuya, Harajuku, Ikebukuro, Odaiba, Tokyo Station / Shibuya, Harajuku, Ikebukuro, Odaiba, estación de Tokio
+- 種類: みやげ・特産品, 専門店の街
+- 規模: 都内に5店 / 5 stores in Tokyo / 5 tiendas en Tokio
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 【渋谷本店】JR渋谷駅ハチ公口からすぐ、MAGNET by SHIBUYA109の6階。【原宿】地下鉄 明治神宮前駅からすぐ、東急プラザ原宿「ハラカド」のGF。【池袋店】JR池袋駅東口から徒歩約10分、サンシャインシティ アルパの2階。【お台場店】りんかい線 東京テレポート駅から徒歩約3分、ダイバーシティ東京 プラザの2階。【東京駅店】東京駅八重洲側の地下1階、東京キャラクターストリート。 / [Shibuya flagship] Right by the Hachikō Exit of JR Shibuya Station, MAGNET by SHIBUYA109, 6th floor. [Harajuku] Right by Meiji-jingumae subway station, Tokyu Plaza Harajuku "Harakado", floor GF. [Ikebukuro] About 10 min on foot from the east exit of JR Ikebukuro Station, Sunshine City ALPA, 2nd floor. [Odaiba] About 3 min on foot from Tokyo Teleport Station (Rinkai Line), DiverCity Tokyo Plaza, 2nd floor. [Tokyo Station] Tokyo Character Street, basement 1 on the Yaesu side of the station. / [Shibuya, tienda principal] Junto a la salida Hachikō de la estación JR Shibuya, MAGNET by SHIBUYA109, 6.ª planta. [Harajuku] Junto a la estación de metro Meiji-jingumae, Tokyu Plaza Harajuku "Harakado", planta GF. [Ikebukuro] A unos 10 min a pie de la salida este de la estación JR Ikebukuro, Sunshine City ALPA, 2.ª planta. [Odaiba] A unos 3 min a pie de la estación Tokyo Teleport (línea Rinkai), DiverCity Tokyo Plaza, 2.ª planta. [Estación de Tokio] Tokyo Character Street, sótano 1, lado Yaesu.
+- 日本語: 漫画・アニメ『ONE PIECE（ワンピース）』の公式グッズ専門店。ここでしか買えない限定品もそろいます。店ごとに飾られるキャラクターが違い、渋谷本店では等身大のフィギュアと写真を撮れます。原宿の店では、光る大きな「ギア5」のルフィが迎えてくれます。
+- English: The official goods store for the manga and anime ONE PIECE, with items sold only here. Each store features different characters. The Shibuya flagship has life-size figures to take photos with, and a large glowing Gear 5 Luffy greets you in Harajuku.
+- Español: La tienda oficial del manga y anime ONE PIECE, con artículos exclusivos. Cada tienda está decorada con personajes distintos. En la de Shibuya hay figuras de tamaño real para hacerse fotos, y en Harajuku recibe un gran Luffy Gear 5 luminoso.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: tokyo/shibuya, tokyo/harajuku-and-takeshita-street, tokyo/odaiba-and-toyosu
+
+### ハローキティ公式ショップ（東京の主な4店） / Hello Kitty Official Shops (4 main shops in Tokyo) / Tiendas oficiales de Hello Kitty (4 tiendas principales en Tokio)
+- 県: 東京
+- 場所: 銀座・原宿・お台場・浅草 / Ginza, Harajuku, Odaiba, Asakusa
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 女性, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: サンリオの代表的なキャラクターで、世代を問わず人気があります。公式の店舗検索は英語・中国語・韓国語でも使えます。 / Sanrio's signature character is popular across generations. The official store finder is also available in English, Chinese and Korean. / El personaje más famoso de Sanrio gusta a todas las generaciones. El buscador oficial de tiendas también está en inglés, chino y coreano.
+- アクセス: 【西銀座】JR有楽町駅・地下鉄 銀座駅からすぐ、西銀座の1〜2階。【原宿店】JR原宿駅竹下口から徒歩約3分、竹下通りスクエアの1〜2階。【お台場】りんかい線 東京テレポート駅から徒歩約3分、ダイバーシティ東京 プラザの2階。【浅草店】地下鉄銀座線 浅草駅から徒歩約3分。 / [Nishi-Ginza] Right by JR Yūrakuchō and Ginza subway stations, floors 1–2 of Nishiginza. [Harajuku] About 3 min on foot from the Takeshita Exit of JR Harajuku Station, floors 1–2 of Takeshita-dori Square. [Odaiba] About 3 min on foot from Tokyo Teleport Station (Rinkai Line), 2nd floor of DiverCity Tokyo Plaza. [Asakusa] About 3 min on foot from Asakusa Station (Ginza subway line). / [Nishi-Ginza] Junto a las estaciones JR Yūrakuchō y Ginza (metro), plantas 1 y 2 de Nishiginza. [Harajuku] A unos 3 min a pie de la salida Takeshita de la estación JR Harajuku, plantas 1 y 2 de Takeshita-dori Square. [Odaiba] A unos 3 min a pie de la estación Tokyo Teleport (línea Rinkai), 2.ª planta de DiverCity Tokyo Plaza. [Asakusa] A unos 3 min a pie de la estación Asakusa (línea Ginza de metro).
+- 日本語: ハローキティの会社サンリオの公式ショップから、旅行中に寄りやすい4店を選びました。西銀座の「Sanrio NISHIGINZA店」は、サンリオが世界最大の旗艦店と紹介する大きな店で、和風のおみやげもそろいます。お台場には「Hello Kitty Japan」という名前の店があります。ほかの店は、公式サイトの店舗検索で探せます。
+- English: Four official shops of Sanrio, the company behind Hello Kitty, that are easy to visit on a trip. Sanrio NISHIGINZA, which Sanrio calls its largest flagship in the world, also has Japanese-style souvenirs. The Odaiba shop is named "Hello Kitty Japan". Use the store finder on the official site for other branches.
+- Español: Cuatro tiendas oficiales de Sanrio, la empresa de Hello Kitty, fáciles de visitar durante el viaje. Sanrio NISHIGINZA, que Sanrio presenta como su mayor tienda insignia del mundo, vende también recuerdos de estilo japonés. La de Odaiba se llama "Hello Kitty Japan". Las demás se encuentran con el buscador del sitio oficial.
+- 公式サイト: https://www.sanrio.co.jp/stores/
+- リンク: tokyo/ginza, tokyo/harajuku-and-takeshita-street, tokyo/odaiba-and-toyosu, tokyo/asakusa-and-senso-ji
+
 ### 神田神保町古書店街 / Jinbōchō Book Town / Barrio de librerías de Jinbōchō
 - 県: 東京
 - 場所: 千代田区 / Chiyoda
@@ -979,6 +1006,19 @@
 - 公式サイト: https://osu.nagoya/
 - リンク: aichi/osu-shopping-street
 
+### ONE PIECE 麦わらストア（名古屋店） / ONE PIECE Mugiwara Store (Nagoya) / ONE PIECE Mugiwara Store (Nagoya)
+- 県: 愛知
+- 場所: 名古屋市・栄 / Sakae, Nagoya
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 地下鉄 矢場町駅からすぐ。名古屋PARCO 西館の8階 / Right by Yabachō subway station, on the 8th floor of Nagoya PARCO West Building / Junto a la estación de metro Yabachō, 8.ª planta del edificio oeste de Nagoya PARCO
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ専門店。買い物の街・栄のファッションビルにあり、大須商店街へも歩いて行けます。限定品や、名古屋らしいデザインのグッズもあります。
+- English: The official ONE PIECE goods store, in a fashion building in the Sakae shopping district and within walking distance of Ōsu. It sells exclusive items, including Nagoya-themed goods.
+- Español: La tienda oficial de ONE PIECE, en un edificio de moda del barrio comercial de Sakae y a un paseo de Ōsu. Vende artículos exclusivos, también con motivos de Nagoya.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: aichi/osu-shopping-street
+
 ### ジェイアール名古屋タカシマヤ / JR Nagoya Takashimaya / JR Nagoya Takashimaya
 - 県: 愛知
 - 場所: 名古屋市 / Nagoya
@@ -1083,6 +1123,32 @@
 - 公式サイト: https://www.shinkyogoku.or.jp/
 - リンク: kyoto/nishiki-market
 
+### ONE PIECE 麦わらストア（MINI 京都四条河原町） / ONE PIECE Mugiwara Store (MINI, Kyoto Shijō-Kawaramachi) / ONE PIECE Mugiwara Store (MINI, Kioto Shijō-Kawaramachi)
+- 県: 京都
+- 場所: 京都市中京区 / Nakagyō, Kyoto / Nakagyō, Kioto
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 阪急 京都河原町駅から徒歩約3分。キデイランド京都四条河原町店の1階 / About 3 min on foot from Kyoto-kawaramachi Station (Hankyū Line), 1st floor of the Kiddy Land toy store / A unos 3 min a pie de la estación Kyoto-kawaramachi (línea Hankyū), planta baja de la juguetería Kiddy Land
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ店の小型店。キャラクターグッズの店「キデイランド」の中にあり、新京極や錦市場を歩くついでに寄れます。
+- English: A small version of the official ONE PIECE goods store, inside the Kiddy Land character shop. Easy to combine with a walk through Shinkyōgoku and Nishiki Market.
+- Español: Versión pequeña de la tienda oficial de ONE PIECE, dentro de la tienda de personajes Kiddy Land. Fácil de visitar durante un paseo por Shinkyōgoku y el mercado Nishiki.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: kyoto/nishiki-market
+
+### ハローキティ公式ショップ（サンリオギャラリー 京都店） / Hello Kitty Official Shop (Sanrio Gallery Kyoto) / Tienda oficial de Hello Kitty (Sanrio Gallery Kyoto)
+- 県: 京都
+- 場所: 京都市下京区・四条通 / Shijō Street, Kyoto / Calle Shijō, Kioto
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 女性, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: サンリオの代表的なキャラクターで、世代を問わず人気があります。公式の店舗検索は英語・中国語・韓国語でも使えます。 / Sanrio's signature character is popular across generations. The official store finder is also available in English, Chinese and Korean. / El personaje más famoso de Sanrio gusta a todas las generaciones. El buscador oficial de tiendas también está en inglés, chino y coreano.
+- アクセス: 阪急 京都河原町駅の出口6を出て、隣の建物 / Next door to Exit 6 of Kyoto-kawaramachi Station (Hankyū Line) / Edificio contiguo a la salida 6 de la estación Kyoto-kawaramachi (línea Hankyū)
+- 日本語: ハローキティなど、サンリオのキャラクターの公式ショップ。和風のデザインや限定の品が多く、京都みやげを探すのに向いています。錦市場や祇園へも歩いて行けます。
+- English: An official shop for Hello Kitty and other Sanrio characters. It has many Japanese-style and limited designs, good for Kyoto souvenirs. Nishiki Market and Gion are within walking distance.
+- Español: Tienda oficial de Hello Kitty y otros personajes de Sanrio. Tiene muchos diseños de estilo japonés y artículos limitados, ideales como recuerdo de Kioto. Se puede ir a pie al mercado Nishiki y a Gion.
+- 公式サイト: https://stores.sanrio.co.jp/7014100
+- リンク: kyoto/nishiki-market, kyoto/gion-and-hanamikoji
+
 ### 京都髙島屋S.C. / Kyoto Takashimaya S.C. / Kyoto Takashimaya S.C.
 - 県: 京都
 - 場所: 京都市 / Kyōto / Kioto
@@ -1146,6 +1212,33 @@
 - Español: Uno de los mayores barrios de electrónica y cultura otaku del oeste de Japón, con figuras, cartas y videojuegos usados. La zona más animada es Otaroad.
 - 公式サイト: https://www.nippombashi.jp/
 - リンク: osaka/shinsaibashi-amerika-mura-and-nipponbashi
+
+### ONE PIECE 麦わらストア（大阪の2店） / ONE PIECE Mugiwara Store (2 stores in Osaka) / ONE PIECE Mugiwara Store (2 tiendas en Osaka)
+- 県: 大阪
+- 場所: 大阪市・梅田、あべの / Umeda and Abeno, Osaka / Umeda y Abeno, Osaka
+- 種類: みやげ・特産品, 専門店の街
+- 規模: 大阪市内に2店 / 2 stores in Osaka City / 2 tiendas en la ciudad de Osaka
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 【梅田店】JR大阪駅中央口から徒歩約1分、LUCUA SOUTHの13階。【あべの店】JR・地下鉄 天王寺駅から徒歩約5分、あべのキューズモールの3階 / [Umeda] About 1 min on foot from the Central Exit of JR Osaka Station, LUCUA SOUTH, 13th floor. [Abeno] About 5 min on foot from Tennōji Station (JR and subway), Abeno Q's Mall, 3rd floor / [Umeda] A 1 min a pie de la salida central de la estación JR Osaka, LUCUA SOUTH, 13.ª planta. [Abeno] A unos 5 min a pie de la estación Tennōji (JR y metro), Abeno Q's Mall, 3.ª planta
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ専門店。梅田店は2026年4月に開いた新しい店で、大阪駅のすぐそば。あべの店は、あべのハルカスや通天閣の観光と合わせて寄れます。
+- English: The official ONE PIECE goods store. The Umeda store, opened in April 2026, is right by Osaka Station, while the Abeno store combines well with Abeno Harukas and Tsūtenkaku.
+- Español: La tienda oficial de ONE PIECE. La de Umeda, abierta en abril de 2026, está junto a la estación de Osaka; la de Abeno se combina bien con Abeno Harukas y Tsūtenkaku.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: osaka/abeno-harukas, osaka/umeda-sky-building-floating-garden-observatory
+
+### ハローキティ公式ショップ（Sanrio 心斎橋店） / Hello Kitty Official Shop (Sanrio Shinsaibashi) / Tienda oficial de Hello Kitty (Sanrio Shinsaibashi)
+- 県: 大阪
+- 場所: 大阪市中央区・心斎橋筋 / Shinsaibashi-suji, Osaka
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 女性, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: サンリオの代表的なキャラクターで、世代を問わず人気があります。公式の店舗検索は英語・中国語・韓国語でも使えます。 / Sanrio's signature character is popular across generations. The official store finder is also available in English, Chinese and Korean. / El personaje más famoso de Sanrio gusta a todas las generaciones. El buscador oficial de tiendas también está en inglés, chino y coreano.
+- アクセス: 地下鉄 心斎橋駅から徒歩約5分、心斎橋筋商店街の中 / About 5 min on foot from Shinsaibashi subway station, in the Shinsaibashi-suji arcade / A unos 5 min a pie de la estación de metro Shinsaibashi, en la galería Shinsaibashi-suji
+- 日本語: 2026年7月に心斎橋筋商店街に開いた、サンリオの大型店。ハローキティなどのぬいぐるみやマグカップ、キーホルダーに、この店だけの限定品があります。道頓堀へも歩いてすぐです。
+- English: A large Sanrio store that opened in the Shinsaibashi-suji arcade in July 2026. Hello Kitty and friends appear on plush toys, mugs and key rings sold only at this store. Dōtonbori is a short walk away.
+- Español: Gran tienda de Sanrio abierta en julio de 2026 en la galería Shinsaibashi-suji. Vende peluches, tazas y llaveros exclusivos de Hello Kitty y sus amigos. Dōtonbori queda a un corto paseo.
+- 公式サイト: https://stores.sanrio.co.jp/8867100
+- リンク: osaka/shinsaibashi-amerika-mura-and-nipponbashi, osaka/dotonbori-and-minami
 
 ### 千日前道具屋筋商店街 / Sennichimae Dōguyasuji / Sennichimae Dōguyasuji
 - 県: 大阪
@@ -1283,6 +1376,20 @@
 - Español: Luminoso outlet al aire libre inspirado en Pasadena, cerca de Los Ángeles. Combina bien con una visita a Arima Onsen.
 - 公式サイト: https://www.premiumoutlets.co.jp/kobesanda/
 - リンク: hyogo/arima-onsen
+
+### HELLO KITTY SMILE（淡路島） / HELLO KITTY SMILE (Awaji Island) / HELLO KITTY SMILE (isla de Awaji)
+- 県: 兵庫
+- 場所: 淡路市 / Awaji
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 女性, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 写真を撮れる展示とハローキティに会える時間があり、3歳以下は無料です。 / It has photo-friendly exhibits and times to meet Hello Kitty, and children aged 3 and under enter free. / Tiene exposiciones para hacerse fotos y encuentros con Hello Kitty; los niños de hasta 3 años entran gratis.
+- アクセス: JR三ノ宮駅から高速バスで淡路インターチェンジ方面へ行き、無料シャトルバスに乗り換え。車では淡路インターチェンジから約20分 / Take a highway bus from JR Sannomiya Station to the Awaji Interchange area, then the free shuttle bus. About 20 min by car from the Awaji Interchange / Autobús de autopista desde la estación JR Sannomiya hasta la zona de Awaji Interchange y luego el autobús gratuito. En coche, unos 20 min desde Awaji Interchange
+- お知らせ: 火曜休み。2027年1月12日〜31日は1階のショップとイベントエリアだけの営業（入場無料）で、1月26日〜28日は全館休みです。 / Closed on Tuesdays. From January 12 to 31, 2027, only the 1st-floor shop and event area are open (free entry), and everything is closed January 26–28. / Cierra los martes. Del 12 al 31 de enero de 2027 solo abren la tienda y la zona de eventos de la planta baja (entrada gratuita), y del 26 al 28 de enero cierra todo.
+- 日本語: ハローキティをテーマにした、海辺の体験施設。竜宮城のような映像の展示とレストランがあり、ショップでは乙姫や人魚の姿をしたハローキティのグッズを買えます。ふだんは入場料がかかります（大人1,500円から）。
+- English: A seaside Hello Kitty attraction with an undersea-palace theme, digital art and a restaurant. The shop sells Hello Kitty goods dressed as the sea princess Otohime or a mermaid. Admission is normally charged (adults from 1,500 yen).
+- Español: Atracción de Hello Kitty junto al mar, inspirada en un palacio submarino, con arte digital y restaurante. La tienda vende artículos de Hello Kitty vestida de la princesa Otohime o de sirena. Normalmente se paga entrada (adultos desde 1.500 yenes).
+- 公式サイト: https://awaji-resort.com/hellokittysmile/access/
+- リンク: hyogo/awaji-island-and-naruto-whirlpools
 
 ### 東向商店街 / Higashimuki Shopping Street / Higashimuki
 - 県: 奈良
@@ -1485,6 +1592,20 @@
 - 公式サイト: https://www.tenchika.com/
 - リンク: fukuoka/tenjin
 
+### ONE PIECE 麦わらストア（福岡店） / ONE PIECE Mugiwara Store (Fukuoka) / ONE PIECE Mugiwara Store (Fukuoka)
+- 県: 福岡
+- 場所: 福岡市・天神 / Tenjin, Fukuoka
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: 地下鉄 天神駅から直結。福岡PARCOの7階（2027年2月28日まで） / Directly connected to Tenjin subway station, 7th floor of Fukuoka PARCO (until February 28, 2027) / Conectada con la estación de metro Tenjin, 7.ª planta de Fukuoka PARCO (hasta el 28 de febrero de 2027)
+- お知らせ: 福岡PARCOの閉館にともない、2027年2月28日で今の場所での営業を終え、2027年春に博多駅前の博多マルイへ移る予定です。開店日は公式サイトで確認してください。 / Fukuoka PARCO is closing, so the store will leave this location after February 28, 2027 and reopen in Hakata Marui, by Hakata Station, in spring 2027. Check the official site for the opening date. / Fukuoka PARCO cierra, por lo que la tienda dejará este local tras el 28 de febrero de 2027 y reabrirá en Hakata Marui, junto a la estación de Hakata, en primavera de 2027. Consulte la fecha en el sitio oficial.
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ専門店。九州一の繁華街・天神にあり、限定品や、福岡らしいデザインのグッズもあります。
+- English: The official ONE PIECE goods store, in Tenjin, the busiest shopping district in Kyushu. It sells exclusive items, including Fukuoka-themed goods.
+- Español: La tienda oficial de ONE PIECE, en Tenjin, la zona comercial más animada de Kyushu. Vende artículos exclusivos, también con motivos de Fukuoka.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: fukuoka/tenjin
+
 ### キャナルシティ博多 / Canal City Hakata / Canal City Hakata
 - 県: 福岡
 - 場所: 福岡市 / Fukuoka
@@ -1496,6 +1617,19 @@
 - English: A large complex with a canal running through it. The fountain show set to music and light is famous, and Ramen Stadium gathers noodles from across Japan.
 - Español: Gran complejo con un canal que lo atraviesa. Es famoso el espectáculo de fuentes con música y luz, y Ramen Stadium reúne fideos de todo Japón.
 - 公式サイト: https://canalcity.co.jp/
+- リンク: fukuoka/hakata-yatai-and-kushida-shrine
+
+### ハローキティ公式ショップ（サンリオギャラリー 博多店） / Hello Kitty Official Shop (Sanrio Gallery Hakata) / Tienda oficial de Hello Kitty (Sanrio Gallery Hakata)
+- 県: 福岡
+- 場所: 福岡市博多区 / Hakata, Fukuoka
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 女性, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: サンリオの代表的なキャラクターで、世代を問わず人気があります。免税に対応し、公式の店舗検索は英語・中国語・韓国語でも使えます。 / Sanrio's signature character is popular across generations. The store offers tax-free shopping, and the official store finder is also in English, Chinese and Korean. / El personaje más famoso de Sanrio gusta a todas las generaciones. La tienda ofrece compras libres de impuestos y el buscador oficial también está en inglés, chino y coreano.
+- アクセス: JR博多駅、または地下鉄 中洲川端駅から徒歩約10分。キャナルシティOPAの地下1階 / About 10 min on foot from JR Hakata Station or Nakasu-Kawabata subway station, basement 1 of Canal City OPA / A unos 10 min a pie de la estación JR Hakata o de la estación de metro Nakasu-Kawabata, sótano 1 de Canal City OPA
+- 日本語: サンリオが西日本の旗艦店と紹介する公式ショップ。ハローキティなどのキャラクターを和風にデザインした品や限定品があり、おみやげ選びに向いています。
+- English: The official shop Sanrio calls its flagship for western Japan. Japanese-style designs and limited items featuring Hello Kitty and other characters make good souvenirs.
+- Español: Tienda oficial que Sanrio presenta como su tienda insignia del oeste de Japón. Los diseños de estilo japonés y los artículos limitados de Hello Kitty y otros personajes son buenos recuerdos.
+- 公式サイト: https://stores.sanrio.co.jp/2978100
 - リンク: fukuoka/hakata-yatai-and-kushida-shrine
 
 ### ららぽーと福岡 / LaLaport Fukuoka / LaLaport Fukuoka
@@ -1617,6 +1751,19 @@
 - Español: Gran complejo unido a la terminal de autobuses. Desde el jardín de la azotea se ve el castillo de Kumamoto, y espera una gran estatua de Kumamon.
 - 公式サイト: https://sakuramachi-kumamoto.jp/
 - リンク: kumamoto/kumamon
+
+### ONE PIECE 麦わらストア（熊本店） / ONE PIECE Mugiwara Store (Kumamoto) / ONE PIECE Mugiwara Store (Kumamoto)
+- 県: 熊本
+- 場所: 熊本市・熊本駅 / Kumamoto Station, Kumamoto / Estación de Kumamoto
+- 種類: みやげ・特産品, 専門店の街
+- 客層: 10代・20代, 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 『ONE PIECE』は子どもから大人まで親しまれる作品で、公式サイトは英語・中国語・韓国語でも案内しています。 / ONE PIECE is loved by children and adults alike, and the official site is also available in English, Chinese and Korean. / ONE PIECE gusta a niños y adultos, y el sitio oficial también está en inglés, chino y coreano.
+- アクセス: JR熊本駅からすぐ。アミュプラザくまもとの6階 / Right by JR Kumamoto Station, on the 6th floor of AMU PLAZA Kumamoto / Junto a la estación JR Kumamoto, 6.ª planta de AMU PLAZA Kumamoto
+- 日本語: 『ONE PIECE（ワンピース）』の公式グッズ専門店。熊本は作者・尾田栄一郎さんのふるさとで、県庁の前にはルフィの像も立っています。新幹線の駅のすぐそばなので、旅の行き帰りに寄れます。
+- English: The official ONE PIECE goods store. Kumamoto is the home prefecture of its creator, Eiichiro Oda, and a statue of Luffy stands in front of the prefectural office. The store is right by the Shinkansen station.
+- Español: La tienda oficial de ONE PIECE. Kumamoto es la tierra natal de su autor, Eiichiro Oda, y ante la sede de la prefectura hay una estatua de Luffy. La tienda está junto a la estación del Shinkansen.
+- 公式サイト: https://www.mugiwara-store.com/store/
+- リンク: kumamoto/kumamoto-castle
 
 ### 府内五番街商店街 / Funai Gobangai Shopping Street, Ōita / Calle comercial Funai Gobangai, Ōita
 - 県: 大分
