@@ -589,6 +589,33 @@
 - Español: Ramen de casas famosas de todo Japón en una recreación subterránea de las calles de 1958. Algunas sirven raciones pequeñas para probar varias.
 - 公式サイト: https://www.raumen.co.jp/
 
+### 川崎仲見世通り / Nakamise-dōri, Kawasaki / Nakamise-dōri, Kawasaki
+- 県: 神奈川
+- 場所: 川崎市 / Kawasaki
+- 種類: 繁華街, 夜・お酒中心
+- 規模: 約400mの通りに大小150店以上 / Over 150 places along about 400 m / Más de 150 locales en unos 400 m
+- アクセス: JR川崎駅の東口からすぐ / Right by the east exit of JR Kawasaki Station / Junto a la salida este de la estación JR Kawasaki
+- お知らせ: 川崎大師の参道の「仲見世」とは別の場所です / Not the same as the Nakamise on the approach to Kawasaki Daishi temple / No es la Nakamise del camino al templo Kawasaki Daishi
+- 日本語: 川崎駅前の飲食店街。昭和から続く店と新しい店が入りまじり、居酒屋、焼き鳥、立ち飲み、アジア料理、バーが並びます。飲み歩きのイベントが開かれることもあります。
+- English: The dining street in front of Kawasaki Station, mixing long-running Shōwa-era places with newer ones: izakaya, yakitori, standing bars, Asian food and bars. Bar-hopping events are held from time to time.
+- Español: La calle de restaurantes frente a la estación de Kawasaki, con locales de la era Shōwa y otros nuevos: izakaya, yakitori, bares de pie, cocina asiática y copas. A veces se organizan rutas de bares.
+- 公式サイト: https://www.kawasaki-nakamise.jp/
+- リンク: yokohama/kawasaki-ekimae-nakamise
+
+### ラゾーナ川崎プラザ / Lazona Kawasaki Plaza / Lazona Kawasaki Plaza
+- 県: 神奈川
+- 場所: 川崎市 / Kawasaki
+- 種類: 繁華街
+- 客層: 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 公式サイトに飲食店のキッズメニューの案内があり、英語・中国語・韓国語でも読めます / The official site has a guide to kids' menus and is also in English, Chinese and Korean / El sitio oficial tiene una guía de menús infantiles y está también en inglés, chino y coreano
+- アクセス: JR川崎駅の西口に直結 / Directly connected to the west exit of JR Kawasaki Station / Conectado directamente con la salida oeste de la estación JR Kawasaki
+- お知らせ: 飲食店は11:00〜22:00、1階の食品売り場「グラン・フード」は10:00〜21:00（一部の店は異なる） / Restaurants 11:00–22:00; Grand Food hall (1F) 10:00–21:00. Some shops differ / Restaurantes 11:00–22:00; planta de alimentación Grand Food (1F) 10:00–21:00. Algunos locales varían
+- 日本語: 駅とつながった大型モール。レストランやフードコートのほか、1階の「グラン・フード」では総菜やお菓子を買えます。雨の日や家族での食事に便利です。
+- English: A large mall joined to the station, with restaurants, a food court and the Grand Food hall on the first floor for deli dishes and sweets. Handy on rainy days and for family meals.
+- Español: Gran centro comercial unido a la estación, con restaurantes, patio de comidas y la planta Grand Food, en la planta baja, con platos preparados y dulces. Práctico en días de lluvia y para comer en familia.
+- 公式サイト: https://mitsui-shopping-park.com/lazona-kawasaki/
+- リンク: yokohama/lazona-kawasaki
+
 ### 三崎港のまぐろ料理店街 / Misaki Port Tuna Restaurants / Restaurantes de atún del puerto de Misaki
 - 県: 神奈川
 - 場所: 三浦市 / Miura
@@ -718,6 +745,19 @@
 - English: Two alleys of tiny shops for Shizuoka oden, simmered in dark broth and sprinkled with fish powder and green laver. Chatting with the owner is part of the experience.
 - Español: Dos callejones de locales diminutos de oden de Shizuoka, cocido en caldo oscuro y espolvoreado con pescado y alga. Charlar con el dueño es parte del encanto.
 - リンク: shizuoka/sunpu-castle-park
+
+### 清水魚市場 河岸の市 / Shimizu Fish Market Kashi no Ichi / Mercado de pescado de Shimizu Kashi no Ichi
+- 県: 静岡
+- 場所: 静岡市 / Shizuoka
+- 種類: 市場・海鮮, ご当地グルメ
+- 規模: 2つの館に30店以上 / Over 30 shops and restaurants in two buildings / Más de 30 tiendas y restaurantes en dos edificios
+- アクセス: JR清水駅の東口から歩行者通路で約4分 / About 4 min by walkway from the east exit of JR Shimizu Station / A unos 4 min por la pasarela desde la salida este de la estación JR Shimizu
+- お知らせ: いちば館は9:30〜17:30。水曜休み（まぐろ館の一部を除く）で、火曜も休むことがあります。まぐろ館の時間は店ごとに違います / Ichiba-kan 9:30–17:30. Closed Wednesdays (except some Maguro-kan restaurants) and some Tuesdays. Maguro-kan hours vary by restaurant / Ichiba-kan 9:30–17:30. Cierra los miércoles (salvo algunos locales de Maguro-kan) y algunos martes. Horarios de Maguro-kan según el local
+- 日本語: 仲卸の人たちが直接売る、清水港の魚市場。「いちば館」には鮮魚、まぐろ、干物、総菜の店が並び、「まぐろ館」にはまぐろ丼や海鮮丼の食事処が集まります。いちば館は2025年4月に新しくなりました。
+- English: A fish market at Shimizu Port where wholesalers sell directly. Ichiba-kan has fresh fish, tuna, dried fish and deli stalls; Maguro-kan gathers restaurants for tuna and seafood bowls. Ichiba-kan was renewed in April 2025.
+- Español: Mercado del puerto de Shimizu donde los mayoristas venden directamente. Ichiba-kan tiene pescado fresco, atún, pescado seco y platos preparados; Maguro-kan reúne restaurantes de boles de atún y marisco. Ichiba-kan se renovó en abril de 2025.
+- 公式サイト: https://kashinoichi.com/
+- リンク: shizuoka/shimizu-kashi-no-ichi
 
 ### 沼津港 飲食店街 / Numazu Port Restaurants / Restaurantes del puerto de Numazu
 - 県: 静岡
