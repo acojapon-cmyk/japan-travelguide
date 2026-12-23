@@ -649,6 +649,16 @@
 - 公式サイト: https://nawate.net/
 - リンク: nagano/matsumoto-castle
 
+### 長野 権堂 / Gondō, Nagano / Gondō, Nagano
+- 県: 長野
+- 場所: 長野市 / Nagano
+- 種類: 繁華街, 夜・お酒中心
+- アクセス: 長野電鉄 権堂駅からすぐ。JR長野駅からは歩いて約10〜15分 / Right by Gondō Station (Nagano Dentetsu), or about 10–15 min on foot from JR Nagano Station / Junto a la estación Gondō (Nagano Dentetsu) o a unos 10–15 min a pie de JR Nagano
+- 日本語: 長野駅と善光寺の間にある、長野市を代表する繁華街。江戸時代は善光寺参りの人が立ち寄る花街でした。アーケードのまわりに居酒屋やバーが多く、信州そばや県産の食材を使う店もあります。
+- English: Nagano's best-known dining and nightlife district, between the station and Zenkōji. In the Edo period it was an entertainment quarter for pilgrims. Izakaya and bars surround the arcade, along with places serving Shinshū soba and local produce.
+- Español: El barrio de ocio más conocido de Nagano, entre la estación y Zenkōji. En el periodo Edo era una zona de diversión para peregrinos. En torno a la galería hay izakaya, bares y locales de soba de Shinshū y producto local.
+- リンク: nagano/zenkoji
+
 ### 新潟 ピアBandai / Pier Bandai, Niigata / Pier Bandai, Niigata
 - 県: 新潟
 - 場所: 新潟市 / Niigata
@@ -662,6 +672,19 @@
 - 公式サイト: https://www.bandai-nigiwai.jp/
 - リンク: niigata/niigata-city
 
+### 新潟 古町 / Furumachi, Niigata / Furumachi, Niigata
+- 県: 新潟
+- 場所: 新潟市 / Niigata
+- 種類: 繁華街, 横丁・路地, 夜・お酒中心
+- 客層: 海外からの旅行者
+- 客層の手がかり: 新潟県の公式観光サイトが英語・中国語・韓国語・タイ語・ロシア語でも読めます / Niigata's official tourism site is also in English, Chinese, Korean, Thai and Russian / La web oficial de turismo de Niigata está también en inglés, chino, coreano, tailandés y ruso
+- アクセス: JR新潟駅から車で約8分、歩くと約30分。バスなら「西堀八番町」や「古町」が近くです / About 8 min by car or 30 min on foot from JR Niigata Station; by bus, get off near Nishibori Hachibanchō or Furumachi / A unos 8 min en coche o 30 min a pie de JR Niigata; en autobús, paradas Nishibori Hachibanchō o Furumachi
+- 日本語: かつて花街として栄えた、新潟市の中心の街。細い小路に老舗の料亭や割烹、居酒屋が残り、日本海の魚と新潟の地酒を楽しめます。芸妓がお茶を運ぶカフェや、老舗の和菓子店もあります。
+- English: Central Niigata's former geisha quarter. Its narrow lanes still hold historic ryōtei, traditional restaurants and izakaya for Sea of Japan fish and local sake. There is also a café where geisha serve tea, and old sweet shops.
+- Español: Antiguo barrio de geishas en el centro de Niigata. Sus callejuelas conservan restaurantes históricos e izakaya con pescado del mar del Japón y sake local. También hay un café donde sirven geishas y viejas confiterías.
+- 公式サイト: https://niigata-kankou.or.jp/feature/furumachi/
+- リンク: niigata/niigata-city
+
 ### 氷見 ひみ番屋街 / Himi Banya-gai / Himi Banya-gai
 - 県: 富山
 - 場所: 氷見市 / Himi
@@ -673,6 +696,15 @@
 - Español: Complejo junto al mar inspirado en las cabañas de pescadores. Sushi, boles de marisco, udon y ternera de Himi; en invierno brilla el pez limón.
 - 公式サイト: https://himi-banya.jp/
 - リンク: toyama/himi
+
+### 富山 桜木町・総曲輪 / Sakuragichō and Sōgawa, Toyama / Sakuragichō y Sōgawa, Toyama
+- 県: 富山
+- 場所: 富山市 / Toyama
+- 種類: 繁華街, 夜・お酒中心
+- アクセス: JR富山駅から歩いて約15分 / About 15 min on foot from JR Toyama Station / A unos 15 min a pie de la estación JR Toyama
+- 日本語: 富山城址公園の東側に広がる、富山で一番大きな夜の街。居酒屋やすし店、バーが集まり、富山湾の魚と地酒を味わえます。スナックやクラブも多い所です。
+- English: Toyama's largest night quarter, just east of the castle park. Izakaya, sushi restaurants and bars serve Toyama Bay fish and local sake. There are many hostess bars and clubs too.
+- Español: El mayor barrio nocturno de Toyama, al este del parque del castillo. Izakaya, sushi y bares con pescado de la bahía de Toyama y sake local. También hay muchos bares con anfitrionas y clubes.
 
 ### 金沢 近江町市場 / Ōmichō Market, Kanazawa / Mercado Ōmichō de Kanazawa
 - 県: 石川
@@ -794,6 +826,20 @@
 - 公式サイト: https://www.aichinow.pref.aichi.jp/spots/detail/4164/
 - リンク: aichi/nagoya-meshi
 
+### 名古屋 大須商店街 / Ōsu Shopping District, Nagoya / Barrio comercial de Ōsu, Nagoya
+- 県: 愛知
+- 場所: 名古屋市 / Nagoya
+- 種類: 参道・買い食い, ご当地グルメ, 中華街・各国料理
+- 規模: 約1,200の店・施設（飲食以外も含む） / About 1,200 shops and facilities, not only food / Unos 1.200 comercios, no solo de comida
+- 客層: 10代・20代, 海外からの旅行者
+- 客層の手がかり: 愛知県の公式観光サイトに海外からの観光客も多いとあり、名古屋市の観光サイトは若者の旅のコースで紹介しています / Aichi's official tourism site says many overseas visitors come, and Nagoya's site features it in a course for young travelers / La web oficial de Aichi dice que acuden muchos turistas extranjeros y la de Nagoya lo incluye en una ruta para jóvenes
+- アクセス: 地下鉄 大須観音駅・上前津駅からすぐ / Right by Ōsu Kannon and Kamimaezu subway stations / Junto a las estaciones de metro Ōsu Kannon y Kamimaezu
+- 日本語: 大須観音の門前に広がる、名古屋の食べ歩きの定番。名古屋名物のほか、行列のできる軽食、多国籍の料理、ういろうの老舗、昔ながらの喫茶店まで、昼から楽しめます。
+- English: Nagoya's classic place to snack your way around, in front of Ōsu Kannon temple. Local specialties, popular street food, dishes from many countries, old uirō sweet shops and retro coffee houses, all from daytime.
+- Español: El lugar clásico para ir picando en Nagoya, ante el templo Ōsu Kannon. Especialidades locales, comida callejera, cocinas de muchos países, viejas tiendas de uirō y cafeterías retro, ya desde el mediodía.
+- 公式サイト: https://osu.nagoya/ja/
+- リンク: aichi/osu-shopping-street
+
 ### 伊勢 おかげ横丁・おはらい町 / Okage Yokochō and Oharai-machi, Ise / Okage Yokochō y Oharai-machi, Ise
 - 県: 三重
 - 場所: 伊勢市 / Ise
@@ -807,6 +853,16 @@
 - Español: Barrio de estilo Edo y Meiji ante el Santuario Interior de Ise. Pruebe los pasteles akafuku, el udon de Ise, el tekone-zushi y las brochetas de ternera de Matsusaka.
 - 公式サイト: https://okageyokocho.com/
 - リンク: mie/oharai-machi-okage-yokocho
+
+### 四日市 一番街・諏訪栄町 / Ichibangai and Suwa-Sakaemachi, Yokkaichi / Ichibangai y Suwa-Sakaemachi, Yokkaichi
+- 県: 三重
+- 場所: 四日市市 / Yokkaichi
+- 種類: 繁華街, ご当地グルメ
+- アクセス: 近鉄四日市駅の東側からすぐ / Just east of Kintetsu Yokkaichi Station / Justo al este de la estación Kintetsu Yokkaichi
+- 日本語: 近鉄四日市駅前のアーケードと、そのまわりの飲食の街。昔からの店と新しい店がまじります。厚切りの豚肉を濃いたれとにんにくで焼き、キャベツを添える「四日市とんてき」が名物です。
+- English: The arcade by Kintetsu Yokkaichi Station and the dining streets around it, mixing old and new places. The specialty is Yokkaichi tonteki: thick pan-fried pork in a dark, garlicky sauce with shredded cabbage.
+- Español: La galería junto a la estación Kintetsu Yokkaichi y las calles de restaurantes que la rodean, con locales antiguos y nuevos. La especialidad es el tonteki: cerdo grueso a la plancha con salsa oscura, ajo y col.
+- 公式サイト: https://www.kankomie.or.jp/report/716
 
 ### 彦根 夢京橋キャッスルロード / Yume-Kyōbashi Castle Road, Hikone / Yume-Kyōbashi Castle Road, Hikone
 - 県: 滋賀
