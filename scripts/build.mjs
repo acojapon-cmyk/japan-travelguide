@@ -242,11 +242,11 @@ const readAreaItems = dir => {
   return areas;
 };
 const foodAreas = readAreaItems('food');
-// content/food/national/: 各地に店がある有名店。名物料理ページの最初に「全国」としてまとめる（県は書かない。公式サイト:・店舗一覧: が使える）
+// content/food/national/: 各地に店がある有名店。名物料理ページの最初に「全国」としてまとめる（県は書かない）。1件もなければ「全国」は出ない
 const FOOD_NATIONAL = { key: 'national', map: 'all', ja: '全国', en: 'Multiple regions', es: 'Varias regiones', color: '#8a1c1c', prefs: [], prefectures: [], items: readItems('content/food/national').map(f => ({ ...f, prefs: [], prefNo: 99 })) };
-for (const f of FOOD_NATIONAL.items) for (const k of ['公式サイト', '店舗一覧']) for (const u of metaUrls(f.meta[k]))
-  if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(f.file)}: ${k}のURL「${u}」は http:// か https:// で始めてください。`);
 const foodAll = FOOD_NATIONAL.items.length ? [FOOD_NATIONAL, ...foodAreas] : foodAreas;
+for (const f of foodAll.flatMap(a => a.items)) for (const k of ['公式サイト', '店舗一覧']) for (const u of metaUrls(f.meta[k]))
+  if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${rel(f.file)}: ${k}のURL「${u}」は http:// か https:// で始めてください。`);
 const sakeAreas = readAreaItems('sake');
 const SAKE_TITLE = { ja: '全国の銘酒', en: 'Renowned Sake & Drinks of Japan', es: 'Sake y bebidas célebres de Japón' };
 
@@ -1660,6 +1660,11 @@ ${foldButtons()}
 ${REGION_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
   for (const a of areas) a.items.forEach((f, i) => {
     const prev = a.items[i - 1], next = a.items[i + 1];
+    // 「旧URL: food/national/xxx」: 引っこし前の住所に来た人を、今のページへ送る
+    for (const old of metaUrls(f.meta['旧URL'])) {
+      const o = old.replace(/^\/+|\/+$/g, ''), to = `${'../'.repeat(o.split('/').length)}${dir}/${a.key}/${f.slug}/`;
+      write(`${o}/index.html`, `<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>${esc(f.name.ja)}</title><meta http-equiv="refresh" content="0; url=${to}"></head><body><p><a href="${to}">${esc(f.name.ja)} / ${esc(f.name.en)} →</a></p></body></html>`);
+    }
     write(`${dir}/${a.key}/${f.slug}/index.html`, layout({ depth: 3, title: `${f.name.ja} | ${f.name.en} | ${f.name.es}`, desc: plain(f.topics.origin?.en || '').slice(0, 150), body: `<nav class="crumbs"><a href="../../../">${home}</a> › <a href="../../">${esc(title.ja)}</a> › ${esc(a.ja)}</nav>
 <div class="head"><img class="minimap" src="../../../assets/maps/food-${a.map || a.key}.svg" alt="" width="120" height="120"><h1>${t3(f.name)}</h1><p class="region">${t3(a)}</p></div>
 ${officialLinks(f)}

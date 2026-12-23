@@ -1,8 +1,10 @@
 ---
-name_ja: とんかつ 檍（あおき）
-name_en: Tonkatsu Aoki
-name_es: Tonkatsu Aoki
-order: 1
+name_ja: とんかつ 檍（あおき／蒲田・横浜）
+name_en: Tonkatsu Aoki (Kamata, Yokohama)
+name_es: Tonkatsu Aoki (Kamata, Yokohama)
+prefecture: 東京, 神奈川
+order: 20
+旧URL: food/national/tonkatsu-aoki
 公式サイト: https://tonkatsu-aoki.com/
 店舗一覧: https://tonkatsu-aoki.com/shop/
 ---
@@ -11,22 +13,25 @@ order: 1
 
 2010年に東京・蒲田で開業した、とんかつの人気店。千葉県の銘柄豚「林SPF」を、中温の油でじっくり揚げて余熱で火を通し、肉の甘みとやわらかさを引き出す。店によって使う豚肉は違う。
 
-- **店のある所**（2026年12月調べ）：東京（蒲田本店、大門、銀座、日本橋、浅草橋、赤坂、羽田など）、神奈川（横浜馬車道、日ノ出町）、北海道（札幌、千歳、小樽など）。ほかの地域の店は確認できていない。
-- **本店への行き方**：JR・東急の蒲田駅から歩いて約4分。
+- **東京**：蒲田本店はJR・東急の蒲田駅から歩いて約4分。京急蒲田、大門、銀座、日本橋、浅草橋、赤坂、羽田などにも店がある。
+- **横浜**：馬車道と日ノ出町に店がある。
+- 北海道（札幌、千歳、小樽など）にも店がある（2026年12月調べ）。
 
 ## Origin & background
 
 A popular tonkatsu (breaded pork cutlet) restaurant that opened in Kamata, Tokyo, in 2010. It fries Hayashi SPF pork, a brand from Chiba, slowly at medium heat and lets residual heat finish it, to bring out the meat's sweetness and tenderness. The pork varies by branch.
 
-- **Where to find it** (as of December 2026): Tokyo (Kamata main shop, Daimon, Ginza, Nihonbashi, Asakusabashi, Akasaka, Haneda and more), Kanagawa (Yokohama Bashamichi, Hinodechō) and Hokkaido (Sapporo, Chitose, Otaru and more). We found no branches in other regions.
-- **Getting to the main shop**: about 4 minutes on foot from Kamata Station (JR and Tōkyū lines).
+- **Tokyo**: the Kamata main shop is about 4 minutes on foot from Kamata Station (JR and Tōkyū lines). Other branches include Keikyū Kamata, Daimon, Ginza, Nihonbashi, Asakusabashi, Akasaka and Haneda.
+- **Yokohama**: branches in Bashamichi and Hinodechō.
+- There are also branches in Hokkaido, including Sapporo, Chitose and Otaru (as of December 2026).
 
 ## Origen y contexto
 
 Popular restaurante de tonkatsu (chuleta de cerdo empanada) abierto en 2010 en Kamata, Tokio. Fríe despacio, a temperatura media, cerdo Hayashi SPF, una marca de Chiba, y deja que el calor residual termine la cocción para resaltar su dulzor y ternura. La carne varía según el local.
 
-- **Dónde encontrarlo** (diciembre de 2026): Tokio (local principal de Kamata, Daimon, Ginza, Nihonbashi, Asakusabashi, Akasaka, Haneda y otros), Kanagawa (Yokohama Bashamichi, Hinodechō) y Hokkaido (Sapporo, Chitose, Otaru y otros). No hemos encontrado locales en otras regiones.
-- **Cómo llegar al local principal**: a unos 4 minutos a pie de la estación Kamata (líneas JR y Tōkyū).
+- **Tokio**: el local principal de Kamata está a unos 4 minutos a pie de la estación Kamata (líneas JR y Tōkyū). También hay locales en Keikyū Kamata, Daimon, Ginza, Nihonbashi, Asakusabashi, Akasaka y Haneda, entre otros.
+- **Yokohama**: locales en Bashamichi e Hinodechō.
+- También hay locales en Hokkaido, como en Sapporo, Chitose y Otaru (diciembre de 2026).
 
 ## 外国人向けの説明・注意点
 
