@@ -619,6 +619,23 @@ const PLACE_THEMES = [
       { k: 'local', ja: 'みやげ・特産品', en: 'Souvenirs & local goods', es: 'Recuerdos y productos locales', color: '#8d6e00' },
     ],
   },
+  {
+    dir: 'dining', idp: 'dine', emoji: '🏮', what: { ja: '飲食街', en: 'Food district', es: 'Zona gastronómica' },
+    title: { ja: '全国の飲食街', en: 'Food Streets & Dining Districts of Japan', es: 'Calles y barrios gastronómicos de Japón' },
+    more: [{ href: 'food/', emoji: '🍜', ja: '地域の名物料理', en: 'Regional Specialty Foods', es: 'Gastronomía regional' }, { href: 'restaurants/kyoto/', emoji: '🍽', ja: '京都のおすすめレストラン', en: 'Where to eat in Kyoto', es: 'Dónde comer en Kioto' }],
+    words: '飲食店街 グルメ街 居酒屋 飲み屋街 横丁 屋台 市場 food street izakaya alley market restaurantes bares mercado',
+    icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff3e6"/><path d="M4 12 Q32 20 60 12" fill="none" stroke="#5d4037" stroke-width="2.5"/><path d="M20 16v5M44 16v5" stroke="#5d4037" stroke-width="2.5"/><rect x="14" y="20" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="20" width="12" height="3.5" rx="1" fill="#333"/><ellipse cx="20" cy="33" rx="11" ry="11" fill="#d23c2f"/><ellipse cx="44" cy="33" rx="11" ry="11" fill="#d23c2f"/><path d="M10 29h20M9 33h22M10 37h20M34 29h20M33 33h22M34 37h20" stroke="#a02a20" stroke-width="1.2"/><rect x="14" y="43" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="43" width="12" height="3.5" rx="1" fill="#333"/><path d="M22 51h20q-1 8-7 9h-6q-6-1-7-9z" fill="#7a3b12"/></svg>',
+    tags: [
+      { k: 'yokocho', ja: '横丁・路地', en: 'Yokochō alleys', es: 'Callejones yokochō', color: '#a23b2a' },
+      { k: 'yatai', ja: '屋台・屋台村', en: 'Food stalls', es: 'Puestos (yatai)', color: '#c25e00' },
+      { k: 'downtown', ja: '繁華街', en: 'Dining & nightlife districts', es: 'Barrios de restaurantes y ocio', color: '#6a4c93' },
+      { k: 'fish', ja: '市場・海鮮', en: 'Markets & seafood', es: 'Mercados y marisco', color: '#1565c0' },
+      { k: 'world', ja: '中華街・各国料理', en: 'Chinatowns & world food', es: 'Barrios chinos y cocinas del mundo', color: '#8d6e00' },
+      { k: 'specialty', ja: 'ご当地グルメ', en: 'Local specialties', es: 'Especialidades locales', color: '#2e7d32' },
+      { k: 'stroll', ja: '食べ歩き・参道', en: 'Snack streets', es: 'Calles para picar', color: '#00695c' },
+      { k: 'night', ja: '夜・お酒中心', en: 'Evening & drinks', es: 'Noche y copas', color: '#37474f' },
+    ],
+  },
 ];
 function readPlaces(th) {
   const file = path.join(ROOT, `content/${th.dir}/${th.dir}.md`);
@@ -1597,6 +1614,7 @@ const areaThemePage = ({ dir, areas, defTitle, icon }) => {
 <h1>${t3(title)}</h1>
 ${foodNav.replace(/<\/div>$/, `${prefJump(prefAreas)}</div>`)}
 ${intro ? `<section class="topic">${langBlocks(intro.body, { closed: true })}</section>` : ''}
+${dir === 'food' ? placeThemes.filter(th => th.dir === 'dining').map(th => `<p class="animelinks"><a class="btn" href="../${th.dir}/">${th.emoji} ${t3(th.title)} →</a></p>`).join('') : ''}
 ${foldButtons()}
 <div class="rlist">${list}</div>
 ${REGION_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
@@ -2141,7 +2159,7 @@ ${group('w', { ja: '客層の目安で絞り込む', en: 'Filter by who it suits
     const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '規模', en: 'Size', es: 'Tamaño' }, c.size) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access) + row({ ja: 'お知らせ', en: 'Notice', es: 'Aviso' }, c.note);
     return `<article class="ev rel" id="${c.id}" data-k="${[c.area, ...c.tags, ...c.who].join(' ')}"><h3>${t3(c.name)}</h3>${c.tags.length ? `<p class="tags">${th.tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}<div class="evd">${para(c.desc)}</div>${c.who.length ? `<div class="whobox"><p class="whoh">${t3({ ja: '客層の目安', en: 'Who it suits', es: 'Público' })}</p><p class="tags">${AUDIENCE_TAGS.filter(t => c.who.includes(t.k)).map(who).join('')}</p>${c.hint ? para(c.hint) : ''}</div>` : ''}<dl class="rdl">${dl}</dl>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</article>`;
   };
-  const others = placeThemes.filter(o => o !== th).map(o => `<a class="btn" href="../${o.dir}/">${o.emoji} ${t3(o.title)} →</a>`).join(' ');
+  const others = placeThemes.filter(o => o !== th).map(o => `<a class="btn" href="../${o.dir}/">${o.emoji} ${t3(o.title)} →</a>`).concat((th.more || []).map(m => `<a class="btn" href="../${m.href}">${m.emoji} ${t3(m)} →</a>`)).join(' ');
   write(`${th.dir}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
 <div class="head"><img class="minimap" src="../assets/maps/${th.dir}.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
 ${nav}
