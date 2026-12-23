@@ -1286,6 +1286,19 @@
 - Español: El mayor barrio nocturno de Miyazaki, en torno a la calle Nishi-Tachibana. Pollo a la brasa, chicken nanban, ternera de Miyazaki y shōchū; los vecinos suelen acabar con udon kama-age.
 - 公式サイト: https://www.miyazaki-city.tourism.or.jp/en/see-and-do/10046
 
+### 天文館エリア / Tenmonkan Area, Kagoshima / Zona de Tenmonkan, Kagoshima
+- 県: 鹿児島
+- 場所: 鹿児島市 / Kagoshima
+- 種類: 繁華街, 夜・お酒中心, ご当地グルメ
+- 客層: 海外からの旅行者
+- 客層の手がかり: 鹿児島市の公式観光サイトが英語・中国語・韓国語でも紹介し、センテラス天文館の1階には、外国人向けの認定を受けた観光案内所があります / Kagoshima City's official tourism site covers it in English, Chinese and Korean, and Centerrace Tenmonkan (1F) has a tourist office certified for foreign visitors / La web oficial de turismo de la ciudad lo presenta en inglés, chino y coreano, y en Centerrace Tenmonkan (planta baja) hay una oficina de turismo certificada para visitantes extranjeros
+- アクセス: 市電「天文館通」からすぐ。JR鹿児島中央駅から市電で約10分 / Right by the Tenmonkan-dōri tram stop, about 10 min by tram from JR Kagoshima-Chūō Station / Junto a la parada de tranvía Tenmonkan-dōri, a unos 10 min de la estación JR Kagoshima-Chūō
+- 日本語: 南九州で最大の繁華街。黒豚のとんかつやしゃぶしゃぶ、鹿児島ラーメン、かき氷の「白熊」が名物です。電車通りの南側は飲食店が多く、千日町や山之口町には居酒屋やバーが集まります。屋根つきの通りは、雨や桜島の灰の日も歩けます。
+- English: Southern Kyushu's largest downtown, known for black pork cutlets and shabu-shabu, Kagoshima ramen and shirokuma shaved ice. Restaurants cluster south of the tram street, with izakaya and bars in Sennichi-chō and Yamanokuchi-chō. The arcades keep off rain and Sakurajima's ash.
+- Español: El mayor centro urbano del sur de Kyushu, famoso por el cerdo negro en tonkatsu o shabu-shabu, el ramen de Kagoshima y el hielo raspado shirokuma. Al sur de la calle del tranvía abundan los restaurantes, con izakaya y bares en Sennichi-chō y Yamanokuchi-chō. Las galerías protegen de la lluvia y de la ceniza del Sakurajima.
+- 公式サイト: https://www.kagoshima-yokanavi.jp/spot/10027
+- リンク: kagoshima/tenmonkan
+
 ### かごっまふるさと屋台村 / Kagomma Furusato Yatai Village / Kagomma Furusato Yatai Village
 - 県: 鹿児島
 - 場所: 鹿児島市 / Kagoshima
