@@ -1296,7 +1296,7 @@
 - 日本語: 南九州で最大の繁華街。黒豚のとんかつやしゃぶしゃぶ、鹿児島ラーメン、かき氷の「白熊」が名物です。電車通りの南側は飲食店が多く、千日町や山之口町には居酒屋やバーが集まります。屋根つきの通りは、雨や桜島の灰の日も歩けます。
 - English: Southern Kyushu's largest downtown, known for black pork cutlets and shabu-shabu, Kagoshima ramen and shirokuma shaved ice. Restaurants cluster south of the tram street, with izakaya and bars in Sennichi-chō and Yamanokuchi-chō. The arcades keep off rain and Sakurajima's ash.
 - Español: El mayor centro urbano del sur de Kyushu, famoso por el cerdo negro en tonkatsu o shabu-shabu, el ramen de Kagoshima y el hielo raspado shirokuma. Al sur de la calle del tranvía abundan los restaurantes, con izakaya y bares en Sennichi-chō y Yamanokuchi-chō. Las galerías protegen de la lluvia y de la ceniza del Sakurajima.
-- 公式サイト: https://www.kagoshima-yokanavi.jp/en/spot/10027
+- 公式サイト: https://www.kagoshima-yokanavi.jp/spot/10027
 - リンク: kagoshima/tenmonkan
 
 ### かごっまふるさと屋台村 / Kagomma Furusato Yatai Village / Kagomma Furusato Yatai Village
