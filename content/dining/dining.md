@@ -19,16 +19,31 @@
 ・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
 -->
 
-### すすきの（ラーメン横丁など） / Susukino and Ramen Alley / Susukino y el Callejón del Ramen
+### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: 横丁・路地, ご当地グルメ
+- 規模: 約42mの路地に17店 / 17 shops along a 42 m alley / 17 locales en un callejón de 42 m
+- 客層: 海外からの旅行者
+- 客層の手がかり: 札幌の公式観光サイトに、海外からの観光客に人気で、味噌バターコーンなどが好まれるとあります / Sapporo's official tourism site says it is popular with overseas visitors, who favor bowls such as miso butter corn / La web oficial de turismo de Sapporo dice que gusta a los visitantes extranjeros, que prefieren sabores como miso con mantequilla y maíz
+- アクセス: 地下鉄すすきの駅から歩いて約3分 / About 3 min on foot from Susukino subway station / A unos 3 min a pie de la estación de metro Susukino
+- お知らせ: 営業時間と休みは店ごとに違います。近くの「新ラーメン横丁」は別の横丁です / Hours and closing days vary by shop. The nearby Shin (New) Ramen Yokochō is a separate alley / Horarios y días de cierre según el local. El cercano Shin (Nuevo) Ramen Yokochō es otro callejón
+- 日本語: すすきののビルの谷間に、札幌みそラーメンの店が並ぶ細い路地。1951年に8軒で始まったラーメン店街が前身で、1971年に今の場所で再開しました。昼は観光客、深夜は飲んだあとの地元の人でにぎわいます。
+- English: A narrow alley of Sapporo miso ramen shops tucked between buildings in Susukino. It grew out of a row of eight shops that began in 1951 and reopened at its present site in 1971. Sightseers come by day, and locals after a night of drinking.
+- Español: Callejón estrecho entre edificios de Susukino, lleno de locales de ramen de miso al estilo de Sapporo. Nació de ocho locales abiertos en 1951 y reabrió en su sitio actual en 1971. De día acuden turistas y, de madrugada, vecinos tras salir de copas.
+- 公式サイト: https://www.ganso-yokocho.com/
+- リンク: hokkaido/sapporo
+
+### すすきの / Susukino / Susukino
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: 繁華街, 夜・お酒中心, ご当地グルメ
 - 規模: 約3,500軒（街全体） / About 3,500 businesses in the whole district / Unos 3.500 locales en todo el barrio
-- アクセス: 地下鉄すすきの駅からすぐ。ラーメン横丁は駅から歩いて約3分 / Right by Susukino subway station; Ramen Alley is about 3 min on foot / Junto a la estación de metro Susukino; el Callejón del Ramen está a unos 3 min a pie
-- 日本語: 東京より北で最大といわれる夜の街。ジンギスカン、海鮮、夜パフェの店が集まり、細い路地の「元祖さっぽろラーメン横丁」には17店ほどのラーメン店が並びます。
-- English: Said to be the largest nightlife district north of Tokyo, with grilled lamb, seafood and late-night parfait shops. About 17 ramen shops line the narrow Ganso Sapporo Ramen Yokochō alley.
-- Español: Considerado el mayor barrio nocturno al norte de Tokio, con cordero a la parrilla, marisco y parfaits de madrugada. Unas 17 tiendas de ramen llenan el estrecho callejón Ganso Sapporo Ramen Yokochō.
-- 公式サイト: https://www.ganso-yokocho.com/
+- アクセス: 地下鉄すすきの駅からすぐ / Right by Susukino subway station / Junto a la estación de metro Susukino
+- 日本語: 東京より北で最大といわれる夜の街。ジンギスカン、海鮮、夜パフェ、ラーメンの店が集まります。
+- English: Said to be the largest nightlife district north of Tokyo, with grilled lamb, seafood, ramen and late-night parfait shops.
+- Español: Considerado el mayor barrio nocturno al norte de Tokio, con cordero a la parrilla, marisco, ramen y parfaits de madrugada.
+- 公式サイト: https://www.visit-hokkaido.jp/spot/detail_10009.html
 - リンク: hokkaido/sapporo
 
 ### 札幌 二条市場 / Nijō Market, Sapporo / Mercado Nijō de Sapporo
