@@ -2274,8 +2274,9 @@ if (courses.length) {
       return `<li class="stop${st.spot ? '' : ' plain'}">${st.time ? `<span class="tm">${esc(st.time)}</span>` : '<span class="tm">・</span>'}<div><div class="nm">${nm}</div>${st.note ? `<div class="note">${one(st.note)}</div>` : ''}</div></li>`;
     }).join('')}</ol>` : '';
     const nav = c.sections.map((s, i) => `<a href="#c${i + 1}" style="--c:${SCOL[i % SCOL.length]}">${esc(s.name.ja)}</a>`).join('');
+    // 説明文だけのまとまり（まず知っておきたいこと など）は、言語ごとに折りたたむ
     const secs = c.sections.map((s, i) => `<section class="era month course" id="c${i + 1}" style="--c:${SCOL[i % SCOL.length]}"><div class="erahead"><h2>${t3(s.name)}</h2></div>
-<div class="evd">${para(s.desc)}</div>${steps(s.steps, s.name.ja)}
+${s.steps.length || s.days.length ? `<div class="evd">${para(s.desc)}</div>${steps(s.steps, s.name.ja)}` : `<div class="coursenote">${langBlocks(Object.fromEntries(LANGS.map(l => [l, (s.desc[l] || []).join('\n\n')])), { closed: true })}</div>`}
 ${s.days.map((d, j) => `<article class="ev day" id="c${i + 1}-${j + 1}"><h3>${t3(d.name)}</h3>${d.desc.ja.length ? `<div class="evd">${para(d.desc)}</div>` : ''}${steps(d.steps, d.name.ja)}</article>`).join('')}</section>`).join('');
     write(`courses/${c.key}/index.html`, layout({ depth: 2, title: `${c.title.ja} | ${c.title.en} | ${c.title.es}`, desc: c.title.en, body: `<nav class="crumbs"><a href="../../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a> › <a href="../../regions/${r.key}/">${esc(r.name.ja)}</a></nav>
 <h1>${t3(c.title)}</h1>
