@@ -15,11 +15,120 @@
   - Español: 説明
   - 公式サイト: URL（省略可。複数はカンマ区切り）
   - リンク: 観光スポット（例 tokyo/ginza。そのスポットのページにもこのページへのボタンが付きます。省略可）
+・全国に店があるチェーンは「- 県: 全国」と書きます。ページの最初の「全国（チェーン）」にまとまります。「- 場所:」に店の数や地域、「- 店舗一覧:」に店を探せる公式ページのURLを書いてください。
 ・同じ県の中は、書いた順に並びます。閉店したら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
 ・ラーメン横丁やラーメン施設など、店が集まる場所は食べ歩きのページ（content/dining/）へ。
 ・「食べログ ラーメン百名店」は毎年12月ごろに発表されます。新しい年の版が出たら見直してください。
 -->
+
+### 一蘭 / Ichiran
+- 県: 全国
+- 場所: 北海道から沖縄まで約85店 / About 85 shops, Hokkaido to Okinawa / Unos 85 locales, de Hokkaido a Okinawa
+- 種類: とんこつ
+- 目印: 朝9時までに開店, 夜10時以降も営業
+- 選んだ理由: LINEリサーチの「一番好きなラーメンチェーン」（2025年7月）で全国2位、ねとらぼの読者投票（2026年5月、中華・ラーメンチェーン）で4位 / No. 2 nationwide in LINE Research's favorite ramen chain survey (July 2025); No. 4 in a May 2026 Netorabo reader poll of Chinese-food and ramen chains / N.º 2 nacional en la encuesta de LINE Research sobre la cadena de ramen favorita (julio de 2025); N.º 4 en una encuesta de lectores de Netorabo (mayo de 2026) sobre cadenas de ramen y comida china
+- アクセス: 各地に店があります。近くの店は「店舗一覧」から探せます / Branches in many areas; use "Find a branch" below / Hay locales en muchas zonas; use "Buscar un local" más abajo
+- 営業時間: 店によって違います。約半分の店は24時間営業 / Varies by branch; about half are open 24 hours / Varía según el local; cerca de la mitad abre 24 horas
+- 日本語: 福岡生まれの、とんこつラーメンの専門店。となりと仕切られた「味集中カウンター」で、一人でも気がねなく食べられます。味の濃さや麺のかたさは注文用紙に丸をつけて選び、英語・中国語・韓国語の用紙もあります。
+- English: A tonkotsu specialist born in Fukuoka. Its partitioned solo booths make eating alone easy. You mark richness, noodle firmness and more on an order sheet, available in English, Chinese and Korean.
+- Español: Especialista en tonkotsu nacido en Fukuoka. Sus asientos individuales con separadores son ideales para comer solo. La intensidad del caldo y la firmeza de los fideos se marcan en una hoja de pedido, disponible en inglés, chino y coreano.
+- 公式サイト: https://ichiran.com/
+- 店舗一覧: https://ichiran.com/shop/
+
+### 一風堂 / Ippudo
+- 県: 全国
+- 場所: 北海道から沖縄まで約155店 / About 155 shops, Hokkaido to Okinawa / Unos 155 locales, de Hokkaido a Okinawa
+- 種類: とんこつ
+- 選んだ理由: ねとらぼの読者投票（2026年5月、中華・ラーメンチェーン）で6位 / No. 6 in a May 2026 Netorabo reader poll of Chinese-food and ramen chains / N.º 6 en una encuesta de lectores de Netorabo (mayo de 2026) sobre cadenas de ramen y comida china
+- アクセス: 各地に店があります。近くの店は「店舗一覧」から探せます / Branches in many areas; use "Find a branch" below / Hay locales en muchas zonas; use "Buscar un local" más abajo
+- 営業時間: 店によって違います / Varies by branch / Varía según el local
+- 日本語: 1985年に福岡市の大名で創業した、博多とんこつラーメンの店。くさみの少ないまろやかなスープと細い麺で、海外にも多くの店があります。
+- English: Hakata tonkotsu ramen, founded in the Daimyō district of Fukuoka in 1985. It serves a mild, creamy pork broth with thin noodles and has many shops overseas.
+- Español: Ramen tonkotsu de Hakata, fundado en 1985 en el barrio Daimyō de Fukuoka. Caldo de cerdo suave y cremoso con fideos finos; tiene muchos locales en el extranjero.
+- 公式サイト: https://www.ippudo.com/
+- 店舗一覧: https://stores.ippudo.com/
+
+### 天下一品 / Tenkaippin
+- 県: 全国
+- 場所: 東北から沖縄まで約190店 / About 190 shops, Tōhoku to Okinawa / Unos 190 locales, de Tōhoku a Okinawa
+- 種類: 鶏
+- 選んだ理由: LINEリサーチの「一番好きなラーメンチェーン」（2025年7月）で全国3位、ねとらぼの読者投票（2026年5月、中華・ラーメンチェーン）で2位 / No. 3 nationwide in LINE Research's favorite ramen chain survey (July 2025); No. 2 in a May 2026 Netorabo reader poll of Chinese-food and ramen chains / N.º 3 nacional en la encuesta de LINE Research sobre la cadena de ramen favorita (julio de 2025); N.º 2 en una encuesta de lectores de Netorabo (mayo de 2026) sobre cadenas de ramen y comida china
+- アクセス: 各地に店があります。近くの店は「店舗一覧」から探せます / Branches in many areas; use "Find a branch" below / Hay locales en muchas zonas; use "Buscar un local" más abajo
+- 営業時間: 店によって違います / Varies by branch / Varía según el local
+- 日本語: 1971年に京都の屋台から始まった店。鶏がらと野菜を煮込んだ、とろりと濃い「こってり」スープが看板で、軽めの「あっさり」も選べます。総本店は京都の北白川にあります。
+- English: Started as a Kyoto street stall in 1971. Famous for "kotteri," a thick soup of chicken bones and vegetables; a lighter "assari" is also available. The main shop is in Kitashirakawa, Kyoto.
+- Español: Empezó como puesto callejero en Kioto en 1971. Es famoso por el "kotteri", una sopa espesa de huesos de pollo y verduras; también hay una versión ligera, "assari". El local principal está en Kitashirakawa, Kioto.
+- 公式サイト: https://www.tenkaippin.co.jp/
+- 店舗一覧: https://www.tenkaippin.co.jp/shop/
+
+### 丸源ラーメン / Marugen Ramen
+- 県: 全国
+- 場所: 北海道から沖縄まで約250店 / About 250 shops, Hokkaido to Okinawa / Unos 250 locales, de Hokkaido a Okinawa
+- 種類: しょうゆ
+- 目印: 夜10時以降も営業
+- 選んだ理由: LINEリサーチの「一番好きなラーメンチェーン」（2025年7月）で全国1位 / No. 1 nationwide in LINE Research's favorite ramen chain survey (July 2025) / N.º 1 nacional en la encuesta de LINE Research sobre la cadena de ramen favorita (julio de 2025)
+- アクセス: 各地に店があります。近くの店は「店舗一覧」から探せます / Branches in many areas; use "Find a branch" below / Hay locales en muchas zonas; use "Buscar un local" más abajo
+- 営業時間: 多くの店は10:30ごろ〜24:00か翌1:00。店によって違います / Mostly from about 10:30 to midnight or 1:00; varies by branch / En general, de 10:30 a 24:00 o 1:00; varía según el local
+- 日本語: 看板は、熟成しょうゆのスープに薄切りの豚肉をのせた「肉そば」。車で行きやすい道路沿いの店が多く、家族連れでも入りやすいチェーンです。
+- English: Its signature is "niku soba," thin-sliced pork on an aged soy-sauce soup. Many branches are on main roads, handy if you are driving, and families will feel at home.
+- Español: Su plato estrella es el "niku soba": cerdo en lonchas finas sobre sopa de soja madurada. Muchos locales están junto a carreteras, prácticos si viaja en coche y cómodos para familias.
+- 公式サイト: https://www.syodai-marugen.jp/
+- 店舗一覧: https://www.syodai-marugen.jp/shop/
+
+### 来来亭 / Rairaitei
+- 県: 全国
+- 場所: 関東から九州まで200店以上 / Over 200 shops, Kantō to Kyūshū / Más de 200 locales, de Kantō a Kyūshū
+- 種類: しょうゆ, 鶏
+- 目印: 夜10時以降も営業
+- 選んだ理由: LINEリサーチの「一番好きなラーメンチェーン」（2025年7月）で中国地方の1位、ねとらぼの読者投票（2026年5月、中華・ラーメンチェーン）で14位 / No. 1 in the Chūgoku region in LINE Research's favorite ramen chain survey (July 2025); No. 14 in a May 2026 Netorabo reader poll of Chinese-food and ramen chains / N.º 1 en la región de Chūgoku en la encuesta de LINE Research sobre la cadena de ramen favorita (julio de 2025); N.º 14 en una encuesta de lectores de Netorabo (mayo de 2026) sobre cadenas de ramen y comida china
+- アクセス: 各地に店があります。近くの店は「店舗一覧」から探せます / Branches in many areas; use "Find a branch" below / Hay locales en muchas zonas; use "Buscar un local" más abajo
+- 営業時間: 多くの店は11:00ごろ〜23:00か24:00。店によって違います / Mostly from about 11:00 to 23:00 or midnight; varies by branch / En general, de 11:00 a 23:00 o 24:00; varía según el local
+- 日本語: 1997年に滋賀県野洲市で1号店を開店。鶏がらのしょうゆスープに豚の背脂を浮かべた、京都風のラーメンです。西日本に店が多くあります。
+- English: The first shop opened in Yasu, Shiga, in 1997. Kyoto-style ramen: a chicken and soy-sauce soup dotted with pork back fat. Most branches are in western Japan.
+- Español: El primer local abrió en Yasu (Shiga) en 1997. Ramen al estilo de Kioto: sopa de pollo y soja con grasa de cerdo por encima. La mayoría de los locales está en el oeste de Japón.
+- 公式サイト: https://www.rairaitei.co.jp/
+- 店舗一覧: https://www.rairaitei.co.jp/store/
+
+### ラーメン山岡家 / Ramen Yamaokaya
+- 県: 全国
+- 場所: 34都道府県に約200店 / About 200 shops in 34 prefectures / Unos 200 locales en 34 prefecturas
+- 種類: とんこつ, しょうゆ, みそ, 塩
+- 目印: 朝9時までに開店, 夜10時以降も営業
+- 選んだ理由: LINEリサーチの「一番好きなラーメンチェーン」（2025年7月）で北海道の1位、ねとらぼの読者投票（2026年5月、中華・ラーメンチェーン）で13位 / No. 1 in Hokkaido in LINE Research's favorite ramen chain survey (July 2025); No. 13 in a May 2026 Netorabo reader poll of Chinese-food and ramen chains / N.º 1 en Hokkaido en la encuesta de LINE Research sobre la cadena de ramen favorita (julio de 2025); N.º 13 en una encuesta de lectores de Netorabo (mayo de 2026) sobre cadenas de ramen y comida china
+- アクセス: 各地に店があります。近くの店は「店舗一覧」から探せます / Branches in many areas; use "Find a branch" below / Hay locales en muchas zonas; use "Buscar un local" más abajo
+- 営業時間: ほとんどの店が24時間営業（一部の店をのぞく） / Most branches are open 24 hours / La mayoría abre 24 horas
+- 日本語: 1988年に茨城県牛久市で開店。3日間煮込む濃いとんこつスープに、しょうゆ・みそ・塩などの味があります。北海道と関東の道路沿いに多く、夜中や早朝の食事にも便利です。
+- English: Opened in Ushiku, Ibaraki, in 1988. The rich pork-bone broth, simmered for three days, comes in soy, miso, salt and more. Mostly on main roads in Hokkaido and Kantō, and handy late at night or early in the morning.
+- Español: Abrió en Ushiku (Ibaraki) en 1988. Su intenso caldo de hueso de cerdo, cocido tres días, se sirve con soja, miso, sal y otros sabores. Abunda junto a las carreteras de Hokkaido y Kantō; práctico de madrugada.
+- 公式サイト: https://www.yamaokaya.com/
+- 店舗一覧: https://www.yamaokaya.com/shops/
+
+### 幸楽苑 / Kōrakuen
+- 県: 全国
+- 場所: 東北・関東・甲信越・静岡に約360店 / About 360 shops in Tōhoku, Kantō, Kōshin'etsu and Shizuoka / Unos 360 locales en Tōhoku, Kantō, Kōshin'etsu y Shizuoka
+- 種類: しょうゆ
+- 選んだ理由: LINEリサーチの「一番好きなラーメンチェーン」（2025年7月）で東北と関東の1位、ねとらぼの読者投票（2026年5月、中華・ラーメンチェーン）で5位 / No. 1 in Tōhoku and Kantō in LINE Research's favorite ramen chain survey (July 2025); No. 5 in a May 2026 Netorabo reader poll of Chinese-food and ramen chains / N.º 1 en Tōhoku y Kantō en la encuesta de LINE Research sobre la cadena de ramen favorita (julio de 2025); N.º 5 en una encuesta de lectores de Netorabo (mayo de 2026) sobre cadenas de ramen y comida china
+- アクセス: 各地に店があります。近くの店は「店舗一覧」から探せます / Branches in many areas; use "Find a branch" below / Hay locales en muchas zonas; use "Buscar un local" más abajo
+- 営業時間: 店によって違います / Varies by branch / Varía según el local
+- 日本語: 福島県に特に店が多い、東日本のチェーン。あっさりしたしょうゆ味の中華そばと餃子を、手ごろな値段で食べられます。西日本には店がありません。
+- English: An eastern Japan chain with the most shops in Fukushima. Light soy-sauce ramen and gyoza at friendly prices. There are no branches in western Japan.
+- Español: Cadena del este de Japón, con más locales en Fukushima. Ramen ligero de soja y gyoza a buen precio. No tiene locales en el oeste de Japón.
+- 公式サイト: https://www.kourakuen.co.jp/
+- 店舗一覧: https://stores.kourakuen.co.jp/
+
+### 町田商店 / Machida Shōten
+- 県: 全国
+- 場所: 岩手から宮崎まで約200店 / About 200 shops, Iwate to Miyazaki / Unos 200 locales, de Iwate a Miyazaki
+- 種類: とんこつ, しょうゆ
+- 選んだ理由: LINEリサーチの「一番好きなラーメンチェーン」（2025年7月）で東北の3位。横浜家系ラーメンの代表的なチェーン / No. 3 in Tōhoku in LINE Research's favorite ramen chain survey (July 2025); a leading chain for Yokohama "iekei" ramen / N.º 3 en Tōhoku en la encuesta de LINE Research sobre la cadena de ramen favorita (julio de 2025); cadena destacada del ramen "iekei" de Yokohama
+- アクセス: 各地に店があります。近くの店は「店舗一覧」から探せます / Branches in many areas; use "Find a branch" below / Hay locales en muchas zonas; use "Buscar un local" más abajo
+- 営業時間: 多くの店は11:00開店。閉店時間は店によって違います / Most branches open at 11:00; closing times vary / La mayoría abre a las 11:00; el cierre varía
+- 日本語: とんこつしょうゆのクリーミーなスープに太めの麺、のりとほうれん草をのせた「横浜家系ラーメン」のチェーン。家系ラーメンを初めて食べる人にも入りやすい店です。
+- English: A chain serving Yokohama "iekei" ramen: creamy pork and soy-sauce soup, thick noodles, nori and spinach. An easy place to try the style for the first time.
+- Español: Cadena de ramen "iekei" de Yokohama: sopa cremosa de cerdo y soja, fideos gruesos, alga nori y espinacas. Un buen sitio para probar este estilo por primera vez.
+- 公式サイト: https://shop.machidashoten.com/japan/
+- 店舗一覧: https://shop.machidashoten.com/japan/all/
 
 ### 麺屋 彩未 / Menya Saimi
 - 県: 北海道
@@ -384,6 +493,20 @@
 - Español: Su sello es el ramen de soja con aroma de boletus (porcini). Abre sin pausa de la mañana a la tarde, fácil de encajar en la visita.
 - 公式サイト: https://ameblo.jp/malbo666/
 - リンク: tokyo/roppongi
+
+### 赤坂一点張 / Akasaka Ittenbari
+- 県: 東京
+- 場所: 港区 / Minato
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 1971年創業の赤坂の老舗。赤坂のおすすめラーメン店として旅行・グルメ記事で紹介 / An Akasaka institution since 1971, featured in guides to the area's best ramen / Un clásico de Akasaka desde 1971, destacado en guías del mejor ramen de la zona
+- アクセス: 地下鉄 赤坂見附駅から歩いて約3分 / About 3 min on foot from Akasaka-mitsuke Station (subway) / A unos 3 min a pie de la estación Akasaka-mitsuke (metro)
+- 営業時間: 月〜土 11:00〜翌4:00（注文は3:40まで）。日曜・祝日休み / Mon–Sat 11:00–4:00 (last order 3:40); closed Sun and holidays / lun–sáb 11:00–4:00 (último pedido 3:40); cierra dom y festivos
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 北海道のみそと京都のみそを合わせたスープの、みそラーメンが看板。チャーハンと餃子も名物です。明け方4時まで開いているので、夜遅い食事にも向いています。
+- English: Known for miso ramen made with a blend of Hokkaido and Kyoto miso, plus fried rice and gyoza. Open until 4 a.m., so it suits a late meal.
+- Español: Conocido por su ramen de miso, mezcla de miso de Hokkaido y de Kioto, y por su arroz frito y sus gyoza. Abre hasta las 4:00, ideal para cenar tarde.
+- 公式サイト: http://akasakaittenbari.com/
 
 ### Japanese Soba Noodles 蔦 / Japanese Soba Noodles Tsuta
 - 県: 東京
