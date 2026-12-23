@@ -421,6 +421,20 @@ title_es: Los mejores lugares para ver cerezos en Japón
 - 周辺: 吉祥寺 / Kichijōji / Kichijōji | 商店街と横丁の食べ歩き / Shopping arcades and small eateries / Galerías comerciales y pequeños locales | tokyo/kichijoji
 - 周辺: 三鷹の森ジブリ美術館 / Ghibli Museum, Mitaka / Museo Ghibli de Mitaka | 公園の西側にある。チケットは予約制 / On the west side of the park; tickets by advance booking only / Al oeste del parque; solo con reserva previa
 
+### アークヒルズ / ARK Hills / ARK Hills
+- 県: 東京
+- 市町村: 港区 / Minato
+- 見頃: 3月下旬〜4月上旬
+- 本数: 約150本
+- 分類: 夜桜
+- アクセス: 地下鉄 六本木一丁目駅（3番出口）・溜池山王駅（13番出口）から徒歩約1分 / 1-min walk from Roppongi-itchōme (Exit 3) or Tameike-sannō (Exit 13) subway stations / A 1 min a pie de las estaciones de metro Roppongi-itchōme (salida 3) y Tameike-sannō (salida 13)
+- 日本語: 高層ビルとサントリーホールのある街を囲む桜並木。外周の桜坂とスペイン坂では、ソメイヨシノが坂道の上にトンネルをつくります。花の時期には夜のライトアップと「さくらまつり」があります（日程は公式サイトで確認）。
+- English: Cherry trees ring this complex of towers and Suntory Hall. Along the sloping streets Sakura-zaka and Spain-zaka they form a tunnel overhead. The trees are lit at night in season, and there is a Sakura Festival (check the official site for dates).
+- Español: Los cerezos rodean este conjunto de torres donde está el Suntory Hall. En las cuestas Sakura-zaka y Spain-zaka forman un túnel sobre la calle. En temporada se iluminan de noche y se celebra un festival (fechas en la web oficial).
+- 公式サイト: https://www.arkhills.com/
+- 周辺: 六本木 / Roppongi / Roppongi | 美術館と夜景の町 / Art museums and city night views / Museos de arte y vistas nocturnas | tokyo/roppongi
+- 周辺: 東京タワー / Tokyo Tower / Torre de Tokio | 展望台のある東京のシンボル。足もとの芝公園にも桜がある / Tokyo's landmark tower, with more blossoms in Shiba Park below / El símbolo de Tokio, con más cerezos en el parque Shiba | tokyo/tokyo-tower
+
 ### 三ツ池公園 / Mitsuike Park / Parque Mitsuike
 - 県: 神奈川
 - 市町村: 横浜市 / Yokohama
@@ -433,6 +447,49 @@ title_es: Los mejores lugares para ver cerezos en Japón
 - Español: Unas 78 variedades en torno a tres estanques florecen de febrero a abril, entre ellas la Yokohama-hizakura, de color rosa rojizo.
 - 公式サイト: http://www.kanagawa-park.or.jp/mitsuike/
 - 周辺: 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama | 日本最大級の中華街 / One of Japan's largest Chinatowns / Uno de los mayores barrios chinos de Japón | yokohama/yokohama-chinatown
+- 周辺: 三溪園 / Sankei-en Garden / Jardín Sankei-en | 三重塔のある日本庭園。桜もきれい / A Japanese garden with a pagoda and its own blossoms / Jardín japonés con pagoda y cerezos | yokohama/sankei-en-garden
+
+### 大岡川プロムナード / Ōokagawa Promenade / Paseo del río Ōoka
+- 県: 神奈川
+- 市町村: 横浜市 / Yokohama
+- 見頃: 3月下旬〜4月上旬
+- 本数: 約500本
+- 分類: 夜桜
+- アクセス: 京急・市営地下鉄 弘明寺駅から徒歩約5分。京急 黄金町駅・日ノ出町駅からも歩ける / 5-min walk from Gumyōji Station (Keikyū and city subway); also walkable from Koganechō and Hinodechō (Keikyū) / A 5 min a pie de la estación Gumyōji (Keikyū y metro municipal); también a pie desde Koganechō e Hinodechō (Keikyū)
+- 日本語: 南区の弘明寺から黄金町のあたりまで、大岡川沿いに約3.5km続く桜並木。桜は下流の中区・日ノ出町まで続き、散り始めには花びらが川面を流れます。花の時期には一部の区間（2026年は観音橋〜清水橋）でぼんぼりがともります（日程は公式サイトで確認）。
+- English: Cherry trees follow the Ōoka River for about 3.5 km through Minami Ward, from Gumyōji towards Koganechō, and carry on downstream to Hinodechō. As the blossoms fall, petals drift along the water. Lanterns light part of the walk in season (in 2026, Kannon Bridge to Shimizu Bridge; check the official site for dates).
+- Español: Los cerezos bordean el río Ōoka durante unos 3,5 km por el distrito de Minami, desde Gumyōji hacia Koganechō, y siguen río abajo hasta Hinodechō. Cuando caen, los pétalos flotan sobre el agua. En temporada, unos farolillos iluminan parte del paseo (en 2026, del puente Kannon al puente Shimizu; fechas en la web oficial).
+- 公式サイト: https://www.city.yokohama.lg.jp/minami/event-bosyu/kanko/mn_sakura_matsuri.html
+- 周辺: 弘明寺 / Gumyōji / Gumyōji | 横浜で最も古いとされる寺と、にぎやかなアーケード商店街 / Said to be Yokohama's oldest temple, with a lively covered shopping street / Considerado el templo más antiguo de Yokohama, con una animada galería comercial
+- 周辺: 桜木町・野毛 / Sakuragichō & Noge / Sakuragichō y Noge | 小さな飲み屋が集まる町。日ノ出町から歩いて行ける / A district of small bars, within walking distance of Hinodechō / Barrio de pequeños bares, a pie desde Hinodechō | yokohama/sakuragicho-noge
+
+### 三溪園 / Sankei-en Garden / Jardín Sankei-en
+- 県: 神奈川
+- 市町村: 横浜市 / Yokohama
+- 見頃: 3月下旬〜4月上旬
+- 本数: 約250本
+- 分類: 夜桜
+- アクセス: JR根岸駅からバス「本牧」下車、徒歩約10分。横浜駅・桜木町駅からはバス「三溪園入口」下車、徒歩約5分 / Bus from Negishi Station to Honmoku, then a 10-min walk; or from Yokohama or Sakuragichō Station to Sankeien-iriguchi, then a 5-min walk / Autobús desde la estación de Negishi hasta Honmoku y 10 min a pie; o desde Yokohama o Sakuragichō hasta Sankeien-iriguchi y 5 min a pie
+- 日本語: 京都や鎌倉などから移した古い建物が並ぶ日本庭園。池と三重塔を背に、ソメイヨシノやしだれ桜が咲きます。正門へ続く約500mの道も桜のトンネルに。花の時期には夜のライトアップが行われます（日程は公式サイトで確認）。
+- English: A Japanese garden with historic buildings moved from Kyoto, Kamakura and elsewhere. Somei-yoshino and weeping cherries bloom against the pond and three-story pagoda, and the 500 m road to the main gate becomes a tunnel of blossoms. The garden is lit at night in season (check the official site for dates).
+- Español: Jardín japonés con edificios históricos traídos de Kioto, Kamakura y otros lugares. Los cerezos, algunos llorones, florecen ante el estanque y la pagoda de tres pisos, y los 500 m de calle hasta la entrada principal se vuelven un túnel de flores. En temporada se ilumina de noche (fechas en la web oficial).
+- 公式サイト: https://www.sankeien.or.jp/
+- リンク: yokohama/sankei-en-garden
+- 周辺: 根岸森林公園 / Negishi Forest Park / Parque Forestal de Negishi | 芝生の丘に桜が咲く、お花見向きの広い公園 / A broad park with blossoms on grassy hills, ideal for a picnic / Amplio parque con cerezos en colinas de césped, ideal para un pícnic | yokohama/negishi-forest-park
+- 周辺: 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama | 日本最大級の中華街 / One of Japan's largest Chinatowns / Uno de los mayores barrios chinos de Japón | yokohama/yokohama-chinatown
+
+### 根岸森林公園 / Negishi Forest Park / Parque Forestal de Negishi
+- 県: 神奈川
+- 市町村: 横浜市 / Yokohama
+- 見頃: 3月下旬〜4月上旬
+- 本数: 約300本
+- アクセス: JR根岸駅・桜木町駅・横浜駅から市営バス「旭台」下車すぐ / City bus from Negishi, Sakuragichō or Yokohama Station to Asahidai / Autobús municipal desde las estaciones de Negishi, Sakuragichō o Yokohama hasta Asahidai
+- 日本語: 日本で最初の本格的な洋式競馬場の跡にできた高台の公園。なだらかな芝生の広場をソメイヨシノが囲み、シートを広げてゆっくりお花見ができます。昭和4年（1929年）築の競馬場の観覧席の建物も残っています（外から見学）。
+- English: A hilltop park on the site of Japan's first full-scale Western-style racecourse. Cherry trees surround rolling lawns with plenty of room for a picnic. The 1929 grandstand building still stands and can be seen from outside.
+- Español: Parque en lo alto de una colina, donde estuvo el primer hipódromo de estilo occidental de Japón. Los cerezos rodean amplias praderas, perfectas para un pícnic. Aún se conserva la tribuna de 1929, que se ve desde fuera.
+- 公式サイト: https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/midori-koen/koen/koen/daihyoteki/negishi/kouen010.html
+- リンク: yokohama/negishi-forest-park
+- 周辺: 山手 / Yamate / Yamate | 洋館が並ぶ丘の町。港の見える丘公園もある / A hillside district of Western-style houses, with Harbor View Park / Barrio de casas occidentales en la colina, con el parque Harbor View | yokohama/yamate
 - 周辺: 三溪園 / Sankei-en Garden / Jardín Sankei-en | 三重塔のある日本庭園。桜もきれい / A Japanese garden with a pagoda and its own blossoms / Jardín japonés con pagoda y cerezos | yokohama/sankei-en-garden
 
 ### 小田原城址公園 / Odawara Castle Park / Parque del castillo de Odawara
