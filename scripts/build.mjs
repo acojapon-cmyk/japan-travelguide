@@ -1247,8 +1247,8 @@ function mapSvg(highlight = [], { links = null, title = '', marker: useMarker = 
 
 // ---------- ページ部品 ----------
 const t3 = (o, cls = '') => LANGS.filter(l => o?.[l]).map(l => `<span class="l-${l} ${cls}" lang="${l}">${esc(o[l])}</span>`).join('');
-// 言語ごとの枠。見出し（日本語 / English / Español）を押すと開閉する。最初はすべて閉じておく（ユーザー要望 2026-12-23）
-const langBox = (l, html) => `<details class="lb lb-${l}" lang="${l}"><summary class="lt">${LANG_LABEL[l]}</summary>${html}</details>`;
+// 言語ごとの枠。見出し（日本語 / English / Español）を押すと開閉する。最初は日本語だけ開き、英語とスペイン語は閉じておく（ユーザー要望 2026-12-23）
+const langBox = (l, html) => `<details class="lb lb-${l}" lang="${l}"${l === 'ja' ? ' open' : ''}><summary class="lt">${LANG_LABEL[l]}</summary>${html}</details>`;
 function langBlocks(o) {
   return LANGS.filter(l => o?.[l]).map(l => langBox(l, md(o[l]))).join('');
 }
