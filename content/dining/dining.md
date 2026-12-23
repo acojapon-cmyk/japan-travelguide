@@ -1287,18 +1287,18 @@
 - Español: La calle que va desde cerca de la estación Yufuin hacia el lago Kinrin, con croquetas, pudines, brazos de gitano y tiendas de artesanía. Es sobre todo diurna.
 - リンク: oita/yufuin
 
-### 宮崎 ニシタチ / Nishitachi, Miyazaki / Nishitachi, Miyazaki
+### 西橘通り（ニシタチ） / Nishi-Tachibana Street (Nishitachi), Miyazaki / Calle Nishi-Tachibana (Nishitachi), Miyazaki
 - 県: 宮崎
 - 場所: 宮崎市 / Miyazaki
 - 種類: 繁華街, 夜・お酒中心
 - 規模: 1,500店以上 / Over 1,500 places / Más de 1.500 locales
 - 客層: 海外からの旅行者
-- 客層の手がかり: 市の公式観光サイトに英語のページがあります / The city's official tourism site has an English page / La web oficial de turismo de la ciudad tiene página en inglés
+- 客層の手がかり: 宮崎県の公式観光サイトが英語・中国語・韓国語でも読めます / Miyazaki Prefecture's official tourism site is also in English, Chinese and Korean / La web oficial de turismo de la prefectura está también en inglés, chino y coreano
 - アクセス: JR宮崎駅から歩いて約13分 / About 13 min on foot from JR Miyazaki Station / A unos 13 min a pie de la estación JR Miyazaki
-- 日本語: 西橘通りを中心とした、宮崎市で一番の夜の街。地鶏の炭火焼き、チキン南蛮、宮崎牛と本格焼酎を楽しみ、最後は釜揚げうどんで締めるのが地元流です。
-- English: Miyazaki's biggest night quarter, around Nishi-Tachibana Street. Charcoal-grilled chicken, chicken nanban, Miyazaki beef and shōchū; locals like to end with hot kama-age udon.
-- Español: El mayor barrio nocturno de Miyazaki, en torno a la calle Nishi-Tachibana. Pollo a la brasa, chicken nanban, ternera de Miyazaki y shōchū; los vecinos suelen acabar con udon kama-age.
-- 公式サイト: https://www.miyazaki-city.tourism.or.jp/en/see-and-do/10046
+- 日本語: 西橘通り（にしたちばなどおり）を中心に、中央通りや西銀座通りなどへ広がる、宮崎市で一番の夜の街。地元では「ニシタチ」と呼ばれます。地鶏の炭火焼き、チキン南蛮、宮崎牛と本格焼酎を楽しみ、最後は釜揚げうどんで締めるのが地元流です。
+- English: Miyazaki's biggest night quarter, nicknamed Nishitachi. It centers on Nishi-Tachibana Street and spreads to Chūō, Nishi-Ginza and other streets. Charcoal-grilled chicken, chicken nanban, Miyazaki beef and shōchū; locals like to end with hot kama-age udon.
+- Español: El mayor barrio nocturno de Miyazaki, apodado Nishitachi. Su eje es la calle Nishi-Tachibana y se extiende a Chūō, Nishi-Ginza y otras calles. Pollo a la brasa, chicken nanban, ternera de Miyazaki y shōchū; los vecinos suelen acabar con udon kama-age.
+- 公式サイト: https://www.kanko-miyazaki.jp/spot/1235
 
 ### 天文館エリア / Tenmonkan Area, Kagoshima / Zona de Tenmonkan, Kagoshima
 - 県: 鹿児島
