@@ -1019,6 +1019,16 @@
 - Español: Venta directa de pescado en uno de los principales puertos del mar del Japón: cangrejo en invierno, ostras de roca y calamar en verano. Junto a la torre Yume Minato.
 - リンク: tottori/mizuki-shigeru-road
 
+### 米子 朝日町 / Asahimachi, Yonago / Asahimachi, Yonago
+- 県: 鳥取
+- 場所: 米子市 / Yonago
+- 種類: 繁華街, 夜・お酒中心
+- アクセス: JR米子駅から車かバスで約5分 / About 5 min by car or bus from JR Yonago Station / A unos 5 min en coche o autobús de la estación JR Yonago
+- 日本語: 米子で一番の夜の街。数百メートルの範囲に、居酒屋、割烹、バー、ラーメン店などが集まります。皆生温泉からも近く、仕事帰りの人や旅行者が訪れます。
+- English: Yonago's biggest night quarter. Izakaya, traditional restaurants, bars and ramen shops gather within a few hundred meters. It is close to Kaike Onsen and draws both workers and travelers.
+- Español: El mayor barrio nocturno de Yonago. Izakaya, restaurantes tradicionales, bares y ramen se reúnen en unos cientos de metros. Está cerca de Kaike Onsen y acuden tanto trabajadores como viajeros.
+- 公式サイト: https://www.yonago-navi.jp/yonago/shitamachi/gourmet-shopping/asahimachi/
+
 ### 出雲大社 神門通り / Shinmon-dōri, Izumo Taisha / Shinmon-dōri, Izumo Taisha
 - 県: 島根
 - 場所: 出雲市 / Izumo
@@ -1028,6 +1038,19 @@
 - English: The approach to Izumo Taisha, lined with shops for dark, whole-buckwheat Izumo soba and zenzai, a sweet red-bean soup said to have originated here.
 - Español: El camino hacia Izumo Taisha, con locales de soba oscura de Izumo y de zenzai, sopa dulce de judías rojas que, según se dice, nació aquí.
 - リンク: shimane/izumo-taisha
+
+### 松江 伊勢宮 / Isemiya, Matsue / Isemiya, Matsue
+- 県: 島根
+- 場所: 松江市 / Matsue
+- 種類: 繁華街, 夜・お酒中心
+- 客層: 海外からの旅行者
+- 客層の手がかり: 島根県の公式観光サイトが英語・中国語・韓国語・フランス語などでも読めます / Shimane's official tourism site is also in English, Chinese, Korean, French and more / La web oficial de turismo de Shimane está también en inglés, chino, coreano, francés y otros idiomas
+- アクセス: JR松江駅から歩いて約5〜6分 / About 5–6 min on foot from JR Matsue Station / A unos 5–6 min a pie de la estación JR Matsue
+- 日本語: 松江駅の近くにある、松江の夜の中心街。居酒屋やバーなど多くの店が並び、山陰の魚、カニ、松江おでんなどを味わえます。
+- English: Matsue's main evening district, close to the station. Its many izakaya and bars serve San'in seafood, crab and Matsue-style oden.
+- Español: El principal barrio nocturno de Matsue, cerca de la estación. Sus muchas izakaya y bares sirven pescado del San'in, cangrejo y oden al estilo de Matsue.
+- 公式サイト: https://www.kankou-shimane.com/destination/21333
+- リンク: shimane/matsue-castle
 
 ### 日生 五味の市（カキの町） / Gomi no Ichi, Hinase / Gomi no Ichi, Hinase
 - 県: 岡山
@@ -1040,6 +1063,16 @@
 - Español: Mercado de la cooperativa pesquera, famoso por las ostras de invierno y el helado con ostras fritas. En el pueblo hay locales de kaki-oko, okonomiyaki con ostras.
 - 公式サイト: https://www.hinase.net/
 - リンク: okayama/bizen-imbe
+
+### 岡山 奉還町商店街 / Hōkanchō Shopping Street, Okayama / Calle comercial Hōkanchō, Okayama
+- 県: 岡山
+- 場所: 岡山市 / Okayama
+- 種類: ご当地グルメ, 参道・買い食い
+- アクセス: JR岡山駅の西口から歩いて約5分 / About 5 min on foot from the west exit of JR Okayama Station / A unos 5 min a pie de la salida oeste de la estación JR Okayama
+- 日本語: 岡山駅の西側にある、100年以上続く商店街。昔ながらの食堂、うどん、中華そば、お好み焼き、たこ焼きの店に、新しいカフェやバーもまじります。名前は、明治維新で職を失った武士が「奉還金」を元手に商売を始めたことによります。
+- English: A shopping street over 100 years old, west of Okayama Station. Old-style diners, udon, ramen, okonomiyaki and takoyaki shops mix with newer cafés and bars. It is named after the "hōkan" payments with which former samurai opened shops here after the Meiji Restoration.
+- Español: Calle comercial con más de 100 años, al oeste de la estación de Okayama. Comedores de siempre, udon, ramen, okonomiyaki y takoyaki se mezclan con cafés y bares nuevos. Debe su nombre a la indemnización «hōkan» con la que antiguos samuráis abrieron aquí sus negocios tras la Restauración Meiji.
+- 公式サイト: https://www.okayama-kanko.jp/okatabi/detail_1908.html
 
 ### 広島 お好み村 / Okonomimura, Hiroshima / Okonomimura, Hiroshima
 - 県: 広島
@@ -1100,6 +1133,19 @@
 - 公式サイト: https://www.karatoichiba.com/
 - リンク: yamaguchi/shimonoseki
 
+### 山口 湯田温泉の飲食店街 / Yuda Onsen Dining Area, Yamaguchi / Zona de restaurantes de Yuda Onsen, Yamaguchi
+- 県: 山口
+- 場所: 山口市 / Yamaguchi
+- 種類: 繁華街, 夜・お酒中心, ご当地グルメ
+- 客層: 海外からの旅行者
+- 客層の手がかり: 山口県の公式観光サイトが英語・中国語・韓国語・タイ語でも読めます / Yamaguchi's official tourism site is also in English, Chinese, Korean and Thai / La web oficial de turismo de Yamaguchi está también en inglés, chino, coreano y tailandés
+- アクセス: JR湯田温泉駅から歩いて約10分 / About 10 min on foot from JR Yuda-Onsen Station / A unos 10 min a pie de la estación JR Yuda-Onsen
+- 日本語: 温泉街に居酒屋やバーが集まり、地元の人も飲みに来る街。瓦そば、ふぐ、長州どり、バリそばが名物です。宿に泊まって、夕食は外で地酒と料理を楽しむ過ごし方もできます。
+- English: A hot-spring town where locals also come out for a drink. Specialties include kawara soba (tea noodles on a hot roof tile), fugu, Chōshū chicken and crispy bari-soba. You can stay at an inn and go out for dinner and local sake.
+- Español: Pueblo termal con izakaya y bares donde también sale la gente local. Son típicos el kawara soba (fideos de té sobre una teja caliente), el fugu, el pollo Chōshū y los fideos crujientes bari-soba. Puede alojarse en un hotel y salir a cenar con sake local.
+- 公式サイト: https://yamaguchi-tourism.jp/feature/yuda-onsen
+- リンク: yamaguchi/yuda-onsen
+
 ### 徳島 秋田町 / Akitamachi, Tokushima / Akitamachi, Tokushima
 - 県: 徳島
 - 場所: 徳島市 / Tokushima
@@ -1122,6 +1168,18 @@
 - 公式サイト: https://www.kitahama-alley.com/
 - リンク: kagawa/ritsurin-garden
 
+### 高松 ライオン通商店街 / Lion-dōri Shopping Street, Takamatsu / Calle comercial Lion-dōri, Takamatsu
+- 県: 香川
+- 場所: 高松市 / Takamatsu
+- 種類: 横丁・路地, 夜・お酒中心, ご当地グルメ
+- アクセス: ことでん瓦町駅から歩いて約10分、JR高松駅から約15分 / About 10 min on foot from Kawaramachi Station (Kotoden) or 15 min from JR Takamatsu Station / A unos 10 min a pie de la estación Kawaramachi (Kotoden) o 15 min de JR Takamatsu
+- お知らせ: 昼は閉まっている店が多めです / Many places are closed in the daytime / Muchos locales cierran durante el día
+- 日本語: 丸亀町商店街の近くにある、居酒屋や飲食店が並ぶアーケード。長く続く店も多く、骨付きの鶏もも肉を焼いた「骨付鳥」や讃岐うどんを味わえます。
+- English: An arcade of izakaya and restaurants near the Marugamemachi shopping street, with many long-running places. Try honetsuki-dori (roast chicken on the bone) and Sanuki udon.
+- Español: Galería de izakaya y restaurantes cerca de la calle comercial Marugamemachi, con muchos locales de toda la vida. Pruebe el honetsuki-dori (muslo de pollo asado con hueso) y el udon de Sanuki.
+- 公式サイト: https://shikoku-tourism.com/spot/24382
+- リンク: kagawa/ritsurin-garden
+
 ### 松山 道後ハイカラ通り / Dōgo Haikara-dōri, Matsuyama / Dōgo Haikara-dōri, Matsuyama
 - 県: 愛媛
 - 場所: 松山市 / Matsuyama
@@ -1132,6 +1190,16 @@
 - Español: Galería cubierta de la parada de Dōgo Onsen al famoso balneario. Tras el baño, pruebe el jakoten, los Botchan dango y los zumos y dulces de mandarina.
 - 公式サイト: https://www.dogo.or.jp/
 - リンク: ehime/dogo-onsen
+
+### 松山 大街道・二番町 / Ōkaidō and Nibanchō, Matsuyama / Ōkaidō y Nibanchō, Matsuyama
+- 県: 愛媛
+- 場所: 松山市 / Matsuyama
+- 種類: 繁華街, 夜・お酒中心, ご当地グルメ
+- アクセス: 市内電車（伊予鉄道）の大街道電停から歩いて約3〜7分 / About 3–7 min on foot from Ōkaidō tram stop (Iyotetsu) / A unos 3–7 min a pie de la parada de tranvía Ōkaidō (Iyotetsu)
+- 日本語: 松山城のふもとのアーケード「大街道」と、そのまわりの一番町・二番町・三番町に広がる、松山の中心の繁華街。鯛めし、じゃこ天、瀬戸内の魚、愛媛の地鶏を出す居酒屋や日本料理店が多くあります。
+- English: Matsuyama's central dining district, spreading from the Ōkaidō arcade below Matsuyama Castle into Ichibanchō, Nibanchō and Sanbanchō. Many izakaya and Japanese restaurants serve taimeshi (sea bream rice), jakoten fish cakes, Seto Inland Sea fish and local chicken.
+- Español: Zona central de restaurantes de Matsuyama, desde la galería Ōkaidō, al pie del castillo, hasta Ichibanchō, Nibanchō y Sanbanchō. Muchas izakaya y restaurantes japoneses sirven taimeshi (arroz con besugo), pastel de pescado jakoten, pescado del mar Interior y pollo local.
+- リンク: ehime/matsuyama-castle
 
 ### 高知 ひろめ市場 / Hirome Market, Kōchi / Mercado Hirome de Kōchi
 - 県: 高知
@@ -1196,6 +1264,15 @@
 - Español: Puestos de calamar semiseco, pescado seco y verduras en una calle de este pueblo pesquero. Después, pruebe cerca el sashimi de calamar, tan fresco que es transparente.
 - 公式サイト: https://www.karatsu-kankou.jp/en/spots/detail/52
 - リンク: saga/karatsu-castle-and-yobuko
+
+### 佐賀 愛敬町・唐人町 / Aikeimachi and Tōjinmachi, Saga / Aikeimachi y Tōjinmachi, Saga
+- 県: 佐賀
+- 場所: 佐賀市 / Saga
+- 種類: 繁華街, 夜・お酒中心, ご当地グルメ
+- アクセス: JR佐賀駅から歩いて約10分（目安） / About 10 min on foot from JR Saga Station (approx.) / A unos 10 min a pie de la estación JR Saga (aprox.)
+- 日本語: 佐賀駅の南、中央大通りのまわりに広がる飲食の街。愛敬町には居酒屋や焼き鳥の店が、唐人町には古い家を改装したバルなどがあります。佐賀牛、呼子のイカ、有明海の魚介、生卵をのせる佐賀ラーメンが名物です。
+- English: Saga's dining area along the main avenue south of the station. Aikeimachi has izakaya and yakitori; Tōjinmachi has bars in renovated old houses. Look for Saga beef, Yobuko squid, Ariake Sea seafood and Saga ramen topped with raw egg.
+- Español: Zona de restaurantes en torno a la avenida principal, al sur de la estación. Aikeimachi tiene izakaya y yakitori; Tōjinmachi, bares en casas antiguas reformadas. Destacan la ternera de Saga, el calamar de Yobuko, el marisco del mar de Ariake y el ramen de Saga con huevo crudo.
 
 ### 長崎新地中華街 / Nagasaki Shinchi Chinatown / Barrio chino Shinchi de Nagasaki
 - 県: 長崎
