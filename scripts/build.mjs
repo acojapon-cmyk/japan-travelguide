@@ -1252,9 +1252,9 @@ const langBox = (l, html, closed) => `<details class="lb lb-${l}" lang="${l}"${c
 function langBlocks(o, { closed } = {}) {
   return LANGS.filter(l => o?.[l]).map(l => langBox(l, md(o[l]), closed)).join('');
 }
-function topicSection(topic, o) {
+function topicSection(topic, o, opts) {
   if (!o) return '';
-  return `<section class="topic"><h2>${t3({ ja: topic.ja, en: topic.en, es: topic.es })}</h2>${langBlocks(o)}</section>`;
+  return `<section class="topic"><h2>${t3({ ja: topic.ja, en: topic.en, es: topic.es })}</h2>${langBlocks(o, opts)}</section>`;
 }
 function extraSections(extra) {
   return extra.map(s => `<section class="topic"><h2>${esc(s.heading)}</h2><div class="lb">${md(s.body)}</div></section>`).join('');
@@ -1523,7 +1523,7 @@ ${themeLis('../')}</ul></section>
 <script src="../assets/themes.js?v=${assetVer('themes.js')}" defer></script>` }));
 }
 
-// 地域ページ
+// 地域ページ（下部の「歴史・成り立ち」「補足」は、言語の枠を最初は閉じておく）
 for (const r of regions) {
   const parent = r.parent ? regionByKey[r.parent] : null;
   const up = parent ? '../../' : '../../';
@@ -1537,8 +1537,8 @@ ${courseBy[r.key] || restBy[r.key] ? `<section><ul class="regions themes pair">$
 ${subs.length ? `<section><ul class="regions">${subs.map(c => `<li><a href="${up}regions/${c.key}/"><img src="${up}assets/maps/${c.key}.svg" alt="" width="64" height="64"><span class="nm">${t3(c.name)}</span><span class="cnt">${c.spots.length}</span></a></li>`).join('')}</ul></section>` : ''}
 ${r.spots.some(s => !isIsland(s)) ? `<section><h2>${t3({ ja: '観光スポット', en: 'Sightseeing spots', es: 'Lugares turísticos' })}</h2>${spotListByArea(r, r.spots.filter(s => !isIsland(s)), up)}</section>` : ''}
 ${r.spots.some(isIsland) ? `<section><h2>${t3(ISLAND_T)}</h2><ul class="spots">${r.spots.filter(isIsland).map(s => spotItem(s, up)).join('')}</ul></section>` : ''}
-${topicSection(T.origins, r.topics.origins)}
-${topicSection(T.notes, r.topics.notes)}
+${topicSection(T.origins, r.topics.origins, { closed: true })}
+${topicSection(T.notes, r.topics.notes, { closed: true })}
 ${extraSections(r.extra)}`;
   write(`regions/${r.key}/index.html`, layout({ depth: 2, title: `${r.name.ja} | ${r.name.en} | ${r.name.es}`, body, desc: plain(r.topics.theme?.en || '') }));
 }
