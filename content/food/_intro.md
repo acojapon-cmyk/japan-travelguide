@@ -1,7 +1,7 @@
 ---
-title_ja: 全国食べ歩き
-title_en: Tasting Japan by Region
-title_es: Sabores de Japón por región
+title_ja: 全国の食事
+title_en: Regional Dishes of Japan
+title_es: Platos regionales de Japón
 ---
 
 ## 日本語

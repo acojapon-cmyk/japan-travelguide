@@ -22,14 +22,14 @@
     count.textContent = hits.length ? hits.length + ' 件 / results / resultados' : '見つかりませんでした / No matches / Sin resultados';
     history.replaceState(null, '', '?q=' + encodeURIComponent(q.value.trim()));
     // テーマごとにまとめて見出しを付ける（並びは一覧と同じテーマ順）
-    // 日本語の名前が同じテーマ（/food/ と /dining/）があるので、英語の名前も合わせて見分ける
+    // 日本語の名前が同じテーマがあっても混ざらないよう、英語の名前も合わせて見分ける
     const key = x => x.th.ja + '|' + x.th.en;
     const groups = new Map();
     for (const x of d) if (!groups.has(key(x))) groups.set(key(x), []);
     for (const x of hits) groups.get(key(x)).push(x);
     const card = x => `<li><a href="../${x.u}"><span class="nm"><span class="l-ja">${esc(x.n.ja)}</span><span class="l-en">${esc(x.n.en)}</span>${x.n.es && x.n.es !== x.n.en ? `<span class="l-es">${esc(x.n.es)}</span>` : ''}</span></a></li>`;
     results.innerHTML = [...groups.values()].filter(l => l.length).map(list => { const t = list[0].th;
-      return `<li class="grp"><h2><span class="l-ja">${esc(t.ja)}</span>${t.sub ? `<small class="thsub" lang="ja">${esc(t.sub)}</small>` : ''}<span class="l-en">${esc(t.en)}</span>${t.es && t.es !== t.en ? `<span class="l-es">${esc(t.es)}</span>` : ''}<span class="n">${list.length}</span></h2></li>` + list.map(card).join(''); }).join('');
+      return `<li class="grp"><h2><span class="l-ja">${esc(t.ja)}</span><span class="l-en">${esc(t.en)}</span>${t.es && t.es !== t.en ? `<span class="l-es">${esc(t.es)}</span>` : ''}<span class="n">${list.length}</span></h2></li>` + list.map(card).join(''); }).join('');
   }
   let t; q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 150); });
   const p = new URLSearchParams(location.search).get('q'); if (p) { q.value = p; run(); }
