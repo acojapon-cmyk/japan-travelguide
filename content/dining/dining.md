@@ -589,6 +589,33 @@
 - Español: Ramen de casas famosas de todo Japón en una recreación subterránea de las calles de 1958. Algunas sirven raciones pequeñas para probar varias.
 - 公式サイト: https://www.raumen.co.jp/
 
+### 川崎仲見世通り / Nakamise-dōri, Kawasaki / Nakamise-dōri, Kawasaki
+- 県: 神奈川
+- 場所: 川崎市 / Kawasaki
+- 種類: 繁華街, 夜・お酒中心
+- 規模: 約400mの通りに大小150店以上 / Over 150 places along about 400 m / Más de 150 locales en unos 400 m
+- アクセス: JR川崎駅の東口からすぐ / Right by the east exit of JR Kawasaki Station / Junto a la salida este de la estación JR Kawasaki
+- お知らせ: 川崎大師の参道の「仲見世」とは別の場所です / Not the same as the Nakamise on the approach to Kawasaki Daishi temple / No es la Nakamise del camino al templo Kawasaki Daishi
+- 日本語: 川崎駅前の飲食店街。昭和から続く店と新しい店が入りまじり、居酒屋、焼き鳥、立ち飲み、アジア料理、バーが並びます。飲み歩きのイベントが開かれることもあります。
+- English: The dining street in front of Kawasaki Station, mixing long-running Shōwa-era places with newer ones: izakaya, yakitori, standing bars, Asian food and bars. Bar-hopping events are held from time to time.
+- Español: La calle de restaurantes frente a la estación de Kawasaki, con locales de la era Shōwa y otros nuevos: izakaya, yakitori, bares de pie, cocina asiática y copas. A veces se organizan rutas de bares.
+- 公式サイト: https://www.kawasaki-nakamise.jp/
+- リンク: yokohama/kawasaki-ekimae-nakamise
+
+### ラゾーナ川崎プラザ / Lazona Kawasaki Plaza / Lazona Kawasaki Plaza
+- 県: 神奈川
+- 場所: 川崎市 / Kawasaki
+- 種類: 繁華街
+- 客層: 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 公式サイトに飲食店のキッズメニューの案内があり、英語・中国語・韓国語でも読めます / The official site has a guide to kids' menus and is also in English, Chinese and Korean / El sitio oficial tiene una guía de menús infantiles y está también en inglés, chino y coreano
+- アクセス: JR川崎駅の西口に直結 / Directly connected to the west exit of JR Kawasaki Station / Conectado directamente con la salida oeste de la estación JR Kawasaki
+- お知らせ: 飲食店は11:00〜22:00、1階の食品売り場「グラン・フード」は10:00〜21:00（一部の店は異なる） / Restaurants 11:00–22:00; Grand Food hall (1F) 10:00–21:00. Some shops differ / Restaurantes 11:00–22:00; planta de alimentación Grand Food (1F) 10:00–21:00. Algunos locales varían
+- 日本語: 駅とつながった大型モール。レストランやフードコートのほか、1階の「グラン・フード」では総菜やお菓子を買えます。雨の日や家族での食事に便利です。
+- English: A large mall joined to the station, with restaurants, a food court and the Grand Food hall on the first floor for deli dishes and sweets. Handy on rainy days and for family meals.
+- Español: Gran centro comercial unido a la estación, con restaurantes, patio de comidas y la planta Grand Food, en la planta baja, con platos preparados y dulces. Práctico en días de lluvia y para comer en familia.
+- 公式サイト: https://mitsui-shopping-park.com/lazona-kawasaki/
+- リンク: yokohama/lazona-kawasaki
+
 ### 三崎港のまぐろ料理店街 / Misaki Port Tuna Restaurants / Restaurantes de atún del puerto de Misaki
 - 県: 神奈川
 - 場所: 三浦市 / Miura
