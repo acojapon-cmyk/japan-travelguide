@@ -9,6 +9,7 @@ title_es: Locales populares de ramen en Japón
 全国47都道府県の人気ラーメン店を、北から南へ、地域と都道府県ごとにまとめました。地域の名前を押すと開き、店の名前を押すと説明・行き方・営業時間が出ます。上のボタンで、地域・種類・目印を組み合わせて絞り込めます。
 
 - **選び方**: 多くは、利用者の評価で選ばれる「食べログ ラーメン百名店2026」（2026年12月発表）の店です。その店がない県などは、公式観光サイトや旅行ガイドで紹介されている店、ご当地ラーメンの元祖とされる店を選びました。理由は店ごとに「選んだ理由」に書いてあります。順位ではありません。
+- **全国（チェーン）**: 各地に店がある人気チェーンは、最初の「全国（チェーン）」にまとめました。人気投票や調査の結果をもとに選んでいます。
 - **ラーメン横丁やラーメン施設**は「全国の食べ歩き」、**ご当地ラーメンの由来**は「地域の名物料理」のページをご覧ください。
 
 店に行くときのヒント:
@@ -26,6 +27,7 @@ title_es: Locales populares de ramen en Japón
 Popular ramen shops in all 47 prefectures, grouped by region and prefecture from north to south. Tap a region to open it, then a shop for its description, access and hours. Combine the buttons above to filter by region, type and feature.
 
 - **How they were chosen**: most are in "Tabelog Top 100 Ramen Shops 2026," a list based on user ratings and announced in December 2026. Elsewhere, we chose shops featured on official tourism sites or in travel guides, or regarded as the origin of a local style. Each entry says why it is listed. This is not a ranking.
+- **Nationwide chains**: popular chains with branches in many areas come first, under "Nationwide chains." They were chosen from popularity polls and surveys.
 - For **ramen alleys and ramen halls**, see "Food Walks across Japan." For the **story behind local ramen styles**, see "Regional Specialty Foods."
 
 Tips for your visit:
@@ -43,6 +45,7 @@ Hours, closing days and payment methods were checked in December 2026. They chan
 Locales populares de ramen de las 47 prefecturas, agrupados por región y prefectura de norte a sur. Toque una región para abrirla y luego un local para ver su descripción, acceso y horario. Combine los botones de arriba para filtrar por región, tipo y característica.
 
 - **Cómo se eligieron**: la mayoría figura en "los 100 mejores locales de ramen 2026 de Tabelog", lista basada en valoraciones de usuarios y anunciada en diciembre de 2026. En los demás casos elegimos locales destacados en webs oficiales de turismo o guías de viaje, o considerados el origen de un estilo local. Cada ficha explica el motivo. No es una clasificación.
+- **Cadenas nacionales**: las cadenas populares con locales en muchas zonas van al principio, en "Cadenas nacionales". Se eligieron según encuestas de popularidad.
 - Para **callejones y centros de ramen**, vea "Paseos gastronómicos por Japón". Para el **origen de los estilos locales**, vea "Gastronomía regional".
 
 Consejos para la visita:
