@@ -821,7 +821,6 @@
 - 日本語: ポルチーニ茸の香りを合わせた、しょうゆラーメンが名物。昼から夕方まで通して開いているので、観光の合間に寄りやすい店です。
 - English: Its hallmark is soy-sauce ramen scented with porcini mushrooms. Open straight through from late morning to evening, so it is easy to fit in.
 - Español: Su sello es el ramen de soja con aroma de boletus (porcini). Abre sin pausa de la mañana a la tarde, fácil de encajar en la visita.
-- 公式サイト: https://ameblo.jp/malbo666/
 - リンク: tokyo/roppongi
 
 ### 赤坂一点張 / Akasaka Ittenbari
