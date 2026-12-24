@@ -17,7 +17,7 @@
   - リンク: 観光スポット（例 tokyo/shinjuku。そのスポットのページにもこのページへのボタンが付きます。省略可）
 ・同じ県の中は、書いた順に並びます。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）で、各県の最後に置きます。東京の店は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
+・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と大阪の串の坊で、各県の最後に置きます。店舗の多い店は本店の1件にまとめ、「- 店舗一覧: URL」を付けます。東京の店は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
@@ -1300,6 +1300,25 @@
 - English: You can smell the grilled meat as you leave the station. Beyond the maze-like market, Korea Town has more than 20 kimchi specialists plus Korean snacks and sweets.
 - Español: Al salir de la estación ya huele a carne asada. Pasado el laberíntico mercado, el barrio coreano reúne más de 20 tiendas de kimchi, además de comida y dulces coreanos.
 - 公式サイト: https://osaka-koreatown.com/
+
+### 大阪 串の坊 大阪法善寺本店 / Kushinobō, Osaka Hōzenji Main Store / Kushinobō (local principal de Hōzenji, Osaka)
+- 県: 大阪
+- 場所: 大阪市 / Osaka
+- 種類: ご当地グルメ
+- 規模: 60席。ほかの店舗を合わせて全国に24店（2026年12月） / 60 seats; 24 shops nationwide including this one (December 2026) / 60 asientos; 24 locales en todo Japón, incluido este (diciembre de 2026)
+- 客層: 海外からの旅行者
+- 客層の手がかり: 本店に英語のメニューがあり、公式サイトは英語・スペイン語など11の言語で読めます / English menu at the main store, and the official site is in 11 languages, including English and Spanish / Menú en inglés en el local principal y sitio oficial en 11 idiomas, entre ellos inglés y español
+- 選んだ理由: 1950年に法善寺横丁で創業した、串かつの有名店 / A well-known kushikatsu house founded in Hōzenji Yokochō in 1950 / Conocida casa de kushikatsu fundada en Hōzenji Yokochō en 1950
+- アクセス: 地下鉄御堂筋線 なんば駅から歩いて約3分、南海 難波駅から約5分 / About 3 min on foot from Namba subway station (Midōsuji Line) or 5 min from Nankai Namba Station / A unos 3 min a pie de la estación de metro Namba (línea Midōsuji) o 5 min de la estación Nankai Namba
+- 営業時間: 11:30〜22:00（入店は21:00、注文は21:30まで） / 11:30–22:00 (last entry 21:00, last order 21:30) / 11:30–22:00 (última entrada 21:00, último pedido 21:30)
+- 支払い: カード可 / Cards accepted / Acepta tarjeta
+- お知らせ: ほかの店舗の営業時間と休みは店ごとに違います。軽井澤店と蓼科高原三井の森店は、2027年4月中旬まで休業中です / Hours and closing days differ at the other branches. The Karuizawa and Tateshina branches are closed until mid-April 2027 / Horarios y cierres varían en los demás locales. Los de Karuizawa y Tateshina están cerrados hasta mediados de abril de 2027
+- 日本語: 季節の魚介・肉・野菜を1本ずつ揚げて出す、串かつ・串揚げの専門店。「おまかせ」では順番に揚がる串を食べ、食べた本数で会計します。ほかの店舗は、大阪府内に10店（阪急うめだ、北新地、梅田スカイビル、あべのハルカス、天王寺ミオ、上本町、鶴橋、京橋、クリスタ長堀、高槻）、京都駅、広島、東京（銀座に2店、六本木ヒルズ、新宿伊勢丹会館に2店、渋谷スクランブルスクエア、恵比寿、自由が丘）、横浜・関内、長野（軽井沢、蓼科）にあります。
+- English: A specialist in kushikatsu: seasonal seafood, meat and vegetables skewered and deep-fried one at a time. With the chef's choice (omakase), skewers keep coming and you pay for the number you eat. Other branches: ten in Osaka Prefecture (Hankyu Umeda, Kitashinchi, Umeda Sky Building, Abeno Harukas, Tennōji Mio, Uehommachi, Tsuruhashi, Kyōbashi, Crysta Nagahori, Takatsuki), Kyoto Station, Hiroshima, Tokyo (two in Ginza, Roppongi Hills, two in the Shinjuku Isetan Kaikan, Shibuya Scramble Square, Ebisu, Jiyūgaoka), Kannai in Yokohama, and Nagano (Karuizawa, Tateshina).
+- Español: Especialista en kushikatsu: brochetas de marisco, carne y verduras de temporada, fritas una a una. Con el menú a elección del chef (omakase) las brochetas van llegando y se paga por las que se comen. Otros locales: diez en la prefectura de Osaka (Hankyu Umeda, Kitashinchi, Umeda Sky Building, Abeno Harukas, Tennōji Mio, Uehommachi, Tsuruhashi, Kyōbashi, Crysta Nagahori y Takatsuki), estación de Kioto, Hiroshima, Tokio (dos en Ginza, Roppongi Hills, dos en Shinjuku Isetan Kaikan, Shibuya Scramble Square, Ebisu y Jiyūgaoka), Kannai en Yokohama y Nagano (Karuizawa y Tateshina).
+- 公式サイト: https://www.kushinobo.co.jp/
+- 店舗一覧: https://kushinobo.co.jp/location.html
+- リンク: osaka/dotonbori-and-minami
 
 ### 神戸 南京町 / Nankinmachi (Kobe Chinatown) / Nankinmachi (barrio chino de Kobe)
 - 県: 兵庫
