@@ -15,9 +15,10 @@
   - Español: 説明
   - 公式サイト: URL（省略可。複数はカンマ区切り）
   - リンク: 観光スポット（例 tokyo/shinjuku。そのスポットのページにもこのページへのボタンが付きます。省略可）
+・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
 ・同じ県の中は、書いた順に並びます。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と串の坊（東京銀座本店・大阪法善寺本店）で、各県の最後に置きます。店舗の多い店は本店の1件にまとめ、「- 店舗一覧: URL」を付けます。東京の店は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
+・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と串の坊（東京銀座本店・大阪法善寺本店）で、各県の最後に置きます。店舗の多い店は本店の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
@@ -681,10 +682,17 @@
 - 公式サイト: https://www.gotokyo.org/jp/destinations/western-tokyo/kichijoji/index.html
 - リンク: tokyo/kichijoji
 
-### 秋葉原 とんかつ 丸五 / Tonkatsu Marugo, Akihabara / Tonkatsu Marugo (Akihabara)
+### 東京の人気とんかつ店 / Popular Tonkatsu Shops in Tokyo / Locales populares de tonkatsu en Tokio
 - 県: 東京
-- 場所: 千代田区 / Chiyoda
+- 場所: 千代田区・台東区・目黒区など / Chiyoda, Taitō, Meguro and other wards / Chiyoda, Taitō, Meguro y otros distritos
 - 種類: とんかつ店
+- 規模: 7店 / 7 shops / 7 locales
+- 日本語: 東京で評判のとんかつ専門店を7店まとめました。店の名前を押すと、行き方・営業時間・支払いなどが開きます。蒲田の「とんかつ 檍」は、別の項目にあります。
+- English: Seven well-regarded tonkatsu (pork cutlet) specialists in Tokyo. Tap a shop name for access, hours, payment and more. Tonkatsu Aoki in Kamata has its own entry.
+- Español: Siete reputados locales de Tokio especializados en tonkatsu (chuleta de cerdo empanada). Pulse un nombre para ver cómo llegar, el horario, el pago y más. Tonkatsu Aoki, en Kamata, tiene su propia ficha.
+
+#### 秋葉原 とんかつ 丸五 / Tonkatsu Marugo, Akihabara / Tonkatsu Marugo (Akihabara)
+- 場所: 千代田区 / Chiyoda
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
 - アクセス: JR秋葉原駅の電気街口から歩いて約4分 / About 4 min on foot from the Electric Town exit of JR Akihabara Station / A unos 4 min a pie de la salida Electric Town de la estación JR Akihabara
 - 営業時間: 水〜日 11:30〜15:00（注文は14:00まで）、17:00〜21:00（同20:00まで）。月・火曜休み / Wed–Sun 11:30–15:00 (last order 14:00), 17:00–21:00 (last order 20:00). Closed Mon and Tue / Mié–dom 11:30–15:00 (último pedido 14:00) y 17:00–21:00 (20:00). Cierra lunes y martes
@@ -694,6 +702,84 @@
 - English: Open since 1975, this long-established shop is steps from the electronics district and easy to fit into a day of shopping in Akihabara.
 - Español: Abierto desde 1975, junto al barrio de la electrónica; fácil de combinar con un día de compras en Akihabara.
 - リンク: tokyo/akihabara
+
+#### 上野 とん八亭 / Tonpachitei, Ueno / Tonpachitei (Ueno)
+- 場所: 台東区 / Taitō
+- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店。ミシュランガイド東京のビブグルマンにも、2016年から2022年まで続けて選ばれました / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026". Also a Bib Gourmand in the Michelin Guide Tokyo every year from 2016 to 2022 / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog. También Bib Gourmand en la Guía Michelin de Tokio de 2016 a 2022
+- アクセス: JR御徒町駅、地下鉄 上野広小路駅・上野御徒町駅から、それぞれ歩いて約2分 / About 2 min on foot from JR Okachimachi, Ueno-hirokōji or Ueno-okachimachi stations / A unos 2 min a pie de las estaciones JR Okachimachi, Ueno-hirokōji y Ueno-okachimachi
+- 営業時間: 11:30〜14:30（売り切れたら終わり）。月曜休み（祝日なら次の火曜） / 11:30–14:30, until sold out. Closed Mon (Tue if Mon is a holiday) / 11:30–14:30, hasta agotar existencias. Cierra los lunes (martes si el lunes es festivo)
+- 日本語: 1947年創業、アメ横に近い路地の小さな店。注文を受けてから衣をつけるロースかつが看板です。昼だけの営業です。
+- English: A tiny shop founded in 1947 in a lane near Ameyoko. The signature loin cutlet is breaded only after you order. Lunch only.
+- Español: Pequeño local fundado en 1947 en una callejuela cercana a Ameyoko. Su plato estrella, el lomo, se empana al momento. Solo abre a mediodía.
+- リンク: tokyo/ueno-and-ameyoko
+
+#### 蔵前 とんかつ すぎ田 / Tonkatsu Sugita, Kuramae / Tonkatsu Sugita (Kuramae)
+- 場所: 台東区 / Taitō
+- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
+- アクセス: 都営大江戸線 蔵前駅（A5出口）から歩いて約3分、銀座線 田原町駅から約4分 / About 3 min on foot from Kuramae Station (Ōedo Line, exit A5) or 4 min from Tawaramachi Station (Ginza Line) / A unos 3 min a pie de la estación Kuramae (línea Ōedo, salida A5) o 4 min de Tawaramachi (línea Ginza)
+- 営業時間: 11:30〜14:00、17:00〜20:30。木曜休み / 11:30–14:00, 17:00–20:30. Closed Thu / 11:30–14:00 y 17:00–20:30. Cierra los jueves
+- 支払い: カード・電子マネー・QR決済可 / Cards, e-money and QR payments accepted / Acepta tarjeta, dinero electrónico y pago por QR
+- お知らせ: 予約できます。英語のメニューあり / Reservations accepted; English menu available / Admite reservas; menú en inglés
+- 日本語: 1977年創業。浅草の観光のあとに歩いて行ける場所です。英語のメニューがあり、カードも使えるので、海外からの旅行者も入りやすい店です。
+- English: Founded in 1977 and within walking distance of Asakusa. With an English menu and card payment, it is an easy choice for overseas visitors.
+- Español: Fundado en 1977, se llega a pie desde Asakusa. Con menú en inglés y pago con tarjeta, resulta cómodo para visitantes extranjeros.
+- リンク: tokyo/kuramae-and-kappabashi
+
+#### 目黒 とんかつ とんき 目黒本店 / Tonki, Meguro Main Store / Tonki (local principal de Meguro)
+- 場所: 目黒区 / Meguro
+- 選んだ理由: 1939年創業の、東京を代表する老舗。百名店2026の一覧には入っていません / One of Tokyo's classic tonkatsu houses, founded in 1939. Not in the 2026 Hyakumeiten list / Uno de los clásicos de Tokio, fundado en 1939. No figura en la lista Hyakumeiten 2026
+- アクセス: 目黒駅の西口から歩いて約2分 / About 2 min on foot from the west exit of Meguro Station / A unos 2 min a pie de la salida oeste de la estación de Meguro
+- 営業時間: 16:00から。閉店は資料によって21:00または22:45なので、早めの時間が安心です。火曜と第3月曜休み / Opens 16:00. Sources give closing as 21:00 or 22:45, so go early. Closed Tue and the 3rd Mon / Abre a las 16:00. Según la fuente cierra a las 21:00 o a las 22:45; mejor ir temprano. Cierra los martes y el tercer lunes
+- 支払い: カード可 / Cards accepted / Acepta tarjeta
+- 日本語: 白木の広いカウンターが調理場を囲み、とんかつを揚げて切る職人の仕事を目の前で見られます。夕方からの営業です。
+- English: A long plain-wood counter surrounds the open kitchen, so you can watch the cooks fry and slice each cutlet. Evenings only.
+- Español: Una larga barra de madera clara rodea la cocina abierta, y se ve a los cocineros freír y cortar cada chuleta. Solo abre desde la tarde.
+
+#### 池上 とんかつ 燕楽 / Tonkatsu Enraku, Ikegami / Tonkatsu Enraku (Ikegami)
+- 場所: 大田区 / Ōta
+- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
+- アクセス: 東急 池上駅から歩いて約2分 / About 2 min on foot from Ikegami Station (Tōkyū) / A unos 2 min a pie de la estación de Ikegami (Tōkyū)
+- 営業時間: 火〜土 11:00〜14:30、17:00〜21:00（注文は20:15まで）。日・月曜休み / Tue–Sat 11:00–14:30, 17:00–21:00 (last order 20:15). Closed Sun and Mon / Mar–sáb 11:00–14:30 y 17:00–21:00 (último pedido 20:15). Cierra domingos y lunes
+- 支払い: 現金のみ / Cash only / Solo efectivo
+- お知らせ: 予約はできません。入れるのは小学生からです / No reservations. Children must be of elementary school age or older / No admite reservas. Niños solo a partir de edad escolar (unos 6 años)
+- 日本語: 池上本門寺の町にある人気店。寺へのお参りと合わせて寄れます。
+- English: A popular shop in the temple town of Ikegami, easy to combine with a visit to Ikegami Honmonji.
+- Español: Local popular en el barrio del templo Ikegami Honmonji, fácil de combinar con la visita.
+
+#### 南阿佐ケ谷 とんかつ 成蔵 / Tonkatsu Narikura, Minami-Asagaya / Tonkatsu Narikura (Minami-Asagaya)
+- 場所: 杉並区 / Suginami
+- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
+- アクセス: 地下鉄 南阿佐ケ谷駅から歩いて約6分 / About 6 min on foot from Minami-Asagaya subway station / A unos 6 min a pie de la estación de metro Minami-Asagaya
+- 営業時間: 水・木・土・日 10:30〜13:40、17:30〜20:40。月・火・金曜休み（ほかに休む日もあり） / Wed, Thu, Sat, Sun 10:30–13:40, 17:30–20:40. Closed Mon, Tue, Fri and some other days / Mié, jue, sáb y dom 10:30–13:40 y 17:30–20:40. Cierra lunes, martes, viernes y algún otro día
+- 支払い: カード可 / Cards accepted / Acepta tarjeta
+- お知らせ: 予約した人だけが入れます。12歳未満は入れません / Reservation only. No children under 12 / Solo con reserva. No se admiten menores de 12 años
+- 日本語: 低い温度でゆっくり揚げる、衣の白いとんかつで有名な店。予約は公式サイトから確かめましょう。
+- English: Famous for pale, almost white cutlets fried slowly at a low temperature. Check the official site for how to book.
+- Español: Famoso por sus chuletas de rebozado casi blanco, fritas despacio a baja temperatura. Consulte cómo reservar en el sitio oficial.
+- 公式サイト: https://tonkatsu-narikura.com/
+
+#### 高田馬場 とんかつ とん太 / Tonkatsu Tonta, Takadanobaba / Tonkatsu Tonta (Takadanobaba)
+- 場所: 豊島区 / Toshima
+- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
+- アクセス: 高田馬場駅から歩いて約6分 / About 6 min on foot from Takadanobaba Station / A unos 6 min a pie de la estación de Takadanobaba
+- 営業時間: 水・金・土 17:30〜20:30。ほかの曜日と祝日は休み / Wed, Fri and Sat 17:30–20:30. Closed other days and holidays / Mié, vie y sáb 17:30–20:30. Cierra los demás días y festivos
+- 支払い: 現金のみ / Cash only / Solo efectivo
+- お知らせ: 予約はできません。乳幼児は入れません。2026〜27年の年末年始は12月27日から1月12日まで休み / No reservations. No infants or toddlers. Closed December 27, 2026 to January 12, 2027 / No admite reservas ni niños pequeños. Cierra del 27 de diciembre de 2026 al 12 de enero de 2027
+- 日本語: 学生街に近い高田馬場の人気店。開くのは週に3日、夜だけなので、曜日を確かめてから行きましょう。
+- English: A popular shop in Takadanobaba, near the student district. It opens only three evenings a week, so check the day before you go.
+- Español: Local popular de Takadanobaba, cerca del barrio universitario. Solo abre tres noches por semana; compruebe el día antes de ir.
+
+### 蒲田 とんかつ 檍 蒲田本店 / Tonkatsu Aoki, Kamata Main Store / Tonkatsu Aoki (local principal de Kamata)
+- 県: 東京
+- 場所: 大田区 / Ōta
+- 種類: とんかつ店
+- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
+- アクセス: JR・東急 蒲田駅から歩いて約4分 / About 4 min on foot from Kamata Station (JR, Tōkyū) / A unos 4 min a pie de la estación de Kamata (JR, Tōkyū)
+- 営業時間: 月〜土 11:00〜15:00、17:00〜21:00。日・祝 17:00〜20:00。休みは不定 / Mon–Sat 11:00–15:00, 17:00–21:00; Sun and holidays 17:00–20:00. Irregular closing days / Lun–sáb 11:00–15:00 y 17:00–21:00; dom y festivos 17:00–20:00. Cierres irregulares
+- 日本語: 「林SPF」の厚切りとんかつを、いろいろな塩で味わう店。横浜の馬車道などにも店があります。くわしくは「全国の食事」のページにもあります。
+- English: Thick cutlets of Hayashi SPF pork, eaten with a choice of salts. There are other branches, including Bashamichi in Yokohama. See also our Regional Dishes of Japan page.
+- Español: Chuletas gruesas de cerdo Hayashi SPF que se comen con distintas sales. Tiene más locales, como el de Bashamichi, en Yokohama. Vea también la página Platos regionales de Japón.
+- 公式サイト: https://tonkatsu-aoki.com/
 
 ### 銀座 串の坊 東京銀座本店 / Kushinobō, Tokyo Ginza Main Store / Kushinobō (local principal de Ginza, Tokio)
 - 県: 東京
@@ -713,96 +799,6 @@
 - 公式サイト: https://kushinobo.co.jp/stores/ginza.html
 - 店舗一覧: https://kushinobo.co.jp/location.html
 - リンク: tokyo/ginza
-
-### 上野 とん八亭 / Tonpachitei, Ueno / Tonpachitei (Ueno)
-- 県: 東京
-- 場所: 台東区 / Taitō
-- 種類: とんかつ店
-- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店。ミシュランガイド東京のビブグルマンにも、2016年から2022年まで続けて選ばれました / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026". Also a Bib Gourmand in the Michelin Guide Tokyo every year from 2016 to 2022 / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog. También Bib Gourmand en la Guía Michelin de Tokio de 2016 a 2022
-- アクセス: JR御徒町駅、地下鉄 上野広小路駅・上野御徒町駅から、それぞれ歩いて約2分 / About 2 min on foot from JR Okachimachi, Ueno-hirokōji or Ueno-okachimachi stations / A unos 2 min a pie de las estaciones JR Okachimachi, Ueno-hirokōji y Ueno-okachimachi
-- 営業時間: 11:30〜14:30（売り切れたら終わり）。月曜休み（祝日なら次の火曜） / 11:30–14:30, until sold out. Closed Mon (Tue if Mon is a holiday) / 11:30–14:30, hasta agotar existencias. Cierra los lunes (martes si el lunes es festivo)
-- 日本語: 1947年創業、アメ横に近い路地の小さな店。注文を受けてから衣をつけるロースかつが看板です。昼だけの営業です。
-- English: A tiny shop founded in 1947 in a lane near Ameyoko. The signature loin cutlet is breaded only after you order. Lunch only.
-- Español: Pequeño local fundado en 1947 en una callejuela cercana a Ameyoko. Su plato estrella, el lomo, se empana al momento. Solo abre a mediodía.
-- リンク: tokyo/ueno-and-ameyoko
-
-### 蔵前 とんかつ すぎ田 / Tonkatsu Sugita, Kuramae / Tonkatsu Sugita (Kuramae)
-- 県: 東京
-- 場所: 台東区 / Taitō
-- 種類: とんかつ店
-- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
-- アクセス: 都営大江戸線 蔵前駅（A5出口）から歩いて約3分、銀座線 田原町駅から約4分 / About 3 min on foot from Kuramae Station (Ōedo Line, exit A5) or 4 min from Tawaramachi Station (Ginza Line) / A unos 3 min a pie de la estación Kuramae (línea Ōedo, salida A5) o 4 min de Tawaramachi (línea Ginza)
-- 営業時間: 11:30〜14:00、17:00〜20:30。木曜休み / 11:30–14:00, 17:00–20:30. Closed Thu / 11:30–14:00 y 17:00–20:30. Cierra los jueves
-- 支払い: カード・電子マネー・QR決済可 / Cards, e-money and QR payments accepted / Acepta tarjeta, dinero electrónico y pago por QR
-- お知らせ: 予約できます。英語のメニューあり / Reservations accepted; English menu available / Admite reservas; menú en inglés
-- 日本語: 1977年創業。浅草の観光のあとに歩いて行ける場所です。英語のメニューがあり、カードも使えるので、海外からの旅行者も入りやすい店です。
-- English: Founded in 1977 and within walking distance of Asakusa. With an English menu and card payment, it is an easy choice for overseas visitors.
-- Español: Fundado en 1977, se llega a pie desde Asakusa. Con menú en inglés y pago con tarjeta, resulta cómodo para visitantes extranjeros.
-- リンク: tokyo/kuramae-and-kappabashi
-
-### 目黒 とんかつ とんき 目黒本店 / Tonki, Meguro Main Store / Tonki (local principal de Meguro)
-- 県: 東京
-- 場所: 目黒区 / Meguro
-- 種類: とんかつ店
-- 選んだ理由: 1939年創業の、東京を代表する老舗。百名店2026の一覧には入っていません / One of Tokyo's classic tonkatsu houses, founded in 1939. Not in the 2026 Hyakumeiten list / Uno de los clásicos de Tokio, fundado en 1939. No figura en la lista Hyakumeiten 2026
-- アクセス: 目黒駅の西口から歩いて約2分 / About 2 min on foot from the west exit of Meguro Station / A unos 2 min a pie de la salida oeste de la estación de Meguro
-- 営業時間: 16:00から。閉店は資料によって21:00または22:45なので、早めの時間が安心です。火曜と第3月曜休み / Opens 16:00. Sources give closing as 21:00 or 22:45, so go early. Closed Tue and the 3rd Mon / Abre a las 16:00. Según la fuente cierra a las 21:00 o a las 22:45; mejor ir temprano. Cierra los martes y el tercer lunes
-- 支払い: カード可 / Cards accepted / Acepta tarjeta
-- 日本語: 白木の広いカウンターが調理場を囲み、とんかつを揚げて切る職人の仕事を目の前で見られます。夕方からの営業です。
-- English: A long plain-wood counter surrounds the open kitchen, so you can watch the cooks fry and slice each cutlet. Evenings only.
-- Español: Una larga barra de madera clara rodea la cocina abierta, y se ve a los cocineros freír y cortar cada chuleta. Solo abre desde la tarde.
-
-### 池上 とんかつ 燕楽 / Tonkatsu Enraku, Ikegami / Tonkatsu Enraku (Ikegami)
-- 県: 東京
-- 場所: 大田区 / Ōta
-- 種類: とんかつ店
-- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
-- アクセス: 東急 池上駅から歩いて約2分 / About 2 min on foot from Ikegami Station (Tōkyū) / A unos 2 min a pie de la estación de Ikegami (Tōkyū)
-- 営業時間: 火〜土 11:00〜14:30、17:00〜21:00（注文は20:15まで）。日・月曜休み / Tue–Sat 11:00–14:30, 17:00–21:00 (last order 20:15). Closed Sun and Mon / Mar–sáb 11:00–14:30 y 17:00–21:00 (último pedido 20:15). Cierra domingos y lunes
-- 支払い: 現金のみ / Cash only / Solo efectivo
-- お知らせ: 予約はできません。入れるのは小学生からです / No reservations. Children must be of elementary school age or older / No admite reservas. Niños solo a partir de edad escolar (unos 6 años)
-- 日本語: 池上本門寺の町にある人気店。寺へのお参りと合わせて寄れます。
-- English: A popular shop in the temple town of Ikegami, easy to combine with a visit to Ikegami Honmonji.
-- Español: Local popular en el barrio del templo Ikegami Honmonji, fácil de combinar con la visita.
-
-### 蒲田 とんかつ 檍 蒲田本店 / Tonkatsu Aoki, Kamata Main Store / Tonkatsu Aoki (local principal de Kamata)
-- 県: 東京
-- 場所: 大田区 / Ōta
-- 種類: とんかつ店
-- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
-- アクセス: JR・東急 蒲田駅から歩いて約4分 / About 4 min on foot from Kamata Station (JR, Tōkyū) / A unos 4 min a pie de la estación de Kamata (JR, Tōkyū)
-- 営業時間: 月〜土 11:00〜15:00、17:00〜21:00。日・祝 17:00〜20:00。休みは不定 / Mon–Sat 11:00–15:00, 17:00–21:00; Sun and holidays 17:00–20:00. Irregular closing days / Lun–sáb 11:00–15:00 y 17:00–21:00; dom y festivos 17:00–20:00. Cierres irregulares
-- 日本語: 「林SPF」の厚切りとんかつを、いろいろな塩で味わう店。横浜の馬車道などにも店があります。くわしくは「全国の食事」のページにもあります。
-- English: Thick cutlets of Hayashi SPF pork, eaten with a choice of salts. There are other branches, including Bashamichi in Yokohama. See also our Regional Dishes of Japan page.
-- Español: Chuletas gruesas de cerdo Hayashi SPF que se comen con distintas sales. Tiene más locales, como el de Bashamichi, en Yokohama. Vea también la página Platos regionales de Japón.
-- 公式サイト: https://tonkatsu-aoki.com/
-
-### 南阿佐ケ谷 とんかつ 成蔵 / Tonkatsu Narikura, Minami-Asagaya / Tonkatsu Narikura (Minami-Asagaya)
-- 県: 東京
-- 場所: 杉並区 / Suginami
-- 種類: とんかつ店
-- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
-- アクセス: 地下鉄 南阿佐ケ谷駅から歩いて約6分 / About 6 min on foot from Minami-Asagaya subway station / A unos 6 min a pie de la estación de metro Minami-Asagaya
-- 営業時間: 水・木・土・日 10:30〜13:40、17:30〜20:40。月・火・金曜休み（ほかに休む日もあり） / Wed, Thu, Sat, Sun 10:30–13:40, 17:30–20:40. Closed Mon, Tue, Fri and some other days / Mié, jue, sáb y dom 10:30–13:40 y 17:30–20:40. Cierra lunes, martes, viernes y algún otro día
-- 支払い: カード可 / Cards accepted / Acepta tarjeta
-- お知らせ: 予約した人だけが入れます。12歳未満は入れません / Reservation only. No children under 12 / Solo con reserva. No se admiten menores de 12 años
-- 日本語: 低い温度でゆっくり揚げる、衣の白いとんかつで有名な店。予約は公式サイトから確かめましょう。
-- English: Famous for pale, almost white cutlets fried slowly at a low temperature. Check the official site for how to book.
-- Español: Famoso por sus chuletas de rebozado casi blanco, fritas despacio a baja temperatura. Consulte cómo reservar en el sitio oficial.
-- 公式サイト: https://tonkatsu-narikura.com/
-
-### 高田馬場 とんかつ とん太 / Tonkatsu Tonta, Takadanobaba / Tonkatsu Tonta (Takadanobaba)
-- 県: 東京
-- 場所: 豊島区 / Toshima
-- 種類: とんかつ店
-- 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
-- アクセス: 高田馬場駅から歩いて約6分 / About 6 min on foot from Takadanobaba Station / A unos 6 min a pie de la estación de Takadanobaba
-- 営業時間: 水・金・土 17:30〜20:30。ほかの曜日と祝日は休み / Wed, Fri and Sat 17:30–20:30. Closed other days and holidays / Mié, vie y sáb 17:30–20:30. Cierra los demás días y festivos
-- 支払い: 現金のみ / Cash only / Solo efectivo
-- お知らせ: 予約はできません。乳幼児は入れません。2026〜27年の年末年始は12月27日から1月12日まで休み / No reservations. No infants or toddlers. Closed December 27, 2026 to January 12, 2027 / No admite reservas ni niños pequeños. Cierra del 27 de diciembre de 2026 al 12 de enero de 2027
-- 日本語: 学生街に近い高田馬場の人気店。開くのは週に3日、夜だけなので、曜日を確かめてから行きましょう。
-- English: A popular shop in Takadanobaba, near the student district. It opens only three evenings a week, so check the day before you go.
-- Español: Local popular de Takadanobaba, cerca del barrio universitario. Solo abre tres noches por semana; compruebe el día antes de ir.
 
 ### 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama
 - 県: 神奈川

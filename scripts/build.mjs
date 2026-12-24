@@ -714,19 +714,23 @@ function readPlaces(th) {
   const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
   const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
   const TRI = { '場所': 'place', '規模': 'size', '客層の手がかり': 'hint', 'アクセス': 'access', 'お知らせ': 'note', '選んだ理由': 'reason', '営業時間': 'hours', '支払い': 'pay' };
+  const blank = (name, n) => ({ name: tri(name), desc: {}, links: [], tags: [], who: [], urls: [], shops: [], subs: [], line: n + 1 });
   const items = []; let it = null;
   // コメントは行数を変えずに消す（エラーの行番号を合わせるため）
   raw.replace(/<!--[\s\S]*?-->/g, c => c.replace(/[^\n]/g, '')).split('\n').forEach((line, n) => {
     let x;
     const where = `${rel(file)} ${n + 1}行目`;
-    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], tags: [], who: [], urls: [], shops: [], line: n + 1 }; items.push(it); }
+    if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = blank(x[1], n); items.push(it); }
+    // 「#### 店名」は、すぐ上の「###」の中にまとめる店（県・種類・客層は「###」のものを使う）
+    else if ((x = line.match(/^####\s+(.+?)\s*$/))) { const top = items.at(-1); if (!top) { errors.push(`${where}: 「####」は「### 名前」の下に書いてください。`); return; } it = blank(x[1], n); it.sub = true; top.subs.push(it); }
     else if (/^##?\s/.test(line)) errors.push(`${where}: 1件ずつ「### 名前 / 英語 / スペイン語」で書いてください（「##」は使えません）。`);
     else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
       if (!it) { errors.push(`${where}: 「### 名前」より前に項目があります。`); return; }
       const k = x[1].trim(), v = x[2].trim(), lk = LK[k.toLowerCase()];
       const list = () => v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean);
       const pick = tags => list().map(s => { const t = tags.find(t => t.ja === s); if (!t) errors.push(`${where}: ${k}「${s}」は使えません（${tags.map(t => t.ja).join(', ')}）。`); return t?.k; }).filter(Boolean);
-      if (lk) it.desc[lk] = v;
+      if (it.sub && /^(県|種類|目印|客層|客層の手がかり)$/.test(k)) errors.push(`${where}: 「${k}」は「####」の店には書けません（上の「###」に書いてください）。`);
+      else if (lk) it.desc[lk] = v;
       else if (k === '県') { it.pref = v; it.national = v === '全国'; it.prefs = it.national ? [] : prefIds(file, v); }
       else if (TRI[k]) it[TRI[k]] = tri(v);
       else if (k === 'アクセス（未確認）') { it.access = tri(v); it.accessCheck = true; }
@@ -742,7 +746,7 @@ function readPlaces(th) {
 }
 for (const th of PLACE_THEMES) {
   th.items = readPlaces(th);
-  th.linked = new Set(th.items.flatMap(x => x.links));
+  th.linked = new Set(th.items.flatMap(x => [x, ...x.subs]).flatMap(x => x.links));
   th.areas = [{ ...NATIONAL, items: [] }, ...(site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: [] }))];
   for (const c of th.items) { const a = c.national ? th.areas[0] : th.areas.find(a => a.prefs.includes((c.prefs || [])[0])); c.area = a?.key; if (a) a.items.push(c); }
   for (const a of th.areas) a.items.sort((p, q) => (Number(p.prefs[0]) || 99) - (Number(q.prefs[0]) || 99));
@@ -1508,7 +1512,7 @@ ${areaHtml}
   if (gardens) for (const c of gardens.items) index.push({ u: `gardens/#${c.id}`, n: c.name, k: 0, r: { ja: `庭園・${c.pref}`, en: 'Japanese garden', es: 'Jardín japonés' },
     t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', c.maker?.ja || '', c.maker?.en || '', '庭園 日本庭園 庭 japanese garden jardín japonés', ...Object.values(c.desc)].map(plain).join(' ') });
   for (const th of placeThemes) for (const c of th.items) index.push({ u: `${th.dir}/#${c.id}`, n: c.name, k: 0, r: { ja: `${th.what.ja}・${c.pref}`, en: th.what.en, es: th.what.es },
-    t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', th.words, ...[...th.tags, ...whoTags(th)].filter(t => c.tags.includes(t.k) || c.who.includes(t.k)).flatMap(t => [t.ja, t.en, t.es]), ...Object.values(c.desc)].map(plain).join(' ') });
+    t: [c.name.ja, c.name.en, c.name.es, c.pref, c.place?.ja || '', c.place?.en || '', th.words, ...[...th.tags, ...whoTags(th)].filter(t => c.tags.includes(t.k) || c.who.includes(t.k)).flatMap(t => [t.ja, t.en, t.es]), ...c.subs.flatMap(x => [x.name.ja, x.name.en, x.place?.ja || '', x.place?.en || '']), ...Object.values(c.desc)].map(plain).join(' ') });
   for (const a of sakeAreas) for (const f of a.items) index.push({ u: `sake/${a.key}/${f.slug}/`, n: f.name, k: 0, r: { ja: `${TH.sake.ja}・${a.ja}`, en: `${TH.sake.en} · ${a.en}`, es: `${TH.sake.es} · ${a.es || a.en}` },
     t: [f.name.ja, f.name.en, f.name.es, a.ja, a.en, '地酒 お酒 sake drinks bebidas', ...Object.values(f.topics).flatMap(x => Object.values(x))].map(plain).join(' ') });
   if (sakura) for (const c of sakura.items) index.push({ u: `sakura/#${c.id}`, n: c.name, k: 0, r: { ja: `桜・${c.pref}`, en: 'Cherry blossoms', es: 'Cerezos' },
@@ -2267,11 +2271,13 @@ ${group('w', th.marks?.filter || { ja: '客層の目安で絞り込む', en: 'Fi
     const p = prefName(c), pl = c.place || { ja: '', en: '', es: '' };
     return { ja: `${p.ja} ${pl.ja}`.trim(), en: [pl.en, p.short.en].filter(Boolean).join(', '), es: [pl.es, p.short.es].filter(Boolean).join(', ') };
   };
-  const card = c => {
+  // 開くと見える所。「####」でまとめた店（subs）は、その中でもう一段折りたたむ
+  const detail = c => {
     const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
     const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '規模', en: 'Size', es: 'Tamaño' }, c.size) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access, c.accessCheck && ACCESS_CHECK) + row({ ja: '営業時間', en: 'Hours', es: 'Horario' }, c.hours) + row({ ja: '支払い', en: 'Payment', es: 'Pago' }, c.pay) + row({ ja: '選んだ理由', en: 'Why it is listed', es: 'Por qué está aquí' }, c.reason) + row(th.noteLabel || { ja: 'お知らせ', en: 'Notice', es: 'Aviso' }, c.note);
-    return `<article class="ev rel pl" id="${c.id}" data-k="${[c.area, ...c.tags, ...c.who].join(' ')}"><details class="wfold"><summary><div><h3>${t3(c.name)}</h3>${c.place ? `<p class="small wplace">📍 ${esc(c.place.ja)}${c.place.en !== c.place.ja ? ` / ${esc(c.place.en)}` : ''}</p>` : ''}${c.tags.length ? `<p class="tags">${th.tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}</div></summary>${th.descHead ? `<p class="deschead">${t3(th.descHead)}</p>` : ''}<div class="evd">${para(c.desc)}</div>${c.who.length ? `<div class="whobox"><p class="whoh">${t3(th.marks?.head || { ja: '客層の目安', en: 'Who it suits', es: 'Público' })}</p><p class="tags">${whoTags(th).filter(t => c.who.includes(t.k)).map(who).join('')}</p>${c.hint ? para(c.hint) : ''}</div>` : ''}<dl class="rdl">${dl}</dl>${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${c.shops.length ? `<p class="offsite">${c.shops.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '店舗一覧', en: 'Find a branch', es: 'Buscar un local' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}</details></article>`;
+    return `${th.descHead ? `<p class="deschead">${t3(th.descHead)}</p>` : ''}<div class="evd">${para(c.desc)}</div>${c.who.length ? `<div class="whobox"><p class="whoh">${t3(th.marks?.head || { ja: '客層の目安', en: 'Who it suits', es: 'Público' })}</p><p class="tags">${whoTags(th).filter(t => c.who.includes(t.k)).map(who).join('')}</p>${c.hint ? para(c.hint) : ''}</div>` : ''}<dl class="rdl">${dl}</dl>${c.subs.length ? `<div class="subs">${c.subs.map(x => `<div class="sub"><details class="wfold"><summary><div><h4>${t3(x.name)}</h4>${infoLine('📍', x.place)}</div></summary>${detail({ ...x, pref: c.pref, prefs: c.prefs })}</details></div>`).join('')}</div>` : ''}${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${c.shops.length ? `<p class="offsite">${c.shops.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '店舗一覧', en: 'Find a branch', es: 'Buscar un local' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}`;
   };
+  const card = c => `<article class="ev rel pl" id="${c.id}" data-k="${[c.area, ...c.tags, ...c.who].join(' ')}"><details class="wfold"><summary><div><h3>${t3(c.name)}</h3>${c.place ? `<p class="small wplace">📍 ${esc(c.place.ja)}${c.place.en !== c.place.ja ? ` / ${esc(c.place.en)}` : ''}</p>` : ''}${c.tags.length ? `<p class="tags">${th.tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}</div></summary>${detail(c)}</details></article>`;
   // byCity の県は、市町村ごとに見出しを付ける（市の順番は、原稿で最初に出てくる順）。枠は県と同じ .prefg なので、絞り込みで件数も変わる
   const cards = items => {
     if (!th.byCity?.includes(items[0].pref)) return items.map(card).join('');
