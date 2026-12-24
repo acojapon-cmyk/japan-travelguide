@@ -668,7 +668,7 @@ const PLACE_THEMES = [
     title: { ja: '全国の人気ラーメン店', en: 'Popular Ramen Shops across Japan', es: 'Locales populares de ramen en Japón' },
     more: [{ href: 'food/', emoji: '🍱', ja: '全国の食事', en: 'Regional Dishes of Japan', es: 'Platos regionales de Japón' }],
     words: 'ラーメン らーめん 拉麺 中華そば ramen noodles fideos',
-    byCity: ['北海道'], // 市町村ごとの見出しを付ける県（「- 場所:」の市町村名でまとめる。県名を足せば、ほかの県にも付く）
+    byCity: ['北海道', '東京'], // 市町村ごとの見出しを付ける県（「- 場所:」の市町村名でまとめる。県名を足せば、ほかの県にも付く）
     marks: { key: '目印', tags: RAMEN_MARKS, filter: { ja: '目印で絞り込む', en: 'Filter by feature', es: 'Filtrar por característica' }, head: { ja: '目印', en: 'Good to know', es: 'Datos útiles' }, help: { ja: '地域・種類・目印は組み合わせて選べます。もう一度押すと外れます。', en: 'You can combine region, type and features. Tap again to clear.', es: 'Puede combinar región, tipo y características. Pulse otra vez para quitar el filtro.' } },
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff3e6"/><path d="M40 6 27 32M47 8 33 32" stroke="#7a3b12" stroke-width="3" stroke-linecap="round"/><ellipse cx="32" cy="32" rx="25" ry="8" fill="#f3c26b"/><path d="M12 32q5-5 10 0t10 0 10 0 10 0" fill="none" stroke="#c98a2b" stroke-width="2"/><circle cx="21" cy="31" r="5" fill="#fff"/><circle cx="21" cy="31" r="2.4" fill="#f59f1a"/><path d="M7 32h50q-1 17-14 23H21Q8 49 7 32z" fill="#d23c2f"/><path d="M12 41h40" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 4"/></svg>',
     tags: [
