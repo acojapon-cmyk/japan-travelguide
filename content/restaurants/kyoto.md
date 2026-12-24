@@ -179,13 +179,22 @@ note_es: Elegimos sobre todo locales famosos y con larga historia. Los horarios,
 - English: Kyoto is actually a fiercely competitive ramen city, from long-standing soy-sauce shops to the thick "kotteri" style. Popular with young people.
 - Español: Kioto es en realidad una ciudad muy competida en ramen, desde los clásicos de soja hasta el espeso estilo "kotteri". Popular entre los jóvenes.
 
-### 新福菜館 本店・本家 第一旭 たかばし本店 / Shinpuku Saikan & Daiichi Asahi / Shinpuku Saikan y Daiichi Asahi
+### 新福菜館 本店 / Shinpuku Saikan (main shop) / Shinpuku Saikan (local principal)
 - エリア: 京都駅の東（たかばし） / East of Kyoto Station (Takabashi) / Al este de la estación de Kioto (Takabashi)
 - 予算: ¥
-- 日本語: 京都駅から歩いて約5分、隣り合う2軒の老舗ラーメン店。新福菜館は真っ黒なしょうゆスープと焼きめし、第一旭は九条ねぎをたっぷりのせたしょうゆとんこつ。朝早くから開いていて、行列は絶えません。
-- English: Two long-established ramen shops side by side, about 5 minutes' walk from Kyoto Station. Shinpuku Saikan is known for its jet-black soy broth and fried rice; Daiichi Asahi for soy-pork broth piled with Kujō green onions. Both open early and usually have queues.
-- Español: Dos ramen clásicos uno junto al otro, a unos 5 minutos a pie de la estación de Kioto. Shinpuku Saikan es famoso por su caldo de soja negro y su arroz frito; Daiichi Asahi por su caldo de soja y cerdo con mucha cebolleta Kujō. Ambos abren temprano y suelen tener cola.
-- 公式サイト: https://shinpukusaikan.net/, http://www.honke-daiichiasahi.com/
+- 日本語: 1938年に屋台から始まった、京都を代表する老舗ラーメン店。真っ黒なしょうゆスープの中華そばは、見た目ほど濃くなく食べやすい味です。同じく黒っぽい「焼き飯」も名物で、一緒に頼む人が多くいます。京都駅から歩いて約5分、朝から開いていて、行列ができることも多い店です。
+- English: One of Kyoto's classic ramen shops, begun as a street stall in 1938. Its chūka soba comes in a jet-black soy broth that is milder than it looks, and many people order the equally dark fried rice (yakimeshi) with it. About 5 minutes' walk from Kyoto Station; it opens in the morning and often has a queue.
+- Español: Uno de los ramen clásicos de Kioto, nacido como puesto callejero en 1938. Su chūka soba lleva un caldo de soja negro, más suave de lo que parece, y muchos lo acompañan con el arroz frito (yakimeshi), igual de oscuro. A unos 5 minutos a pie de la estación de Kioto; abre por la mañana y suele tener cola.
+- 公式サイト: https://shinpukusaikan.net/
+- リンク: kyoto/kyoto-railway-museum
+
+### 本家 第一旭 たかばし本店 / Honke Daiichi Asahi (main shop) / Honke Daiichi Asahi (local principal)
+- エリア: 京都駅の東（たかばし） / East of Kyoto Station (Takabashi) / Al este de la estación de Kioto (Takabashi)
+- 予算: ¥
+- 日本語: 新福菜館の隣にある、1947年創業の老舗。九条ねぎと焼豚をたっぷりのせた、すっきりしたしょうゆラーメンです。京都駅から歩いて約5分。早朝から深夜まで開いていて、行列の絶えない人気店です。
+- English: A long-established shop right next to Shinpuku Saikan, founded in 1947. Clean soy-sauce ramen piled with Kujō green onions and roast pork. About 5 minutes' walk from Kyoto Station, open from early morning until late, and nearly always with a queue.
+- Español: Un clásico fundado en 1947, justo al lado de Shinpuku Saikan. Ramen limpio de soja con mucha cebolleta Kujō y cerdo asado. A unos 5 minutos a pie de la estación de Kioto, abre desde primera hora de la mañana hasta la noche y casi siempre tiene cola.
+- 公式サイト: http://www.honke-daiichiasahi.com/
 - リンク: kyoto/kyoto-railway-museum
 
 ### 天下一品 総本店 / Tenkaippin (main shop) / Tenkaippin (local principal)
@@ -196,6 +205,13 @@ note_es: Elegimos sobre todo locales famosos y con larga historia. Los horarios,
 - Español: El local principal de la cadena de "ramen kotteri", que empezó como un puesto callejero en Kioto y se extendió por Japón. Se dice que su caldo de pollo es tan espeso que los palillos se quedan de pie. Buena opción tras Ginkaku-ji y el Camino del Filósofo.
 - 公式サイト: https://www.tenkaippin.co.jp/
 - リンク: kyoto/ginkaku-ji
+
+### 天天有 一乗寺本店 / Tenten'yū, Ichijōji (main shop) / Tenten'yū, Ichijōji (local principal)
+- エリア: 一乗寺（叡山電鉄 一乗寺駅から徒歩約5分） / Ichijōji (about 5 min on foot from Ichijōji Station, Eizan Railway) / Ichijōji (a unos 5 min a pie de la estación Ichijōji, ferrocarril Eizan)
+- 予算: ¥
+- 日本語: ラーメンの激戦区・一乗寺で1971年から続く老舗。鶏と野菜を煮込んだ白いスープは、とろみがありながら、ほんのり甘くまろやかです。同じ名前の店がほかの場所にもありますが、経営は別とされているので、本店に行きたいときは一乗寺の店を目指してください。
+- English: A veteran of Ichijōji, Kyoto's ramen battleground, going since 1971. Its white broth of chicken and vegetables is slightly thick yet mellow, with a gentle sweetness. Shops with the same name elsewhere are said to be run separately, so head to Ichijōji if you want the original.
+- Español: Un veterano de Ichijōji, el barrio del ramen de Kioto, abierto desde 1971. Su caldo blanco de pollo y verduras es algo espeso pero suave, con un ligero dulzor. Hay otros locales con el mismo nombre, pero se dice que son de gestión distinta, así que para probar el original vaya al de Ichijōji.
 
 ### らぁ〜めん京 祇園本店 / Rāmen Miyako, Gion / Rāmen Miyako, Gion
 - エリア: 祇園（八坂神社の近く） / Gion (near Yasaka Shrine) / Gion (cerca del santuario Yasaka)
@@ -213,6 +229,25 @@ note_es: Elegimos sobre todo locales famosos y con larga historia. Los horarios,
 - English: A ramen shop known for its popular miso ramen, with soy-sauce ramen too. It has an English menu and English-speaking staff, so it is easy for foreign travellers. Combine with a walk along the Shirakawa canal or to Chion-in.
 - Español: Un local de ramen conocido por su popular ramen de miso, con ramen de soja también. Tiene carta en inglés y personal que habla inglés, así que es fácil para viajeros extranjeros. Combínelo con un paseo por el canal Shirakawa o hasta Chion-in.
 - リンク: kyoto/gion-and-hanamikoji, kyoto/chionin
+
+### 麺屋 練之助 / Noodle Shop Rennosuke / Noodle Shop Rennosuke
+- エリア: 北野天満宮の近く（御前通） / Near Kitano Tenmangū (Onmae-dōri) / Cerca de Kitano Tenmangū (Onmae-dōri)
+- 予算: ¥〜¥¥
+- 予約: できます / Available / Posible
+- 日本語: 鶏や豚のだしを使わず、魚介だけでとった澄んだスープのしょうゆ「らぁ麺」の店。京都産小麦の自家製麺に、京都産の豚のチャーシューをのせます。「ミシュランガイド京都・大阪 2026」のビブグルマン（価格以上の満足感がある店）に選ばれました。2026年8月に今の場所へ移転したので、古い地図や記事の住所に注意してください。看板はなく、コンクリートの外観が目印です。
+- English: Soy-sauce "rāmen" in a clear broth made only from seafood, with no chicken or pork stock. The noodles are made in-house from Kyoto wheat and topped with chāshū from Kyoto pork. It holds a Bib Gourmand (good value for money) in the Michelin Guide 2026. The shop moved here in August 2026, so beware of the old address on maps and articles. There is no sign; look for the bare concrete front.
+- Español: Ramen de soja en un caldo claro hecho solo con pescado y marisco, sin caldo de pollo ni de cerdo. Los fideos son caseros, de trigo de Kioto, y llevan chāshū de cerdo de Kioto. Tiene un Bib Gourmand (buena relación calidad-precio) en la Guía Michelin 2026. Se trasladó aquí en agosto de 2026, así que cuidado con la dirección antigua en mapas y artículos. No tiene letrero: busque la fachada de hormigón visto.
+- リンク: kyoto/nishijin-textile-center
+
+### 宝蔵院 寺そば / Hōzō-in Tera-soba (vegan temple ramen) / Hōzō-in Tera-soba (ramen vegano de templo)
+- エリア: 宇治・黄檗（JR・京阪の黄檗駅から徒歩2〜4分） / Ōbaku, Uji (2–4 min on foot from the JR and Keihan Ōbaku stations) / Ōbaku, Uji (a 2–4 min a pie de las estaciones Ōbaku de JR y Keihan)
+- 予算: ¥
+- 予約: 不要（電話予約の人が優先） / Not needed (phone bookings get priority) / No necesaria (tienen prioridad las reservas por teléfono)
+- 日本語: 萬福寺の塔頭（たっちゅう＝大きな寺に属する小さな寺）の宝蔵院が、お寺の中で出す精進ラーメン。「そば」という名前ですがラーメンで、肉・魚などの動物性の材料を使わないヴィーガン料理です。具は仏教の五色をイメージし、味は季節で変わります。代金の一部は、寺が守る重要文化財「鉄眼版一切経」の版木の保存に使われます。土曜・日曜の昼だけ、1日30食限定で、休みの日もあるので、必ず公式サイトで営業日を確認してください。
+- English: Vegetarian ramen served inside Hōzō-in, a sub-temple of Manpuku-ji. Despite the name "soba", it is ramen, and fully vegan, with no meat, fish or other animal products. The toppings show the five colours of Buddhism and the flavour changes with the season. Part of the price helps preserve the temple's Important Cultural Property, the woodblocks of the Tetsugen edition of the Buddhist canon. Served only at lunchtime on Saturdays and Sundays, 30 bowls a day, with some days off, so always check the opening days on the official website.
+- Español: Ramen vegetariano servido dentro de Hōzō-in, un subtemplo de Manpuku-ji. Aunque se llama "soba", es ramen, y totalmente vegano: sin carne, pescado ni otros productos animales. Los ingredientes muestran los cinco colores del budismo y el sabor cambia según la estación. Parte del precio ayuda a conservar un Bien Cultural Importante del templo: las planchas de madera de la edición Tetsugen del canon budista. Solo se sirve a mediodía los sábados y domingos, 30 cuencos al día, y algunos días cierra, así que consulte siempre los días de apertura en la web oficial.
+- 公式サイト: https://www.hozoin.net/post/%E3%80%8E%E5%AF%BA%E3%81%9D%E3%81%B0-%E3%83%B4%E3%82%A3%E3%83%BC%E3%82%AC%E3%83%B3%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3-%E3%80%8Fopen%EF%BC%81
+- リンク: kyoto/uji
 
 ## 寿司（鯖寿司） / Sushi (mackerel sushi) / Sushi (sushi de caballa)
 - 日本語: 海から遠い京都では、若狭から「鯖街道」を通って運ばれた塩鯖を使った鯖寿司が、お祭りやお祝いのごちそうでした。持ち帰りもできるので、新幹線のお供にも。
