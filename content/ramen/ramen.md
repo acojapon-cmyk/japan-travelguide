@@ -16,7 +16,7 @@
   - 公式サイト: URL（省略可。複数はカンマ区切り）
   - リンク: 観光スポット（例 tokyo/ginza。そのスポットのページにもこのページへのボタンが付きます。省略可）
 ・全国に店があるチェーンは「- 県: 全国」と書きます。ページの最初の「全国（チェーン）」にまとまります。「- 場所:」に店の数や地域、「- 店舗一覧:」に店を探せる公式ページのURLを書いてください。
-・同じ県の中は、書いた順に並びます。閉店したら、その「###」から次の「###」の前までを消してください。
+・同じ県の中は、書いた順に並びます。東京は住所順（千代田区、中央区、港区…の区の順、同じ区の中は町名の五十音順）にしているので、足すときはその位置に入れてください。閉店したら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
 ・ラーメン横丁やラーメン施設など、店が集まる場所は食べ歩きのページ（content/dining/）へ。
 ・「食べログ ラーメン百名店」は毎年12月ごろに発表されます。新しい年の版が出たら見直してください。
@@ -766,18 +766,36 @@
 - Español: Famoso en todo Japón por su tsukemen intenso: fideos gruesos y elásticos con una salsa densa de cerdo y pescado. Solo hay nueve asientos; conviene reservar.
 - 公式サイト: http://www.tomita-cocoro.jp/
 
-### 創作麺工房 鳴龍 / Nakiryū
+### 六厘舎 東京ラーメンストリート店 / Rokurinsha, Tokyo Ramen Street
 - 県: 東京
-- 場所: 豊島区 / Toshima
-- 種類: 担々麺・辛い, しょうゆ, 塩
-- 目印: 駅・電停から歩いて10分以内
-- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
-- アクセス: 東京メトロ 新大塚駅から歩いて約5分 / About 5 min on foot from Shin-Ōtsuka Station (Tokyo Metro) / A unos 5 min a pie de la estación Shin-Ōtsuka (Tokyo Metro)
-- 営業時間: 11:00〜15:30。日曜・祝日休み / 11:00–15:30; closed Sun, holidays / 11:00–15:30; cierra dom, festivos
-- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
-- 日本語: 担々麺で世界に知られる店。ごまのコクに、ラー油の辛さと花椒の香りがきいています。12席の小さな店で、並ぶ時間も見込んで。
-- English: World-famous for tantanmen: creamy sesame, chili oil heat and a hint of Sichuan pepper. Only 12 seats, so allow time to queue.
-- Español: Mundialmente famoso por su tantanmen: sésamo cremoso, picante de aceite de chile y un toque de pimienta de Sichuan. Solo 12 asientos; cuente con la cola.
+- 場所: 千代田区 / Chiyoda
+- 種類: つけ麺, とんこつ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 朝9時までに開店, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 東京駅 八重洲側の地下1階「東京ラーメンストリート」 / B1F on the Yaesu side of Tokyo Station, in Tokyo Ramen Street / Sótano 1 del lado Yaesu de la estación de Tokio, en Tokyo Ramen Street
+- 営業時間: 7:30〜9:45、10:00〜23:00。決まった休みなし / 7:30–9:45, 10:00–23:00; no regular closing day / 7:30–9:45, 10:00–23:00; sin día de cierre fijo
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- お知らせ: カードは不可。交通系ICカード（Suicaなど）は使えます / Credit cards not accepted; transit IC cards such as Suica are fine / No acepta tarjetas de crédito; sí tarjetas de transporte como Suica
+- 日本語: 濃厚なつけ汁と、もちもちの太麺のつけ麺で、東京駅でも特に列の長い店。朝7時半から「朝つけめん」があり、新幹線の前にも寄れます。
+- English: Rich dip, chewy thick noodles and one of the longest lines in Tokyo Station. Breakfast tsukemen from 7:30, handy before a Shinkansen ride.
+- Español: Salsa intensa, fideos gruesos y una de las colas más largas de la estación de Tokio. Tsukemen de desayuno desde las 7:30, práctico antes del Shinkansen.
+- 公式サイト: https://rokurinsha.com/
+- リンク: tokyo/tokyo-station
+
+### ど・みそ 京橋本店 / Do-Miso, Kyōbashi Main Shop / Do-Miso, local principal de Kyōbashi
+- 県: 東京
+- 場所: 中央区 / Chūō
+- 種類: みそ, 担々麺・辛い
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: ねとらぼの特集「東京都の味噌ラーメンの名店」（2026年1月）で紹介 / Featured in Netorabo's list of top miso ramen shops in Tokyo (January 2026) / Destacado en la lista de Netorabo de los mejores ramen de miso de Tokio (enero de 2026)
+- アクセス: 地下鉄 京橋駅・銀座一丁目駅から歩いて約3分 / About 3 min on foot from Kyōbashi or Ginza-itchōme Station (subway) / A unos 3 min a pie de las estaciones Kyōbashi o Ginza-itchōme (metro)
+- 営業時間: 10:30〜22:30（土日・祝日は21:00まで）。無休 / 10:30–22:30 (weekends and holidays to 21:00); open daily / 10:30–22:30 (fines de semana y festivos hasta 21:00); abre todos los días
+- 支払い: カードやスマホ決済は使えません。現金を用意 / No cards or mobile payments; bring cash / No acepta tarjeta ni pago móvil; lleve efectivo
+- 日本語: 5種類のみそを合わせた「東京スタイル」のみそラーメン。もやし・コーン・のりなどがのった「特みそこってり」がおすすめです。銀座や東京駅から近く、昼休みなしで開いています。
+- English: "Tokyo-style" miso ramen blending five kinds of miso. Try the rich "toku-miso kotteri," topped with bean sprouts, corn and nori. Close to Ginza and Tokyo Station, and open all afternoon.
+- Español: Ramen de miso "al estilo de Tokio" con cinco tipos de miso. Pruebe el intenso "toku-miso kotteri", con brotes de soja, maíz y nori. Cerca de Ginza y de la estación de Tokio, sin pausa por la tarde.
+- 公式サイト: https://www.do-miso.com/
+- リンク: tokyo/ginza
 
 ### 銀座 八五 / Ginza Hachigō
 - 県: 東京
@@ -795,33 +813,19 @@
 - 公式サイト: https://katsumoto-japan.com/ginza_hachigou.html
 - リンク: tokyo/ginza
 
-### Japanese Ramen 五感 / Japanese Ramen Gokan
+### 旭川ラーメン番外地 八重洲北口店 / Asahikawa Ramen Bangaichi, Yaesu / Asahikawa Ramen Bangaichi, Yaesu
 - 県: 東京
-- 場所: 豊島区 / Toshima
-- 種類: しょうゆ, 鶏
-- 目印: 予約できる
-- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
-- アクセス: 池袋駅 東口から歩いて約15分 / About 15 min on foot from Ikebukuro Station (East Exit) / A unos 15 min a pie de la estación Ikebukuro (salida este)
-- 営業時間: 11:30〜15:00。月曜・火曜休み / 11:30–15:00; closed Mon, Tue / 11:30–15:00; cierra lun, mar
-- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
-- お知らせ: 予約制。毎週日曜10時に、次の水〜日曜分の受付が始まります（店のXで案内） / Reservation only. Slots for the next Wed–Sun open Sundays at 10:00 (see the shop's X account) / Solo con reserva. Los domingos a las 10:00 se abren las plazas de mié a dom siguientes (ver la cuenta de X)
-- 日本語: 鶏のうまみを生かした、しょうゆラーメンの店。カウンター8席で、完全予約制です。旅行の日が決まったら早めに予約を。
-- English: Soy-sauce ramen that brings out the flavor of chicken. Eight counter seats, by reservation only, so book as soon as your dates are set.
-- Español: Ramen de soja que resalta el sabor del pollo. Ocho asientos en barra y solo con reserva: resérvelo en cuanto tenga fechas.
-
-### 入鹿TOKYO 六本木 / Iruca Tokyo Roppongi
-- 県: 東京
-- 場所: 港区 / Minato
-- 種類: しょうゆ, 鶏
-- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
-- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
-- アクセス: 六本木駅 7番出口から歩いて約2分 / About 2 min on foot from Roppongi Station (Exit 7) / A unos 2 min a pie de la estación Roppongi (salida 7)
-- 営業時間: 11:00〜20:00。月曜休み / 11:00–20:00; closed Mon / 11:00–20:00; cierra lun
-- 支払い: キャッシュレスのみ（カード・電子マネー・QR） / Cashless only (card, e-money or QR) / Solo pago sin efectivo (tarjeta, electrónico o QR)
-- 日本語: ポルチーニ茸の香りを合わせた、しょうゆラーメンが名物。昼から夕方まで通して開いているので、観光の合間に寄りやすい店です。
-- English: Its hallmark is soy-sauce ramen scented with porcini mushrooms. Open straight through from late morning to evening, so it is easy to fit in.
-- Español: Su sello es el ramen de soja con aroma de boletus (porcini). Abre sin pausa de la mañana a la tarde, fácil de encajar en la visita.
-- リンク: tokyo/roppongi
+- 場所: 中央区 / Chūō
+- 種類: しょうゆ, みそ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 東京で旭川ラーメンを食べられる、1968年創業の老舗 / A long-running place for Asahikawa ramen in Tokyo, founded in 1968 / Un veterano del ramen de Asahikawa en Tokio, fundado en 1968
+- アクセス: 東京駅八重洲口の地下街「ヤエチカ」の中。改札から歩いて約3分（目安） / In the Yaechika underground mall on the Yaesu side of Tokyo Station, about 3 min from the gates (approx.) / En la galería subterránea Yaechika, lado Yaesu de la estación de Tokio, a unos 3 min de los accesos (aprox.)
+- 営業時間: 10:30〜22:30。無休 / 10:30–22:30; open daily / 10:30–22:30; abre todos los días
+- 支払い: カード・電子マネーは不可。PayPayなどのQR決済は使えます / No cards or e-money; QR payments such as PayPay accepted / No acepta tarjeta ni pago electrónico; sí QR como PayPay
+- 日本語: 旭川ラーメンの店。ラードの膜で熱さを保つスープに、ちぢれ麺を合わせ、しょうゆとみそが選べます。東京駅の地下にあり、新幹線の前後や雨の日にも便利です。
+- English: Asahikawa ramen: curly noodles in a soup kept hot by a film of lard, in soy sauce or miso. Underground at Tokyo Station, so it is handy before or after a Shinkansen ride, or on a rainy day.
+- Español: Ramen de Asahikawa: fideos rizados en una sopa que se mantiene caliente bajo una capa de manteca, de soja o de miso. Está en el subsuelo de la estación de Tokio, práctico antes o después del Shinkansen o si llueve.
+- リンク: tokyo/tokyo-station
 
 ### 赤坂一点張 / Akasaka Ittenbari
 - 県: 東京
@@ -837,6 +841,64 @@
 - Español: Conocido por su ramen de miso, mezcla de miso de Hokkaido y de Kioto, y por su arroz frito y sus gyoza. Abre hasta las 4:00, ideal para cenar tarde.
 - 公式サイト: http://akasakaittenbari.com/
 
+### 入鹿TOKYO 六本木 / Iruca Tokyo Roppongi
+- 県: 東京
+- 場所: 港区 / Minato
+- 種類: しょうゆ, 鶏
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
+- アクセス: 六本木駅 7番出口から歩いて約2分 / About 2 min on foot from Roppongi Station (Exit 7) / A unos 2 min a pie de la estación Roppongi (salida 7)
+- 営業時間: 11:00〜20:00。月曜休み / 11:00–20:00; closed Mon / 11:00–20:00; cierra lun
+- 支払い: キャッシュレスのみ（カード・電子マネー・QR） / Cashless only (card, e-money or QR) / Solo pago sin efectivo (tarjeta, electrónico o QR)
+- 日本語: ポルチーニ茸の香りを合わせた、しょうゆラーメンが名物。昼から夕方まで通して開いているので、観光の合間に寄りやすい店です。
+- English: Its hallmark is soy-sauce ramen scented with porcini mushrooms. Open straight through from late morning to evening, so it is easy to fit in.
+- Español: Su sello es el ramen de soja con aroma de boletus (porcini). Abre sin pausa de la mañana a la tarde, fácil de encajar en la visita.
+- リンク: tokyo/roppongi
+
+### SOBA HOUSE 金色不如帰 新宿御苑本店 / Soba House Konjiki Hototogisu, Shinjuku Gyoen / Soba House Konjiki Hototogisu, Shinjuku Gyoen
+- 県: 東京
+- 場所: 新宿区 / Shinjuku
+- 種類: 塩, しょうゆ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 新宿御苑前駅から歩いて約3分 / About 3 min on foot from Shinjuku-gyoemmae subway station / A unos 3 min a pie de la estación de metro Shinjuku-gyoemmae
+- 営業時間: 11:00〜15:00、18:30〜21:00。日曜・月曜休み / 11:00–15:00, 18:30–21:00; closed Sun, Mon / 11:00–15:00, 18:30–21:00; cierra dom, lun
+- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
+- 日本語: はまぐりと真鯛のだしがきいた塩そばで知られる店。イタリア料理やフランス料理を思わせる香りの重ね方が独特です。新宿御苑の散策の前後に。
+- English: Known for salt ramen with clam and sea-bream stock, layered with aromas that recall Italian and French cooking. Pair it with Shinjuku Gyoen garden.
+- Español: Conocido por su ramen de sal con caldo de almeja y besugo, y aromas que evocan la cocina italiana y francesa. Combínelo con el jardín Shinjuku Gyoen.
+- 公式サイト: https://sobahousekonjikihototogisu.com/
+- リンク: tokyo/shinjuku-gyoen
+
+### さっぽろ羅偉伝 高田馬場店 / Sapporo Raiden, Takadanobaba / Sapporo Raiden, Takadanobaba
+- 県: 東京
+- 場所: 新宿区 / Shinjuku
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 札幌の名店「純連」の東京店のあとを継いだ店で、食べログの口コミは800件以上（2026年12月） / Successor to the Tokyo branch of Sapporo's famed Junren, with over 800 Tabelog reviews (December 2026) / Sucesor del local en Tokio del célebre Junren de Sapporo, con más de 800 reseñas en Tabelog (diciembre de 2026)
+- アクセス: 高田馬場駅 早稲田口から歩いて約6分 / About 6 min on foot from Takadanobaba Station (Waseda Exit) / A unos 6 min a pie de la estación Takadanobaba (salida Waseda)
+- 営業時間: 11:00〜15:00、17:00〜22:00（23:00までとする資料もあり） / 11:00–15:00, 17:00–22:00 (some sources say 23:00) / 11:00–15:00, 17:00–22:00 (según algunas fuentes, hasta las 23:00)
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2014年に開いた札幌みそラーメンの店。ラードの膜で冷めにくいスープに中太のちぢれ麺、すりおろしたしょうががのります。カウンター席だけで、食券を買って入ります。
+- English: A Sapporo miso ramen shop open since 2014. A film of lard keeps the soup hot, with medium-thick curly noodles and grated ginger. Counter seats only; buy a meal ticket first.
+- Español: Local de ramen de miso de Sapporo abierto en 2014. Una capa de manteca mantiene caliente la sopa, con fideos rizados de grosor medio y jengibre rallado. Solo barra; primero se compra un tique.
+
+### えびそば一幻 新宿店 / Ebisoba Ichigen, Shinjuku / Ebisoba Ichigen, Shinjuku
+- 県: 東京
+- 場所: 新宿区 / Shinjuku
+- 種類: 煮干し・魚介, みそ, 塩, しょうゆ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選ばれた札幌の人気店（総本店もこのページに掲載）の東京の店 / Tokyo branch of a Sapporo favorite whose main shop is in Tabelog's Top 100 Ramen Shops 2026 (also on this page) / Local en Tokio de un favorito de Sapporo cuyo local principal está entre los 100 mejores de ramen 2026 de Tabelog (también en esta página)
+- アクセス: 地下鉄大江戸線 新宿西口駅から歩いて約3分、JR新宿駅西口から約8分 / About 3 min on foot from Shinjuku-nishiguchi Station (Ōedo subway line), or 8 min from JR Shinjuku Station (West Exit) / A unos 3 min a pie de la estación Shinjuku-nishiguchi (metro, línea Ōedo) u 8 min de la estación JR Shinjuku (salida oeste)
+- 営業時間: 11:00〜23:00。不定休 / 11:00–23:00; closed irregularly / 11:00–23:00; cierre irregular
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- お知らせ: 2026年12月31日と2027年1月1日は休み / Closed December 31, 2026 and January 1, 2027 / Cierra el 31 de diciembre de 2026 y el 1 de enero de 2027
+- 日本語: 札幌生まれの「えびそば」の店。甘えびの頭でとった香り高いスープを、みそ・塩・しょうゆから選べます。昔ながらの札幌みそラーメンとは違う、えびの風味が主役の一杯です。
+- English: Sapporo-born shrimp ramen. The aromatic broth of sweet-shrimp heads comes in miso, salt or soy. Unlike classic Sapporo miso ramen, shrimp is the star here.
+- Español: Ramen de gamba nacido en Sapporo. El aromático caldo de cabezas de gamba dulce se sirve con miso, sal o soja. A diferencia del ramen de miso clásico de Sapporo, aquí manda la gamba.
+- 公式サイト: https://www.ebisoba.com/ig2651/
+- リンク: tokyo/shinjuku
+
 ### 三ん寅 / Santora
 - 県: 東京
 - 場所: 新宿区 / Shinjuku
@@ -849,32 +911,6 @@
 - 日本語: 札幌の名店「すみれ」で長く修業した店主の、札幌みそラーメン。ラードの膜で熱々の濃厚なみそスープに、しょうがの香りがきいています。
 - English: Sapporo miso ramen by a chef who trained for years at the famed Sumire in Sapporo. A film of lard keeps the rich soup piping hot, with a lift of ginger.
 - Español: Ramen de miso de Sapporo de un chef formado durante años en el célebre Sumire. Una capa de manteca mantiene muy caliente la intensa sopa, con un toque de jengibre.
-
-### 大島 / Ōshima
-- 県: 東京
-- 場所: 江戸川区 / Edogawa
-- 種類: みそ
-- 目印: 駅・電停から歩いて10分以内
-- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
-- アクセス: 地下鉄都営新宿線 船堀駅から歩いて約8分 / About 8 min on foot from Funabori Station (Toei Shinjuku subway line) / A unos 8 min a pie de la estación Funabori (metro, línea Toei Shinjuku)
-- 営業時間: 11:00〜15:00、17:00〜20:30（日曜・祝日は11:00〜16:00、17:00〜20:00）。月曜休み（祝日なら翌日）。ほかに休む日もあり / 11:00–15:00, 17:00–20:30 (Sun and holidays 11:00–16:00, 17:00–20:00); closed Mon (next day if a holiday), plus other irregular days / 11:00–15:00, 17:00–20:30 (dom y festivos 11:00–16:00, 17:00–20:00); cierra lun (o el día siguiente si es festivo) y otros días irregulares
-- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
-- 日本語: 札幌の有名店で12年修業した店主が、2013年に開いた店。本場仕込みの札幌みそラーメンを、スープが冷めない熱さで味わえます。子ども用のいすもあります。
-- English: Opened in 2013 by a chef who trained for 12 years at a famous Sapporo shop. Authentic Sapporo miso ramen, served very hot. Children's chairs are available.
-- Español: Abierto en 2013 por un chef formado 12 años en un famoso local de Sapporo. Auténtico ramen de miso de Sapporo, servido muy caliente. Hay sillas para niños.
-
-### あさひ町内会 / Asahi Chōnaikai
-- 県: 東京
-- 場所: 板橋区 / Itabashi
-- 種類: みそ
-- 目印: 駅・電停から歩いて10分以内
-- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
-- アクセス: 地下鉄都営三田線 板橋区役所前駅から歩いて約4分 / About 4 min on foot from Itabashi-kuyakusho-mae Station (Toei Mita subway line) / A unos 4 min a pie de la estación Itabashi-kuyakusho-mae (metro, línea Toei Mita)
-- 営業時間: 11:00〜14:50（土日は15:00まで）、17:00〜20:30。月曜休み / 11:00–14:50 (weekends to 15:00), 17:00–20:30; closed Mon / 11:00–14:50 (fines de semana hasta 15:00), 17:00–20:30; cierra lun
-- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
-- 日本語: こちらも「すみれ」で修業した店主の店で、2020年に開業。ラードをきかせた、本場札幌式の濃厚なみそラーメンが食べられます。
-- English: Another shop by a chef who trained at Sumire, open since 2020. Rich, lard-topped miso ramen in the true Sapporo style.
-- Español: Otro local de un chef formado en Sumire, abierto en 2020. Ramen de miso intenso, con manteca, al auténtico estilo de Sapporo.
 
 ### らぁめん千寿 御徒町店 / Ramen Senju, Okachimachi / Ramen Senju, Okachimachi
 - 県: 東京
@@ -905,18 +941,19 @@
 - English: A Sapporo miso ramen shop open since 2013. A film of lard keeps the soup hot, paired with medium-thick curly noodles from the Asakusa noodle maker Kaikarō.
 - Español: Local de ramen de miso de Sapporo abierto en 2013. Una capa de manteca mantiene caliente la sopa, con fideos rizados de grosor medio de Kaikarō, fabricante de Asakusa.
 
-### さっぽろ羅偉伝 高田馬場店 / Sapporo Raiden, Takadanobaba / Sapporo Raiden, Takadanobaba
+### らーめん山頭火 渋谷店 / Ramen Santōka, Shibuya / Ramen Santōka, Shibuya
 - 県: 東京
-- 場所: 新宿区 / Shinjuku
-- 種類: みそ
+- 場所: 渋谷区 / Shibuya
+- 種類: 塩, とんこつ
 - 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
-- 選んだ理由: 札幌の名店「純連」の東京店のあとを継いだ店で、食べログの口コミは800件以上（2026年12月） / Successor to the Tokyo branch of Sapporo's famed Junren, with over 800 Tabelog reviews (December 2026) / Sucesor del local en Tokio del célebre Junren de Sapporo, con más de 800 reseñas en Tabelog (diciembre de 2026)
-- アクセス: 高田馬場駅 早稲田口から歩いて約6分 / About 6 min on foot from Takadanobaba Station (Waseda Exit) / A unos 6 min a pie de la estación Takadanobaba (salida Waseda)
-- 営業時間: 11:00〜15:00、17:00〜22:00（23:00までとする資料もあり） / 11:00–15:00, 17:00–22:00 (some sources say 23:00) / 11:00–15:00, 17:00–22:00 (según algunas fuentes, hasta las 23:00)
-- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
-- 日本語: 2014年に開いた札幌みそラーメンの店。ラードの膜で冷めにくいスープに中太のちぢれ麺、すりおろしたしょうががのります。カウンター席だけで、食券を買って入ります。
-- English: A Sapporo miso ramen shop open since 2014. A film of lard keeps the soup hot, with medium-thick curly noodles and grated ginger. Counter seats only; buy a meal ticket first.
-- Español: Local de ramen de miso de Sapporo abierto en 2014. Una capa de manteca mantiene caliente la sopa, con fideos rizados de grosor medio y jengibre rallado. Solo barra; primero se compra un tique.
+- 選んだ理由: 旭川で生まれ、海外にも広がった人気店の東京の店（旭川本店もこのページに掲載） / The Tokyo branch of an Asahikawa-born name known overseas (the main shop is also on this page) / Local en Tokio de una marca nacida en Asahikawa y conocida en el extranjero (el principal también está en esta página)
+- アクセス: 渋谷駅から歩いて約5分（目安） / About 5 min on foot from Shibuya Station (approx.) / A unos 5 min a pie de la estación de Shibuya (aprox.)
+- 営業時間: 11:00〜翌3:30（日曜は21:00まで）。決まった休みなし。スープがなくなりしだい終了 / 11:00–3:30 (Sun to 21:00); no regular closing day; closes when the soup runs out / 11:00–3:30 (dom hasta 21:00); sin día de cierre fijo; cierra al agotarse la sopa
+- 日本語: 白くまろやかな豚骨スープに小さな梅干しをのせた「しおらーめん」が看板。しょうゆ味が多い旭川ラーメンの中では、やさしい塩味の店です。原宿と五反田にも店があります。
+- English: Known for salt ramen in a mild, milky pork broth topped with a small pickled plum, a gentler side of Asahikawa, where soy sauce is the norm. There are also branches in Harajuku and Gotanda.
+- Español: Famoso por su ramen de sal en caldo de cerdo blanco y suave con una pequeña ciruela encurtida: la cara más suave de Asahikawa, donde predomina la soja. También hay locales en Harajuku y Gotanda.
+- 公式サイト: https://www.santouka.co.jp/shop-jp/kanto/area03-003
+- リンク: tokyo/shibuya
 
 ### 炙り味噌らーめん 麺匠 真武咲弥 渋谷店 / Shinbusakiya, Shibuya / Shinbusakiya, Shibuya
 - 県: 東京
@@ -931,93 +968,6 @@
 - English: Miso blended from 13 ingredients is seared over a high flame for a smoky aroma. Stir in the grated ginger on the chāshū as you eat. Vegan and gluten-free options are available, and it is open late.
 - Español: Un miso de 13 ingredientes se flamea a fuego fuerte y queda muy aromático. Vaya disolviendo el jengibre rallado que lleva el chāshū. Hay opciones veganas y sin gluten, y abre hasta la madrugada.
 - 公式サイト: https://samurai-noodle.jp/
-- リンク: tokyo/shibuya
-
-### えびそば一幻 新宿店 / Ebisoba Ichigen, Shinjuku / Ebisoba Ichigen, Shinjuku
-- 県: 東京
-- 場所: 新宿区 / Shinjuku
-- 種類: 煮干し・魚介, みそ, 塩, しょうゆ
-- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 夜10時以降も営業
-- 選んだ理由: 「食べログ ラーメン百名店2026」に選ばれた札幌の人気店（総本店もこのページに掲載）の東京の店 / Tokyo branch of a Sapporo favorite whose main shop is in Tabelog's Top 100 Ramen Shops 2026 (also on this page) / Local en Tokio de un favorito de Sapporo cuyo local principal está entre los 100 mejores de ramen 2026 de Tabelog (también en esta página)
-- アクセス: 地下鉄大江戸線 新宿西口駅から歩いて約3分、JR新宿駅西口から約8分 / About 3 min on foot from Shinjuku-nishiguchi Station (Ōedo subway line), or 8 min from JR Shinjuku Station (West Exit) / A unos 3 min a pie de la estación Shinjuku-nishiguchi (metro, línea Ōedo) u 8 min de la estación JR Shinjuku (salida oeste)
-- 営業時間: 11:00〜23:00。不定休 / 11:00–23:00; closed irregularly / 11:00–23:00; cierre irregular
-- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
-- お知らせ: 2026年12月31日と2027年1月1日は休み / Closed December 31, 2026 and January 1, 2027 / Cierra el 31 de diciembre de 2026 y el 1 de enero de 2027
-- 日本語: 札幌生まれの「えびそば」の店。甘えびの頭でとった香り高いスープを、みそ・塩・しょうゆから選べます。昔ながらの札幌みそラーメンとは違う、えびの風味が主役の一杯です。
-- English: Sapporo-born shrimp ramen. The aromatic broth of sweet-shrimp heads comes in miso, salt or soy. Unlike classic Sapporo miso ramen, shrimp is the star here.
-- Español: Ramen de gamba nacido en Sapporo. El aromático caldo de cabezas de gamba dulce se sirve con miso, sal o soja. A diferencia del ramen de miso clásico de Sapporo, aquí manda la gamba.
-- 公式サイト: https://www.ebisoba.com/ig2651/
-- リンク: tokyo/shinjuku
-
-### 味噌っ子 ふっく / Misokko Hook
-- 県: 東京
-- 場所: 杉並区 / Suginami
-- 種類: みそ, 担々麺・辛い
-- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
-- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
-- アクセス: JR・地下鉄 荻窪駅から歩いて約10分 / About 10 min on foot from Ogikubo Station (JR and subway) / A unos 10 min a pie de la estación Ogikubo (JR y metro)
-- 営業時間: 11:00〜15:00、18:00〜20:00（土日は11:00〜16:00）。月曜・火曜休み。スープがなくなりしだい終了 / 11:00–15:00, 18:00–20:00 (weekends 11:00–16:00); closed Mon, Tue; closes when the soup runs out / 11:00–15:00, 18:00–20:00 (fines de semana 11:00–16:00); cierra lun, mar; cierra al agotarse la sopa
-- 支払い: Suicaなどの交通系ICカードが使えます。クレジットカードは不可 / Transit IC cards such as Suica accepted; no credit cards / Acepta tarjetas de transporte como Suica; no tarjetas de crédito
-- 日本語: 野方の「花道庵」で修業した店主の店。にんにくの香る濃厚なみそスープに、もちもちの中太麺としゃきしゃきのもやしがよく合います。
-- English: Run by a chef who trained at Hanamichian in Nogata. The rich, garlicky miso soup goes well with chewy noodles and crisp bean sprouts.
-- Español: Su chef se formó en Hanamichian, en Nogata. La intensa sopa de miso con aroma a ajo combina con fideos elásticos y brotes de soja crujientes.
-- 公式サイト: https://cc-lab.jp/hook/
-
-### 味噌麺処 花道庵 / Misomendokoro Hanamichian
-- 県: 東京
-- 場所: 中野区 / Nakano
-- 種類: みそ, つけ麺
-- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
-- 選んだ理由: ねとらぼの特集「東京都の味噌ラーメンの名店」（2026年1月）で紹介 / Featured in Netorabo's list of top miso ramen shops in Tokyo (January 2026) / Destacado en la lista de Netorabo de los mejores ramen de miso de Tokio (enero de 2026)
-- アクセス: 西武新宿線 野方駅から歩いて約4分 / About 4 min on foot from Nogata Station (Seibu Shinjuku Line) / A unos 4 min a pie de la estación Nogata (línea Seibu Shinjuku)
-- 営業時間: 10:30〜22:30（土日は8:30から）。火曜休み。変わることがあるので行く前に確認を / 10:30–22:30 (weekends from 8:30); closed Tue; may change, so check before you go / 10:30–22:30 (fines de semana desde 8:30); cierra mar; puede cambiar; consulte antes de ir
-- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
-- 日本語: 2008年開業。信州の白みそを使った濃厚なスープに、太いもちもち麺と厚切りのチャーシュー。野菜の甘みもあり、みそつけ麺も人気です。
-- English: Open since 2008. A rich soup of white Shinshū miso with thick chewy noodles, thick-cut chāshū and the sweetness of vegetables. The miso tsukemen is popular too.
-- Español: Abierto desde 2008. Sopa intensa de miso blanco de Shinshū con fideos gruesos, chāshū grueso y el dulzor de las verduras. También gusta su tsukemen de miso.
-- 公式サイト: https://cc-lab.jp/hanamichi/
-
-### ど・みそ 京橋本店 / Do-Miso, Kyōbashi Main Shop / Do-Miso, local principal de Kyōbashi
-- 県: 東京
-- 場所: 中央区 / Chūō
-- 種類: みそ, 担々麺・辛い
-- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
-- 選んだ理由: ねとらぼの特集「東京都の味噌ラーメンの名店」（2026年1月）で紹介 / Featured in Netorabo's list of top miso ramen shops in Tokyo (January 2026) / Destacado en la lista de Netorabo de los mejores ramen de miso de Tokio (enero de 2026)
-- アクセス: 地下鉄 京橋駅・銀座一丁目駅から歩いて約3分 / About 3 min on foot from Kyōbashi or Ginza-itchōme Station (subway) / A unos 3 min a pie de las estaciones Kyōbashi o Ginza-itchōme (metro)
-- 営業時間: 10:30〜22:30（土日・祝日は21:00まで）。無休 / 10:30–22:30 (weekends and holidays to 21:00); open daily / 10:30–22:30 (fines de semana y festivos hasta 21:00); abre todos los días
-- 支払い: カードやスマホ決済は使えません。現金を用意 / No cards or mobile payments; bring cash / No acepta tarjeta ni pago móvil; lleve efectivo
-- 日本語: 5種類のみそを合わせた「東京スタイル」のみそラーメン。もやし・コーン・のりなどがのった「特みそこってり」がおすすめです。銀座や東京駅から近く、昼休みなしで開いています。
-- English: "Tokyo-style" miso ramen blending five kinds of miso. Try the rich "toku-miso kotteri," topped with bean sprouts, corn and nori. Close to Ginza and Tokyo Station, and open all afternoon.
-- Español: Ramen de miso "al estilo de Tokio" con cinco tipos de miso. Pruebe el intenso "toku-miso kotteri", con brotes de soja, maíz y nori. Cerca de Ginza y de la estación de Tokio, sin pausa por la tarde.
-- 公式サイト: https://www.do-miso.com/
-- リンク: tokyo/ginza
-
-### 旭川ラーメン番外地 八重洲北口店 / Asahikawa Ramen Bangaichi, Yaesu / Asahikawa Ramen Bangaichi, Yaesu
-- 県: 東京
-- 場所: 中央区 / Chūō
-- 種類: しょうゆ, みそ, 煮干し・魚介
-- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
-- 選んだ理由: 東京で旭川ラーメンを食べられる、1968年創業の老舗 / A long-running place for Asahikawa ramen in Tokyo, founded in 1968 / Un veterano del ramen de Asahikawa en Tokio, fundado en 1968
-- アクセス: 東京駅八重洲口の地下街「ヤエチカ」の中。改札から歩いて約3分（目安） / In the Yaechika underground mall on the Yaesu side of Tokyo Station, about 3 min from the gates (approx.) / En la galería subterránea Yaechika, lado Yaesu de la estación de Tokio, a unos 3 min de los accesos (aprox.)
-- 営業時間: 10:30〜22:30。無休 / 10:30–22:30; open daily / 10:30–22:30; abre todos los días
-- 支払い: カード・電子マネーは不可。PayPayなどのQR決済は使えます / No cards or e-money; QR payments such as PayPay accepted / No acepta tarjeta ni pago electrónico; sí QR como PayPay
-- 日本語: 旭川ラーメンの店。ラードの膜で熱さを保つスープに、ちぢれ麺を合わせ、しょうゆとみそが選べます。東京駅の地下にあり、新幹線の前後や雨の日にも便利です。
-- English: Asahikawa ramen: curly noodles in a soup kept hot by a film of lard, in soy sauce or miso. Underground at Tokyo Station, so it is handy before or after a Shinkansen ride, or on a rainy day.
-- Español: Ramen de Asahikawa: fideos rizados en una sopa que se mantiene caliente bajo una capa de manteca, de soja o de miso. Está en el subsuelo de la estación de Tokio, práctico antes o después del Shinkansen o si llueve.
-- リンク: tokyo/tokyo-station
-
-### らーめん山頭火 渋谷店 / Ramen Santōka, Shibuya / Ramen Santōka, Shibuya
-- 県: 東京
-- 場所: 渋谷区 / Shibuya
-- 種類: 塩, とんこつ
-- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
-- 選んだ理由: 旭川で生まれ、海外にも広がった人気店の東京の店（旭川本店もこのページに掲載） / The Tokyo branch of an Asahikawa-born name known overseas (the main shop is also on this page) / Local en Tokio de una marca nacida en Asahikawa y conocida en el extranjero (el principal también está en esta página)
-- アクセス: 渋谷駅から歩いて約5分（目安） / About 5 min on foot from Shibuya Station (approx.) / A unos 5 min a pie de la estación de Shibuya (aprox.)
-- 営業時間: 11:00〜翌3:30（日曜は21:00まで）。決まった休みなし。スープがなくなりしだい終了 / 11:00–3:30 (Sun to 21:00); no regular closing day; closes when the soup runs out / 11:00–3:30 (dom hasta 21:00); sin día de cierre fijo; cierra al agotarse la sopa
-- 日本語: 白くまろやかな豚骨スープに小さな梅干しをのせた「しおらーめん」が看板。しょうゆ味が多い旭川ラーメンの中では、やさしい塩味の店です。原宿と五反田にも店があります。
-- English: Known for salt ramen in a mild, milky pork broth topped with a small pickled plum, a gentler side of Asahikawa, where soy sauce is the norm. There are also branches in Harajuku and Gotanda.
-- Español: Famoso por su ramen de sal en caldo de cerdo blanco y suave con una pequeña ciruela encurtida: la cara más suave de Asahikawa, donde predomina la soja. También hay locales en Harajuku y Gotanda.
-- 公式サイト: https://www.santouka.co.jp/shop-jp/kanto/area03-003
 - リンク: tokyo/shibuya
 
 ### Japanese Soba Noodles 蔦 / Japanese Soba Noodles Tsuta
@@ -1035,36 +985,86 @@
 - Español: En 2016 fue el primer local de ramen del mundo con una estrella Michelin. Sus refinadas capas de caldo y soja cambiaron la forma de ver el ramen.
 - 公式サイト: https://www.tsuta79.tokyo/
 
-### SOBA HOUSE 金色不如帰 新宿御苑本店 / Soba House Konjiki Hototogisu, Shinjuku Gyoen / Soba House Konjiki Hototogisu, Shinjuku Gyoen
+### 味噌麺処 花道庵 / Misomendokoro Hanamichian
 - 県: 東京
-- 場所: 新宿区 / Shinjuku
-- 種類: 塩, しょうゆ, 煮干し・魚介
+- 場所: 中野区 / Nakano
+- 種類: みそ, つけ麺
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: ねとらぼの特集「東京都の味噌ラーメンの名店」（2026年1月）で紹介 / Featured in Netorabo's list of top miso ramen shops in Tokyo (January 2026) / Destacado en la lista de Netorabo de los mejores ramen de miso de Tokio (enero de 2026)
+- アクセス: 西武新宿線 野方駅から歩いて約4分 / About 4 min on foot from Nogata Station (Seibu Shinjuku Line) / A unos 4 min a pie de la estación Nogata (línea Seibu Shinjuku)
+- 営業時間: 10:30〜22:30（土日は8:30から）。火曜休み。変わることがあるので行く前に確認を / 10:30–22:30 (weekends from 8:30); closed Tue; may change, so check before you go / 10:30–22:30 (fines de semana desde 8:30); cierra mar; puede cambiar; consulte antes de ir
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2008年開業。信州の白みそを使った濃厚なスープに、太いもちもち麺と厚切りのチャーシュー。野菜の甘みもあり、みそつけ麺も人気です。
+- English: Open since 2008. A rich soup of white Shinshū miso with thick chewy noodles, thick-cut chāshū and the sweetness of vegetables. The miso tsukemen is popular too.
+- Español: Abierto desde 2008. Sopa intensa de miso blanco de Shinshū con fideos gruesos, chāshū grueso y el dulzor de las verduras. También gusta su tsukemen de miso.
+- 公式サイト: https://cc-lab.jp/hanamichi/
+
+### 味噌っ子 ふっく / Misokko Hook
+- 県: 東京
+- 場所: 杉並区 / Suginami
+- 種類: みそ, 担々麺・辛い
 - 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
 - 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
-- アクセス: 地下鉄 新宿御苑前駅から歩いて約3分 / About 3 min on foot from Shinjuku-gyoemmae subway station / A unos 3 min a pie de la estación de metro Shinjuku-gyoemmae
-- 営業時間: 11:00〜15:00、18:30〜21:00。日曜・月曜休み / 11:00–15:00, 18:30–21:00; closed Sun, Mon / 11:00–15:00, 18:30–21:00; cierra dom, lun
-- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
-- 日本語: はまぐりと真鯛のだしがきいた塩そばで知られる店。イタリア料理やフランス料理を思わせる香りの重ね方が独特です。新宿御苑の散策の前後に。
-- English: Known for salt ramen with clam and sea-bream stock, layered with aromas that recall Italian and French cooking. Pair it with Shinjuku Gyoen garden.
-- Español: Conocido por su ramen de sal con caldo de almeja y besugo, y aromas que evocan la cocina italiana y francesa. Combínelo con el jardín Shinjuku Gyoen.
-- 公式サイト: https://sobahousekonjikihototogisu.com/
-- リンク: tokyo/shinjuku-gyoen
+- アクセス: JR・地下鉄 荻窪駅から歩いて約10分 / About 10 min on foot from Ogikubo Station (JR and subway) / A unos 10 min a pie de la estación Ogikubo (JR y metro)
+- 営業時間: 11:00〜15:00、18:00〜20:00（土日は11:00〜16:00）。月曜・火曜休み。スープがなくなりしだい終了 / 11:00–15:00, 18:00–20:00 (weekends 11:00–16:00); closed Mon, Tue; closes when the soup runs out / 11:00–15:00, 18:00–20:00 (fines de semana 11:00–16:00); cierra lun, mar; cierra al agotarse la sopa
+- 支払い: Suicaなどの交通系ICカードが使えます。クレジットカードは不可 / Transit IC cards such as Suica accepted; no credit cards / Acepta tarjetas de transporte como Suica; no tarjetas de crédito
+- 日本語: 野方の「花道庵」で修業した店主の店。にんにくの香る濃厚なみそスープに、もちもちの中太麺としゃきしゃきのもやしがよく合います。
+- English: Run by a chef who trained at Hanamichian in Nogata. The rich, garlicky miso soup goes well with chewy noodles and crisp bean sprouts.
+- Español: Su chef se formó en Hanamichian, en Nogata. La intensa sopa de miso con aroma a ajo combina con fideos elásticos y brotes de soja crujientes.
+- 公式サイト: https://cc-lab.jp/hook/
 
-### 六厘舎 東京ラーメンストリート店 / Rokurinsha, Tokyo Ramen Street
+### Japanese Ramen 五感 / Japanese Ramen Gokan
 - 県: 東京
-- 場所: 千代田区 / Chiyoda
-- 種類: つけ麺, とんこつ, 煮干し・魚介
-- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 朝9時までに開店, 夜10時以降も営業
+- 場所: 豊島区 / Toshima
+- 種類: しょうゆ, 鶏
+- 目印: 予約できる
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
+- アクセス: 池袋駅 東口から歩いて約15分 / About 15 min on foot from Ikebukuro Station (East Exit) / A unos 15 min a pie de la estación Ikebukuro (salida este)
+- 営業時間: 11:30〜15:00。月曜・火曜休み / 11:30–15:00; closed Mon, Tue / 11:30–15:00; cierra lun, mar
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- お知らせ: 予約制。毎週日曜10時に、次の水〜日曜分の受付が始まります（店のXで案内） / Reservation only. Slots for the next Wed–Sun open Sundays at 10:00 (see the shop's X account) / Solo con reserva. Los domingos a las 10:00 se abren las plazas de mié a dom siguientes (ver la cuenta de X)
+- 日本語: 鶏のうまみを生かした、しょうゆラーメンの店。カウンター8席で、完全予約制です。旅行の日が決まったら早めに予約を。
+- English: Soy-sauce ramen that brings out the flavor of chicken. Eight counter seats, by reservation only, so book as soon as your dates are set.
+- Español: Ramen de soja que resalta el sabor del pollo. Ocho asientos en barra y solo con reserva: resérvelo en cuanto tenga fechas.
+
+### 創作麺工房 鳴龍 / Nakiryū
+- 県: 東京
+- 場所: 豊島区 / Toshima
+- 種類: 担々麺・辛い, しょうゆ, 塩
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出。「ミシュランガイド東京2026」に掲載 / Named in Tabelog's Top 100 Ramen Shops 2026. Listed in the Michelin Guide Tokyo 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog. Incluido en la Guía Michelin Tokio 2026
+- アクセス: 東京メトロ 新大塚駅から歩いて約5分 / About 5 min on foot from Shin-Ōtsuka Station (Tokyo Metro) / A unos 5 min a pie de la estación Shin-Ōtsuka (Tokyo Metro)
+- 営業時間: 11:00〜15:30。日曜・祝日休み / 11:00–15:30; closed Sun, holidays / 11:00–15:30; cierra dom, festivos
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 担々麺で世界に知られる店。ごまのコクに、ラー油の辛さと花椒の香りがきいています。12席の小さな店で、並ぶ時間も見込んで。
+- English: World-famous for tantanmen: creamy sesame, chili oil heat and a hint of Sichuan pepper. Only 12 seats, so allow time to queue.
+- Español: Mundialmente famoso por su tantanmen: sésamo cremoso, picante de aceite de chile y un toque de pimienta de Sichuan. Solo 12 asientos; cuente con la cola.
+
+### あさひ町内会 / Asahi Chōnaikai
+- 県: 東京
+- 場所: 板橋区 / Itabashi
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内
 - 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
-- アクセス: 東京駅 八重洲側の地下1階「東京ラーメンストリート」 / B1F on the Yaesu side of Tokyo Station, in Tokyo Ramen Street / Sótano 1 del lado Yaesu de la estación de Tokio, en Tokyo Ramen Street
-- 営業時間: 7:30〜9:45、10:00〜23:00。決まった休みなし / 7:30–9:45, 10:00–23:00; no regular closing day / 7:30–9:45, 10:00–23:00; sin día de cierre fijo
-- 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
-- お知らせ: カードは不可。交通系ICカード（Suicaなど）は使えます / Credit cards not accepted; transit IC cards such as Suica are fine / No acepta tarjetas de crédito; sí tarjetas de transporte como Suica
-- 日本語: 濃厚なつけ汁と、もちもちの太麺のつけ麺で、東京駅でも特に列の長い店。朝7時半から「朝つけめん」があり、新幹線の前にも寄れます。
-- English: Rich dip, chewy thick noodles and one of the longest lines in Tokyo Station. Breakfast tsukemen from 7:30, handy before a Shinkansen ride.
-- Español: Salsa intensa, fideos gruesos y una de las colas más largas de la estación de Tokio. Tsukemen de desayuno desde las 7:30, práctico antes del Shinkansen.
-- 公式サイト: https://rokurinsha.com/
-- リンク: tokyo/tokyo-station
+- アクセス: 地下鉄都営三田線 板橋区役所前駅から歩いて約4分 / About 4 min on foot from Itabashi-kuyakusho-mae Station (Toei Mita subway line) / A unos 4 min a pie de la estación Itabashi-kuyakusho-mae (metro, línea Toei Mita)
+- 営業時間: 11:00〜14:50（土日は15:00まで）、17:00〜20:30。月曜休み / 11:00–14:50 (weekends to 15:00), 17:00–20:30; closed Mon / 11:00–14:50 (fines de semana hasta 15:00), 17:00–20:30; cierra lun
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: こちらも「すみれ」で修業した店主の店で、2020年に開業。ラードをきかせた、本場札幌式の濃厚なみそラーメンが食べられます。
+- English: Another shop by a chef who trained at Sumire, open since 2020. Rich, lard-topped miso ramen in the true Sapporo style.
+- Español: Otro local de un chef formado en Sumire, abierto en 2020. Ramen de miso intenso, con manteca, al auténtico estilo de Sapporo.
+
+### 大島 / Ōshima
+- 県: 東京
+- 場所: 江戸川区 / Edogawa
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄都営新宿線 船堀駅から歩いて約8分 / About 8 min on foot from Funabori Station (Toei Shinjuku subway line) / A unos 8 min a pie de la estación Funabori (metro, línea Toei Shinjuku)
+- 営業時間: 11:00〜15:00、17:00〜20:30（日曜・祝日は11:00〜16:00、17:00〜20:00）。月曜休み（祝日なら翌日）。ほかに休む日もあり / 11:00–15:00, 17:00–20:30 (Sun and holidays 11:00–16:00, 17:00–20:00); closed Mon (next day if a holiday), plus other irregular days / 11:00–15:00, 17:00–20:30 (dom y festivos 11:00–16:00, 17:00–20:00); cierra lun (o el día siguiente si es festivo) y otros días irregulares
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 札幌の有名店で12年修業した店主が、2013年に開いた店。本場仕込みの札幌みそラーメンを、スープが冷めない熱さで味わえます。子ども用のいすもあります。
+- English: Opened in 2013 by a chef who trained for 12 years at a famous Sapporo shop. Authentic Sapporo miso ramen, served very hot. Children's chairs are available.
+- Español: Abierto en 2013 por un chef formado 12 años en un famoso local de Sapporo. Auténtico ramen de miso de Sapporo, servido muy caliente. Hay sillas para niños.
 
 ### らぁ麺屋 飯田商店 / Iida Shōten
 - 県: 神奈川
