@@ -377,6 +377,12 @@ table.trtl th.y .wa{white-space:normal}
 .ev.pl .wfold > summary h3 { display: block; }
 .ev.pl .wfold > summary p { margin: 5px 0 0; }
 .ev.pl .wfold > .evd { margin-top: 12px; }
+/* 1件の中にまとめた店（####） */
+.subs { margin-top: 14px; border-top: 1px solid #ddd; }
+.sub { padding: 12px 10px; border-bottom: 1px solid #ddd; }
+.sub:last-child { border-bottom: 0; }
+.sub h4 { margin: 0; font-size: 1rem; }
+.sub h4 span:not([lang="ja"]) { display: block; font-size: .8rem; font-weight: 400; color: #555; }
 
 /* 客層の目安（ショッピングスポットなど） */
 .whobox { margin: 10px 0; padding: 8px 12px; border-left: 4px solid #d9a066; background: #fff8ef; border-radius: 0 8px 8px 0; }
