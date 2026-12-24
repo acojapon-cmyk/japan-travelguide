@@ -17,7 +17,7 @@
   - リンク: 観光スポット（例 tokyo/shinjuku。そのスポットのページにもこのページへのボタンが付きます。省略可）
 ・同じ県の中は、書いた順に並びます。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と大阪の串の坊で、各県の最後に置きます。店舗の多い店は本店の1件にまとめ、「- 店舗一覧: URL」を付けます。東京の店は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
+・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と串の坊（東京銀座本店・大阪法善寺本店）で、各県の最後に置きます。店舗の多い店は本店の1件にまとめ、「- 店舗一覧: URL」を付けます。東京の店は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
@@ -695,6 +695,25 @@
 - Español: Abierto desde 1975, junto al barrio de la electrónica; fácil de combinar con un día de compras en Akihabara.
 - リンク: tokyo/akihabara
 
+### 銀座 串の坊 東京銀座本店 / Kushinobō, Tokyo Ginza Main Store / Kushinobō (local principal de Ginza, Tokio)
+- 県: 東京
+- 場所: 中央区 / Chūō
+- 種類: ご当地グルメ
+- 規模: 44席。関東・長野のほかの店舗は10店（2026年12月） / 44 seats; 10 other branches in Kantō and Nagano (December 2026) / 44 asientos; otros 10 locales en Kantō y Nagano (diciembre de 2026)
+- 客層: 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 公式サイトに子ども連れ歓迎とあり、英語のメニューもあります / The official site welcomes families with children, and there is an English menu / El sitio oficial da la bienvenida a familias con niños y hay menú en inglés
+- 選んだ理由: 1950年に大阪の法善寺横丁で創業した、串かつの有名店。関東の店舗の本店です / Main Tokyo store of the well-known kushikatsu house founded in Hōzenji Yokochō, Osaka, in 1950 / Local principal en Tokio de la conocida casa de kushikatsu fundada en Hōzenji Yokochō (Osaka) en 1950
+- アクセス: 東京メトロ銀座駅（B3出口）から歩いて約1分、JR有楽町駅から約5分。西五番街坂口ビルの3階 / About 1 min on foot from Ginza subway station (exit B3) or 5 min from JR Yūrakuchō Station. 3rd floor of the Nishi-Gobangai Sakaguchi Building / A 1 min a pie de la estación de metro Ginza (salida B3) o 5 min de JR Yūrakuchō. En el piso 3 (numeración japonesa) del edificio Nishi-Gobangai Sakaguchi
+- 営業時間: 平日 11:30〜15:00（注文は14:00まで）、17:00〜22:00（同21:30まで）。土日祝 11:30〜22:00（同21:30まで）。入店は21:00まで / Weekdays 11:30–15:00 (last order 14:00), 17:00–22:00 (last order 21:30); weekends and holidays 11:30–22:00 (last order 21:30). Last entry 21:00 / Laborables 11:30–15:00 (último pedido 14:00) y 17:00–22:00 (21:30); fines de semana y festivos 11:30–22:00 (21:30). Última entrada 21:00
+- 支払い: カード・電子マネー・QR決済可 / Cards, e-money and QR payments accepted / Acepta tarjeta, dinero electrónico y pago por QR
+- お知らせ: ほかの店舗の営業時間と休みは店ごとに違います。軽井澤店と蓼科高原三井の森店は、2027年4月中旬まで休業中です / Hours and closing days differ at the other branches. The Karuizawa and Tateshina branches are closed until mid-April 2027 / Horarios y cierres varían en los demás locales. Los de Karuizawa y Tateshina están cerrados hasta mediados de abril de 2027
+- 日本語: 季節の魚介・肉・野菜を1本ずつ揚げて出す、串かつ・串揚げの専門店。カウンター席では、職人の手元を間近に見られます。関東の店舗は、東京に7店（銀座六丁目、六本木ヒルズ、新宿伊勢丹会館の8階と3階、渋谷スクランブルスクエア、アトレ恵比寿、自由が丘）と、横浜・関内にあります。長野には軽井沢と蓼科の2店があります。関西より西の店舗は、大阪の「串の坊 大阪法善寺本店」にまとめました。
+- English: A specialist in kushikatsu: seasonal seafood, meat and vegetables skewered and deep-fried one at a time. At the counter you can watch the cooks at work up close. Other Kantō branches: seven in Tokyo (Ginza 6-chōme, Roppongi Hills, two in the Shinjuku Isetan Kaikan, Shibuya Scramble Square, Atre Ebisu, Jiyūgaoka) and one in Kannai, Yokohama. Nagano has two, in Karuizawa and Tateshina. For Kansai and farther west, see "Kushinobō, Osaka Hōzenji Main Store" under Osaka.
+- Español: Especialista en kushikatsu: brochetas de marisco, carne y verduras de temporada, fritas una a una. En la barra se ve de cerca el trabajo de los cocineros. Otros locales de Kantō: siete en Tokio (Ginza 6-chōme, Roppongi Hills, dos en Shinjuku Isetan Kaikan, Shibuya Scramble Square, Atre Ebisu y Jiyūgaoka) y uno en Kannai, Yokohama. En Nagano hay dos, en Karuizawa y Tateshina. Para Kansai y más al oeste, vea "Kushinobō (local principal de Hōzenji)" en Osaka.
+- 公式サイト: https://kushinobo.co.jp/stores/ginza.html
+- 店舗一覧: https://kushinobo.co.jp/location.html
+- リンク: tokyo/ginza
+
 ### 上野 とん八亭 / Tonpachitei, Ueno / Tonpachitei (Ueno)
 - 県: 東京
 - 場所: 台東区 / Taitō
@@ -1305,17 +1324,17 @@
 - 県: 大阪
 - 場所: 大阪市 / Osaka
 - 種類: ご当地グルメ
-- 規模: 60席。ほかの店舗を合わせて全国に24店（2026年12月） / 60 seats; 24 shops nationwide including this one (December 2026) / 60 asientos; 24 locales en todo Japón, incluido este (diciembre de 2026)
+- 規模: 60席。関西・広島のほかの店舗は12店（2026年12月） / 60 seats; 12 other branches in Kansai and Hiroshima (December 2026) / 60 asientos; otros 12 locales en Kansai e Hiroshima (diciembre de 2026)
 - 客層: 海外からの旅行者
 - 客層の手がかり: 本店に英語のメニューがあり、公式サイトは英語・スペイン語など11の言語で読めます / English menu at the main store, and the official site is in 11 languages, including English and Spanish / Menú en inglés en el local principal y sitio oficial en 11 idiomas, entre ellos inglés y español
 - 選んだ理由: 1950年に法善寺横丁で創業した、串かつの有名店 / A well-known kushikatsu house founded in Hōzenji Yokochō in 1950 / Conocida casa de kushikatsu fundada en Hōzenji Yokochō en 1950
 - アクセス: 地下鉄御堂筋線 なんば駅から歩いて約3分、南海 難波駅から約5分 / About 3 min on foot from Namba subway station (Midōsuji Line) or 5 min from Nankai Namba Station / A unos 3 min a pie de la estación de metro Namba (línea Midōsuji) o 5 min de la estación Nankai Namba
 - 営業時間: 11:30〜22:00（入店は21:00、注文は21:30まで） / 11:30–22:00 (last entry 21:00, last order 21:30) / 11:30–22:00 (última entrada 21:00, último pedido 21:30)
 - 支払い: カード可 / Cards accepted / Acepta tarjeta
-- お知らせ: ほかの店舗の営業時間と休みは店ごとに違います。軽井澤店と蓼科高原三井の森店は、2027年4月中旬まで休業中です / Hours and closing days differ at the other branches. The Karuizawa and Tateshina branches are closed until mid-April 2027 / Horarios y cierres varían en los demás locales. Los de Karuizawa y Tateshina están cerrados hasta mediados de abril de 2027
-- 日本語: 季節の魚介・肉・野菜を1本ずつ揚げて出す、串かつ・串揚げの専門店。「おまかせ」では順番に揚がる串を食べ、食べた本数で会計します。ほかの店舗は、大阪府内に10店（阪急うめだ、北新地、梅田スカイビル、あべのハルカス、天王寺ミオ、上本町、鶴橋、京橋、クリスタ長堀、高槻）、京都駅、広島、東京（銀座に2店、六本木ヒルズ、新宿伊勢丹会館に2店、渋谷スクランブルスクエア、恵比寿、自由が丘）、横浜・関内、長野（軽井沢、蓼科）にあります。
-- English: A specialist in kushikatsu: seasonal seafood, meat and vegetables skewered and deep-fried one at a time. With the chef's choice (omakase), skewers keep coming and you pay for the number you eat. Other branches: ten in Osaka Prefecture (Hankyu Umeda, Kitashinchi, Umeda Sky Building, Abeno Harukas, Tennōji Mio, Uehommachi, Tsuruhashi, Kyōbashi, Crysta Nagahori, Takatsuki), Kyoto Station, Hiroshima, Tokyo (two in Ginza, Roppongi Hills, two in the Shinjuku Isetan Kaikan, Shibuya Scramble Square, Ebisu, Jiyūgaoka), Kannai in Yokohama, and Nagano (Karuizawa, Tateshina).
-- Español: Especialista en kushikatsu: brochetas de marisco, carne y verduras de temporada, fritas una a una. Con el menú a elección del chef (omakase) las brochetas van llegando y se paga por las que se comen. Otros locales: diez en la prefectura de Osaka (Hankyu Umeda, Kitashinchi, Umeda Sky Building, Abeno Harukas, Tennōji Mio, Uehommachi, Tsuruhashi, Kyōbashi, Crysta Nagahori y Takatsuki), estación de Kioto, Hiroshima, Tokio (dos en Ginza, Roppongi Hills, dos en Shinjuku Isetan Kaikan, Shibuya Scramble Square, Ebisu y Jiyūgaoka), Kannai en Yokohama y Nagano (Karuizawa y Tateshina).
+- お知らせ: ほかの店舗の営業時間と休みは店ごとに違います / Hours and closing days differ at the other branches / Horarios y cierres varían en los demás locales
+- 日本語: 季節の魚介・肉・野菜を1本ずつ揚げて出す、串かつ・串揚げの専門店。「おまかせ」では順番に揚がる串を食べ、食べた本数で会計します。関西より西の店舗は、大阪府内に10店（阪急うめだ、北新地、梅田スカイビル、あべのハルカス、天王寺ミオ、上本町、鶴橋、京橋、クリスタ長堀、高槻）と、京都駅、広島にあります。関東と長野の店舗は、東京の「串の坊 東京銀座本店」にまとめました。
+- English: A specialist in kushikatsu: seasonal seafood, meat and vegetables skewered and deep-fried one at a time. With the chef's choice (omakase), skewers keep coming and you pay for the number you eat. Branches from Kansai westward: ten in Osaka Prefecture (Hankyu Umeda, Kitashinchi, Umeda Sky Building, Abeno Harukas, Tennōji Mio, Uehommachi, Tsuruhashi, Kyōbashi, Crysta Nagahori, Takatsuki), Kyoto Station and Hiroshima. For Kantō and Nagano, see "Kushinobō, Tokyo Ginza Main Store" under Tokyo.
+- Español: Especialista en kushikatsu: brochetas de marisco, carne y verduras de temporada, fritas una a una. Con el menú a elección del chef (omakase) las brochetas van llegando y se paga por las que se comen. Locales de Kansai hacia el oeste: diez en la prefectura de Osaka (Hankyu Umeda, Kitashinchi, Umeda Sky Building, Abeno Harukas, Tennōji Mio, Uehommachi, Tsuruhashi, Kyōbashi, Crysta Nagahori y Takatsuki), estación de Kioto e Hiroshima. Para Kantō y Nagano, vea "Kushinobō (local principal de Ginza)" en Tokio.
 - 公式サイト: https://www.kushinobo.co.jp/
 - 店舗一覧: https://kushinobo.co.jp/location.html
 - リンク: osaka/dotonbori-and-minami
