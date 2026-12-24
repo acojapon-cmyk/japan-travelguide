@@ -766,6 +766,22 @@
 - Español: Famoso en todo Japón por su tsukemen intenso: fideos gruesos y elásticos con una salsa densa de cerdo y pescado. Solo hay nueve asientos; conviene reservar.
 - 公式サイト: http://www.tomita-cocoro.jp/
 
+### 九州じゃんがら 秋葉原本店 / Kyushu Jangara, Akihabara Main Shop / Kyushu Jangara, local principal de Akihabara
+- 県: 東京
+- 場所: 千代田区 / Chiyoda
+- 種類: とんこつ, みそ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 1984年に秋葉原で生まれ、東京で長く親しまれるとんこつラーメンの店。千代田区の公式観光サイトでも紹介 / Born in Akihabara in 1984 and a long-time Tokyo favorite for tonkotsu ramen; featured on Chiyoda's official tourism site / Nacido en Akihabara en 1984, un clásico del ramen tonkotsu en Tokio; recomendado en la web oficial de turismo de Chiyoda
+- アクセス: 地下鉄銀座線 末広町駅 3番出口から歩いて約3分、秋葉原駅から約6分 / About 3 min on foot from Suehirochō Station (Ginza subway line, Exit 3), or 6 min from Akihabara Station / A unos 3 min a pie de la estación Suehirochō (metro, línea Ginza, salida 3) o 6 min de la estación Akihabara
+- 営業時間: 11:00〜22:00（ラストオーダー21:45）。無休 / 11:00–22:00 (last order 21:45); open daily / 11:00–22:00 (último pedido 21:45); abre todos los días
+- 支払い: 現金、カード、Suicaなどの交通系ICカード、PayPayなどのQR決済が使えます / Cash, credit cards, transit IC cards such as Suica and QR payments such as PayPay accepted / Acepta efectivo, tarjeta, tarjetas de transporte como Suica y QR como PayPay
+- 日本語: 豚骨と鶏ガラを合わせた、まろやかなスープの「九州じゃんがら」が看板。より濃厚な「ぼんしゃん」や、動物性の材料を使わないヴィーガンらあめんもあります。2026年11月に改装して、店が広くなりました。都内では原宿・銀座・赤坂・芝大門にも店があります。
+- English: The signature "Kyushu Jangara" has a mellow broth of pork bones and chicken. There is also the richer "Bonshan," plus vegan ramen made without animal ingredients. The shop was renovated and enlarged in November 2026. Other Tokyo branches are in Harajuku, Ginza, Akasaka and Shiba-Daimon.
+- Español: Su plato estrella, "Kyushu Jangara", lleva un caldo suave de hueso de cerdo y pollo. También hay "Bonshan", más intenso, y ramen vegano sin ingredientes animales. El local se renovó y amplió en noviembre de 2026. Hay otros en Harajuku, Ginza, Akasaka y Shiba-Daimon.
+- 公式サイト: https://kyushujangara.co.jp/shops/akihabara/
+- 店舗一覧: https://kyushujangara.co.jp/shops/
+- リンク: tokyo/akihabara
+
 ### 六厘舎 東京ラーメンストリート店 / Rokurinsha, Tokyo Ramen Street
 - 県: 東京
 - 場所: 千代田区 / Chiyoda
