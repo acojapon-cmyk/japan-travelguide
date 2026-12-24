@@ -973,6 +973,22 @@
 - Español: Local especializado, solo con reserva, cerca del parque Yamashita y del barrio chino de Yokohama. Precios altos, para una ocasión especial.
 - 公式サイト: https://sites.google.com/view/tonkatsuyoda0504/
 
+### 横浜 泉区 とんかつ 桐の家 / Tonkatsu Kirinoya, Izumi Ward, Yokohama / Tonkatsu Kirinoya (distrito de Izumi, Yokohama)
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: とんかつ店
+- 規模: 40席（6人用の個室あり） / 40 seats, including a private room for 6 / 40 asientos, con una sala privada para 6
+- 客層: 子ども連れ
+- 客層の手がかり: 小さな子どもも入れ、子ども用のメニューがあります（食べログの店舗情報） / Small children are welcome and there is a kids' menu (per Tabelog) / Admite niños pequeños y tiene menú infantil (según Tabelog)
+- 選んだ理由: 約40年続く家族経営の人気店。横浜市泉区や相鉄の案内サイトでも紹介されています / A popular family-run shop in business for some 40 years, featured by Yokohama's Izumi Ward and the Sōtetsu railway / Popular local familiar con unos 40 años de historia, recomendado por el distrito de Izumi y el ferrocarril Sōtetsu
+- アクセス: 地下鉄ブルーライン 立場駅から歩いて約7分、相鉄いずみ野線 いずみ中央駅から約10分。駐車場あり / About 7 min on foot from Tateba Station (Blue Line subway) or 10 min from Izumi-chūō Station (Sōtetsu Izumino Line). Parking available / A unos 7 min a pie de la estación Tateba (metro, línea Blue) o 10 min de Izumi-chūō (línea Sōtetsu Izumino). Con aparcamiento
+- 営業時間: 11:30〜14:00、17:30〜20:00（どちらも注文の終わり）。火曜と第2・第4水曜休み / 11:30–14:00, 17:30–20:00 (times of last order). Closed Tue and the 2nd and 4th Wed / 11:30–14:00 y 17:30–20:00 (hora del último pedido). Cierra los martes y el segundo y cuarto miércoles
+- 支払い: カード・電子マネー・QR決済可 / Cards, e-money and QR payments accepted / Acepta tarjeta, dinero electrónico y pago por QR
+- お知らせ: 予約できます。店名は「きりのや」と読みます / Reservations accepted / Admite reservas
+- 日本語: 新潟の古民家を移築した建物で食べる、家族経営のとんかつ店。高温と低温の油で二度揚げする厚いとんかつが自慢で、ヒレかつとエビフライを合わせた定食も人気です。
+- English: A family-run tonkatsu shop in an old farmhouse moved here from Niigata. Its thick cutlets are fried twice, at two different temperatures, and the set of fillet cutlet and fried shrimp is a favorite.
+- Español: Local familiar de tonkatsu en una antigua casa rural trasladada desde Niigata. Sus gruesas chuletas se fríen dos veces, a distinta temperatura; también gusta el menú de solomillo con langostino frito.
+
 ### 甲州夢小路 / Kōshū Yume Kōji / Kōshū Yume Kōji
 - 県: 山梨
 - 場所: 甲府市 / Kōfu
