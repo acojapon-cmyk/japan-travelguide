@@ -18,7 +18,7 @@
 ・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
 ・同じ県の中は、書いた順に並びます。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と、串の坊（東京銀座本店・大阪法善寺本店）、鳥よし（銀座店）で、各県の最後に置きます。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
+・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と、串の坊（東京銀座本店・大阪法善寺本店）、鳥よし（銀座店）で、各県の最後に置きます。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
@@ -687,9 +687,9 @@
 - 場所: 千代田区・台東区・目黒区など / Chiyoda, Taitō, Meguro and other wards / Chiyoda, Taitō, Meguro y otros distritos
 - 種類: とんかつ店
 - 規模: 7店 / 7 shops / 7 locales
-- 日本語: 東京で評判のとんかつ専門店を7店まとめました。店の名前を押すと、行き方・営業時間・支払いなどが開きます。蒲田の「とんかつ 檍」は、別の項目にあります。
-- English: Seven well-regarded tonkatsu (pork cutlet) specialists in Tokyo. Tap a shop name for access, hours, payment and more. Tonkatsu Aoki in Kamata has its own entry.
-- Español: Siete reputados locales de Tokio especializados en tonkatsu (chuleta de cerdo empanada). Pulse un nombre para ver cómo llegar, el horario, el pago y más. Tonkatsu Aoki, en Kamata, tiene su propia ficha.
+- 日本語: 東京で評判のとんかつ専門店を7店まとめました。店の名前を押すと、行き方・営業時間・支払いなどが開きます。日本橋の「とんかつ 一 HAJIME」と蒲田の「とんかつ 檍」は、別の項目にあります。
+- English: Seven well-regarded tonkatsu (pork cutlet) specialists in Tokyo. Tap a shop name for access, hours, payment and more. Hajime in Nihonbashi and Tonkatsu Aoki in Kamata have their own entries.
+- Español: Siete reputados locales de Tokio especializados en tonkatsu (chuleta de cerdo empanada). Pulse un nombre para ver cómo llegar, el horario, el pago y más. Hajime, en Nihonbashi, y Tonkatsu Aoki, en Kamata, tienen su propia ficha.
 
 #### 秋葉原 とんかつ 丸五 / Tonkatsu Marugo, Akihabara / Tonkatsu Marugo (Akihabara)
 - 場所: 千代田区 / Chiyoda
@@ -768,6 +768,21 @@
 - 日本語: 学生街に近い高田馬場の人気店。開くのは週に3日、夜だけなので、曜日を確かめてから行きましょう。
 - English: A popular shop in Takadanobaba, near the student district. It opens only three evenings a week, so check the day before you go.
 - Español: Local popular de Takadanobaba, cerca del barrio universitario. Solo abre tres noches por semana; compruebe el día antes de ir.
+
+### 日本橋とんかつ 一 HAJIME 日本橋本店 / Nihonbashi Tonkatsu Hajime, Main Store / Nihonbashi Tonkatsu Hajime (local principal)
+- 県: 東京
+- 場所: 中央区 / Chūō
+- 種類: とんかつ店
+- 規模: 10席（カウンターだけ） / 10 counter seats / 10 asientos en barra
+- 選んだ理由: 熟成させた「四元豚」のとんかつと「焼きかつ丼」が人気の日本橋の店 / A Nihonbashi shop popular for cutlets of aged four-breed pork and its yaki-katsudon / Local de Nihonbashi popular por sus chuletas de cerdo madurado de cuatro razas y su yaki-katsudon
+- アクセス: 地下鉄 三越前駅から歩いて2〜3分 / 2–3 min on foot from Mitsukoshimae subway station / A 2–3 min a pie de la estación de metro Mitsukoshimae
+- 営業時間: 平日 11:00〜21:00、土日祝 10:00〜21:00（注文は20:00まで）。月曜休み（祝日なら営業） / Weekdays 11:00–21:00; weekends and holidays 10:00–21:00 (last order 20:00). Closed Mon (open if a holiday) / Laborables 11:00–21:00; fines de semana y festivos 10:00–21:00 (último pedido 20:00). Cierra los lunes (abre si es festivo)
+- 支払い: カード・交通系電子マネー・PayPay可 / Cards, transit IC cards and PayPay accepted / Acepta tarjeta, tarjetas de transporte y PayPay
+- お知らせ: 本店は予約できません。月ごとの休みは公式サイトのお知らせで確かめてください。近くの「日本橋はなれ」（日本橋室町1-11-15）では、夜のコースを予約できます / The main store takes no reservations. Check the official site's news for each month's closing days. The nearby Nihonbashi Hanare (1-11-15 Nihonbashi-Muromachi) takes bookings for dinner courses / El local principal no admite reservas. Consulte los cierres de cada mes en las noticias del sitio oficial. El cercano Nihonbashi Hanare (1-11-15 Nihonbashi-Muromachi) admite reservas para los menús de cena
+- 日本語: 2022年開業。10日間熟成させた四元豚のとんかつを、お手ごろな定食から厚切りまでそろえます。卵でとじない「焼きかつ丼」も名物です。店名は「はじめ」と読みます。
+- English: Opened in 2022. It serves cutlets of four-breed pork aged for ten days, from affordable sets to extra-thick cuts. The yaki-katsudon, a cutlet bowl not simmered in egg, is another signature.
+- Español: Abierto en 2022. Sirve chuletas de cerdo de cuatro razas madurado diez días, desde menús asequibles hasta cortes muy gruesos. También es famoso el yaki-katsudon, un bol de chuleta sin cuajar con huevo.
+- 公式サイト: https://tonkatsu-hajime.com/
 
 ### 蒲田 とんかつ 檍 蒲田本店 / Tonkatsu Aoki, Kamata Main Store / Tonkatsu Aoki (local principal de Kamata)
 - 県: 東京
