@@ -877,6 +877,79 @@
 - English: Another shop by a chef who trained at Sumire, open since 2020. Rich, lard-topped miso ramen in the true Sapporo style.
 - Español: Otro local de un chef formado en Sumire, abierto en 2020. Ramen de miso intenso, con manteca, al auténtico estilo de Sapporo.
 
+### らぁめん千寿 御徒町店 / Ramen Senju, Okachimachi / Ramen Senju, Okachimachi
+- 県: 東京
+- 場所: 台東区 / Taitō
+- 種類: みそ, 塩, しょうゆ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 札幌の本店が「食べログ ラーメン百名店2026」（北海道）に選出。2026年9月に東京へ初出店 / The original Sapporo shop is in Tabelog's Top 100 Ramen Shops 2026 (Hokkaido); this first Tokyo branch opened in September 2026 / El local original de Sapporo está entre los 100 mejores de ramen 2026 de Tabelog (Hokkaido); este primer local en Tokio abrió en septiembre de 2026
+- アクセス: JR御徒町駅北口から歩いて約4分、地下鉄大江戸線 上野御徒町駅から約5分 / About 4 min on foot from JR Okachimachi Station (North Exit), or 5 min from Ueno-Okachimachi Station (Ōedo subway line) / A unos 4 min a pie de la estación JR Okachimachi (salida norte) o 5 min de Ueno-Okachimachi (metro, línea Ōedo)
+- 営業時間: 11:00〜21:00。無休。スープがなくなりしだい終了 / 11:00–21:00; open daily; closes when the soup runs out / 11:00–21:00; abre todos los días; cierra al agotarse la sopa
+- 支払い: カードは不可。Suicaなどの交通系ICカードとPayPayなどのQR決済は使えます / No credit cards; transit IC cards such as Suica and QR payments such as PayPay accepted / No acepta tarjetas de crédito; sí tarjetas de transporte como Suica y QR como PayPay
+- お知らせ: 公式サイトに、2027年1月1日〜3日は休みとの案内があります / The official site lists a closure on January 1–3, 2027 / El sitio oficial anuncia cierre del 1 al 3 de enero de 2027
+- 日本語: 2002年に札幌で生まれた店。「すみれ」で修業した店主の札幌みそラーメンに、札幌の製麺所の麺を使います。上野公園やアメ横の帰りに寄りやすい場所です。
+- English: Born in Sapporo in 2002, founded by a chef who trained at Sumire. Sapporo miso ramen made with noodles from a Sapporo noodle maker, handy after Ueno Park or Ameyoko.
+- Español: Nacido en Sapporo en 2002, de un chef formado en Sumire. Ramen de miso de Sapporo con fideos de un fabricante de esa ciudad, práctico tras visitar el parque de Ueno o Ameyoko.
+- 公式サイト: https://olive423271.studio.site/
+- リンク: tokyo/ueno-and-ameyoko
+
+### らーめん 福籠 / Ramen Fukurō
+- 県: 東京
+- 場所: 台東区 / Taitō
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: 食べログで浅草橋・蔵前のラーメン3位（2026年12月）。札幌「すみれ」出身の店主の店 / No. 3 for ramen in the Asakusabashi–Kuramae area on Tabelog (December 2026); run by a chef from Sapporo's Sumire / N.º 3 de ramen en la zona Asakusabashi–Kuramae en Tabelog (diciembre de 2026); de un chef formado en Sumire, de Sapporo
+- アクセス: JR・地下鉄都営浅草線 浅草橋駅から歩いて1〜3分 / 1–3 min on foot from Asakusabashi Station (JR and Toei Asakusa subway line) / A 1–3 min a pie de la estación Asakusabashi (JR y metro, línea Toei Asakusa)
+- 営業時間: 11:00〜15:00、18:00〜21:30（土曜は昼だけ）。日曜休み。夜はスープがなくなりしだい終了 / 11:00–15:00, 18:00–21:30 (Sat lunch only); closed Sun; evenings end when the soup runs out / 11:00–15:00, 18:00–21:30 (sáb solo mediodía); cierra dom; por la noche cierra al agotarse la sopa
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2013年に開いた、札幌みそラーメンの店。ラードの膜で熱さを保つスープに、東京・浅草の製麺所「浅草開化楼」の中太ちぢれ麺を合わせています。
+- English: A Sapporo miso ramen shop open since 2013. A film of lard keeps the soup hot, paired with medium-thick curly noodles from the Asakusa noodle maker Kaikarō.
+- Español: Local de ramen de miso de Sapporo abierto en 2013. Una capa de manteca mantiene caliente la sopa, con fideos rizados de grosor medio de Kaikarō, fabricante de Asakusa.
+
+### さっぽろ羅偉伝 高田馬場店 / Sapporo Raiden, Takadanobaba / Sapporo Raiden, Takadanobaba
+- 県: 東京
+- 場所: 新宿区 / Shinjuku
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 選んだ理由: 札幌の名店「純連」の東京店のあとを継いだ店で、食べログの口コミは800件以上（2026年12月） / Successor to the Tokyo branch of Sapporo's famed Junren, with over 800 Tabelog reviews (December 2026) / Sucesor del local en Tokio del célebre Junren de Sapporo, con más de 800 reseñas en Tabelog (diciembre de 2026)
+- アクセス: 高田馬場駅 早稲田口から歩いて約6分 / About 6 min on foot from Takadanobaba Station (Waseda Exit) / A unos 6 min a pie de la estación Takadanobaba (salida Waseda)
+- 営業時間: 11:00〜15:00、17:00〜22:00（23:00までとする資料もあり） / 11:00–15:00, 17:00–22:00 (some sources say 23:00) / 11:00–15:00, 17:00–22:00 (según algunas fuentes, hasta las 23:00)
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2014年に開いた札幌みそラーメンの店。ラードの膜で冷めにくいスープに中太のちぢれ麺、すりおろしたしょうががのります。カウンター席だけで、食券を買って入ります。
+- English: A Sapporo miso ramen shop open since 2014. A film of lard keeps the soup hot, with medium-thick curly noodles and grated ginger. Counter seats only; buy a meal ticket first.
+- Español: Local de ramen de miso de Sapporo abierto en 2014. Una capa de manteca mantiene caliente la sopa, con fideos rizados de grosor medio y jengibre rallado. Solo barra; primero se compra un tique.
+
+### 炙り味噌らーめん 麺匠 真武咲弥 渋谷店 / Shinbusakiya, Shibuya / Shinbusakiya, Shibuya
+- 県: 東京
+- 場所: 渋谷区 / Shibuya
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 夜10時以降も営業
+- 選んだ理由: 札幌にも店がある炙りみそラーメンの人気店で、食べログの口コミは1,700件以上（2026年12月） / A popular seared-miso ramen name that also has a Sapporo shop, with over 1,700 Tabelog reviews (December 2026) / Popular por su ramen de miso flameado y con local también en Sapporo; más de 1.700 reseñas en Tabelog (diciembre de 2026)
+- アクセス: 渋谷駅ハチ公口から歩いて約7分、京王井の頭線 神泉駅から約5分 / About 7 min on foot from Shibuya Station (Hachikō Exit), or 5 min from Shinsen Station (Keiō Inokashira Line) / A unos 7 min a pie de la estación de Shibuya (salida Hachikō) o 5 min de Shinsen (línea Keiō Inokashira)
+- 営業時間: 11:00〜翌4:30（金・土・祝日は翌5:30まで）。曜日により早く閉まることもあり / 11:00–4:30 (Fri, Sat and holidays to 5:30); may close earlier on some days / 11:00–4:30 (vie, sáb y festivos hasta 5:30); algunos días puede cerrar antes
+- 支払い: カードは不可。Suicaなどの交通系ICカードとPayPayなどのQR決済は使えます / No credit cards; transit IC cards such as Suica and QR payments such as PayPay accepted / No acepta tarjetas de crédito; sí tarjetas de transporte como Suica y QR como PayPay
+- 日本語: 13種類の食材を合わせたみそを、強火で炙って香ばしく仕上げます。チャーシューにのったおろししょうがを溶かしながらどうぞ。ヴィーガンやグルテンフリーのメニューもあり、深夜まで開いています。
+- English: Miso blended from 13 ingredients is seared over a high flame for a smoky aroma. Stir in the grated ginger on the chāshū as you eat. Vegan and gluten-free options are available, and it is open late.
+- Español: Un miso de 13 ingredientes se flamea a fuego fuerte y queda muy aromático. Vaya disolviendo el jengibre rallado que lleva el chāshū. Hay opciones veganas y sin gluten, y abre hasta la madrugada.
+- 公式サイト: https://samurai-noodle.jp/
+- リンク: tokyo/shibuya
+
+### えびそば一幻 新宿店 / Ebisoba Ichigen, Shinjuku / Ebisoba Ichigen, Shinjuku
+- 県: 東京
+- 場所: 新宿区 / Shinjuku
+- 種類: 煮干し・魚介, みそ, 塩, しょうゆ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 夜10時以降も営業
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選ばれた札幌の人気店（総本店もこのページに掲載）の東京の店 / Tokyo branch of a Sapporo favorite whose main shop is in Tabelog's Top 100 Ramen Shops 2026 (also on this page) / Local en Tokio de un favorito de Sapporo cuyo local principal está entre los 100 mejores de ramen 2026 de Tabelog (también en esta página)
+- アクセス: 地下鉄大江戸線 新宿西口駅から歩いて約3分、JR新宿駅西口から約8分 / About 3 min on foot from Shinjuku-nishiguchi Station (Ōedo subway line), or 8 min from JR Shinjuku Station (West Exit) / A unos 3 min a pie de la estación Shinjuku-nishiguchi (metro, línea Ōedo) u 8 min de la estación JR Shinjuku (salida oeste)
+- 営業時間: 11:00〜23:00。不定休 / 11:00–23:00; closed irregularly / 11:00–23:00; cierre irregular
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- お知らせ: 2026年12月31日と2027年1月1日は休み / Closed December 31, 2026 and January 1, 2027 / Cierra el 31 de diciembre de 2026 y el 1 de enero de 2027
+- 日本語: 札幌生まれの「えびそば」の店。甘えびの頭でとった香り高いスープを、みそ・塩・しょうゆから選べます。昔ながらの札幌みそラーメンとは違う、えびの風味が主役の一杯です。
+- English: Sapporo-born shrimp ramen. The aromatic broth of sweet-shrimp heads comes in miso, salt or soy. Unlike classic Sapporo miso ramen, shrimp is the star here.
+- Español: Ramen de gamba nacido en Sapporo. El aromático caldo de cabezas de gamba dulce se sirve con miso, sal o soja. A diferencia del ramen de miso clásico de Sapporo, aquí manda la gamba.
+- 公式サイト: https://www.ebisoba.com/ig2651/
+- リンク: tokyo/shinjuku
+
 ### 味噌っ子 ふっく / Misokko Hook
 - 県: 東京
 - 場所: 杉並区 / Suginami
