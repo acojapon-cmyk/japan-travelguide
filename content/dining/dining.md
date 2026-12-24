@@ -912,6 +912,19 @@
 - English: Serves Hayashi SPF pork cutlets with rice cooked in a traditional hagama pot. A local favorite, a train ride from central Yokohama.
 - Español: Sirve chuletas de cerdo Hayashi SPF con arroz cocido en olla tradicional hagama. Un favorito local, a un trayecto en tren del centro de Yokohama.
 
+### 横浜 馬車道 とんかつ 丸和 / Tonkatsu Maruwa, Bashamichi, Yokohama / Tonkatsu Maruwa (Bashamichi, Yokohama)
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: とんかつ店
+- 選んだ理由: 食べログ「とんかつ百名店」に2017年から2022年までの間に5回選ばれた、馬車道の人気店 / A Bashamichi favorite, listed five times in Tabelog's Tonkatsu Hyakumeiten (100 Best) between 2017 and 2022 / Favorito de Bashamichi, incluido cinco veces en la lista Tonkatsu Hyakumeiten (100 mejores) de Tabelog entre 2017 y 2022
+- アクセス: 地下鉄 関内駅から歩いて約3分、みなとみらい線 馬車道駅（5番出口）から約4分、JR関内駅の北口から約5分 / About 3 min on foot from Kannai subway station, 4 min from Bashamichi Station (Minatomirai Line, exit 5) or 5 min from the north exit of JR Kannai Station / A unos 3 min a pie de la estación de metro Kannai, 4 min de Bashamichi (línea Minatomirai, salida 5) o 5 min de la salida norte de JR Kannai
+- 営業時間: 月〜土 11:30〜14:00、月〜金 17:30〜20:00。日曜・祝日休み。材料がなくなり次第終了 / Mon–Sat 11:30–14:00; Mon–Fri 17:30–20:00. Closed Sun and holidays. Closes when ingredients run out / Lun–sáb 11:30–14:00; lun–vie 17:30–20:00. Cierra domingos y festivos. Cierra al agotarse los ingredientes
+- 支払い: 現金のみ / Cash only / Solo efectivo
+- お知らせ: 2026年の初めから設備の故障で休み、夏に営業を再開したようです。再開後の営業時間と支払いは変わっているかもしれないので、行く前に確かめてください / The shop closed in early 2026 because of an equipment failure and appears to have reopened in summer. Hours and payment may have changed, so check before you go. / Cerró a comienzos de 2026 por una avería y parece que reabrió en verano. El horario y el pago pueden haber cambiado; compruébelo antes de ir.
+- 日本語: カウンター越しに、ラードで揚げるとんかつを見られる店。厚みのあるロースかつが人気で、昼は行列ができることもあります。
+- English: Watch cutlets being fried in lard across the counter. The thick loin cutlet is the favorite, and lines can form at lunchtime.
+- Español: Desde la barra se ve cómo fríen las chuletas en manteca de cerdo. La más popular es la gruesa de lomo; a mediodía puede haber cola.
+
 ### 横浜 日本大通り とんかつ 揚雫 / Tonkatsu Yōda, Nihon-ōdōri, Yokohama / Tonkatsu Yōda (Nihon-ōdōri, Yokohama)
 - 県: 神奈川
 - 場所: 横浜市 / Yokohama
