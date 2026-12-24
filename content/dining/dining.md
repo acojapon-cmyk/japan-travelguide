@@ -18,7 +18,7 @@
 ・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
 ・同じ県の中は、書いた順に並びます。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と串の坊（東京銀座本店・大阪法善寺本店）で、各県の最後に置きます。店舗の多い店は本店の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
+・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と、串の坊（東京銀座本店・大阪法善寺本店）、鳥よし（中目黒本店）で、各県の最後に置きます。店舗の多い店は本店の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
@@ -799,6 +799,25 @@
 - 公式サイト: https://kushinobo.co.jp/stores/ginza.html
 - 店舗一覧: https://kushinobo.co.jp/location.html
 - リンク: tokyo/ginza
+
+### 中目黒 焼鳥 鳥よし 中目黒本店 / Yakitori Toriyoshi, Nakameguro Main Store / Yakitori Toriyoshi (local principal de Nakameguro)
+- 県: 東京
+- 場所: 目黒区 / Meguro
+- 種類: 夜・お酒中心
+- 規模: 21席（カウンターだけ）。ほかの店舗は東京に5店（2026年12月） / 21 counter seats; five other shops in Tokyo (December 2026) / 21 asientos en barra; otros cinco locales en Tokio (diciembre de 2026)
+- 客層: 海外からの旅行者
+- 客層の手がかり: 公式サイトに英語と中国語のページがあります / The official site has English and Chinese pages / El sitio oficial tiene páginas en inglés y chino
+- 選んだ理由: 1992年に開いた鳥よしの1号店。食べログ「焼き鳥 百名店 2026」に選ばれた店 / The first Toriyoshi, opened in 1992; listed in Tabelog's "Yakitori Hyakumeiten (100 Best) 2026" / El primer Toriyoshi, abierto en 1992; incluido en la lista "Yakitori Hyakumeiten (100 mejores) 2026" de Tabelog
+- アクセス: 東急東横線・地下鉄日比谷線 中目黒駅から歩いて約3分 / About 3 min on foot from Nakameguro Station (Tōkyū Tōyoko and Hibiya lines) / A unos 3 min a pie de la estación de Nakameguro (líneas Tōkyū Tōyoko e Hibiya)
+- 営業時間: 16:00〜22:00（注文は21:30まで） / 16:00–22:00 (last order 21:30) / 16:00–22:00 (último pedido 21:30)
+- 支払い: 現金のみ / Cash only / Solo efectivo
+- お知らせ: 本店と分店は予約できません。銀座・銀座宮新・赤坂・西麻布の店は、決まった時間だけ予約を受けます。営業時間と休みは店ごとに違います。食べログの夜の予算の目安は1人10,000〜15,000円です / The main store and the Nakameguro annex take no reservations; the Ginza, Ginza Miyashin, Akasaka and Nishi-Azabu shops accept them at set times. Hours and closing days vary. Tabelog gives a dinner budget of about 10,000–15,000 yen per person / El local principal y el anexo de Nakameguro no admiten reservas; los de Ginza, Ginza Miyashin, Akasaka y Nishi-Azabu sí, en horas determinadas. Horarios y cierres varían. Tabelog estima unos 10.000–15.000 yenes por persona para cenar
+- 日本語: 伊達鶏を紀州備長炭で焼く焼き鳥の専門店。白木のカウンターで、好きな串を1本ずつ頼めます。ほかの店舗は、すぐ隣の「分店 鳥よし」（中目黒）、銀座店と銀座宮新店（どちらもコリドー街）、赤坂店、西麻布店です。
+- English: A yakitori specialist grilling Date chicken over Kishū binchōtan charcoal. Sit at the plain-wood counter and order skewers one at a time. The other shops are the annex next door in Nakameguro (Bunten Toriyoshi), Ginza and Ginza Miyashin (both on Corridor Street), Akasaka and Nishi-Azabu.
+- Español: Especialista en yakitori: pollo Date asado con carbón binchōtan de Kishū. En la barra de madera clara se piden las brochetas una a una. Los otros locales son el anexo contiguo en Nakameguro (Bunten Toriyoshi), Ginza y Ginza Miyashin (ambos en Corridor Street), Akasaka y Nishi-Azabu.
+- 公式サイト: https://yakitori-toriyoshi.com/
+- 店舗一覧: https://yakitori-toriyoshi.com/store/
+- リンク: tokyo/nakameguro
 
 ### 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama
 - 県: 神奈川
