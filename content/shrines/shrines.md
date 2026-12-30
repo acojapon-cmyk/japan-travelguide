@@ -254,6 +254,16 @@ title_es: Santuarios y templos de Japón
 - Español: Fundado en 1253 por el regente Hōjō Tokiyori, que invitó al maestro zen chino Lanxi Daolong; uno de los primeros monasterios zen completos de Japón y el primero de las Cinco Montañas de Kamakura.
 - リンク: yokohama/kenchoji
 
+### 龍王殿（建長寺の方丈） / Ryūō-den (Hōjō of Kenchō-ji) / Ryūō-den (Hōjō de Kenchō-ji)
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- まつる: 宝冠釈迦如来 / Crowned Buddha (Shaka Nyorai) / Buda coronado (Shaka Nyorai)
+- 日本語: 「龍王殿」は建長寺の方丈の名前です。方丈はもともと寺の住職の住まいで、今は法要や坐禅会に使われています。建物は京都の般舟三昧院（はんじゅざんまいいん）の本堂だったもので、1940年に総門とともに移されました。金色に輝く入口の唐門とは対照的に、簡素で落ち着いた造りです。まわりの縁側を歩くことができ、裏にある国の名勝の庭園をながめられます。毎週金・土曜の坐禅会はふつうここで開かれます。行事で入れない日もあります。建長寺の拝観料が必要です。
+- English: Ryūō-den, "Hall of the Dragon King", is the name of Kenchō-ji's hōjō. A hōjō was originally the abbot's residence; today this one is used for ceremonies and zazen (seated meditation). It was once the main hall of Hanjuzanmai-in in Kyoto and was moved here in 1940 together with the temple's main gate. Its plain, calm design contrasts with the glittering Karamon gate at its entrance. You can walk along the veranda and look out over the garden behind, a national Place of Scenic Beauty. The Friday and Saturday zazen sessions are usually held here. It is closed on some days for events. Kenchō-ji admission is required.
+- Español: Ryūō-den, "Salón del Rey Dragón", es el nombre del hōjō del Kenchō-ji. El hōjō era en origen la residencia del abad; hoy se usa para ceremonias y zazen (meditación sentada). Fue el salón principal del templo Hanjuzanmai-in de Kioto y se trasladó aquí en 1940 junto con la puerta principal. Su diseño sencillo y sereno contrasta con la deslumbrante puerta Karamon de la entrada. Se puede recorrer la galería exterior y contemplar el jardín de atrás, Lugar de Belleza Escénica nacional. Las sesiones de zazen de los viernes y sábados suelen celebrarse aquí. Algunos días cierra por eventos. Hay que pagar la entrada del Kenchō-ji.
+- リンク: yokohama/kenchoji
+
 ### 半僧坊（建長寺） / Hansōbō (Kenchō-ji) / Hansōbō (Kenchō-ji)
 - エリア: 鎌倉 / Kamakura / Kamakura
 - 種類: 神社
