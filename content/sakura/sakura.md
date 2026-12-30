@@ -492,6 +492,95 @@ title_es: Los mejores lugares para ver cerezos en Japón
 - 周辺: 山手 / Yamate / Yamate | 洋館が並ぶ丘の町。港の見える丘公園もある / A hillside district of Western-style houses, with Harbor View Park / Barrio de casas occidentales en la colina, con el parque Harbor View | yokohama/yamate
 - 周辺: 三溪園 / Sankei-en Garden / Jardín Sankei-en | 三重塔のある日本庭園。桜もきれい / A Japanese garden with a pagoda and its own blossoms / Jardín japonés con pagoda y cerezos | yokohama/sankei-en-garden
 
+### 鶴岡八幡宮・段葛（鎌倉） / Tsurugaoka Hachimangū & Dankazura (Kamakura) / Tsurugaoka Hachimangū y Dankazura (Kamakura)
+- 県: 神奈川
+- 市町村: 鎌倉市 / Kamakura
+- 見頃: 3月下旬〜4月上旬
+- 本数: 約180本（段葛） / About 180 trees (Dankazura) / Unos 180 árboles (Dankazura)
+- 分類: 夜桜
+- アクセス: JR・江ノ電 鎌倉駅東口から段葛まですぐ、八幡宮まで徒歩約10分 / Dankazura is just outside the East Exit of Kamakura Station (JR and Enoden); about 10 min on foot to the shrine / Dankazura está junto a la salida este de la estación de Kamakura (JR y Enoden); unos 10 min a pie hasta el santuario
+- 日本語: 段葛は、若宮大路の真ん中を約500m、八幡宮へまっすぐ続く一段高い参道。2016年までの工事で植え替えた若いソメイヨシノが育ち、桜のトンネルになります。境内の源氏池では、水面に枝を垂らす桜が見どころ。花の時期の夜は段葛に明かりがともります。
+- English: Dankazura is a raised path running about 500 m straight up the middle of the main avenue to the shrine. The young trees replanted in works completed in 2016 have grown into a tunnel of blossoms. In the shrine grounds, branches hang over Genji Pond. Dankazura is softly lit at night in season.
+- Español: Dankazura es un camino elevado de unos 500 m que va recto por el centro de la avenida hasta el santuario. Los cerezos jóvenes, replantados en unas obras terminadas en 2016, ya forman un túnel de flores. En el recinto, las ramas cuelgan sobre el estanque Genji. En temporada, Dankazura se ilumina suavemente de noche.
+- リンク: yokohama/tsurugaoka-hachimangu
+- 周辺: 小町通り / Komachi-dōri / Komachi-dōri | 駅から八幡宮へ続く、食べ歩きとお土産の通り / A street of snacks and souvenirs between the station and the shrine / Calle de tentempiés y recuerdos entre la estación y el santuario | yokohama/komachi-dori
+- 周辺: 鎌倉宮 / Kamakura-gū / Kamakura-gū | 鳥居の前の河津桜は、2月下旬〜3月上旬に咲く / Its early Kawazu cherry by the torii blooms in late February to early March / Su cerezo Kawazu, junto al torii, florece entre finales de febrero y principios de marzo | yokohama/kamakuragu
+
+### 建長寺（鎌倉） / Kenchō-ji Temple (Kamakura) / Templo Kenchō-ji (Kamakura)
+- 県: 神奈川
+- 市町村: 鎌倉市 / Kamakura
+- 見頃: 3月下旬〜4月上旬
+- アクセス: JR北鎌倉駅から徒歩約15分 / 15-min walk from Kita-Kamakura Station (JR) / A 15 min a pie de la estación Kita-Kamakura (JR)
+- 日本語: 鎌倉五山第一位の禅寺。総門から大きな三門へ向かう参道に、ソメイヨシノがアーチをつくります。早咲きのオカメザクラは2月下旬〜3月上旬に咲き、福島の名木「三春滝桜」の子孫のしだれ桜もあります。
+- English: The first-ranked of Kamakura's five great Zen temples. Cherry trees arch over the approach from the outer gate to the huge Sanmon gate. Early Okame cherries bloom from late February to early March, and there is a weeping cherry descended from Fukushima's famous Miharu Takizakura.
+- Español: El primero de los cinco grandes templos zen de Kamakura. Los cerezos forman un arco sobre el camino que va de la puerta exterior a la enorme puerta Sanmon. Los Okame, tempranos, florecen de finales de febrero a principios de marzo, y hay un cerezo llorón descendiente del famoso Miharu Takizakura de Fukushima.
+- 公式サイト: https://www.kenchoji.com/
+- リンク: yokohama/kenchoji
+- 周辺: 円覚寺 / Engaku-ji Temple / Templo Engaku-ji | 北鎌倉駅のすぐ前にある禅寺 / A great Zen temple right by Kita-Kamakura Station / Gran templo zen junto a la estación Kita-Kamakura | yokohama/engakuji
+- 周辺: 明月院 / Meigetsu-in Temple / Templo Meigetsu-in | あじさいで有名な寺。4月上旬〜中旬はしだれ桜 / Famous for hydrangeas, with weeping cherries in early to mid-April / Famoso por sus hortensias; cerezos llorones a principios y mediados de abril | yokohama/meigetsuin
+
+### 源氏山公園（鎌倉） / Genjiyama Park (Kamakura) / Parque Genjiyama (Kamakura)
+- 県: 神奈川
+- 市町村: 鎌倉市 / Kamakura
+- 見頃: 3月下旬〜4月上旬
+- アクセス: 鎌倉駅西口から徒歩約25分（長い上り坂あり。歩きやすい靴で） / About 25 min on foot from the West Exit of Kamakura Station, with a long climb; wear comfortable shoes / Unos 25 min a pie desde la salida oeste de la estación de Kamakura, con una larga cuesta; lleve calzado cómodo
+- 日本語: 源頼朝の像が立つ丘の上の公園。ソメイヨシノのほか、ヤマザクラやオオシマザクラも咲きます。広場でお弁当を広げられる、地元の人にも人気のお花見の場所です。
+- English: A hilltop park with a statue of the shogun Minamoto no Yoritomo. Wild yamazakura and Ōshima cherries bloom here as well as Somei-yoshino. Locals come to picnic under the trees.
+- Español: Parque en lo alto de una colina, con una estatua del sogún Minamoto no Yoritomo. Además de los Somei-yoshino florecen cerezos silvestres yamazakura y Ōshima. La gente del lugar viene a hacer pícnic bajo los árboles.
+- 公式サイト: https://www.city.kamakura.kanagawa.jp/koen/p_genjiyama.html
+- リンク: yokohama/genjiyama-park
+- 周辺: 銭洗弁財天 / Zeniarai Benzaiten / Zeniarai Benzaiten | 洞窟のわき水でお金を洗うと増えるという神社。公園へ行く途中にある / Wash your money in the cave spring here for luck; on the way to the park / Se lava el dinero en el manantial de la cueva para que se multiplique; de camino al parque | yokohama/zeniarai-benzaiten
+- 周辺: 葛原岡神社 / Kuzuharaoka Shrine / Santuario Kuzuharaoka | 公園のとなりの縁結びの神社。参道にも桜が咲く / A shrine for finding love next to the park, with blossoms along its approach / Santuario del amor junto al parque, con cerezos en su camino de acceso
+
+### 鎌倉大仏（高徳院） / Great Buddha of Kamakura (Kōtoku-in) / Gran Buda de Kamakura (Kōtoku-in)
+- 県: 神奈川
+- 市町村: 鎌倉市 / Kamakura
+- 見頃: 3月下旬〜4月上旬
+- アクセス: 江ノ電 長谷駅から徒歩約7分 / 7-min walk from Hase Station (Enoden) / A 7 min a pie de la estación Hase (Enoden)
+- 日本語: 青空の下に座る国宝の大仏と桜を、いっしょに写真に収められます。大仏のまわりと回廊に桜が咲き、外国からの旅行者にも人気です。
+- English: Photograph the Great Buddha, a National Treasure seated in the open air, framed by cherry blossoms. The trees grow around the statue and by the cloister.
+- Español: Aquí se fotografía el Gran Buda, Tesoro Nacional sentado al aire libre, entre cerezos en flor. Los árboles rodean la estatua y el claustro.
+- 公式サイト: https://www.kotoku-in.jp/
+- リンク: yokohama/kotokuin-great-buddha
+- 周辺: 長谷寺 / Hase-dera Temple / Templo Hase-dera | 海が見える花の寺。河津桜は2月から咲く / A flower temple with sea views; its Kawazu cherries start in February / Templo de las flores con vistas al mar; sus cerezos Kawazu florecen desde febrero | yokohama/hasedera-kamakura
+- 周辺: 光則寺 / Kōsoku-ji Temple / Templo Kōsoku-ji | 参道の桜と、カイドウの花で知られる静かな寺 / A quiet temple known for its cherry-lined approach and crabapple blossoms / Templo tranquilo conocido por los cerezos de su acceso y sus manzanos ornamentales
+
+### 妙本寺（鎌倉） / Myōhon-ji Temple (Kamakura) / Templo Myōhon-ji (Kamakura)
+- 県: 神奈川
+- 市町村: 鎌倉市 / Kamakura
+- 見頃: 3月下旬〜4月上旬
+- アクセス: 鎌倉駅東口から徒歩約7分 / 7-min walk from the East Exit of Kamakura Station / A 7 min a pie de la salida este de la estación de Kamakura
+- 日本語: 駅の近くなのに、森に囲まれた静かな日蓮宗の寺。大きな木造の祖師堂の前に、ソメイヨシノ、しだれ桜、八重桜が順に咲きます。桜が散るころには、ピンクのカイドウの花も見頃です。
+- English: A quiet Nichiren temple in the woods, though close to the station. Somei-yoshino, weeping and double-flowered cherries bloom in turn before its large wooden Soshidō hall, and pink crabapple blossoms follow as the cherries fall.
+- Español: Templo de la escuela Nichiren, tranquilo y rodeado de bosque aunque está cerca de la estación. Ante su gran pabellón de madera, el Soshidō, florecen por turno los Somei-yoshino, los llorones y los de flor doble, y después los manzanos ornamentales rosados.
+- 周辺: 本覚寺 / Hongaku-ji Temple / Templo Hongaku-ji | 駅から徒歩5分。しだれ桜で知られる / 5 min from the station, known for its weeping cherry / A 5 min de la estación, conocido por su cerezo llorón
+- 周辺: 由比ヶ浜 / Yuigahama Beach / Playa de Yuigahama | 鎌倉の海を散歩できる長い砂浜 / A long sandy beach for a seaside walk / Larga playa de arena para pasear junto al mar | yokohama/yuigahama
+
+### 光明寺（鎌倉・材木座） / Kōmyō-ji Temple (Zaimokuza, Kamakura) / Templo Kōmyō-ji (Zaimokuza, Kamakura)
+- 県: 神奈川
+- 市町村: 鎌倉市 / Kamakura
+- 見頃: 3月下旬〜4月上旬
+- アクセス: 鎌倉駅東口から京急バス（小坪経由 逗子駅行き）で約10分「光明寺」下車、徒歩約1分 / About 10 min by Keikyū Bus (for Zushi Station via Kotsubo) from the East Exit of Kamakura Station to Kōmyōji, then a 1-min walk / Unos 10 min en autobús Keikyū (hacia la estación de Zushi por Kotsubo) desde la salida este de la estación de Kamakura hasta Kōmyōji y 1 min a pie
+- 日本語: 材木座の海の近くにある浄土宗の大本山。鎌倉最大級の山門のまわりに桜が咲き、春には「観桜会」が開かれます（日程は公式サイトで確認）。本堂は2031年9月までの予定で大修理中のため、枝を切られた桜もあります。
+- English: A head temple of the Jōdo school near Zaimokuza beach. Cherry trees bloom around one of Kamakura's largest temple gates, and a blossom-viewing event is held in spring (check the official site for dates). The main hall is under major repair, planned to last until September 2031, and some trees have been cut back.
+- Español: Templo principal de la escuela Jōdo, cerca de la playa de Zaimokuza. Los cerezos florecen en torno a una de las mayores puertas de templo de Kamakura, y en primavera hay una fiesta para contemplarlos (fechas en la web oficial). El pabellón principal está en obras, previstas hasta septiembre de 2031, y algunos árboles se han podado.
+- 公式サイト: http://komyoji-kamakura.or.jp/
+- 周辺: 材木座海岸 / Zaimokuza Beach / Playa de Zaimokuza | 寺のすぐ前の砂浜。晴れた日は富士山が見えることも / The beach by the temple, with Mount Fuji visible on some clear days / La playa junto al templo; en días despejados a veces se ve el monte Fuji
+- 周辺: 由比ヶ浜 / Yuigahama Beach / Playa de Yuigahama | 材木座のとなりに続く長い砂浜 / The long beach next to Zaimokuza / La larga playa contigua a Zaimokuza | yokohama/yuigahama
+
+### 鎌倉山の桜並木（さくら道） / Kamakurayama Cherry Avenue / Avenida de cerezos de Kamakurayama
+- 県: 神奈川
+- 市町村: 鎌倉市 / Kamakura
+- 見頃: 3月下旬〜4月上旬
+- 本数: 約240本
+- アクセス: 鎌倉駅東口・大船駅東口から京急バス「鎌倉山」下車 / Keikyū Bus from the East Exit of Kamakura or Ōfuna Station to Kamakurayama / Autobús Keikyū desde la salida este de las estaciones de Kamakura u Ōfuna hasta Kamakurayama
+- 日本語: 昭和の初めに開かれた丘の上の住宅地を通る、約2.4kmの桜並木。古い木が多く、桜が途切れる所もあります。歩道のない区間が多いので、車に気をつけて一列で歩きましょう。住宅地なので静かに楽しみます。
+- English: Cherry trees line about 2.4 km of road through a hilltop residential area developed in the early Shōwa period (late 1920s on). Many trees are old and there are gaps. Much of the road has no sidewalk, so walk in single file, watch for cars and keep quiet near the homes.
+- Español: Los cerezos bordean unos 2,4 km de carretera en una zona residencial en lo alto de una colina, creada a principios de la era Shōwa (desde finales de los años veinte). Muchos árboles son viejos y hay tramos sin ellos. Gran parte no tiene acera: camine en fila, cuidado con los coches y sin hacer ruido junto a las casas.
+- 公式サイト: https://trip.pref.kanagawa.jp/ja/destination/cherry-blossom-trees-of-mt-kamakuracherry-blossoms/223
+- 周辺: 鎌倉大仏 / Great Buddha of Kamakura / Gran Buda de Kamakura | 青空の下に座る国宝の大仏。まわりに桜も咲く / A National Treasure seated in the open air, with cherry trees around it / Tesoro Nacional sentado al aire libre, rodeado de cerezos | yokohama/kotokuin-great-buddha
+- 周辺: 江の島 / Enoshima / Enoshima | 海に浮かぶ神社の島。展望台からの眺めもよい / A shrine island in the sea, with an observation tower / Isla con santuarios en el mar y un mirador | yokohama/enoshima
+
 ### 小田原城址公園 / Odawara Castle Park / Parque del castillo de Odawara
 - 県: 神奈川
 - 市町村: 小田原市 / Odawara
