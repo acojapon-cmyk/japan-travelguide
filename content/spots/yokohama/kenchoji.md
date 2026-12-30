@@ -42,12 +42,12 @@ Fundado en 1253 por el regente Hōjō Tokiyori, que invitó al maestro zen chino
 
 ## 外国人向けの説明ポイント
 
-禅が武士に好まれた理由（質素・精神の鍛錬）を話すと興味を持たれます。北鎌倉駅から徒歩約15分、鶴岡八幡宮へ歩いて抜けられます。週末に坐禅会を行っています。
+禅が武士に好まれた理由（質素・精神の鍛錬）を話すと興味を持たれます。北鎌倉駅から徒歩約15分、鶴岡八幡宮へ歩いて抜けられます。毎週金・土曜に坐禅会を行っています。
 
 ## Points to explain to foreign visitors
 
-Explain why Zen appealed to samurai: simplicity and mental discipline. About 15 minutes on foot from Kita-Kamakura Station, and you can walk on to Tsurugaoka Hachimangū. Zazen sessions are held at weekends.
+Explain why Zen appealed to samurai: simplicity and mental discipline. About 15 minutes on foot from Kita-Kamakura Station, and you can walk on to Tsurugaoka Hachimangū. Zazen sessions are held every Friday and Saturday.
 
 ## Puntos de explicación para visitantes extranjeros
 
-Explique por qué el zen atraía a los samuráis: sencillez y disciplina mental. A unos 15 minutos a pie de Kita-Kamakura, y se puede seguir a pie hasta Tsurugaoka Hachimangū. Hay sesiones de zazen los fines de semana.
+Explique por qué el zen atraía a los samuráis: sencillez y disciplina mental. A unos 15 minutos a pie de Kita-Kamakura, y se puede seguir a pie hasta Tsurugaoka Hachimangū. Hay sesiones de zazen todos los viernes y sábados.
