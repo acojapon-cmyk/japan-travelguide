@@ -6,6 +6,7 @@ yomi: ふかがわ・もんぜんなかまち・きよすみしらかわ
 region: tokyo
 order: 23
 kids: 
+公式サイト: https://koto-kanko.jp/
 ---
 
 ## 主な見どころ

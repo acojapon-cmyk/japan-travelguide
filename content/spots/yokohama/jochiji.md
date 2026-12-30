@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 23
 kids: 
+公式サイト: https://jochiji.com/
 ---
 
 ## 主な見どころ

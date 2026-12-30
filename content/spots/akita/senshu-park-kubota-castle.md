@@ -6,6 +6,7 @@ yomi: せんしゅうこうえん
 region: akita
 order: 8
 kids: 
+公式サイト: https://www.city.akita.lg.jp/kurashi/doro-koen/1003685/1007159/1007194.html, https://www.city.akita.lg.jp/kanko/kanrenshisetsu/1002685/1009873/1002304.html
 ---
 
 ## 主な見どころ

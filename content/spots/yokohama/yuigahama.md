@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 21
 kids: 若者・家族
+公式サイト: https://www.trip-kamakura.com/feature/kaisuiyoku.html
 ---
 
 ## 主な見どころ

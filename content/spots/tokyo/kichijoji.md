@@ -6,6 +6,7 @@ yomi: きちじょうじ
 region: tokyo
 order: 46
 kids: 若者・家族
+公式サイト: https://musashino-kanko.com/
 ---
 
 ## 主な見どころ

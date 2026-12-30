@@ -6,6 +6,7 @@ yomi: ましこ
 region: tochigi
 order: 10
 kids: 
+公式サイト: https://www.tochigiji.or.jp/spot/s8268
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: たにがわだけ・みなかみ
 region: gunma
 order: 5
 kids: 若者
+公式サイト: https://www.enjoy-minakami.jp/, https://tanigawadake-joch.com/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: もりおか
 region: iwate
 order: 3
 kids: 
+公式サイト: https://www.odette.or.jp/
 ---
 
 ## 主な見どころ

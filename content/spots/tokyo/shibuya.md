@@ -6,6 +6,7 @@ yomi: しぶや
 region: tokyo
 order: 5
 kids: 
+公式サイト: https://play-shibuya.com/
 ---
 
 ## 主な見どころ

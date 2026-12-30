@@ -7,6 +7,7 @@ region: yokohama
 エリア: 川崎
 order: 33
 kids: 
+公式サイト: https://kawasakishuku.jp/
 ---
 
 ## 主な見どころ

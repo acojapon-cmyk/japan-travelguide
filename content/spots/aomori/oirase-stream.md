@@ -6,6 +6,7 @@ yomi: おいらせけいりゅう
 region: aomori
 order: 7
 kids: 
+公式サイト: https://towadako.or.jp/towadako-oirase/
 ---
 
 ## 主な見どころ

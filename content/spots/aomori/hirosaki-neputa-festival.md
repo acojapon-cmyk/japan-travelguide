@@ -6,6 +6,7 @@ yomi: ひろさきねぷたまつり
 region: aomori
 order: 4
 kids: 
+公式サイト: https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_summer_neputa
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: おおわくだに
 region: hakone-izu
 order: 2
 kids: 
+公式サイト: https://www.hakone.or.jp/6318
 ---
 
 ## 主な見どころ

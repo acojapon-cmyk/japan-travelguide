@@ -6,6 +6,7 @@ yomi: いわてやま
 region: iwate
 order: 12
 kids: 
+公式サイト: https://www.city.takizawa.iwate.jp/kanko/shizen-kanko/contents-7625
 ---
 
 ## 主な見どころ

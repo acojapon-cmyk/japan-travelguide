@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 24
 kids: 家族
+公式サイト: https://www.city.kamakura.kanagawa.jp/koen/p_genjiyama.html
 ---
 
 ## 主な見どころ

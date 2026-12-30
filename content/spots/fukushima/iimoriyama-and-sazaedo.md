@@ -6,6 +6,7 @@ yomi: いいもりやま
 region: fukushima
 order: 4
 kids: 
+公式サイト: https://www.aizukanko.com/spot/137, https://www.aizukanko.com/spot/138
 ---
 
 ## 主な見どころ

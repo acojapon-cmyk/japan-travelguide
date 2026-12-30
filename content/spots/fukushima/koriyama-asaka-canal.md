@@ -6,6 +6,7 @@ yomi: こうりやま
 region: fukushima
 order: 7
 kids: 
+公式サイト: https://www.kanko-koriyama.gr.jp/, https://www.bunka-manabi.or.jp/kaiseikan/
 ---
 
 ## 主な見どころ

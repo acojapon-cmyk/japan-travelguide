@@ -6,6 +6,7 @@ yomi: いなわしろことばんだいやま
 region: fukushima
 order: 9
 kids: 家族
+公式サイト: https://www.bandaisan.or.jp/
 ---
 
 ## 主な見どころ

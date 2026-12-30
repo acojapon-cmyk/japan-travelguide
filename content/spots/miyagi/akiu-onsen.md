@@ -6,6 +6,7 @@ yomi: あきうおんせん
 region: miyagi
 order: 1.5
 kids: 
+公式サイト: https://www.sentabi.jp/onsen-akiu
 ---
 
 ## 主な見どころ

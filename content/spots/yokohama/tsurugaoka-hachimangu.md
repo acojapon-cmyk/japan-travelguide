@@ -8,6 +8,7 @@ region: yokohama
 寺社: はい
 order: 10
 kids: 
+公式サイト: https://www.trip-kamakura.com/place/209.html
 ---
 
 ## 主な見どころ

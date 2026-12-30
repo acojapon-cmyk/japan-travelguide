@@ -6,6 +6,7 @@ yomi: はなまき
 region: iwate
 order: 4
 kids: 家族
+公式サイト: https://www.kanko-hanamaki.ne.jp/, https://www.city.hanamaki.iwate.jp/miyazawakenji/kinenkan/index.html
 ---
 
 ## 主な見どころ

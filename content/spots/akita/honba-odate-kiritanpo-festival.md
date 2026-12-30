@@ -6,6 +6,7 @@ yomi: ほんばおおだてきりたんぽまつり
 region: akita
 order: 4
 kids: 
+公式サイト: https://odate-foodfes.com/tanpofes/
 ---
 
 ## 主な見どころ

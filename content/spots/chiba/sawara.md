@@ -6,6 +6,7 @@ yomi: さわら
 region: chiba
 order: 2
 kids: 
+公式サイト: https://www.city.katori.lg.jp/sightseeing/machinami/index.html
 ---
 
 ## 主な見どころ

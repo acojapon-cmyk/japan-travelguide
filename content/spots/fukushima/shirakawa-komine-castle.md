@@ -6,6 +6,7 @@ yomi: しらかわこみねじょう
 region: fukushima
 order: 16
 kids: 
+公式サイト: http://shirakawa315.com/
 ---
 
 ## 主な見どころ

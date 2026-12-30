@@ -6,6 +6,7 @@ yomi: あいづのでんとうこうげいとじざけ
 region: fukushima
 order: 5
 kids: 家族
+公式サイト: https://www.aizukanko.com/feature/kanpai_sakagura
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: せんだいじょうあと
 region: miyagi
 order: 1.1
 kids: 
+公式サイト: https://www.sentabi.jp/guidebook/attractions/78
 ---
 
 ## 主な見どころ

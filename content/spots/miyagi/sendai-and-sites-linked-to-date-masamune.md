@@ -6,6 +6,7 @@ yomi: せんだい
 region: miyagi
 order: 1
 kids: 
+公式サイト: https://www.sentabi.jp/
 ---
 
 ## 主な見どころ

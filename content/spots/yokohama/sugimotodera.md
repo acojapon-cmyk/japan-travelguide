@@ -7,6 +7,7 @@ region: yokohama
 エリア: 鎌倉
 order: 22
 kids: 
+公式サイト: https://sugimotodera.com/
 ---
 
 ## 主な見どころ

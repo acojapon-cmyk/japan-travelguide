@@ -6,6 +6,7 @@ yomi: おがのなまはげ
 region: akita
 order: 2
 kids: 
+公式サイト: https://namahage.co.jp/namahagekan/, https://namahage-oga.akita.jp/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: だいいちただみがわきょうりょう
 region: fukushima
 order: 17
 kids: 
+公式サイト: https://tadami-line.jp/
 ---
 
 ## 主な見どころ

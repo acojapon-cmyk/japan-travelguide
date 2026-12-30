@@ -6,6 +6,7 @@ yomi: ひないじどり
 region: akita
 order: 5
 kids: 
+公式サイト: https://common3.pref.akita.lg.jp/hinaijidori/
 ---
 
 ## 主な見どころ

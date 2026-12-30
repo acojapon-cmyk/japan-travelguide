@@ -6,6 +6,7 @@ yomi: はちまんたい
 region: iwate
 order: 11
 kids: 
+公式サイト: https://www.hachimantai.or.jp/
 ---
 
 ## 主な見どころ
