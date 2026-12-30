@@ -254,6 +254,16 @@ title_es: Santuarios y templos de Japón
 - Español: Fundado en 1253 por el regente Hōjō Tokiyori, que invitó al maestro zen chino Lanxi Daolong; uno de los primeros monasterios zen completos de Japón y el primero de las Cinco Montañas de Kamakura.
 - リンク: yokohama/kenchoji
 
+### 半僧坊（建長寺） / Hansōbō (Kenchō-ji) / Hansōbō (Kenchō-ji)
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 神社
+- 県: 神奈川
+- まつる: 半僧坊大権現 / Hansōbō Daigongen / Hansōbō Daigongen
+- 日本語: 建長寺の境内のいちばん奥、山の中腹にある、寺を火災などの災いから守るとされる神の社。もとは静岡県浜松市の方広寺の守り神で、寺を開いた禅僧の船を嵐から救ったと伝わり、1890年に建長寺へ迎えられました。総門から歩いて約15分、最後は約250段の石段で、途中にお供の「からす天狗」の像が並びます。晴れた日は富士山と鎌倉の海が見えます。建長寺の拝観料が必要です。
+- English: The shrine of a deity believed to protect Kenchō-ji from fire and other disasters, on the hillside at the very back of the temple grounds. He was originally the guardian of Hōkō-ji in Hamamatsu, Shizuoka, where legend says he saved the founding monk's ship from a storm, and was brought to Kenchō-ji in 1890. It is about 15 minutes on foot from the main gate, ending with about 250 stone steps lined with statues of his attendants, the crow-tengu. On clear days you can see Mount Fuji and the Kamakura coast. Kenchō-ji admission is required.
+- Español: Santuario de una deidad que, según la creencia, protege el Kenchō-ji de los incendios y otras desgracias, en la ladera al fondo del recinto del templo. Era el guardián del templo Hōkō-ji de Hamamatsu (Shizuoka), donde cuenta la leyenda que salvó de una tormenta el barco del monje fundador, y fue traído al Kenchō-ji en 1890. Está a unos 15 minutos a pie de la puerta principal, con unos 250 escalones de piedra al final, bordeados de estatuas de sus acompañantes, los tengu con pico de cuervo. En días despejados se ven el monte Fuji y la costa de Kamakura. Hay que pagar la entrada del Kenchō-ji.
+- リンク: yokohama/kenchoji
+
 ### 善光寺 / Zenkō-ji / Zenkō-ji
 - 種類: 寺
 - 県: 長野
