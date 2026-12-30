@@ -405,3 +405,6 @@ table.trtl th.y .wa{white-space:normal}
 .histera, .trends tr { scroll-margin-top: 90px; }
 .histera .eramore { margin: 8px 0; }
 .histera .eramore a { border: 1.5px solid var(--c); }
+.shsub { margin-top: 14px; padding-top: 10px; border-top: 1px dashed #d8d2c6; }
+.shsub h4 { margin: 0 0 6px; font-size: 1rem; }
+.shsub h4 [lang="en"], .shsub h4 [lang="es"] { display: block; font-size: .84rem; font-weight: 500; color: #555; }
