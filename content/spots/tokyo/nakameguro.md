@@ -6,6 +6,7 @@ yomi: なかめぐろ
 region: tokyo
 order: 53
 kids: 若者
+公式サイト: https://meguro-kanko.com/spot/detail.php?no=65
 ---
 
 ## 主な見どころ

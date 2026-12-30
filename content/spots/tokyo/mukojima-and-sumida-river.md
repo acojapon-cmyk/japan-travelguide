@@ -6,6 +6,7 @@ yomi: むこうじま・すみだがわ
 region: tokyo
 order: 21
 kids: 
+公式サイト: https://visit-sumida.jp/
 ---
 
 ## 主な見どころ

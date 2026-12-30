@@ -6,6 +6,7 @@ yomi: さくらんぼかりとてんどうのしょうぎこま
 region: yamagata
 order: 9
 kids: 家族
+公式サイト: https://bussan-tendo.gr.jp/
 ---
 
 ## 主な見どころ

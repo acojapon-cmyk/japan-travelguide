@@ -6,6 +6,7 @@ yomi: さんりく・しんさいのでんしょう
 region: tohoku
 order: 8
 kids: 
+公式サイト: https://iwate-tsunami-memorial.jp/, https://www.fipo.or.jp/lore/
 ---
 
 ## 主な見どころ

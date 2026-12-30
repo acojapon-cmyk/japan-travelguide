@@ -6,6 +6,7 @@ yomi: あしかががっこう
 region: tochigi
 order: 3
 kids: 
+公式サイト: https://www.city.ashikaga.tochigi.jp/education/000031/index.html
 ---
 
 ## 主な見どころ

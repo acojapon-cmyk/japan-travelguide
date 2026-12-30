@@ -6,6 +6,7 @@ yomi: ぬのびきこうげん
 region: fukushima
 order: 8
 kids: 家族
+公式サイト: https://www.kanko-koriyama.gr.jp/tourism/detail2-1-12.html
 ---
 
 ## 主な見どころ

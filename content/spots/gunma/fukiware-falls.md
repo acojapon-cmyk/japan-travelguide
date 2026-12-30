@@ -6,6 +6,7 @@ yomi: ふきわれのたき
 region: gunma
 order: 6
 kids: 
+公式サイト: https://www.numata-kankou.jp/
 ---
 
 ## 主な見どころ

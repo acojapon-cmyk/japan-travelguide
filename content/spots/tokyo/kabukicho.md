@@ -6,6 +6,7 @@ yomi: しんじゅくかぶきちょう
 region: tokyo
 order: 49
 kids: 
+公式サイト: https://www.kanko-shinjuku.jp/spot/-/article_420.html
 ---
 
 ## 主な見どころ

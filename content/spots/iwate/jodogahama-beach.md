@@ -6,6 +6,7 @@ yomi: じょうどがはま
 region: iwate
 order: 8
 kids: 家族
+公式サイト: http://jodogahama-vc.jp/
 ---
 
 ## 主な見どころ

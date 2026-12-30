@@ -6,6 +6,7 @@ yomi: りゅうじんおおつりはし
 region: ibaraki
 order: 8
 kids: 若者
+公式サイト: https://ohtsuribashi.ryujinkyo.jp/
 ---
 
 ## 主な見どころ

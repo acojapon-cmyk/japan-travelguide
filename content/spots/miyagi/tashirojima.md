@@ -7,6 +7,7 @@ region: miyagi
 order: 14
 kids: 子ども・家族
 island: はい
+公式サイト: https://www.city.ishinomaki.lg.jp/cont/10452000b/-kanko/-kankomap/d0120/20150814103358.html
 ---
 
 ## 主な見どころ

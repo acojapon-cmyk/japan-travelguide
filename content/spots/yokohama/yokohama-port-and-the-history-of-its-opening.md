@@ -7,6 +7,7 @@ region: yokohama
 エリア: 横浜
 order: 1
 kids: 
+公式サイト: https://kaikou.yokohama-history.org/
 ---
 
 ## 主な見どころ

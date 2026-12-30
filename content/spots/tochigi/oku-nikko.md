@@ -6,6 +6,7 @@ yomi: おくにっこう
 region: tochigi
 order: 4
 kids: 
+公式サイト: https://www.nikko-kankou.org/
 ---
 
 ## 主な見どころ

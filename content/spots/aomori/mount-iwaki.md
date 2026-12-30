@@ -6,6 +6,7 @@ yomi: いわきさん
 region: aomori
 order: 12
 kids: 
+公式サイト: https://iwakiyamajinja.or.jp/
 ---
 
 ## 主な見どころ

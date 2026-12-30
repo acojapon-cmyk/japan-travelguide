@@ -6,6 +6,7 @@ yomi: しもきたざわ
 region: tokyo
 order: 45
 kids: 若者
+公式サイト: https://www.kanko-setagaya.jp/course/40
 ---
 
 ## 主な見どころ

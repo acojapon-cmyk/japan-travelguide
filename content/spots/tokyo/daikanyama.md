@@ -6,6 +6,7 @@ yomi: だいかんやま
 region: tokyo
 order: 52
 kids: 若者
+公式サイト: https://play-shibuya.com/
 ---
 
 ## 主な見どころ

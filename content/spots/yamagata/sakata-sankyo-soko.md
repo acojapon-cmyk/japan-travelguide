@@ -6,6 +6,7 @@ yomi: さかた
 region: yamagata
 order: 8
 kids: 
+公式サイト: https://sakata-kankou.com/
 ---
 
 ## 主な見どころ

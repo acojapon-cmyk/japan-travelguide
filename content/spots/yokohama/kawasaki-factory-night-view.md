@@ -7,6 +7,7 @@ region: yokohama
 エリア: 川崎
 order: 30
 kids: 若者
+公式サイト: https://www.k-kankou.jp/industrial_night/
 ---
 
 ## 主な見どころ

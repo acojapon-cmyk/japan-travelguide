@@ -6,6 +6,7 @@ yomi: しもきたはんとう
 region: aomori
 order: 13
 kids: 
+公式サイト: https://shimokita-tourism.jp/, https://osorezan.or.jp/
 ---
 
 ## 主な見どころ

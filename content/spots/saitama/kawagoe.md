@@ -6,6 +6,7 @@ yomi: かわごえ
 region: saitama
 order: 1
 kids: 
+公式サイト: https://www.city.kawagoe.saitama.jp/kanko/k-spots/1011557/index.html
 ---
 
 ## 主な見どころ

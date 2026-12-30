@@ -6,6 +6,7 @@ yomi: ちょうかいさん
 region: akita
 order: 11
 kids: 
+公式サイト: https://chokaitobishima.com/
 ---
 
 ## 主な見どころ

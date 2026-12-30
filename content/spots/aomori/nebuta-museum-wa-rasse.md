@@ -6,6 +6,7 @@ yomi: ねぶたのいえ わ・らっせ
 region: aomori
 order: 6
 kids: 子ども・家族
+公式サイト: https://www.nebuta.jp/warasse/
 ---
 
 ## 主な見どころ

@@ -6,6 +6,7 @@ yomi: なかみなとおさかないちば
 region: ibaraki
 order: 10
 kids: 家族
+公式サイト: https://www.nakaminato-osakanaichiba.jp/
 ---
 
 ## 主な見どころ

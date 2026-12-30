@@ -6,6 +6,7 @@ yomi: おおだてまげわっぱ
 region: akita
 order: 6
 kids: 
+公式サイト: http://www.magewappa.co.jp/
 ---
 
 ## 主な見どころ

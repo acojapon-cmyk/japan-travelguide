@@ -6,6 +6,7 @@ yomi: さんりくかいがん
 region: iwate
 order: 10
 kids: 
+公式サイト: https://www.env.go.jp/nature/nationalparks/list/sanriku-fukko/spot/, https://www.vill.tanohata.iwate.jp/kankou/see/kitayamazaki.html
 ---
 
 ## 主な見どころ

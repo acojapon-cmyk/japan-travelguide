@@ -8,6 +8,7 @@ region: yokohama
 寺社: はい
 order: 25
 kids: 子ども・家族
+公式サイト: https://www.kamakuraguu.jp/
 ---
 
 ## 主な見どころ

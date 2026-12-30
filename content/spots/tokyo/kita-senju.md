@@ -6,6 +6,7 @@ yomi: きたせんじゅ
 region: tokyo
 order: 25
 kids: 
+公式サイト: https://www.adachikanko.net/
 ---
 
 ## 主な見どころ

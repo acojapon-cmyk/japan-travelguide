@@ -7,6 +7,7 @@ region: yokohama
 エリア: 川崎
 order: 27
 kids: 家族
+公式サイト: https://www.kawasakidaishi.com/
 ---
 
 ## 主な見どころ

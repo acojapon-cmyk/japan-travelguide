@@ -6,6 +6,7 @@ yomi: しおやさきとうだい
 region: fukushima
 order: 14
 kids: 
+公式サイト: https://kankou-iwaki.or.jp/spot/10143
 ---
 
 ## 主な見どころ

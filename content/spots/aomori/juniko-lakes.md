@@ -6,6 +6,7 @@ yomi: じゅうにこ
 region: aomori
 order: 11
 kids: 
+公式サイト: https://fukadoko.jp/
 ---
 
 ## 主な見どころ

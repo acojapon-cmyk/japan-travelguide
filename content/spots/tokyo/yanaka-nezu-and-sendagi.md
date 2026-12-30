@@ -6,6 +6,7 @@ yomi: やなか・ねづ・せんだぎ
 region: tokyo
 order: 18
 kids: 
+公式サイト: https://t-navi.city.taito.lg.jp/courses/7, https://b-kanko.jp/
 ---
 
 ## 主な見どころ

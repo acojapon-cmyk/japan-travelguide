@@ -6,6 +6,7 @@ yomi: うしくだいぶつ
 region: ibaraki
 order: 7
 kids: 家族
+公式サイト: https://daibutu.net/
 ---
 
 ## 主な見どころ

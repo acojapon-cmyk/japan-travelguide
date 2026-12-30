@@ -6,6 +6,7 @@ yomi: さくらぎちょう・のげ
 region: yokohama
 エリア: 横浜
 kids: 若者
+公式サイト: https://www.welcome.city.yokohama.jp/spot/area/area04.php
 ---
 
 ## 主な見どころ
