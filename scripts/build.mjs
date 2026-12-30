@@ -453,17 +453,19 @@ function readShrines(file) {
   (m ? m[1] : '').split('\n').forEach(l => { const i = l.search(/[:：]/); if (i > 0) meta[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
   const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
   const KIND = { '神社': 'jinja', '寺': 'tera', 'お寺': 'tera', '聖地': 'seichi' };
-  const guide = [], items = []; let sec = null, it = null;
+  const guide = [], items = []; let sec = null, it = null, sub = null;
   const body = (m ? m[2] : raw).replace(/<!--[\s\S]*?-->/g, '');
   body.split('\n').forEach((line, n) => {
     let x;
     if ((x = line.match(/^##\s+(.+?)\s*$/)) && !line.startsWith('###')) { sec = { name: tri(x[1]), lines: { ja: [], en: [], es: [] } }; guide.push(sec); it = null; }
-    else if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], prefs: [], line: n + 1 }; items.push(it); sec = null; }
+    else if ((x = line.match(/^###\s+(.+?)\s*$/))) { it = { name: tri(x[1]), desc: {}, links: [], prefs: [], subs: [], line: n + 1 }; items.push(it); sec = null; sub = null; }
+    // 「#### 名前」は寺社の中の建物など（例 建長寺の龍王殿）。その寺社の中に小見出しで出る
+    else if (it && (x = line.match(/^####\s+(.+?)\s*$/))) { sub = { name: tri(x[1]), desc: {} }; it.subs.push(sub); }
     else if ((x = line.match(/^-\s*([^:：]+?)\s*[:：]\s*(.+)$/))) {
       const k = x[1].trim(), v = x[2].trim();
       const lang = k === '日本語' ? 'ja' : /^English$/i.test(k) ? 'en' : /^Español$/i.test(k) ? 'es' : null;
       if (sec && lang) sec.lines[lang].push(v);
-      else if (it && lang) it.desc[lang] = v;
+      else if (it && lang) (sub || it).desc[lang] = v;
       else if (it && k === '種類') { it.kind = KIND[v]; if (!it.kind) errors.push(`${rel(file)} ${n + 1}行目: 種類「${v}」は 神社 / 寺 / 聖地 のどれかにしてください。`); }
       else if (it && k === '県') { it.prefNames = v.split(/[,、，]\s*/).map(s => s.trim()).filter(Boolean); it.prefs = prefIds(file, it.prefNames); }
       else if (it && k === 'まつる') it.deity = tri(v);
@@ -1562,7 +1564,7 @@ ${areaHtml}
   if (religion) religion.groups.forEach((g, i) => { add(religion.title, `religion/#g${i + 1}`, g.name, g.f);
     g.items.forEach((it, j) => add(religion.title, `religion/#g${i + 1}-${j + 1}`, it.name, it.f, it.desc)); });
   if (bwords) bwords.groups.forEach((g, i) => g.items.forEach((it, j) => add(bwords.title, `religion/words/#g${i + 1}-${j + 1}`, it.name, it.yomi, it.src, it.f)));
-  if (shrines) for (const it of shrines.items) add(shrines.title, `shrines/#${it._id}`, it.name, it.area, it.deity, it.desc, it.prefs.map(id => map.prefs[id]?.ja));
+  if (shrines) for (const it of shrines.items) add(shrines.title, `shrines/#${it._id}`, it.name, it.area, it.deity, it.desc, it.subs.map(x => [x.name, x.desc]), it.prefs.map(id => map.prefs[id]?.ja));
   addPlaces(placeThemes.filter(th => th.sacred));
   if (buildings) for (const c of buildings.items) add(buildings.title, `buildings/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.architect, c.year, BUILDING_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, c.access, '建築 建造物 architecture');
   if (gardens) for (const c of gardens.items) add(gardens.title, `gardens/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, c.maker, c.year, GARDEN_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.visit, c.access, '日本庭園 japanese garden jardín japonés');
@@ -2315,7 +2317,7 @@ if (shrines) {
     const dl = it.deity ? `<dt>${t3(DL.deity)}</dt><dd>${t3(it.deity)}</dd>` : '';
     const pl = `<p class="shpref">📍 ${esc(pn.map(p => p.ja).join('・'))} <small>${esc(pn.map(p => p.en).join(', '))}</small></p>`;
     const urls = [...new Set([...(it.official ? [it.official] : []), ...(spots.length ? String(spots[0].meta['公式サイト'] || '').split(/[,、，]\s*/).map(x => x.trim()).filter(Boolean).slice(0, 1) : [])])];
-    return `<article class="ev rel pl shr k-${it.kind}" id="${it._id}" data-k="${it.kind}">${itemFold(`<h3>${t3(it.name)}</h3><p class="tags"><em class="tag t-${it.kind}">${k.i} ${esc(k.ja)} · ${esc(k.en)}</em></p>`, `${pl}${dl ? `<dl class="rdl">${dl}</dl>` : ''}<div class="evd">${para(it.desc)}</div>${spots.length ? `<p class="evlinks">→ ${spots.map(s => `<a href="../spots/${s.region.key}/${s.slug}/">${esc(s.name.ja)}</a>`).join(' / ')}</p>` : ''}${urls.length ? `<p class="evlinks">${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3(OFFICIAL_T)} ↗</a>`).join(' ')}</p>` : ''}`)}</article>`;
+    return `<article class="ev rel pl shr k-${it.kind}" id="${it._id}" data-k="${it.kind}">${itemFold(`<h3>${t3(it.name)}</h3><p class="tags"><em class="tag t-${it.kind}">${k.i} ${esc(k.ja)} · ${esc(k.en)}</em></p>`, `${pl}${dl ? `<dl class="rdl">${dl}</dl>` : ''}<div class="evd">${para(it.desc)}</div>${it.subs.map(x => `<div class="shsub"><h4>${t3(x.name)}</h4><div class="evd">${para(x.desc)}</div></div>`).join('')}${spots.length ? `<p class="evlinks">→ ${spots.map(s => `<a href="../spots/${s.region.key}/${s.slug}/">${esc(s.name.ja)}</a>`).join(' / ')}</p>` : ''}${urls.length ? `<p class="evlinks">${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3(OFFICIAL_T)} ↗</a>`).join(' ')}</p>` : ''}`)}</article>`;
   };
   // 同じ「エリア」（例 鎌倉）の寺社は、最初に出てくる位置に小見出し付きでまとめる。県名と同じエリア（京都・大阪・奈良など）は県の見出しと重なるので枠を付けない
   const blocks = (items, pref) => { const seen = new Set(); return items.map(it => {

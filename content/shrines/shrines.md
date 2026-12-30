@@ -17,6 +17,8 @@ title_es: Santuarios y templos de Japón
   - Español: 説明
   - リンク: 観光スポットのフォルダ名/ファイル名（カンマ区切り。スポットの公式サイトもボタンで出ます）
   - 公式サイト: URL（リンク先スポットが無いときだけ）
+・寺社の中の建物などを説明したいときは、その寺社の行の下に「#### 名前 / 英語 / スペイン語」と書き、
+  その下に「- 日本語:」「- English:」「- Español:」を書きます（例: 建長寺の龍王殿・半僧坊。その寺社を開いた中に出ます）。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください（言語の区切りに使うため）。
   - エリア: 鎌倉 / Kamakura / Kamakura（省略可。同じエリアは小見出しの下にまとまります。県名と同じエリアは県の見出しにまとまります）
 ・並び順は 地方 → 県（北から）→ このファイルに書いた順。
@@ -254,25 +256,15 @@ title_es: Santuarios y templos de Japón
 - Español: Fundado en 1253 por el regente Hōjō Tokiyori, que invitó al maestro zen chino Lanxi Daolong; uno de los primeros monasterios zen completos de Japón y el primero de las Cinco Montañas de Kamakura.
 - リンク: yokohama/kenchoji
 
-### 龍王殿（建長寺の方丈） / Ryūō-den (Hōjō of Kenchō-ji) / Ryūō-den (Hōjō de Kenchō-ji)
-- エリア: 鎌倉 / Kamakura / Kamakura
-- 種類: 寺
-- 県: 神奈川
-- まつる: 宝冠釈迦如来 / Crowned Buddha (Shaka Nyorai) / Buda coronado (Shaka Nyorai)
-- 日本語: 「龍王殿」は建長寺の方丈の名前です。方丈はもともと寺の住職の住まいで、今は法要や坐禅会に使われています。建物は京都の般舟三昧院（はんじゅざんまいいん）の本堂だったもので、1940年に総門とともに移されました。金色に輝く入口の唐門とは対照的に、簡素で落ち着いた造りです。まわりの縁側を歩くことができ、裏にある国の名勝の庭園をながめられます。毎週金・土曜の坐禅会はふつうここで開かれます。行事で入れない日もあります。建長寺の拝観料が必要です。
-- English: Ryūō-den, "Hall of the Dragon King", is the name of Kenchō-ji's hōjō. A hōjō was originally the abbot's residence; today this one is used for ceremonies and zazen (seated meditation). It was once the main hall of Hanjuzanmai-in in Kyoto and was moved here in 1940 together with the temple's main gate. Its plain, calm design contrasts with the glittering Karamon gate at its entrance. You can walk along the veranda and look out over the garden behind, a national Place of Scenic Beauty. The Friday and Saturday zazen sessions are usually held here. It is closed on some days for events. Kenchō-ji admission is required.
-- Español: Ryūō-den, "Salón del Rey Dragón", es el nombre del hōjō del Kenchō-ji. El hōjō era en origen la residencia del abad; hoy se usa para ceremonias y zazen (meditación sentada). Fue el salón principal del templo Hanjuzanmai-in de Kioto y se trasladó aquí en 1940 junto con la puerta principal. Su diseño sencillo y sereno contrasta con la deslumbrante puerta Karamon de la entrada. Se puede recorrer la galería exterior y contemplar el jardín de atrás, Lugar de Belleza Escénica nacional. Las sesiones de zazen de los viernes y sábados suelen celebrarse aquí. Algunos días cierra por eventos. Hay que pagar la entrada del Kenchō-ji.
-- リンク: yokohama/kenchoji
+#### 龍王殿（方丈） / Ryūō-den (Hōjō) / Ryūō-den (Hōjō)
+- 日本語: 「龍王殿」は建長寺の方丈の名前です。方丈はもともと寺の住職の住まいで、今は法要や坐禅会に使われています。建物は京都の般舟三昧院（はんじゅざんまいいん）の本堂だったもので、1940年に総門とともに移されました。宝冠釈迦如来をまつっています。金色に輝く入口の唐門とは対照的に、簡素で落ち着いた造りです。まわりの縁側を歩くことができ、裏にある国の名勝の庭園をながめられます。毎週金・土曜の坐禅会はふつうここで開かれます。行事で入れない日もあります。
+- English: Ryūō-den, "Hall of the Dragon King", is the name of Kenchō-ji's hōjō. A hōjō was originally the abbot's residence; today this one is used for ceremonies and zazen (seated meditation). It was once the main hall of Hanjuzanmai-in in Kyoto and was moved here in 1940 together with the temple's main gate. It enshrines a crowned Buddha (Shaka Nyorai). Its plain, calm design contrasts with the glittering Karamon gate at its entrance. You can walk along the veranda and look out over the garden behind, a national Place of Scenic Beauty. The Friday and Saturday zazen sessions are usually held here. It is closed on some days for events.
+- Español: Ryūō-den, "Salón del Rey Dragón", es el nombre del hōjō del Kenchō-ji. El hōjō era en origen la residencia del abad; hoy se usa para ceremonias y zazen (meditación sentada). Fue el salón principal del templo Hanjuzanmai-in de Kioto y se trasladó aquí en 1940 junto con la puerta principal. En él se venera un Buda coronado (Shaka Nyorai). Su diseño sencillo y sereno contrasta con la deslumbrante puerta Karamon de la entrada. Se puede recorrer la galería exterior y contemplar el jardín de atrás, Lugar de Belleza Escénica nacional. Las sesiones de zazen de los viernes y sábados suelen celebrarse aquí. Algunos días cierra por eventos.
 
-### 半僧坊（建長寺） / Hansōbō (Kenchō-ji) / Hansōbō (Kenchō-ji)
-- エリア: 鎌倉 / Kamakura / Kamakura
-- 種類: 神社
-- 県: 神奈川
-- まつる: 半僧坊大権現 / Hansōbō Daigongen / Hansōbō Daigongen
-- 日本語: 建長寺の境内のいちばん奥、山の中腹にある、寺を火災などの災いから守るとされる神の社。もとは静岡県浜松市の方広寺の守り神で、寺を開いた禅僧の船を嵐から救ったと伝わり、1890年に建長寺へ迎えられました。総門から歩いて約15分、最後は約250段の石段で、途中にお供の「からす天狗」の像が並びます。晴れた日は富士山と鎌倉の海が見えます。建長寺の拝観料が必要です。
-- English: The shrine of a deity believed to protect Kenchō-ji from fire and other disasters, on the hillside at the very back of the temple grounds. He was originally the guardian of Hōkō-ji in Hamamatsu, Shizuoka, where legend says he saved the founding monk's ship from a storm, and was brought to Kenchō-ji in 1890. It is about 15 minutes on foot from the main gate, ending with about 250 stone steps lined with statues of his attendants, the crow-tengu. On clear days you can see Mount Fuji and the Kamakura coast. Kenchō-ji admission is required.
-- Español: Santuario de una deidad que, según la creencia, protege el Kenchō-ji de los incendios y otras desgracias, en la ladera al fondo del recinto del templo. Era el guardián del templo Hōkō-ji de Hamamatsu (Shizuoka), donde cuenta la leyenda que salvó de una tormenta el barco del monje fundador, y fue traído al Kenchō-ji en 1890. Está a unos 15 minutos a pie de la puerta principal, con unos 250 escalones de piedra al final, bordeados de estatuas de sus acompañantes, los tengu con pico de cuervo. En días despejados se ven el monte Fuji y la costa de Kamakura. Hay que pagar la entrada del Kenchō-ji.
-- リンク: yokohama/kenchoji
+#### 半僧坊 / Hansōbō / Hansōbō
+- 日本語: 建長寺の境内のいちばん奥、山の中腹にある、寺を火災などの災いから守るとされる神「半僧坊大権現」の社です。もとは静岡県浜松市の方広寺の守り神で、寺を開いた禅僧の船を嵐から救ったと伝わり、1890年に建長寺へ迎えられました。総門から歩いて約15分、最後は約250段の石段で、途中にお供の「からす天狗」の像が並びます。晴れた日は富士山と鎌倉の海が見えます。建長寺の拝観料が必要です。
+- English: The shrine of Hansōbō Daigongen, a deity believed to protect Kenchō-ji from fire and other disasters, on the hillside at the very back of the temple grounds. He was originally the guardian of Hōkō-ji in Hamamatsu, Shizuoka, where legend says he saved the founding monk's ship from a storm, and was brought to Kenchō-ji in 1890. It is about 15 minutes on foot from the main gate, ending with about 250 stone steps lined with statues of his attendants, the crow-tengu. On clear days you can see Mount Fuji and the Kamakura coast. Kenchō-ji admission is required.
+- Español: Santuario de Hansōbō Daigongen, deidad que, según la creencia, protege el Kenchō-ji de los incendios y otras desgracias, en la ladera al fondo del recinto del templo. Era el guardián del templo Hōkō-ji de Hamamatsu (Shizuoka), donde cuenta la leyenda que salvó de una tormenta el barco del monje fundador, y fue traído al Kenchō-ji en 1890. Está a unos 15 minutos a pie de la puerta principal, con unos 250 escalones de piedra al final, bordeados de estatuas de sus acompañantes, los tengu con pico de cuervo. En días despejados se ven el monte Fuji y la costa de Kamakura. Hay que pagar la entrada del Kenchō-ji.
 
 ### 善光寺 / Zenkō-ji / Zenkō-ji
 - 種類: 寺
