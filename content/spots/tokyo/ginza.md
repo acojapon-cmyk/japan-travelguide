@@ -7,6 +7,7 @@ region: tokyo
 order: 12
 公式サイト: https://www.ginza.jp/
 kids: 
+関連: tokyo/tokyo-midtown-hibiya
 ---
 
 ## 主な見どころ

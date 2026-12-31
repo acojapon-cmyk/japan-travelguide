@@ -7,6 +7,7 @@ region: tokyo
 order: 17
 公式サイト: https://www.roppongihills.com/
 kids: 
+関連: tokyo/roppongi-hills, tokyo/tokyo-midtown, tokyo/toranomon-hills
 ---
 
 ## 主な見どころ
