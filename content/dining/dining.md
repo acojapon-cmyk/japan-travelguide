@@ -2,6 +2,7 @@
 書き方:
 ・「### 名前 / 英語 / スペイン語」で1か所。その下に:
   - 県: 東京 （都道府県名。「県」は付けない）→ 地域と県の見出しは自動で決まります
+  - 区分: 飲食街 または レストラン （必ず書く。飲食街＝通り・横丁・市場・屋台村・中華街など、歩いて店を選べる場所。レストラン＝個別の店。県の中で「グルメ通り・飲食街」と「レストラン」に分かれて並びます）
   - 場所: 新宿区 / Shinjuku （市区町村名。スペイン語が英語と同じなら省略可）
   - 種類: 横丁・路地, 屋台・屋台村, 繁華街, 市場・海鮮, 中華街・各国料理, ご当地グルメ, 参道・買い食い, 夜・お酒中心, とんかつ店 （カンマ区切り）
   - 規模: 約80店 / About 80 places / Unos 80 locales （省略可）
@@ -15,14 +16,17 @@
   - Español: 説明
   - 公式サイト: URL（省略可。複数はカンマ区切り）
   - リンク: 観光スポット（例 tokyo/shinjuku。そのスポットのページにもこのページへのボタンが付きます。省略可）
-・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
+  - 店舗一覧: URL（支店の多い店。省略可）
+  - 旧URL: 前にあったページの住所（例 food/kanto/xxx。古いリンクからこの項目へ移動します。省略可）
+・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・区分・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
 ・同じ県の中は、書いた順に並びます。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・1つ1つの店ではなく、店が集まる街・通り・市場をのせるページです。例外は関東の人気とんかつ店（種類「とんかつ店」）と、串の坊（東京銀座本店・大阪法善寺本店）、鳥よし（銀座店）で、各県の最後に置きます。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中は区の順（千代田・中央・港…）です。買い物が中心の商店街はショッピングのページ（content/shopping/）へ。
+・店が集まる街・通り・市場（区分: 飲食街）と、個別の店（区分: レストラン）の両方をのせるページです。名物料理そのものの説明は「全国の食事」（content/food/）へ、ラーメン店は content/ramen/ へ、買い物が中心の商店街は content/shopping/ へ。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中は区の順（千代田・中央・港…）です。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 札幌市 / Sapporo
 - 種類: 横丁・路地, ご当地グルメ
 - 規模: 約42mの路地に17店 / 17 shops along a 42 m alley / 17 locales en un callejón de 42 m
@@ -38,6 +42,7 @@
 
 ### すすきの / Susukino / Susukino
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 札幌市 / Sapporo
 - 種類: 繁華街, 夜・お酒中心, ご当地グルメ
 - 規模: 約3,500軒（街全体） / About 3,500 businesses in the whole district / Unos 3.500 locales en todo el barrio
@@ -50,6 +55,7 @@
 
 ### 札幌 二条市場 / Nijō Market, Sapporo / Mercado Nijō de Sapporo
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 札幌市 / Sapporo
 - 種類: 市場・海鮮
 - 客層: 海外からの旅行者
@@ -63,6 +69,7 @@
 
 ### 小樽出抜小路 / Otaru Denuki-kōji / Otaru Denuki-kōji
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 小樽市 / Otaru
 - 種類: 横丁・路地, ご当地グルメ
 - 規模: 約20店 / About 20 places / Unos 20 locales
@@ -77,6 +84,7 @@
 
 ### 函館朝市 / Hakodate Morning Market / Mercado matutino de Hakodate
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 函館市 / Hakodate
 - 種類: 市場・海鮮
 - 規模: 約250店 / About 250 shops / Unos 250 puestos
@@ -92,6 +100,7 @@
 
 ### 函館ひかりの屋台 大門横丁 / Hakodate Hikari no Yatai Daimon Yokochō / Hakodate Hikari no Yatai Daimon Yokochō
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 函館市 / Hakodate
 - 種類: 屋台・屋台村, 夜・お酒中心
 - 規模: 26店 / 26 stalls / 26 puestos
@@ -104,6 +113,7 @@
 
 ### あさひかわラーメン村 / Asahikawa Ramen Village / Aldea del Ramen de Asahikawa
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 旭川市 / Asahikawa
 - 種類: ご当地グルメ
 - 規模: 8店 / 8 shops / 8 locales
@@ -119,6 +129,7 @@
 
 ### 帯広 北の屋台 / Kita no Yatai, Obihiro / Kita no Yatai, Obihiro
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 帯広市 / Obihiro
 - 種類: 屋台・屋台村, 夜・お酒中心
 - 規模: 20軒 / 20 stalls / 20 puestos
@@ -132,6 +143,7 @@
 
 ### 釧路 和商市場 / Washō Market, Kushiro / Mercado Washō de Kushiro
 - 県: 北海道
+- 区分: 飲食街
 - 場所: 釧路市 / Kushiro
 - 種類: 市場・海鮮
 - 規模: 約60店 / About 60 shops / Unos 60 puestos
@@ -147,6 +159,7 @@
 
 ### 青森魚菜センター（のっけ丼） / Aomori Gyosai Center (Nokkedon) / Aomori Gyosai Center (Nokkedon)
 - 県: 青森
+- 区分: 飲食街
 - 場所: 青森市 / Aomori
 - 種類: 市場・海鮮
 - 規模: 約30店 / About 30 shops / Unos 30 puestos
@@ -162,6 +175,7 @@
 
 ### 八戸屋台村 みろく横丁 / Miroku Yokochō, Hachinohe / Miroku Yokochō, Hachinohe
 - 県: 青森
+- 区分: 飲食街
 - 場所: 八戸市 / Hachinohe
 - 種類: 屋台・屋台村, 夜・お酒中心
 - 規模: 26店 / 26 stalls / 26 puestos
@@ -173,6 +187,7 @@
 
 ### 八食センター / Hasshoku Center / Hasshoku Center
 - 県: 青森
+- 区分: 飲食街
 - 場所: 八戸市 / Hachinohe
 - 種類: 市場・海鮮
 - 客層: 子ども連れ, 海外からの旅行者
@@ -185,6 +200,7 @@
 
 ### 盛岡 桜山横丁 / Sakurayama Yokochō, Morioka / Sakurayama Yokochō, Morioka
 - 県: 岩手
+- 区分: 飲食街
 - 場所: 盛岡市 / Morioka
 - 種類: 横丁・路地, ご当地グルメ
 - アクセス: 盛岡城跡公園の北側、櫻山神社の参道。JR盛岡駅から歩いて約20分（目安） / North of the castle park, on the approach to Sakurayama Shrine; about 20 min on foot from JR Morioka Station (approx.) / Al norte del parque del castillo, junto al santuario Sakurayama; a unos 20 min a pie de la estación JR Morioka (aprox.)
@@ -195,6 +211,7 @@
 
 ### 仙台 壱弐参横丁・文化横丁 / Iroha and Bunka Yokochō, Sendai / Iroha y Bunka Yokochō, Sendai
 - 県: 宮城
+- 区分: 飲食街
 - 場所: 仙台市 / Sendai
 - 種類: 横丁・路地, 夜・お酒中心
 - アクセス: 地下鉄東西線 青葉通一番町駅から歩いて約3分 / About 3 min on foot from Aoba-dōri Ichibanchō Station (Tōzai subway line) / A unos 3 min a pie de la estación Aoba-dōri Ichibanchō (metro Tōzai)
@@ -205,6 +222,7 @@
 
 ### 仙台 国分町 / Kokubunchō, Sendai / Kokubunchō, Sendai
 - 県: 宮城
+- 区分: 飲食街
 - 場所: 仙台市 / Sendai
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: 地下鉄南北線 勾当台公園駅・広瀬通駅から歩いてすぐ / A short walk from Kōtōdai-Kōen or Hirose-dōri Station (Namboku subway line) / A poca distancia a pie de las estaciones Kōtōdai-Kōen y Hirose-dōri (metro Namboku)
@@ -215,6 +233,7 @@
 
 ### 塩釜水産物仲卸市場 / Shiogama Seafood Wholesale Market / Lonja de pescado de Shiogama
 - 県: 宮城
+- 区分: 飲食街
 - 場所: 塩竈市 / Shiogama
 - 種類: 市場・海鮮
 - 客層: 海外からの旅行者
@@ -229,6 +248,7 @@
 
 ### 秋田 川反 / Kawabata, Akita / Kawabata, Akita
 - 県: 秋田
+- 区分: 飲食街
 - 場所: 秋田市 / Akita
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: JR秋田駅西口から歩いて約20分 / About 20 min on foot from the west exit of JR Akita Station / A unos 20 min a pie de la salida oeste de la estación JR Akita
@@ -239,6 +259,7 @@
 
 ### 山形屋台村 ほっとなる横丁 / Hottonaru Yokochō, Yamagata / Hottonaru Yokochō, Yamagata
 - 県: 山形
+- 区分: 飲食街
 - 場所: 山形市 / Yamagata
 - 種類: 屋台・屋台村, 夜・お酒中心
 - 規模: 11店 / 11 stalls / 11 puestos
@@ -250,6 +271,7 @@
 
 ### 喜多方 ラーメンのまち / Kitakata, the Ramen Town / Kitakata, la ciudad del ramen
 - 県: 福島
+- 区分: 飲食街
 - 場所: 喜多方市 / Kitakata
 - 種類: ご当地グルメ
 - 規模: 約120軒（市内） / About 120 ramen shops in the city / Unos 120 locales en la ciudad
@@ -261,6 +283,7 @@
 
 ### いわき 夜明け市場 / Yoake Ichiba, Iwaki / Yoake Ichiba, Iwaki
 - 県: 福島
+- 区分: 飲食街
 - 場所: いわき市 / Iwaki
 - 種類: 横丁・路地, 夜・お酒中心
 - アクセス: JRいわき駅から歩いて約3分 / About 3 min on foot from JR Iwaki Station / A unos 3 min a pie de la estación JR Iwaki
@@ -272,6 +295,7 @@
 
 ### 那珂湊おさかな市場 / Nakaminato Fish Market / Mercado de pescado de Nakaminato
 - 県: 茨城
+- 区分: 飲食街
 - 場所: ひたちなか市 / Hitachinaka
 - 種類: 市場・海鮮
 - 規模: 食事処8店・物販5店 / 8 eateries and 5 shops / 8 restaurantes y 5 tiendas
@@ -286,6 +310,7 @@
 
 ### 水戸 宮下銀座 / Miyashita Ginza, Mito / Miyashita Ginza, Mito
 - 県: 茨城
+- 区分: 飲食街
 - 場所: 水戸市 / Mito
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 飲食店を中心に約40店 / About 40 businesses, mostly eateries / Unos 40 locales, sobre todo de comida
@@ -298,6 +323,7 @@
 
 ### 笠間稲荷 門前通り / Kasama Inari Monzen-dōri / Kasama Inari Monzen-dōri
 - 県: 茨城
+- 区分: 飲食街
 - 場所: 笠間市 / Kasama
 - 種類: 参道・買い食い, ご当地グルメ
 - アクセス: JR笠間駅から歩いて約20分、または「かさま周遊バス」で約10分「稲荷神社」下車（月曜運休） / About 20 min on foot from Kasama Station, or about 10 min on the Kasama loop bus to Inari Jinja (no buses on Mondays) / A unos 20 min a pie de la estación Kasama, o unos 10 min en el autobús turístico hasta Inari Jinja (no circula los lunes)
@@ -309,6 +335,7 @@
 
 ### とんかつ とんQ つくば本店 / Tonkatsu Ton-Q, Tsukuba Main Store / Tonkatsu Ton-Q (local principal de Tsukuba)
 - 県: 茨城
+- 区分: レストラン
 - 場所: つくば市 / Tsukuba
 - 種類: とんかつ店
 - 選んだ理由: 「ねとらぼ」の茨城県のとんかつ名店10選（2025年）で紹介された店。百名店2026には、茨城県の店はありません / Featured in Netorabo's 2025 pick of 10 tonkatsu shops in Ibaraki. No Ibaraki shop is in the 2026 Hyakumeiten list / Incluido en la selección 2025 de Netorabo de 10 locales de tonkatsu de Ibaraki. Ningún local de Ibaraki figura en la lista Hyakumeiten 2026
@@ -322,6 +349,7 @@
 
 ### 宇都宮餃子（来らっせ本店） / Utsunomiya Gyoza (Kirasse Main Store) / Gyoza de Utsunomiya (Kirasse)
 - 県: 栃木
+- 区分: 飲食街
 - 場所: 宇都宮市 / Utsunomiya
 - 種類: ご当地グルメ
 - 規模: 宇都宮餃子会に84店 / 84 shops in the city's gyoza association / 84 locales en la asociación de gyoza
@@ -337,6 +365,7 @@
 
 ### 宇都宮屋台横丁 / Utsunomiya Yatai Yokochō / Utsunomiya Yatai Yokochō
 - 県: 栃木
+- 区分: 飲食街
 - 場所: 宇都宮市 / Utsunomiya
 - 種類: 屋台・屋台村, 横丁・路地, 夜・お酒中心
 - 規模: 23店 / 23 stalls / 23 puestos
@@ -349,6 +378,7 @@
 
 ### 宇都宮 オリオン通り / Orion-dōri, Utsunomiya / Orion-dōri, Utsunomiya
 - 県: 栃木
+- 区分: 飲食街
 - 場所: 宇都宮市 / Utsunomiya
 - 種類: 繁華街, ご当地グルメ
 - 規模: 全長約280m、100店近く / About 280 m long, nearly 100 businesses / Unos 280 m y casi 100 locales
@@ -361,6 +391,7 @@
 
 ### 宇都宮 とんかつ ひやま / Tonkatsu Hiyama, Utsunomiya / Tonkatsu Hiyama (Utsunomiya)
 - 県: 栃木
+- 区分: レストラン
 - 場所: 宇都宮市 / Utsunomiya
 - 種類: とんかつ店
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
@@ -372,6 +403,7 @@
 
 ### 日光 とんかつ あづま / Tonkatsu Azuma, Nikkō / Tonkatsu Azuma (Nikkō)
 - 県: 栃木
+- 区分: レストラン
 - 場所: 日光市 / Nikkō
 - 種類: とんかつ店
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
@@ -383,6 +415,7 @@
 
 ### 草津温泉 西の河原通り / Sainokawara-dōri, Kusatsu Onsen / Sainokawara-dōri, Kusatsu Onsen
 - 県: 群馬
+- 区分: 飲食街
 - 場所: 草津町 / Kusatsu
 - 種類: 参道・買い食い
 - アクセス: 草津温泉の湯畑からすぐ。JR長野原草津口駅からバスで約25分（目安）の草津温泉バスターミナルから歩いて約5分 / Starts at the Yubatake; about 5 min on foot from Kusatsu Onsen Bus Terminal, which is about 25 min by bus from Naganohara-Kusatsuguchi Station (approx.) / Empieza en el Yubatake; a unos 5 min a pie de la terminal de autobuses, a unos 25 min en autobús de la estación Naganohara-Kusatsuguchi (aprox.)
@@ -394,6 +427,7 @@
 
 ### 伊香保温泉 石段街 / Ikaho Onsen Stone Steps / Escalinata de Ikaho Onsen
 - 県: 群馬
+- 区分: 飲食街
 - 場所: 渋川市 / Shibukawa
 - 種類: 参道・買い食い
 - 規模: 石段365段、長さ約300m / 365 steps over about 300 m / 365 escalones en unos 300 m
@@ -406,6 +440,7 @@
 
 ### 前橋 呑龍横丁 / Donryū Yokochō, Maebashi / Donryū Yokochō, Maebashi
 - 県: 群馬
+- 区分: 飲食街
 - 場所: 前橋市 / Maebashi
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 十数店 / A dozen or so eateries / Algo más de diez locales
@@ -417,6 +452,7 @@
 
 ### 館林 とんかつの福よし / Tonkatsu no Fukuyoshi, Tatebayashi / Tonkatsu no Fukuyoshi (Tatebayashi)
 - 県: 群馬
+- 区分: レストラン
 - 場所: 館林市 / Tatebayashi
 - 種類: とんかつ店
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
@@ -430,6 +466,7 @@
 
 ### 川越 菓子屋横丁 / Kashiya Yokochō (Candy Alley), Kawagoe / Kashiya Yokochō (callejón de los dulces), Kawagoe
 - 県: 埼玉
+- 区分: 飲食街
 - 場所: 川越市 / Kawagoe
 - 種類: 横丁・路地, 参道・買い食い
 - 規模: 20数軒 / A little over 20 shops / Algo más de 20 tiendas
@@ -443,6 +480,7 @@
 
 ### 上尾 キセキ食堂 上尾本店 / Kiseki Shokudō, Ageo Main Store / Kiseki Shokudō (local principal de Ageo)
 - 県: 埼玉
+- 区分: レストラン
 - 場所: 上尾市 / Ageo
 - 種類: とんかつ店
 - 選んだ理由: 「ねとらぼ」の埼玉県のとんかつ名店10選（2026年）に選ばれ、ドラマ「孤独のグルメ」にも登場した店。百名店2026には、埼玉県の店はありません / Picked among Netorabo's 10 tonkatsu shops in Saitama (2026) and featured in the TV drama "Kodoku no Gurume" (Solitary Gourmet). No Saitama shop is in the 2026 Hyakumeiten list / Elegido entre los 10 locales de tonkatsu de Saitama por Netorabo (2026) y visto en la serie "Kodoku no Gurume". Ningún local de Saitama figura en la lista Hyakumeiten 2026
@@ -454,6 +492,7 @@
 
 ### 成田山表参道（うなぎの町） / Naritasan Omotesandō, the Eel Street / Naritasan Omotesandō, la calle de la anguila
 - 県: 千葉
+- 区分: 飲食街
 - 場所: 成田市 / Narita
 - 種類: 参道・買い食い, ご当地グルメ
 - 規模: うなぎを出す店が約60軒 / About 60 places serving eel / Unos 60 locales con anguila
@@ -468,6 +507,7 @@
 
 ### 松戸 とんかつ とみた / Tonkatsu Tomita, Matsudo / Tonkatsu Tomita (Matsudo)
 - 県: 千葉
+- 区分: レストラン
 - 場所: 松戸市 / Matsudo
 - 種類: とんかつ店
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
@@ -480,6 +520,7 @@
 
 ### 千葉 とんかつ 大倉 / Tonkatsu Ōkura, Chiba / Tonkatsu Ōkura (Chiba)
 - 県: 千葉
+- 区分: レストラン
 - 場所: 千葉市 / Chiba
 - 種類: とんかつ店
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店。2022年・2024年にも選ばれています / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026". Also listed in 2022 and 2024 / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog. También en 2022 y 2024
@@ -493,6 +534,7 @@
 
 ### 新宿 思い出横丁 / Omoide Yokochō, Shinjuku / Omoide Yokochō, Shinjuku
 - 県: 東京
+- 区分: 飲食街
 - 場所: 新宿区 / Shinjuku
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 約80店（うち飲食店 約60店） / About 80 businesses, some 60 of them eateries / Unos 80 negocios, 60 de ellos de comida
@@ -507,6 +549,7 @@
 
 ### 新宿ゴールデン街 / Golden Gai, Shinjuku / Golden Gai, Shinjuku
 - 県: 東京
+- 区分: 飲食街
 - 場所: 新宿区 / Shinjuku
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 約280店 / About 280 bars / Unos 280 bares
@@ -522,6 +565,7 @@
 
 ### 新宿カブキhall 歌舞伎横丁 / Shinjuku Kabuki Hall / Shinjuku Kabuki Hall
 - 県: 東京
+- 区分: 飲食街
 - 場所: 新宿区 / Shinjuku
 - 種類: 横丁・路地, 夜・お酒中心, ご当地グルメ
 - 規模: 10店 / 10 places / 10 locales
@@ -536,6 +580,7 @@
 
 ### 新大久保 コリアンタウン / Shin-Ōkubo Korea Town / Barrio coreano de Shin-Ōkubo
 - 県: 東京
+- 区分: 飲食街
 - 場所: 新宿区 / Shinjuku
 - 種類: 中華街・各国料理, 参道・買い食い
 - 客層: 10代・20代, 海外からの旅行者
@@ -549,6 +594,7 @@
 
 ### 渋谷 のんべい横丁 / Nonbei Yokochō, Shibuya / Nonbei Yokochō, Shibuya
 - 県: 東京
+- 区分: 飲食街
 - 場所: 渋谷区 / Shibuya
 - 種類: 横丁・路地, 夜・お酒中心
 - アクセス: JR渋谷駅ハチ公口から歩いて約3分（目安） / About 3 min on foot from the Hachikō exit of JR Shibuya Station (approx.) / A unos 3 min a pie de la salida Hachikō de la estación JR Shibuya (aprox.)
@@ -559,6 +605,7 @@
 
 ### 渋谷横丁 / Shibuya Yokochō / Shibuya Yokochō
 - 県: 東京
+- 区分: 飲食街
 - 場所: 渋谷区 / Shibuya
 - 種類: 横丁・路地, 夜・お酒中心, ご当地グルメ
 - 規模: 19店 / 19 places / 19 locales
@@ -572,6 +619,7 @@
 
 ### 恵比寿横丁 / Ebisu Yokochō / Ebisu Yokochō
 - 県: 東京
+- 区分: 飲食街
 - 場所: 渋谷区 / Shibuya
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 約20店 / About 20 places / Unos 20 locales
@@ -583,6 +631,7 @@
 
 ### 虎ノ門横丁 / Toranomon Yokochō / Toranomon Yokochō
 - 県: 東京
+- 区分: 飲食街
 - 場所: 港区 / Minato
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 約27店 / About 27 places / Unos 27 locales
@@ -597,6 +646,7 @@
 
 ### 東京ラーメンストリート / Tokyo Ramen Street / Tokyo Ramen Street
 - 県: 東京
+- 区分: 飲食街
 - 場所: 千代田区 / Chiyoda
 - 種類: ご当地グルメ
 - 客層: 海外からの旅行者
@@ -611,6 +661,7 @@
 
 ### 築地場外市場 / Tsukiji Outer Market / Mercado exterior de Tsukiji
 - 県: 東京
+- 区分: 飲食街
 - 場所: 中央区 / Chūō
 - 種類: 市場・海鮮, 参道・買い食い
 - 客層: 海外からの旅行者, 子ども連れ
@@ -625,6 +676,7 @@
 
 ### 豊洲 千客万来 / Toyosu Senkyaku Banrai / Toyosu Senkyaku Banrai
 - 県: 東京
+- 区分: 飲食街
 - 場所: 江東区 / Kōtō
 - 種類: 市場・海鮮, 参道・買い食い
 - 客層: 子ども連れ, 海外からの旅行者
@@ -638,6 +690,7 @@
 
 ### 月島もんじゃストリート / Tsukishima Monja Street / Calle Monja de Tsukishima
 - 県: 東京
+- 区分: 飲食街
 - 場所: 中央区 / Chūō
 - 種類: ご当地グルメ
 - 規模: 80店以上 / Over 80 restaurants / Más de 80 restaurantes
@@ -651,6 +704,7 @@
 
 ### 浅草 ホッピー通り / Hoppy Street, Asakusa / Calle Hoppy, Asakusa
 - 県: 東京
+- 区分: 飲食街
 - 場所: 台東区 / Taitō
 - 種類: 横丁・路地, 夜・お酒中心
 - アクセス: 浅草寺の西側。つくばエクスプレス浅草駅から歩いて約3分、地下鉄浅草駅から約8分（目安） / West of Sensō-ji; about 3 min on foot from Asakusa Station (Tsukuba Express) or 8 min from the subway station (approx.) / Al oeste del templo Sensō-ji; a unos 3 min a pie de la estación Asakusa (Tsukuba Express) u 8 min del metro (aprox.)
@@ -661,6 +715,7 @@
 
 ### 赤羽 一番街 / Akabane Ichibangai / Akabane Ichibangai
 - 県: 東京
+- 区分: 飲食街
 - 場所: 北区 / Kita
 - 種類: 横丁・路地, 夜・お酒中心
 - アクセス: JR赤羽駅東口から歩いて約2分（目安） / About 2 min on foot from the east exit of JR Akabane Station (approx.) / A unos 2 min a pie de la salida este de la estación JR Akabane (aprox.)
@@ -671,6 +726,7 @@
 
 ### 吉祥寺 ハーモニカ横丁 / Harmonica Yokochō, Kichijōji / Harmonica Yokochō, Kichijōji
 - 県: 東京
+- 区分: 飲食街
 - 場所: 武蔵野市 / Musashino
 - 種類: 横丁・路地, 夜・お酒中心
 - 客層: 海外からの旅行者
@@ -684,6 +740,7 @@
 
 ### 東京の人気とんかつ店 / Popular Tonkatsu Shops in Tokyo / Locales populares de tonkatsu en Tokio
 - 県: 東京
+- 区分: レストラン
 - 場所: 千代田区・台東区・目黒区など / Chiyoda, Taitō, Meguro and other wards / Chiyoda, Taitō, Meguro y otros distritos
 - 種類: とんかつ店
 - 規模: 7店 / 7 shops / 7 locales
@@ -771,6 +828,7 @@
 
 ### 日本橋とんかつ 一 HAJIME 日本橋本店 / Nihonbashi Tonkatsu Hajime, Main Store / Nihonbashi Tonkatsu Hajime (local principal)
 - 県: 東京
+- 区分: レストラン
 - 場所: 中央区 / Chūō
 - 種類: とんかつ店
 - 規模: 10席（カウンターだけ） / 10 counter seats / 10 asientos en barra
@@ -786,18 +844,24 @@
 
 ### 蒲田 とんかつ 檍 蒲田本店 / Tonkatsu Aoki, Kamata Main Store / Tonkatsu Aoki (local principal de Kamata)
 - 県: 東京
+- 区分: レストラン
 - 場所: 大田区 / Ōta
 - 種類: とんかつ店
+- 規模: 東京・横浜・北海道に店舗あり（2026年12月） / Branches in Tokyo, Yokohama and Hokkaido (December 2026) / Locales en Tokio, Yokohama y Hokkaido (diciembre de 2026)
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
 - アクセス: JR・東急 蒲田駅から歩いて約4分 / About 4 min on foot from Kamata Station (JR, Tōkyū) / A unos 4 min a pie de la estación de Kamata (JR, Tōkyū)
 - 営業時間: 月〜土 11:00〜15:00、17:00〜21:00。日・祝 17:00〜20:00。休みは不定 / Mon–Sat 11:00–15:00, 17:00–21:00; Sun and holidays 17:00–20:00. Irregular closing days / Lun–sáb 11:00–15:00 y 17:00–21:00; dom y festivos 17:00–20:00. Cierres irregulares
-- 日本語: 「林SPF」の厚切りとんかつを、いろいろな塩で味わう店。横浜の馬車道などにも店があります。くわしくは「全国の食事」のページにもあります。
-- English: Thick cutlets of Hayashi SPF pork, eaten with a choice of salts. There are other branches, including Bashamichi in Yokohama. See also our Regional Dishes of Japan page.
-- Español: Chuletas gruesas de cerdo Hayashi SPF que se comen con distintas sales. Tiene más locales, como el de Bashamichi, en Yokohama. Vea también la página Platos regionales de Japón.
+- お知らせ: ほかの店舗の営業時間と休みは店ごとに違い、昼と夜の間に閉まる店が多いので、行く前に店舗一覧で確かめてください。ラード（豚の脂）で揚げる店もあり、豚肉を食べない人には向きません / Hours and closing days differ by branch, and many close between lunch and dinner, so check the branch list first. Not suitable if you avoid pork; some branches also fry in lard / El horario y los cierres varían según el local, y muchos cierran entre la comida y la cena; consulte antes la lista de locales. No es apto para quienes no comen cerdo; algunos locales también fríen en manteca
+- 日本語: 2010年に蒲田で開業した、とんかつの人気店。千葉県の銘柄豚「林SPF」を中温の油でじっくり揚げ、余熱で火を通して、肉の甘みとやわらかさを引き出します（豚肉は店によって違います）。まずはソースをつけず、卓上の塩で一切れ食べるのがおすすめです。ほかの店舗は、東京では京急蒲田、大門、銀座、日本橋、浅草橋、赤坂、羽田など、横浜では馬車道と日ノ出町、北海道では札幌、千歳、小樽などにあります。
+- English: A popular tonkatsu (breaded pork cutlet) restaurant that opened in Kamata in 2010. It fries Hayashi SPF pork, a brand from Chiba, slowly at medium heat and lets residual heat finish it, bringing out the meat's sweetness and tenderness (the pork varies by branch). Try the first slice with just the salt on the table, before using sauce. Other branches include Keikyū Kamata, Daimon, Ginza, Nihonbashi, Asakusabashi, Akasaka and Haneda in Tokyo; Bashamichi and Hinodechō in Yokohama; and Sapporo, Chitose and Otaru in Hokkaido.
+- Español: Popular restaurante de tonkatsu (chuleta de cerdo empanada) abierto en Kamata en 2010. Fríe despacio, a temperatura media, cerdo Hayashi SPF, una marca de Chiba, y deja que el calor residual termine la cocción para resaltar su dulzor y ternura (la carne varía según el local). Pruebe el primer trozo solo con la sal de la mesa, antes de usar la salsa. Otros locales: en Tokio, Keikyū Kamata, Daimon, Ginza, Nihonbashi, Asakusabashi, Akasaka y Haneda, entre otros; en Yokohama, Bashamichi e Hinodechō; y en Hokkaido, Sapporo, Chitose y Otaru, entre otros.
 - 公式サイト: https://tonkatsu-aoki.com/
+- 店舗一覧: https://tonkatsu-aoki.com/shop/
+- 旧URL: food/kanto/tonkatsu-aoki, food/national/tonkatsu-aoki
 
 ### 銀座 串の坊 東京銀座本店 / Kushinobō, Tokyo Ginza Main Store / Kushinobō (local principal de Ginza, Tokio)
 - 県: 東京
+- 区分: レストラン
 - 場所: 中央区 / Chūō
 - 種類: ご当地グルメ
 - 規模: 44席。関東・長野のほかの店舗は10店（2026年12月） / 44 seats; 10 other branches in Kantō and Nagano (December 2026) / 44 asientos; otros 10 locales en Kantō y Nagano (diciembre de 2026)
@@ -817,6 +881,7 @@
 
 ### 銀座 焼鳥 鳥よし 銀座店 / Yakitori Toriyoshi, Ginza / Yakitori Toriyoshi (Ginza)
 - 県: 東京
+- 区分: レストラン
 - 場所: 中央区 / Chūō
 - 種類: 夜・お酒中心
 - 規模: ほかの店舗は東京に5店（2026年12月） / Five other shops in Tokyo (December 2026) / Otros cinco locales en Tokio (diciembre de 2026)
@@ -836,6 +901,7 @@
 
 ### 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama
 - 県: 神奈川
+- 区分: 飲食街
 - 場所: 横浜市 / Yokohama
 - 種類: 中華街・各国料理, 参道・買い食い
 - アクセス: みなとみらい線 元町・中華街駅から歩いてすぐ、JR石川町駅から約5分（目安） / A short walk from Motomachi-Chūkagai Station (Minatomirai line), or about 5 min from JR Ishikawachō (approx.) / A pocos pasos de la estación Motomachi-Chūkagai (línea Minatomirai) o a unos 5 min de JR Ishikawachō (aprox.)
@@ -847,6 +913,7 @@
 
 ### 野毛 / Noge, Yokohama / Noge, Yokohama
 - 県: 神奈川
+- 区分: 飲食街
 - 場所: 横浜市 / Yokohama
 - 種類: 繁華街, 夜・お酒中心
 - 規模: 数百店といわれる / Said to have several hundred places / Se dice que hay varios cientos de locales
@@ -860,6 +927,7 @@
 
 ### 横浜みなとみらい / Minato Mirai, Yokohama / Minato Mirai, Yokohama
 - 県: 神奈川
+- 区分: 飲食街
 - 場所: 横浜市 / Yokohama
 - 種類: 繁華街
 - 客層: 子ども連れ
@@ -873,6 +941,7 @@
 
 ### 横浜駅西口（五番街・狸小路） / Yokohama Station West Side (Gobangai & Tanuki Kōji) / Lado oeste de la estación de Yokohama (Gobangai y Tanuki Kōji)
 - 県: 神奈川
+- 区分: 飲食街
 - 場所: 横浜市 / Yokohama
 - 種類: 繁華街, 横丁・路地, 夜・お酒中心
 - 規模: 狸小路は約25mの路地に約15軒 / Tanuki Kōji: about 15 bars along a 25 m lane / Tanuki Kōji: unos 15 bares en un callejón de 25 m
@@ -886,6 +955,7 @@
 
 ### 新横浜ラーメン博物館 / Shin-Yokohama Ramen Museum / Museo del Ramen de Shin-Yokohama
 - 県: 神奈川
+- 区分: 飲食街
 - 場所: 横浜市 / Yokohama
 - 種類: ご当地グルメ
 - 客層: 海外からの旅行者
@@ -899,6 +969,7 @@
 
 ### 川崎仲見世通り / Nakamise-dōri, Kawasaki / Nakamise-dōri, Kawasaki
 - 県: 神奈川
+- 区分: 飲食街
 - 場所: 川崎市 / Kawasaki
 - 種類: 繁華街, 夜・お酒中心
 - 規模: 約400mの通りに大小150店以上 / Over 150 places along about 400 m / Más de 150 locales en unos 400 m
@@ -912,6 +983,7 @@
 
 ### ラゾーナ川崎プラザ / Lazona Kawasaki Plaza / Lazona Kawasaki Plaza
 - 県: 神奈川
+- 区分: 飲食街
 - 場所: 川崎市 / Kawasaki
 - 種類: 繁華街
 - 客層: 子ども連れ, 海外からの旅行者
@@ -926,6 +998,7 @@
 
 ### 三崎港のまぐろ料理店街 / Misaki Port Tuna Restaurants / Restaurantes de atún del puerto de Misaki
 - 県: 神奈川
+- 区分: 飲食街
 - 場所: 三浦市 / Miura
 - 種類: 市場・海鮮, ご当地グルメ
 - アクセス: 京急 三崎口駅からバスで約15分「三崎港」下車（目安） / About 15 min by bus from Misakiguchi Station (Keikyū) to Misaki Port (approx.) / A unos 15 min en autobús de la estación Misakiguchi (Keikyū) hasta el puerto de Misaki (aprox.)
@@ -937,6 +1010,7 @@
 
 ### 横浜 上大岡 とんかつ 蒼樹 / Tonkatsu Sōju, Kamiōoka, Yokohama / Tonkatsu Sōju (Kamiōoka, Yokohama)
 - 県: 神奈川
+- 区分: レストラン
 - 場所: 横浜市 / Yokohama
 - 種類: とんかつ店
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
@@ -948,6 +1022,7 @@
 
 ### 横浜 馬車道 とんかつ 丸和 / Tonkatsu Maruwa, Bashamichi, Yokohama / Tonkatsu Maruwa (Bashamichi, Yokohama)
 - 県: 神奈川
+- 区分: レストラン
 - 場所: 横浜市 / Yokohama
 - 種類: とんかつ店
 - 選んだ理由: 食べログ「とんかつ百名店」に2017年から2022年までの間に5回選ばれた、馬車道の人気店 / A Bashamichi favorite, listed five times in Tabelog's Tonkatsu Hyakumeiten (100 Best) between 2017 and 2022 / Favorito de Bashamichi, incluido cinco veces en la lista Tonkatsu Hyakumeiten (100 mejores) de Tabelog entre 2017 y 2022
@@ -961,6 +1036,7 @@
 
 ### 横浜 日本大通り とんかつ 揚雫 / Tonkatsu Yōda, Nihon-ōdōri, Yokohama / Tonkatsu Yōda (Nihon-ōdōri, Yokohama)
 - 県: 神奈川
+- 区分: レストラン
 - 場所: 横浜市 / Yokohama
 - 種類: とんかつ店
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
@@ -975,6 +1051,7 @@
 
 ### 横浜 泉区 とんかつ 桐の家 / Tonkatsu Kirinoya, Izumi Ward, Yokohama / Tonkatsu Kirinoya (distrito de Izumi, Yokohama)
 - 県: 神奈川
+- 区分: レストラン
 - 場所: 横浜市 / Yokohama
 - 種類: とんかつ店
 - 規模: 40席（6人用の個室あり） / 40 seats, including a private room for 6 / 40 asientos, con una sala privada para 6
@@ -991,6 +1068,7 @@
 
 ### 甲州夢小路 / Kōshū Yume Kōji / Kōshū Yume Kōji
 - 県: 山梨
+- 区分: 飲食街
 - 場所: 甲府市 / Kōfu
 - 種類: 参道・買い食い, ご当地グルメ
 - アクセス: JR甲府駅北口から歩いて約3分 / About 3 min on foot from the north exit of JR Kōfu Station / A unos 3 min a pie de la salida norte de la estación JR Kōfu
@@ -1002,6 +1080,7 @@
 
 ### 松本 縄手通り / Nawate-dōri, Matsumoto / Nawate-dōri, Matsumoto
 - 県: 長野
+- 区分: 飲食街
 - 場所: 松本市 / Matsumoto
 - 種類: 参道・買い食い
 - アクセス: JR松本駅から歩いて約10分、松本城から約5分 / About 10 min on foot from JR Matsumoto Station, 5 min from the castle / A unos 10 min a pie de la estación JR Matsumoto y 5 min del castillo
@@ -1013,6 +1092,7 @@
 
 ### 長野 権堂 / Gondō, Nagano / Gondō, Nagano
 - 県: 長野
+- 区分: 飲食街
 - 場所: 長野市 / Nagano
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: 長野電鉄 権堂駅からすぐ。JR長野駅からは歩いて約10〜15分 / Right by Gondō Station (Nagano Dentetsu), or about 10–15 min on foot from JR Nagano Station / Junto a la estación Gondō (Nagano Dentetsu) o a unos 10–15 min a pie de JR Nagano
@@ -1023,6 +1103,7 @@
 
 ### 新潟 ピアBandai / Pier Bandai, Niigata / Pier Bandai, Niigata
 - 県: 新潟
+- 区分: 飲食街
 - 場所: 新潟市 / Niigata
 - 種類: 市場・海鮮
 - 規模: 17店 / 17 shops / 17 locales
@@ -1036,6 +1117,7 @@
 
 ### 新潟 古町 / Furumachi, Niigata / Furumachi, Niigata
 - 県: 新潟
+- 区分: 飲食街
 - 場所: 新潟市 / Niigata
 - 種類: 繁華街, 横丁・路地, 夜・お酒中心
 - 客層: 海外からの旅行者
@@ -1049,6 +1131,7 @@
 
 ### 氷見 ひみ番屋街 / Himi Banya-gai / Himi Banya-gai
 - 県: 富山
+- 区分: 飲食街
 - 場所: 氷見市 / Himi
 - 種類: 市場・海鮮
 - アクセス: JR氷見駅から市街地周遊バスなど。駐車場あり / By city loop bus from JR Himi Station; parking available / En autobús circular desde la estación JR Himi; hay aparcamiento
@@ -1061,6 +1144,7 @@
 
 ### 富山 桜木町・総曲輪 / Sakuragichō and Sōgawa, Toyama / Sakuragichō y Sōgawa, Toyama
 - 県: 富山
+- 区分: 飲食街
 - 場所: 富山市 / Toyama
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: JR富山駅から歩いて約15分 / About 15 min on foot from JR Toyama Station / A unos 15 min a pie de la estación JR Toyama
@@ -1070,6 +1154,7 @@
 
 ### 金沢 近江町市場 / Ōmichō Market, Kanazawa / Mercado Ōmichō de Kanazawa
 - 県: 石川
+- 区分: 飲食街
 - 場所: 金沢市 / Kanazawa
 - 種類: 市場・海鮮
 - 規模: 約170店 / About 170 shops / Unas 170 tiendas
@@ -1084,6 +1169,7 @@
 
 ### 金沢 片町・木倉町 / Katamachi and Kiguramachi, Kanazawa / Katamachi y Kiguramachi, Kanazawa
 - 県: 石川
+- 区分: 飲食街
 - 場所: 金沢市 / Kanazawa
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: JR金沢駅からバスまたは車で約10分「片町」下車 / About 10 min by bus or car from JR Kanazawa Station to Katamachi / A unos 10 min en autobús o coche de la estación JR Kanazawa hasta Katamachi
@@ -1094,6 +1180,7 @@
 
 ### ふくい屋台村 / Fukui Yatai Village / Fukui Yatai Village
 - 県: 福井
+- 区分: 飲食街
 - 場所: 福井市 / Fukui
 - 種類: 屋台・屋台村, 夜・お酒中心
 - 規模: 10店 / 10 stalls / 10 puestos
@@ -1106,6 +1193,7 @@
 
 ### 岐阜 玉宮（タマミヤ） / Tamamiya, Gifu / Tamamiya, Gifu
 - 県: 岐阜
+- 区分: 飲食街
 - 場所: 岐阜市 / Gifu
 - 種類: 繁華街, 夜・お酒中心
 - 規模: 居酒屋など400店以上 / Over 400 izakaya and other places / Más de 400 izakaya y otros locales
@@ -1118,6 +1206,7 @@
 
 ### 飛騨高山 でこなる横丁 / Dekonaru Yokochō, Takayama / Dekonaru Yokochō, Takayama
 - 県: 岐阜
+- 区分: 飲食街
 - 場所: 高山市 / Takayama
 - 種類: 屋台・屋台村, 夜・お酒中心
 - 規模: 約20店 / About 20 stalls / Unos 20 puestos
@@ -1132,6 +1221,7 @@
 
 ### 静岡 青葉おでん街・青葉横丁 / Aoba Oden-gai and Aoba Yokochō, Shizuoka / Aoba Oden-gai y Aoba Yokochō, Shizuoka
 - 県: 静岡
+- 区分: 飲食街
 - 場所: 静岡市 / Shizuoka
 - 種類: 横丁・路地, 夜・お酒中心, ご当地グルメ
 - アクセス: JR静岡駅から歩いて約15分（目安） / About 15 min on foot from JR Shizuoka Station (approx.) / A unos 15 min a pie de la estación JR Shizuoka (aprox.)
@@ -1142,6 +1232,7 @@
 
 ### 清水魚市場 河岸の市 / Shimizu Fish Market Kashi no Ichi / Mercado de pescado de Shimizu Kashi no Ichi
 - 県: 静岡
+- 区分: 飲食街
 - 場所: 静岡市 / Shizuoka
 - 種類: 市場・海鮮, ご当地グルメ
 - 規模: 2つの館に30店以上 / Over 30 shops and restaurants in two buildings / Más de 30 tiendas y restaurantes en dos edificios
@@ -1155,6 +1246,7 @@
 
 ### 沼津港 飲食店街 / Numazu Port Restaurants / Restaurantes del puerto de Numazu
 - 県: 静岡
+- 区分: 飲食街
 - 場所: 沼津市 / Numazu
 - 種類: 市場・海鮮, 参道・買い食い
 - 規模: 約70店 / About 70 restaurants and shops / Unos 70 restaurantes y tiendas
@@ -1168,6 +1260,7 @@
 
 ### 富士宮 お宮横丁 / Omiya Yokochō, Fujinomiya / Omiya Yokochō, Fujinomiya
 - 県: 静岡
+- 区分: 飲食街
 - 場所: 富士宮市 / Fujinomiya
 - 種類: 参道・買い食い, ご当地グルメ
 - アクセス: 富士山本宮浅間大社の前。JR富士宮駅から歩いて約10分（目安） / In front of Fujisan Hongū Sengen Taisha; about 10 min on foot from JR Fujinomiya Station (approx.) / Frente al santuario Fujisan Hongū Sengen Taisha; a unos 10 min a pie de la estación JR Fujinomiya (aprox.)
@@ -1178,6 +1271,7 @@
 
 ### 名古屋 ほぼ栄駅一番出口のれん街 / Hobo Sakae Noren-gai, Nagoya / Hobo Sakae Noren-gai, Nagoya
 - 県: 愛知
+- 区分: 飲食街
 - 場所: 名古屋市 / Nagoya
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 8店 / 8 places / 8 locales
@@ -1190,6 +1284,7 @@
 
 ### 名古屋 大須商店街 / Ōsu Shopping District, Nagoya / Barrio comercial de Ōsu, Nagoya
 - 県: 愛知
+- 区分: 飲食街
 - 場所: 名古屋市 / Nagoya
 - 種類: 参道・買い食い, ご当地グルメ, 中華街・各国料理
 - 規模: 約1,200の店・施設（飲食以外も含む） / About 1,200 shops and facilities, not only food / Unos 1.200 comercios, no solo de comida
@@ -1204,6 +1299,7 @@
 
 ### 伊勢 おかげ横丁・おはらい町 / Okage Yokochō and Oharai-machi, Ise / Okage Yokochō y Oharai-machi, Ise
 - 県: 三重
+- 区分: 飲食街
 - 場所: 伊勢市 / Ise
 - 種類: 参道・買い食い, ご当地グルメ
 - 客層: 海外からの旅行者
@@ -1218,6 +1314,7 @@
 
 ### 四日市 一番街・諏訪栄町 / Ichibangai and Suwa-Sakaemachi, Yokkaichi / Ichibangai y Suwa-Sakaemachi, Yokkaichi
 - 県: 三重
+- 区分: 飲食街
 - 場所: 四日市市 / Yokkaichi
 - 種類: 繁華街, ご当地グルメ
 - アクセス: 近鉄四日市駅の東側からすぐ / Just east of Kintetsu Yokkaichi Station / Justo al este de la estación Kintetsu Yokkaichi
@@ -1228,6 +1325,7 @@
 
 ### 彦根 夢京橋キャッスルロード / Yume-Kyōbashi Castle Road, Hikone / Yume-Kyōbashi Castle Road, Hikone
 - 県: 滋賀
+- 区分: 飲食街
 - 場所: 彦根市 / Hikone
 - 種類: 参道・買い食い
 - アクセス: JR彦根駅から歩いて約15〜20分 / About 15–20 min on foot from JR Hikone Station / A unos 15–20 min a pie de la estación JR Hikone
@@ -1238,6 +1336,7 @@
 
 ### 京都 先斗町・木屋町 / Pontochō and Kiyamachi, Kyoto / Pontochō y Kiyamachi, Kioto
 - 県: 京都
+- 区分: 飲食街
 - 場所: 京都市 / Kyoto / Kioto
 - 種類: 横丁・路地, 夜・お酒中心, 繁華街
 - アクセス: 阪急 京都河原町駅から歩いて約1〜3分、京阪 祇園四条駅から約5分（目安） / About 1–3 min on foot from Kyoto-Kawaramachi Station (Hankyū) or 5 min from Gion-Shijō (Keihan) (approx.) / A unos 1–3 min a pie de la estación Kyoto-Kawaramachi (Hankyū) o 5 min de Gion-Shijō (Keihan) (aprox.)
@@ -1250,6 +1349,7 @@
 
 ### 京都 錦市場 / Nishiki Market, Kyoto / Mercado Nishiki de Kioto
 - 県: 京都
+- 区分: 飲食街
 - 場所: 京都市 / Kyoto / Kioto
 - 種類: 市場・海鮮
 - 客層: 海外からの旅行者
@@ -1263,6 +1363,7 @@
 
 ### 京都拉麺小路 / Kyoto Ramen Kōji / Kyoto Ramen Kōji
 - 県: 京都
+- 区分: 飲食街
 - 場所: 京都市 / Kyoto / Kioto
 - 種類: ご当地グルメ
 - 規模: 10店 / 10 shops / 10 locales
@@ -1277,6 +1378,7 @@
 
 ### 伏見酒蔵小路 / Fushimi Sakagura Kōji / Fushimi Sakagura Kōji
 - 県: 京都
+- 区分: 飲食街
 - 場所: 京都市 / Kyoto / Kioto
 - 種類: 横丁・路地, 夜・お酒中心, ご当地グルメ
 - 規模: 9店 / 9 places / 9 locales
@@ -1289,6 +1391,7 @@
 
 ### 大阪 道頓堀・法善寺横丁 / Dōtonbori and Hōzenji Yokochō, Osaka / Dōtonbori y Hōzenji Yokochō, Osaka
 - 県: 大阪
+- 区分: 飲食街
 - 場所: 大阪市 / Osaka
 - 種類: 繁華街, ご当地グルメ, 横丁・路地
 - アクセス: 地下鉄・近鉄・南海 なんば駅からすぐ（法善寺横丁は歩いて約5分） / Right by Namba Station (subway, Kintetsu, Nankai); Hōzenji Yokochō is about 5 min on foot / Junto a la estación Namba (metro, Kintetsu, Nankai); Hōzenji Yokochō está a unos 5 min a pie
@@ -1300,6 +1403,7 @@
 
 ### 大阪 裏なんば / Ura-Namba, Osaka / Ura-Namba, Osaka
 - 県: 大阪
+- 区分: 飲食街
 - 場所: 大阪市 / Osaka
 - 種類: 横丁・路地, 夜・お酒中心
 - アクセス: 南海・地下鉄 なんば駅から歩いて約5分（目安） / About 5 min on foot from Namba Station (approx.) / A unos 5 min a pie de la estación Namba (aprox.)
@@ -1310,6 +1414,7 @@
 
 ### 大阪 黒門市場 / Kuromon Market, Osaka / Mercado Kuromon de Osaka
 - 県: 大阪
+- 区分: 飲食街
 - 場所: 大阪市 / Osaka
 - 種類: 市場・海鮮, 参道・買い食い
 - 規模: 約150店 / About 150 shops / Unos 150 puestos
@@ -1324,6 +1429,7 @@
 
 ### 大阪 新世界・ジャンジャン横丁 / Shinsekai and Janjan Yokochō, Osaka / Shinsekai y Janjan Yokochō, Osaka
 - 県: 大阪
+- 区分: 飲食街
 - 場所: 大阪市 / Osaka
 - 種類: 横丁・路地, ご当地グルメ
 - アクセス: 地下鉄 動物園前駅、JR新今宮駅から歩いて約3分（目安） / About 3 min on foot from Dōbutsuen-mae (subway) or JR Shin-Imamiya stations (approx.) / A unos 3 min a pie de las estaciones Dōbutsuen-mae (metro) o JR Shin-Imamiya (aprox.)
@@ -1335,6 +1441,7 @@
 
 ### 大阪 天満（裏天満） / Tenma, Osaka / Tenma, Osaka
 - 県: 大阪
+- 区分: 飲食街
 - 場所: 大阪市 / Osaka
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: JR環状線 天満駅から歩いてすぐ / A short walk from Temma Station (JR Osaka Loop line) / A pocos pasos de la estación Temma (línea circular JR)
@@ -1345,6 +1452,7 @@
 
 ### 大阪 新梅田食道街 / Shin-Umeda Shokudōgai, Osaka / Shin-Umeda Shokudōgai, Osaka
 - 県: 大阪
+- 区分: 飲食街
 - 場所: 大阪市 / Osaka
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 約100店 / About 100 places / Unos 100 locales
@@ -1358,6 +1466,7 @@
 
 ### 大阪 お初天神通り / Ohatsu Tenjin-dōri, Osaka / Ohatsu Tenjin-dōri, Osaka
 - 県: 大阪
+- 区分: 飲食街
 - 場所: 大阪市 / Osaka
 - 種類: 繁華街, 夜・お酒中心
 - 規模: 約100店 / About 100 shops / Unos 100 locales
@@ -1371,6 +1480,7 @@
 
 ### 大阪 鶴橋・大阪コリアタウン / Tsuruhashi and Osaka Korea Town / Tsuruhashi y el barrio coreano de Osaka
 - 県: 大阪
+- 区分: 飲食街
 - 場所: 大阪市 / Osaka
 - 種類: 中華街・各国料理, ご当地グルメ, 参道・買い食い
 - アクセス: 焼肉の街はJR・近鉄・地下鉄 鶴橋駅からすぐ。コリアタウンは駅から歩いて約15分（目安） / The yakiniku streets are right by Tsuruhashi Station (JR, Kintetsu, subway); Korea Town is about 15 min on foot (approx.) / Las calles de yakiniku están junto a la estación Tsuruhashi (JR, Kintetsu, metro); el barrio coreano, a unos 15 min a pie (aprox.)
@@ -1381,6 +1491,7 @@
 
 ### 大阪 串の坊 大阪法善寺本店 / Kushinobō, Osaka Hōzenji Main Store / Kushinobō (local principal de Hōzenji, Osaka)
 - 県: 大阪
+- 区分: レストラン
 - 場所: 大阪市 / Osaka
 - 種類: ご当地グルメ
 - 規模: 60席。関西・広島のほかの店舗は12店（2026年12月） / 60 seats; 12 other branches in Kansai and Hiroshima (December 2026) / 60 asientos; otros 12 locales en Kansai e Hiroshima (diciembre de 2026)
@@ -1400,6 +1511,7 @@
 
 ### 神戸 南京町 / Nankinmachi (Kobe Chinatown) / Nankinmachi (barrio chino de Kobe)
 - 県: 兵庫
+- 区分: 飲食街
 - 場所: 神戸市 / Kobe
 - 種類: 中華街・各国料理, 参道・買い食い
 - アクセス: JR・阪神 元町駅から歩いて約5分、地下鉄 旧居留地・大丸前駅から約2分 / About 5 min on foot from Motomachi Station (JR, Hanshin) or 2 min from Kyūkyoryūchi-Daimaru-mae subway station / A unos 5 min a pie de la estación Motomachi (JR, Hanshin) o 2 min de la estación de metro Kyūkyoryūchi-Daimaru-mae
@@ -1411,6 +1523,7 @@
 
 ### 神戸三宮 東門街 / Higashimon-gai, Sannomiya, Kobe / Higashimon-gai, Sannomiya, Kobe
 - 県: 兵庫
+- 区分: 飲食街
 - 場所: 神戸市 / Kobe
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: 各線 三宮駅の北側、生田神社の東側。歩いて約5分（目安） / North of Sannomiya Station and east of Ikuta Shrine; about 5 min on foot (approx.) / Al norte de la estación Sannomiya y al este del santuario Ikuta; a unos 5 min a pie (aprox.)
@@ -1421,6 +1534,7 @@
 
 ### 明石 魚の棚商店街 / Uonotana, Akashi / Uonotana, Akashi
 - 県: 兵庫
+- 区分: 飲食街
 - 場所: 明石市 / Akashi
 - 種類: 市場・海鮮, ご当地グルメ
 - 規模: 100店以上 / Over 100 shops / Más de 100 tiendas
@@ -1433,6 +1547,7 @@
 
 ### 和歌山 黒潮市場 / Kuroshio Market, Wakayama / Mercado Kuroshio de Wakayama
 - 県: 和歌山
+- 区分: 飲食街
 - 場所: 和歌山市 / Wakayama
 - 種類: 市場・海鮮
 - 客層: 海外からの旅行者
@@ -1447,6 +1562,7 @@
 
 ### 境港さかなセンター / Sakaiminato Fish Center / Sakaiminato Fish Center
 - 県: 鳥取
+- 区分: 飲食街
 - 場所: 境港市 / Sakaiminato
 - 種類: 市場・海鮮
 - 規模: 直売店6社 / 6 fishmongers / 6 pescaderías
@@ -1458,6 +1574,7 @@
 
 ### 米子 朝日町 / Asahimachi, Yonago / Asahimachi, Yonago
 - 県: 鳥取
+- 区分: 飲食街
 - 場所: 米子市 / Yonago
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: JR米子駅から車かバスで約5分 / About 5 min by car or bus from JR Yonago Station / A unos 5 min en coche o autobús de la estación JR Yonago
@@ -1468,6 +1585,7 @@
 
 ### 出雲大社 神門通り / Shinmon-dōri, Izumo Taisha / Shinmon-dōri, Izumo Taisha
 - 県: 島根
+- 区分: 飲食街
 - 場所: 出雲市 / Izumo
 - 種類: 参道・買い食い, ご当地グルメ
 - アクセス: 一畑電車 出雲大社前駅からすぐ。JR出雲市駅からはバスも便利 / Right by Izumo Taisha-mae Station (Ichibata Railway); buses also run from JR Izumoshi Station / Junto a la estación Izumo Taisha-mae (ferrocarril Ichibata); también hay autobuses desde la estación JR Izumoshi
@@ -1478,6 +1596,7 @@
 
 ### 松江 伊勢宮 / Isemiya, Matsue / Isemiya, Matsue
 - 県: 島根
+- 区分: 飲食街
 - 場所: 松江市 / Matsue
 - 種類: 繁華街, 夜・お酒中心
 - 客層: 海外からの旅行者
@@ -1491,6 +1610,7 @@
 
 ### 日生 五味の市（カキの町） / Gomi no Ichi, Hinase / Gomi no Ichi, Hinase
 - 県: 岡山
+- 区分: 飲食街
 - 場所: 備前市 / Bizen
 - 種類: 市場・海鮮, ご当地グルメ
 - アクセス: JR日生駅から歩いて約15分 / About 15 min on foot from JR Hinase Station / A unos 15 min a pie de la estación JR Hinase
@@ -1503,6 +1623,7 @@
 
 ### 岡山 奉還町商店街 / Hōkanchō Shopping Street, Okayama / Calle comercial Hōkanchō, Okayama
 - 県: 岡山
+- 区分: 飲食街
 - 場所: 岡山市 / Okayama
 - 種類: ご当地グルメ, 参道・買い食い
 - アクセス: JR岡山駅の西口から歩いて約5分 / About 5 min on foot from the west exit of JR Okayama Station / A unos 5 min a pie de la salida oeste de la estación JR Okayama
@@ -1513,6 +1634,7 @@
 
 ### 広島 お好み村 / Okonomimura, Hiroshima / Okonomimura, Hiroshima
 - 県: 広島
+- 区分: 飲食街
 - 場所: 広島市 / Hiroshima
 - 種類: ご当地グルメ
 - 客層: 子ども連れ
@@ -1525,6 +1647,7 @@
 
 ### ひろしまお好み物語 駅前ひろば / Hiroshima Okonomi Monogatari Ekimae Hiroba / Hiroshima Okonomi Monogatari Ekimae Hiroba
 - 県: 広島
+- 区分: 飲食街
 - 場所: 広島市 / Hiroshima
 - 種類: ご当地グルメ
 - 規模: 14店 / 14 shops / 14 locales
@@ -1539,6 +1662,7 @@
 
 ### 広島 流川・薬研堀 / Nagarekawa and Yagenbori, Hiroshima / Nagarekawa y Yagenbori, Hiroshima
 - 県: 広島
+- 区分: 飲食街
 - 場所: 広島市 / Hiroshima
 - 種類: 繁華街, 夜・お酒中心
 - 規模: 約3,000店といわれる / Said to have about 3,000 businesses / Se dice que hay unos 3.000 locales
@@ -1549,6 +1673,7 @@
 
 ### 呉 蔵本通りの屋台 / Kuramoto-dōri Food Stalls, Kure / Puestos de Kuramoto-dōri, Kure
 - 県: 広島
+- 区分: 飲食街
 - 場所: 呉市 / Kure
 - 種類: 屋台・屋台村, 夜・お酒中心
 - アクセス: JR呉駅から歩いて約13分 / About 13 min on foot from JR Kure Station / A unos 13 min a pie de la estación JR Kure
@@ -1560,6 +1685,7 @@
 
 ### 下関 唐戸市場 / Karato Market, Shimonoseki / Mercado Karato de Shimonoseki
 - 県: 山口
+- 区分: 飲食街
 - 場所: 下関市 / Shimonoseki
 - 種類: 市場・海鮮, 参道・買い食い
 - アクセス: JR下関駅からバスで約10分「唐戸」下車、歩いて約6分 / About 10 min by bus from JR Shimonoseki Station to Karato, then 6 min on foot / A unos 10 min en autobús de la estación JR Shimonoseki hasta Karato y 6 min a pie
@@ -1572,6 +1698,7 @@
 
 ### 山口 湯田温泉の飲食店街 / Yuda Onsen Dining Area, Yamaguchi / Zona de restaurantes de Yuda Onsen, Yamaguchi
 - 県: 山口
+- 区分: 飲食街
 - 場所: 山口市 / Yamaguchi
 - 種類: 繁華街, 夜・お酒中心, ご当地グルメ
 - 客層: 海外からの旅行者
@@ -1585,6 +1712,7 @@
 
 ### 徳島 秋田町 / Akitamachi, Tokushima / Akitamachi, Tokushima
 - 県: 徳島
+- 区分: 飲食街
 - 場所: 徳島市 / Tokushima
 - 種類: 繁華街, 夜・お酒中心
 - アクセス: JR徳島駅から歩いて約15分、阿波富田駅から約10分 / About 15 min on foot from JR Tokushima Station or 10 min from Awa-Tomida Station / A unos 15 min a pie de la estación JR Tokushima o 10 min de Awa-Tomida
@@ -1595,6 +1723,7 @@
 
 ### 高松 北浜alley / Kitahama Alley, Takamatsu / Kitahama Alley, Takamatsu
 - 県: 香川
+- 区分: 飲食街
 - 場所: 高松市 / Takamatsu
 - 種類: 参道・買い食い
 - アクセス: JR高松駅から歩いて約15分 / About 15 min on foot from JR Takamatsu Station / A unos 15 min a pie de la estación JR Takamatsu
@@ -1607,6 +1736,7 @@
 
 ### 高松 ライオン通商店街 / Lion-dōri Shopping Street, Takamatsu / Calle comercial Lion-dōri, Takamatsu
 - 県: 香川
+- 区分: 飲食街
 - 場所: 高松市 / Takamatsu
 - 種類: 横丁・路地, 夜・お酒中心, ご当地グルメ
 - アクセス: ことでん瓦町駅から歩いて約10分、JR高松駅から約15分 / About 10 min on foot from Kawaramachi Station (Kotoden) or 15 min from JR Takamatsu Station / A unos 10 min a pie de la estación Kawaramachi (Kotoden) o 15 min de JR Takamatsu
@@ -1619,6 +1749,7 @@
 
 ### 松山 道後ハイカラ通り / Dōgo Haikara-dōri, Matsuyama / Dōgo Haikara-dōri, Matsuyama
 - 県: 愛媛
+- 区分: 飲食街
 - 場所: 松山市 / Matsuyama
 - 種類: 参道・買い食い
 - アクセス: JR松山駅から路面電車で約25分「道後温泉」下車すぐ / About 25 min by tram from JR Matsuyama Station to Dōgo Onsen, then right there / A unos 25 min en tranvía de la estación JR Matsuyama hasta Dōgo Onsen
@@ -1630,6 +1761,7 @@
 
 ### 松山 大街道・二番町 / Ōkaidō and Nibanchō, Matsuyama / Ōkaidō y Nibanchō, Matsuyama
 - 県: 愛媛
+- 区分: 飲食街
 - 場所: 松山市 / Matsuyama
 - 種類: 繁華街, 夜・お酒中心, ご当地グルメ
 - アクセス: 市内電車（伊予鉄道）の大街道電停から歩いて約3〜7分 / About 3–7 min on foot from Ōkaidō tram stop (Iyotetsu) / A unos 3–7 min a pie de la parada de tranvía Ōkaidō (Iyotetsu)
@@ -1640,6 +1772,7 @@
 
 ### 高知 ひろめ市場 / Hirome Market, Kōchi / Mercado Hirome de Kōchi
 - 県: 高知
+- 区分: 飲食街
 - 場所: 高知市 / Kōchi
 - 種類: 屋台・屋台村, 市場・海鮮, ご当地グルメ
 - 規模: 約60店 / About 60 stalls / Unos 60 puestos
@@ -1653,6 +1786,7 @@
 
 ### 久礼大正町市場 / Kure Taishōmachi Market / Mercado Kure Taishōmachi
 - 県: 高知
+- 区分: 飲食街
 - 場所: 中土佐町 / Nakatosa
 - 種類: 市場・海鮮, ご当地グルメ
 - 規模: 約20店 / About 20 shops / Unos 20 puestos
@@ -1664,20 +1798,24 @@
 
 ### 福岡 博多の屋台（中洲・天神・長浜） / Fukuoka's Yatai Stalls (Nakasu, Tenjin, Nagahama) / Puestos yatai de Fukuoka (Nakasu, Tenjin, Nagahama)
 - 県: 福岡
+- 区分: 飲食街
 - 場所: 福岡市 / Fukuoka
 - 種類: 屋台・屋台村, 夜・お酒中心
+- 規模: 市内に約100軒（日本で最も多い） / About 100 stalls in the city, the most in Japan / Unos 100 puestos en la ciudad, la mayor cantidad de Japón
 - 客層: 海外からの旅行者
 - 客層の手がかり: 中洲の屋台は観光客が多く、県の公式観光サイトに英語などのページがあります / The Nakasu stalls draw many tourists, and the prefecture's tourism site has English and other pages / Los puestos de Nakasu atraen a muchos turistas y la web de turismo de la prefectura tiene páginas en inglés y otros idiomas
 - アクセス: 中洲は地下鉄 中洲川端駅から歩いて約5〜8分、天神は地下鉄 天神駅から歩いてすぐ（目安） / Nakasu: about 5–8 min on foot from Nakasu-Kawabata subway station; Tenjin: a short walk from Tenjin Station (approx.) / Nakasu: a unos 5–8 min a pie de la estación de metro Nakasu-Kawabata; Tenjin: a pocos pasos de la estación Tenjin (aprox.)
-- お知らせ: 多くは18:30〜19:00ごろから。天気が悪い日は休み / Most open around 18:30–19:00; closed in bad weather / La mayoría abre hacia las 18:30–19:00; cierran si hace mal tiempo
-- 日本語: 日が暮れると歩道に並ぶ、福岡名物の屋台。中洲は川沿いで観光客が多く、天神は地元の人が多めです。ラーメン、おでん、焼き鳥などを約10席で楽しみます。トイレは先にすませ、値段を確かめてから座り、長居はしないのがマナーです。
-- English: Fukuoka's famous stalls appear on the pavements at dusk. Riverside Nakasu is touristy, Tenjin more local. Ramen, oden and yakitori are served at about 10 seats. Use a toilet first, check prices before sitting, and don't stay too long.
-- Español: Los famosos puestos de Fukuoka aparecen en las aceras al anochecer. Nakasu, junto al río, es más turístico; Tenjin, más local. Ramen, oden y yakitori en unos 10 asientos. Vaya antes al baño, mire los precios y no se quede demasiado.
+- お知らせ: 多くは18:30〜19:00ごろから。雨や強風の日は休むことがあります。現金のみの店も、英語メニューのある店もあります / Most open around 18:30–19:00 and may close in rain or strong wind. Some are cash only; some have English menus / La mayoría abre hacia las 18:30–19:00 y puede cerrar con lluvia o viento fuerte. Algunos solo aceptan efectivo y otros tienen menú en inglés
+- 日本語: 日が暮れると歩道に並ぶ、福岡名物の屋台。中洲は川沿いで観光客が多く、天神は地元の人が多めで、長浜にも並びます。ラーメン、おでん、焼き鳥、餃子のほか、フレンチやバーの屋台まであり、市が条例でルールを定めて観光の名物として守っています。席は約10席と少なく、隣の客や店主との会話も楽しみのひとつ。トイレは近くの公衆トイレなどで先にすませ、値段を確かめてから座り、混んでいたら早めに席をゆずるのがマナーです。
+- English: Fukuoka's famous stalls appear on the pavements at dusk. Riverside Nakasu is touristy, Tenjin more local, and there are stalls in Nagahama too. Besides ramen, oden, yakitori and gyōza, some serve French food or cocktails, and a city bylaw sets rules for the stalls and protects them as an attraction. With only about 10 seats, chatting with neighbors and the owner is part of the fun. Use a public toilet first, check prices before sitting, and give up your seat promptly when it is busy.
+- Español: Los famosos puestos de Fukuoka aparecen en las aceras al anochecer. Nakasu, junto al río, es más turístico; Tenjin, más local; y también los hay en Nagahama. Además de ramen, oden, yakitori y gyōza, algunos sirven cocina francesa o cócteles. Una ordenanza municipal fija las normas y los protege como atractivo turístico. Hay solo unos 10 asientos, y charlar con los vecinos y el dueño forma parte de la gracia. Vaya antes a un aseo público, mire los precios y ceda el sitio pronto si hay gente esperando.
 - 公式サイト: https://www.crossroadfukuoka.jp/feature/yatai
 - リンク: fukuoka/hakata-yatai-and-kushida-shrine, fukuoka/tenjin
+- 旧URL: food/kyushu/fukuoka-yatai
 
 ### 小倉 旦過市場 / Tanga Market, Kokura / Mercado Tanga de Kokura
 - 県: 福岡
+- 区分: 飲食街
 - 場所: 北九州市 / Kitakyūshū
 - 種類: 市場・海鮮
 - アクセス: モノレール 旦過駅からすぐ、JR小倉駅から歩いて約10分（目安） / Right by Tanga monorail station, about 10 min on foot from JR Kokura Station (approx.) / Junto a la estación de monorraíl Tanga, a unos 10 min a pie de la estación JR Kokura (aprox.)
@@ -1690,6 +1828,7 @@
 
 ### 呼子の朝市 / Yobuko Morning Market / Mercado matutino de Yobuko
 - 県: 佐賀
+- 区分: 飲食街
 - 場所: 唐津市 / Karatsu
 - 種類: 市場・海鮮, 参道・買い食い
 - 客層: 海外からの旅行者
@@ -1704,6 +1843,7 @@
 
 ### 佐賀 愛敬町・唐人町 / Aikeimachi and Tōjinmachi, Saga / Aikeimachi y Tōjinmachi, Saga
 - 県: 佐賀
+- 区分: 飲食街
 - 場所: 佐賀市 / Saga
 - 種類: 繁華街, 夜・お酒中心, ご当地グルメ
 - アクセス: JR佐賀駅から歩いて約10分（目安） / About 10 min on foot from JR Saga Station (approx.) / A unos 10 min a pie de la estación JR Saga (aprox.)
@@ -1713,6 +1853,7 @@
 
 ### 長崎新地中華街 / Nagasaki Shinchi Chinatown / Barrio chino Shinchi de Nagasaki
 - 県: 長崎
+- 区分: 飲食街
 - 場所: 長崎市 / Nagasaki
 - 種類: 中華街・各国料理, 参道・買い食い
 - 規模: 約40店 / About 40 shops / Unos 40 locales
@@ -1725,6 +1866,7 @@
 
 ### 長崎 思案橋横丁 / Shianbashi Yokochō, Nagasaki / Shianbashi Yokochō, Nagasaki
 - 県: 長崎
+- 区分: 飲食街
 - 場所: 長崎市 / Nagasaki
 - 種類: 横丁・路地, 夜・お酒中心
 - 規模: 60店以上 / Over 60 places / Más de 60 locales
@@ -1739,6 +1881,7 @@
 
 ### つきまち長崎横丁 / Tsukimachi Nagasaki Yokochō / Tsukimachi Nagasaki Yokochō
 - 県: 長崎
+- 区分: 飲食街
 - 場所: 長崎市 / Nagasaki
 - 種類: 横丁・路地, ご当地グルメ
 - 規模: 10店 / 10 places / 10 locales
@@ -1754,6 +1897,7 @@
 
 ### 熊本 桜の馬場 城彩苑「桜の小路」 / Sakura no Kōji, Josaien, Kumamoto / Sakura no Kōji, Josaien, Kumamoto
 - 県: 熊本
+- 区分: 飲食街
 - 場所: 熊本市 / Kumamoto
 - 種類: 参道・買い食い, ご当地グルメ
 - 客層: 海外からの旅行者
@@ -1767,6 +1911,7 @@
 
 ### 熊本 上乃裏通り / Kaminoura-dōri, Kumamoto / Kaminoura-dōri, Kumamoto
 - 県: 熊本
+- 区分: 飲食街
 - 場所: 熊本市 / Kumamoto
 - 種類: 横丁・路地, 夜・お酒中心
 - 客層: 10代・20代
@@ -1779,6 +1924,7 @@
 
 ### 府内五番街商店街 / Funai Gobangai Shopping Street, Ōita / Calle comercial Funai Gobangai, Ōita
 - 県: 大分
+- 区分: 飲食街
 - 場所: 大分市 / Ōita
 - 種類: 繁華街
 - 規模: 約110店のうち飲食店が約40店（2018年の資料） / About 40 of some 110 businesses serve food and drink (2018 report) / Unos 40 de los 110 negocios son de comida y bebida (informe de 2018)
@@ -1793,6 +1939,7 @@
 
 ### 由布院 湯の坪街道 / Yunotsubo Kaidō, Yufuin / Yunotsubo Kaidō, Yufuin
 - 県: 大分
+- 区分: 飲食街
 - 場所: 由布市 / Yufu
 - 種類: 参道・買い食い
 - アクセス: JR由布院駅から歩いて約5分 / About 5 min on foot from JR Yufuin Station / A unos 5 min a pie de la estación JR Yufuin
@@ -1803,6 +1950,7 @@
 
 ### 西橘通り（ニシタチ） / Nishi-Tachibana Street (Nishitachi), Miyazaki / Calle Nishi-Tachibana (Nishitachi), Miyazaki
 - 県: 宮崎
+- 区分: 飲食街
 - 場所: 宮崎市 / Miyazaki
 - 種類: 繁華街, 夜・お酒中心
 - 規模: 1,500店以上 / Over 1,500 places / Más de 1.500 locales
@@ -1816,6 +1964,7 @@
 
 ### 天文館エリア / Tenmonkan Area, Kagoshima / Zona de Tenmonkan, Kagoshima
 - 県: 鹿児島
+- 区分: 飲食街
 - 場所: 鹿児島市 / Kagoshima
 - 種類: 繁華街, 夜・お酒中心, ご当地グルメ
 - 客層: 海外からの旅行者
@@ -1829,6 +1978,7 @@
 
 ### かごっまふるさと屋台村 / Kagomma Furusato Yatai Village / Kagomma Furusato Yatai Village
 - 県: 鹿児島
+- 区分: 飲食街
 - 場所: 鹿児島市 / Kagoshima
 - 種類: 屋台・屋台村, 夜・お酒中心, ご当地グルメ
 - 規模: 25店（2か所の合計） / 25 stalls at two sites / 25 puestos en dos sedes
@@ -1842,6 +1992,7 @@
 
 ### 那覇 第一牧志公設市場 / Makishi Public Market, Naha / Mercado público Makishi de Naha
 - 県: 沖縄
+- 区分: 飲食街
 - 場所: 那覇市 / Naha
 - 種類: 市場・海鮮, ご当地グルメ
 - 規模: 1階75店・2階の飲食店12店 / 75 shops on 1F and 12 eateries on 2F / 75 puestos en la planta baja y 12 restaurantes en la primera
@@ -1855,6 +2006,7 @@
 
 ### 那覇 国際通り屋台村 / Kokusai-dōri Yatai Village, Naha / Kokusai-dōri Yatai Village, Naha
 - 県: 沖縄
+- 区分: 飲食街
 - 場所: 那覇市 / Naha
 - 種類: 屋台・屋台村, 夜・お酒中心
 - 規模: 約20店 / About 20 stalls / Unos 20 puestos
@@ -1866,6 +2018,7 @@
 
 ### 那覇 栄町市場 / Sakaemachi Market, Naha / Mercado Sakaemachi de Naha
 - 県: 沖縄
+- 区分: 飲食街
 - 場所: 那覇市 / Naha
 - 種類: 横丁・路地, 夜・お酒中心, 市場・海鮮
 - 規模: 約150店 / About 150 shops / Unos 150 locales
