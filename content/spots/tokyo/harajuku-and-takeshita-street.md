@@ -7,6 +7,7 @@ region: tokyo
 order: 29
 公式サイト: https://www.takeshita-street.com/
 kids: 若者
+関連: tokyo/omotesando-hills
 ---
 
 ## 主な見どころ

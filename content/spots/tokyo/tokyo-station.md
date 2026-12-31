@@ -7,6 +7,7 @@ region: tokyo
 order: 50
 公式サイト: https://www.tokyostationcity.com/
 kids: 家族
+関連: tokyo/tokyo-midtown-yaesu, tokyo/coredo-muromachi
 ---
 
 ## 主な見どころ
