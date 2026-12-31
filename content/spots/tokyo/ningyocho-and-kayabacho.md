@@ -7,7 +7,7 @@ region: tokyo
 order: 42
 kids: 家族
 公式サイト: https://ningyocho.or.jp/contents/charm/index.html, https://www.chuo-kanko.or.jp/pages/other_details/115636
-関連: tokyo/coredo-muromachi, tokyo/tokyo-midtown-nihonbashi
+関連: tokyo/coredo-muromachi
 ---
 
 ## 主な見どころ

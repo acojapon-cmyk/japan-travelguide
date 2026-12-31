@@ -7,7 +7,7 @@ region: tokyo
 order: 57
 公式サイト: https://www.tokyo-midtown.com/jp/
 kids: 
-関連: tokyo/roppongi, tokyo/roppongi-hills, tokyo/tokyo-midtown-hibiya, tokyo/tokyo-midtown-yaesu, tokyo/tokyo-midtown-nihonbashi
+関連: tokyo/roppongi, tokyo/roppongi-hills, tokyo/tokyo-midtown-hibiya, tokyo/tokyo-midtown-yaesu
 ---
 
 ## 主な見どころ

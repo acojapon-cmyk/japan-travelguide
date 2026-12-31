@@ -7,7 +7,7 @@ region: tokyo
 order: 61
 公式サイト: https://mitsui-shopping-park.com/urban/muromachi/index.html
 kids: 
-関連: tokyo/tokyo-midtown-nihonbashi, tokyo/tokyo-midtown-yaesu, tokyo/ningyocho-and-kayabacho, tokyo/tokyo-station, tokyo/kanda-myojin
+関連: tokyo/tokyo-midtown-yaesu, tokyo/ningyocho-and-kayabacho, tokyo/tokyo-station, tokyo/kanda-myojin
 ---
 
 ## 主な見どころ
