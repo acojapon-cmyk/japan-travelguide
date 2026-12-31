@@ -2,6 +2,7 @@
 書き方:
 ・「### 名前 / 英語 / スペイン語」で1か所。その下に:
   - 県: 東京 （都道府県名。「県」は付けない）→ 地域と県の見出しは自動で決まります
+  - よみ: 名前の読みをひらがなで （東京は必ず書く。東京だけは、この五十音順に自動で並びます。ほかの県では省略可）
   - 区分: 飲食街 または レストラン （必ず書く。飲食街＝通り・横丁・市場・屋台村・中華街など、歩いて店を選べる場所。レストラン＝個別の店。県の中で「グルメ通り・飲食街」と「レストラン」に分かれて並びます）
   - 場所: 新宿区 / Shinjuku （市区町村名。スペイン語が英語と同じなら省略可）
   - 種類: 横丁・路地, 屋台・屋台村, 繁華街, 市場・海鮮, 中華街・各国料理, ご当地グルメ, 参道・買い食い, 夜・お酒中心, とんかつ店 （カンマ区切り）
@@ -19,9 +20,9 @@
   - 店舗一覧: URL（支店の多い店。省略可）
   - 旧URL: 前にあったページの住所（例 food/kanto/xxx。古いリンクからこの項目へ移動します。省略可）
 ・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・区分・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
-・同じ県の中は、書いた順に並びます。閉まったら、その「###」から次の「###」の前までを消してください。
+・同じ県の中は、書いた順に並びます（東京だけは「- よみ:」の五十音順なので、どこに書いてもかまいません）。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・店が集まる街・通り・市場（区分: 飲食街）と、個別の店（区分: レストラン）の両方をのせるページです。名物料理そのものの説明は「全国の郷土料理」（content/food/）へ、ラーメン店は content/ramen/ へ、買い物が中心の商店街は content/shopping/ へ。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中は区の順（千代田・中央・港…）です。
+・店が集まる街・通り・市場（区分: 飲食街）と、個別の店（区分: レストラン）の両方をのせるページです。名物料理そのものの説明は「全国の郷土料理」（content/food/）へ、ラーメン店は content/ramen/ へ、買い物が中心の商店街は content/shopping/ へ。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中も「- よみ:」の五十音順に並びます。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
@@ -533,6 +534,7 @@
 - Español: Local especializado en una zona residencial cercana al puerto de Chiba, habitual en las listas Hyakumeiten.
 
 ### 新宿 思い出横丁 / Omoide Yokochō, Shinjuku / Omoide Yokochō, Shinjuku
+- よみ: しんじゅくおもいでよこちょう
 - 県: 東京
 - 区分: 飲食街
 - 場所: 新宿区 / Shinjuku
@@ -548,6 +550,7 @@
 - リンク: tokyo/shinjuku
 
 ### 新宿ゴールデン街 / Golden Gai, Shinjuku / Golden Gai, Shinjuku
+- よみ: しんじゅくごーるでんがい
 - 県: 東京
 - 区分: 飲食街
 - 場所: 新宿区 / Shinjuku
@@ -564,6 +567,7 @@
 - リンク: tokyo/kabukicho
 
 ### 新宿カブキhall 歌舞伎横丁 / Shinjuku Kabuki Hall / Shinjuku Kabuki Hall
+- よみ: しんじゅくかぶきほーるかぶきよこちょう
 - 県: 東京
 - 区分: 飲食街
 - 場所: 新宿区 / Shinjuku
@@ -579,6 +583,7 @@
 - リンク: tokyo/kabukicho
 
 ### 新大久保 コリアンタウン / Shin-Ōkubo Korea Town / Barrio coreano de Shin-Ōkubo
+- よみ: しんおおくぼこりあんたうん
 - 県: 東京
 - 区分: 飲食街
 - 場所: 新宿区 / Shinjuku
@@ -593,6 +598,7 @@
 - リンク: tokyo/shinjuku
 
 ### 渋谷 のんべい横丁 / Nonbei Yokochō, Shibuya / Nonbei Yokochō, Shibuya
+- よみ: しぶやのんべいよこちょう
 - 県: 東京
 - 区分: 飲食街
 - 場所: 渋谷区 / Shibuya
@@ -604,6 +610,7 @@
 - リンク: tokyo/shibuya
 
 ### 渋谷横丁 / Shibuya Yokochō / Shibuya Yokochō
+- よみ: しぶやよこちょう
 - 県: 東京
 - 区分: 飲食街
 - 場所: 渋谷区 / Shibuya
@@ -618,6 +625,7 @@
 - リンク: tokyo/shibuya
 
 ### 恵比寿横丁 / Ebisu Yokochō / Ebisu Yokochō
+- よみ: えびすよこちょう
 - 県: 東京
 - 区分: 飲食街
 - 場所: 渋谷区 / Shibuya
@@ -630,6 +638,7 @@
 - 公式サイト: https://www.ebisu-yokocho.com/
 
 ### 虎ノ門横丁 / Toranomon Yokochō / Toranomon Yokochō
+- よみ: とらのもんよこちょう
 - 県: 東京
 - 区分: 飲食街
 - 場所: 港区 / Minato
@@ -645,6 +654,7 @@
 - 公式サイト: https://www.toranomonhills.com/toranomonyokocho/
 
 ### 東京ラーメンストリート / Tokyo Ramen Street / Tokyo Ramen Street
+- よみ: とうきょうらーめんすとりーと
 - 県: 東京
 - 区分: 飲食街
 - 場所: 千代田区 / Chiyoda
@@ -660,6 +670,7 @@
 - リンク: tokyo/tokyo-station
 
 ### 築地場外市場 / Tsukiji Outer Market / Mercado exterior de Tsukiji
+- よみ: つきじじょうがいしじょう
 - 県: 東京
 - 区分: 飲食街
 - 場所: 中央区 / Chūō
@@ -675,6 +686,7 @@
 - リンク: tokyo/tsukiji-outer-market
 
 ### 豊洲 千客万来 / Toyosu Senkyaku Banrai / Toyosu Senkyaku Banrai
+- よみ: とよすせんきゃくばんらい
 - 県: 東京
 - 区分: 飲食街
 - 場所: 江東区 / Kōtō
@@ -689,6 +701,7 @@
 - リンク: tokyo/odaiba-and-toyosu
 
 ### 月島もんじゃストリート / Tsukishima Monja Street / Calle Monja de Tsukishima
+- よみ: つきしまもんじゃすとりーと
 - 県: 東京
 - 区分: 飲食街
 - 場所: 中央区 / Chūō
@@ -703,6 +716,7 @@
 - 公式サイト: https://www.monja.gr.jp/
 
 ### 浅草 ホッピー通り / Hoppy Street, Asakusa / Calle Hoppy, Asakusa
+- よみ: あさくさほっぴーどおり
 - 県: 東京
 - 区分: 飲食街
 - 場所: 台東区 / Taitō
@@ -714,6 +728,7 @@
 - リンク: tokyo/asakusa-and-senso-ji
 
 ### 赤羽 一番街 / Akabane Ichibangai / Akabane Ichibangai
+- よみ: あかばねいちばんがい
 - 県: 東京
 - 区分: 飲食街
 - 場所: 北区 / Kita
@@ -725,6 +740,7 @@
 - Español: Famoso por sus izakaya baratas y sencillas donde se bebe desde el día: oden de pie, anguila, yakitori y más.
 
 ### 吉祥寺 ハーモニカ横丁 / Harmonica Yokochō, Kichijōji / Harmonica Yokochō, Kichijōji
+- よみ: きちじょうじはーもにかよこちょう
 - 県: 東京
 - 区分: 飲食街
 - 場所: 武蔵野市 / Musashino
@@ -739,6 +755,7 @@
 - リンク: tokyo/kichijoji
 
 ### 東京の人気とんかつ店 / Popular Tonkatsu Shops in Tokyo / Locales populares de tonkatsu en Tokio
+- よみ: とうきょうのにんきとんかつてん
 - 県: 東京
 - 区分: レストラン
 - 場所: 千代田区・台東区・目黒区など / Chiyoda, Taitō, Meguro and other wards / Chiyoda, Taitō, Meguro y otros distritos
@@ -749,6 +766,7 @@
 - Español: Siete reputados locales de Tokio especializados en tonkatsu (chuleta de cerdo empanada). Pulse un nombre para ver cómo llegar, el horario, el pago y más. Hajime, en Nihonbashi, y Tonkatsu Aoki, en Kamata, tienen su propia ficha.
 
 #### 秋葉原 とんかつ 丸五 / Tonkatsu Marugo, Akihabara / Tonkatsu Marugo (Akihabara)
+- よみ: あきはばらとんかつまるご
 - 場所: 千代田区 / Chiyoda
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
 - アクセス: JR秋葉原駅の電気街口から歩いて約4分 / About 4 min on foot from the Electric Town exit of JR Akihabara Station / A unos 4 min a pie de la salida Electric Town de la estación JR Akihabara
@@ -761,6 +779,7 @@
 - リンク: tokyo/akihabara
 
 #### 上野 とん八亭 / Tonpachitei, Ueno / Tonpachitei (Ueno)
+- よみ: うえのとんぱちてい
 - 場所: 台東区 / Taitō
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店。ミシュランガイド東京のビブグルマンにも、2016年から2022年まで続けて選ばれました / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026". Also a Bib Gourmand in the Michelin Guide Tokyo every year from 2016 to 2022 / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog. También Bib Gourmand en la Guía Michelin de Tokio de 2016 a 2022
 - アクセス: JR御徒町駅、地下鉄 上野広小路駅・上野御徒町駅から、それぞれ歩いて約2分 / About 2 min on foot from JR Okachimachi, Ueno-hirokōji or Ueno-okachimachi stations / A unos 2 min a pie de las estaciones JR Okachimachi, Ueno-hirokōji y Ueno-okachimachi
@@ -771,6 +790,7 @@
 - リンク: tokyo/ueno-and-ameyoko
 
 #### 蔵前 とんかつ すぎ田 / Tonkatsu Sugita, Kuramae / Tonkatsu Sugita (Kuramae)
+- よみ: くらまえとんかつすぎた
 - 場所: 台東区 / Taitō
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
 - アクセス: 都営大江戸線 蔵前駅（A5出口）から歩いて約3分、銀座線 田原町駅から約4分 / About 3 min on foot from Kuramae Station (Ōedo Line, exit A5) or 4 min from Tawaramachi Station (Ginza Line) / A unos 3 min a pie de la estación Kuramae (línea Ōedo, salida A5) o 4 min de Tawaramachi (línea Ginza)
@@ -783,6 +803,7 @@
 - リンク: tokyo/kuramae-and-kappabashi
 
 #### 目黒 とんかつ とんき 目黒本店 / Tonki, Meguro Main Store / Tonki (local principal de Meguro)
+- よみ: めぐろとんかつとんきめぐろほんてん
 - 場所: 目黒区 / Meguro
 - 選んだ理由: 1939年創業の、東京を代表する老舗。百名店2026の一覧には入っていません / One of Tokyo's classic tonkatsu houses, founded in 1939. Not in the 2026 Hyakumeiten list / Uno de los clásicos de Tokio, fundado en 1939. No figura en la lista Hyakumeiten 2026
 - アクセス: 目黒駅の西口から歩いて約2分 / About 2 min on foot from the west exit of Meguro Station / A unos 2 min a pie de la salida oeste de la estación de Meguro
@@ -793,6 +814,7 @@
 - Español: Una larga barra de madera clara rodea la cocina abierta, y se ve a los cocineros freír y cortar cada chuleta. Solo abre desde la tarde.
 
 #### 池上 とんかつ 燕楽 / Tonkatsu Enraku, Ikegami / Tonkatsu Enraku (Ikegami)
+- よみ: いけがみとんかつえんらく
 - 場所: 大田区 / Ōta
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
 - アクセス: 東急 池上駅から歩いて約2分 / About 2 min on foot from Ikegami Station (Tōkyū) / A unos 2 min a pie de la estación de Ikegami (Tōkyū)
@@ -804,6 +826,7 @@
 - Español: Local popular en el barrio del templo Ikegami Honmonji, fácil de combinar con la visita.
 
 #### 南阿佐ケ谷 とんかつ 成蔵 / Tonkatsu Narikura, Minami-Asagaya / Tonkatsu Narikura (Minami-Asagaya)
+- よみ: みなみあさがやとんかつなりくら
 - 場所: 杉並区 / Suginami
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
 - アクセス: 地下鉄 南阿佐ケ谷駅から歩いて約6分 / About 6 min on foot from Minami-Asagaya subway station / A unos 6 min a pie de la estación de metro Minami-Asagaya
@@ -816,6 +839,7 @@
 - 公式サイト: https://tonkatsu-narikura.com/
 
 #### 高田馬場 とんかつ とん太 / Tonkatsu Tonta, Takadanobaba / Tonkatsu Tonta (Takadanobaba)
+- よみ: たかだのばばとんかつとんた
 - 場所: 豊島区 / Toshima
 - 選んだ理由: 食べログ「とんかつ百名店 2026」に選ばれた店 / Listed in Tabelog's "Tonkatsu Hyakumeiten (100 Best) 2026" / Incluido en la lista "Tonkatsu Hyakumeiten (100 mejores) 2026" de Tabelog
 - アクセス: 高田馬場駅から歩いて約6分 / About 6 min on foot from Takadanobaba Station / A unos 6 min a pie de la estación de Takadanobaba
@@ -827,6 +851,7 @@
 - Español: Local popular de Takadanobaba, cerca del barrio universitario. Solo abre tres noches por semana; compruebe el día antes de ir.
 
 ### 日本橋とんかつ 一 HAJIME 日本橋本店 / Nihonbashi Tonkatsu Hajime, Main Store / Nihonbashi Tonkatsu Hajime (local principal)
+- よみ: にほんばしとんかつはじめにほんばしほんてん
 - 県: 東京
 - 区分: レストラン
 - 場所: 中央区 / Chūō
@@ -843,6 +868,7 @@
 - 公式サイト: https://tonkatsu-hajime.com/
 
 ### 蒲田 とんかつ 檍 蒲田本店 / Tonkatsu Aoki, Kamata Main Store / Tonkatsu Aoki (local principal de Kamata)
+- よみ: かまたとんかつあおきかまたほんてん
 - 県: 東京
 - 区分: レストラン
 - 場所: 大田区 / Ōta
@@ -860,6 +886,7 @@
 - 旧URL: food/kanto/tonkatsu-aoki, food/national/tonkatsu-aoki
 
 ### 銀座 串の坊 東京銀座本店 / Kushinobō, Tokyo Ginza Main Store / Kushinobō (local principal de Ginza, Tokio)
+- よみ: ぎんざくしのぼうとうきょうぎんざほんてん
 - 県: 東京
 - 区分: レストラン
 - 場所: 中央区 / Chūō
@@ -880,6 +907,7 @@
 - リンク: tokyo/ginza
 
 ### 銀座 焼鳥 鳥よし 銀座店 / Yakitori Toriyoshi, Ginza / Yakitori Toriyoshi (Ginza)
+- よみ: ぎんざやきとりとりよしぎんざてん
 - 県: 東京
 - 区分: レストラン
 - 場所: 中央区 / Chūō
@@ -900,6 +928,7 @@
 - リンク: tokyo/ginza
 
 ### 銀座 四川名菜 川府（センフ） / Shisen Meisai Senfu, Ginza / Shisen Meisai Senfu (Ginza)
+- よみ: ぎんざしせんめいさいせんふ
 - 県: 東京
 - 区分: レストラン
 - 場所: 中央区 / Chūō
@@ -918,6 +947,7 @@
 - リンク: tokyo/ginza
 
 ### 銀座 韓国料理 釜めし大統領 / Kamameshi Daitōryō (Korean), Ginza / Kamameshi Daitōryō (cocina coreana, Ginza)
+- よみ: ぎんざかんこくりょうりかまめしだいとうりょう
 - 県: 東京
 - 区分: レストラン
 - 場所: 中央区 / Chūō
