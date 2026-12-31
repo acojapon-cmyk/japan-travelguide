@@ -1,5 +1,5 @@
 ---
-title_ja: 全国の食事
+title_ja: 全国の郷土料理
 title_en: Regional Dishes of Japan
 title_es: Platos regionales de Japón
 ---
