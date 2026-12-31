@@ -330,6 +330,11 @@ table.trtl th.y .wa{white-space:normal}
 .prefnav a small { color: #666; font-size: .72rem; }
 #calprefs[hidden], .calprefs[hidden] { display: none; }
 .prefg[data-p] + .prefg { margin-top: .5em; }
+.kindg + .kindg { margin-top: 1em; }
+.kindh { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .5em; margin: .6em 0 .3em; padding: .3em 44px .3em 0; border-bottom: 3px solid var(--c); color: var(--c); font-size: .98rem; }
+.kindh .l-en, .kindh .l-es { font-size: .74rem; font-weight: 400; color: #555; }
+.kindh .prefn { position: absolute; right: 4px; top: .35em; padding: 1px 8px; border-radius: 999px; background: var(--c); color: #fff; font-size: .74rem; font-style: normal; }
+.ev .tag.kind { background: #fff; color: var(--c); box-shadow: inset 0 0 0 1.5px var(--c); }
 .calprefs button { padding: 5px 10px; border: 1.5px solid var(--c); border-radius: 999px; background: #fff; color: #222; font: inherit; font-size: .84rem; cursor: pointer; }
 .calprefs button small { color: #666; font-size: .72rem; }
 .calprefs button i { font-style: normal; font-size: .72rem; font-weight: 700; color: var(--c); }
