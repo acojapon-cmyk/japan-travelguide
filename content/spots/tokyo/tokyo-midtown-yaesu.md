@@ -7,7 +7,7 @@ region: tokyo
 order: 59
 公式サイト: https://www.yaesu.tokyo-midtown.com/
 kids: 
-関連: tokyo/tokyo-station, tokyo/tokyo-midtown-nihonbashi, tokyo/coredo-muromachi, tokyo/tokyo-midtown, tokyo/tokyo-midtown-hibiya
+関連: tokyo/tokyo-station, tokyo/coredo-muromachi, tokyo/tokyo-midtown, tokyo/tokyo-midtown-hibiya
 ---
 
 ## 主な見どころ

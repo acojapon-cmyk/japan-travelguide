@@ -7,7 +7,7 @@ region: tokyo
 order: 58
 公式サイト: https://www.hibiya.tokyo-midtown.com/jp/
 kids: 
-関連: tokyo/ginza, tokyo/imperial-palace-edo-castle-site, tokyo/tokyo-midtown, tokyo/tokyo-midtown-yaesu, tokyo/tokyo-midtown-nihonbashi
+関連: tokyo/ginza, tokyo/imperial-palace-edo-castle-site, tokyo/tokyo-midtown, tokyo/tokyo-midtown-yaesu
 ---
 
 ## 主な見どころ
