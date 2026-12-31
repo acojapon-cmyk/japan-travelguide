@@ -1469,8 +1469,9 @@ ${film ? `<li><a href="${up}film/"><img src="${up}assets/maps/film.svg" alt="" w
         return `<li><a href="regions/${r.key}/"><img src="assets/maps/${r.key}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(r.name)}</span><span class="cnt">${n}</span></a></li>`;
       }).join('') + '</ul></section>' };
   }).filter(Boolean);
-  const areaHtml = areaSecs.map((s, i) => !s.solo ? s.html
-    : (areaSecs[i - 1]?.solo ? '' : '<div class="solos">') + s.html + (areaSecs[i + 1]?.solo ? '' : '</div>')).join('');
+  const solo = i => !!areaSecs[i]?.solo;
+  const areaHtml = areaSecs.map((s, i) => !solo(i) || (!solo(i - 1) && !solo(i + 1)) ? s.html
+    : (solo(i - 1) ? '' : '<div class="solos">') + s.html + (solo(i + 1) ? '' : '</div>')).join('');
   // 都道府県プルダウン（地図でタップしにくい県用）
   const ROMA = 'Hokkaido,Aomori,Iwate,Miyagi,Akita,Yamagata,Fukushima,Ibaraki,Tochigi,Gunma,Saitama,Chiba,Tokyo,Kanagawa,Niigata,Toyama,Ishikawa,Fukui,Yamanashi,Nagano,Gifu,Shizuoka,Aichi,Mie,Shiga,Kyoto,Osaka,Hyogo,Nara,Wakayama,Tottori,Shimane,Okayama,Hiroshima,Yamaguchi,Tokushima,Kagawa,Ehime,Kochi,Fukuoka,Saga,Nagasaki,Kumamoto,Oita,Miyazaki,Kagoshima,Okinawa'.split(',');
   const ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
