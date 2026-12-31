@@ -899,6 +899,42 @@
 - 店舗一覧: https://yakitori-toriyoshi.com/store/
 - リンク: tokyo/ginza
 
+### 銀座 四川名菜 川府（センフ） / Shisen Meisai Senfu, Ginza / Shisen Meisai Senfu (Ginza)
+- 県: 東京
+- 区分: レストラン
+- 場所: 中央区 / Chūō
+- 種類: 中華街・各国料理
+- 規模: 110席、個室あり / 110 seats, with private rooms / 110 asientos, con salas privadas
+- 客層: 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 店の案内に、英語と中国語のメニュー、子ども用のいすがあるとあります / The restaurant's listing mentions English and Chinese menus and children's chairs / La ficha del restaurante menciona menús en inglés y chino y sillas para niños
+- アクセス: 地下鉄 銀座一丁目駅（8番出口）から歩いて約2分、銀座駅（A13出口）から約3分。Ginza269ビルの7階（銀座2-6-9） / About 2 min on foot from Ginza-itchōme subway station (exit 8) or 3 min from Ginza Station (exit A13). 7th floor of the Ginza269 Building (2-6-9 Ginza) / A unos 2 min a pie de la estación de metro Ginza-itchōme (salida 8) o 3 min de Ginza (salida A13). Piso 7 (numeración japonesa) del edificio Ginza269 (2-6-9 Ginza)
+- 営業時間: 平日 11:00〜15:00（注文は14:30まで）、17:00〜23:00（同22:30ごろまで） / Weekdays 11:00–15:00 (last order 14:30), 17:00–23:00 (last order about 22:30) / Laborables 11:00–15:00 (último pedido 14:30) y 17:00–23:00 (hacia las 22:30)
+- 支払い: カード可 / Cards accepted / Acepta tarjeta
+- お知らせ: 土日祝の営業は案内によって違うので、行く前に店へ確かめてください。夜は10%のサービス料がかかります / Sources disagree on weekend and holiday opening, so check with the restaurant first. A 10% service charge applies at dinner / Las fuentes no coinciden sobre fines de semana y festivos; confirme antes con el restaurante. En la cena se cobra un 10% de servicio
+- 日本語: 銀座のビルの7階にある四川料理の店。店名は「センフ」と読みます。石鍋で熱々のまま出る麻婆豆腐や、フカヒレ料理、黒酢の酢豚などがあり、中国・広州から取り寄せた内装も特徴です。四川料理は唐辛子と花椒（しびれる香りの山椒）がきいているので、辛いものが苦手な人は注文のときに伝えましょう。同じ系列に、有楽町駅に近い「麻辣川府 銀座インズ店」（銀座インズ2の2階）と、刀削麺の「川府 神保町店」があります。
+- English: A Sichuan restaurant on the 7th floor of a Ginza building. The name is read "Senfu." Dishes include mapo tofu served sizzling in a stone pot, shark fin, and sweet-and-sour pork in black vinegar, and the interior was brought from Guangzhou, China. Sichuan food uses plenty of chili and numbing Sichuan pepper, so tell the staff if you prefer it mild. Sister restaurants include Mārā Senfu Ginza Inz, near Yūrakuchō Station (2nd floor of Ginza Inz 2), and Senfu Jimbōchō, which serves knife-cut noodles.
+- Español: Restaurante de cocina de Sichuan en el piso 7 de un edificio de Ginza. El nombre se lee "Senfu". Sirve mapo tofu muy caliente en olla de piedra, aleta de tiburón y cerdo agridulce con vinagre negro, entre otros platos, y su decoración se trajo de Cantón (China). La cocina de Sichuan lleva mucho chile y pimienta de Sichuan, que adormece la lengua; avise al pedir si prefiere poco picante. Del mismo grupo son Mārā Senfu Ginza Inz, cerca de la estación de Yūrakuchō (2.º piso de Ginza Inz 2), y Senfu Jimbōchō, con fideos cortados a cuchillo.
+- 公式サイト: https://tonkou-ginza.gorp.jp/
+- リンク: tokyo/ginza
+
+### 銀座 韓国料理 釜めし大統領 / Kamameshi Daitōryō (Korean), Ginza / Kamameshi Daitōryō (cocina coreana, Ginza)
+- 県: 東京
+- 区分: レストラン
+- 場所: 中央区 / Chūō
+- 種類: 中華街・各国料理
+- 規模: 48席 / 48 seats / 48 asientos
+- 客層: 子ども連れ, 海外からの旅行者
+- 客層の手がかり: 店の公式ページに子ども連れ歓迎とあり、英語のメニューもあります / The restaurant's official page welcomes families with children, and there is an English menu / La página oficial del restaurante da la bienvenida a familias con niños y hay menú en inglés
+- アクセス: 都営浅草線 東銀座駅（A8出口）、東京メトロ 銀座駅（A12出口）から、それぞれ歩いて約3分。松屋銀座の東館の裏、銀座三丁目ビルディングの1階（銀座3-8-13） / About 3 min on foot from Higashi-Ginza Station (Toei Asakusa Line, exit A8) or Ginza subway station (exit A12). Behind the Matsuya Ginza east annex, on the 1st floor of the Ginza Sanchōme Building (3-8-13 Ginza) / A unos 3 min a pie de la estación Higashi-Ginza (línea Toei Asakusa, salida A8) o de la estación de metro Ginza (salida A12). Detrás del anexo este de Matsuya Ginza, en la planta baja del edificio Ginza Sanchōme (3-8-13 Ginza)
+- 営業時間: 月〜土 11:00〜15:00（料理の注文は14:30まで）、17:00〜24:00（同23:30まで）。日曜休み / Mon–Sat 11:00–15:00 (last food order 14:30), 17:00–24:00 (last food order 23:30). Closed Sun / Lun–sáb 11:00–15:00 (último pedido de comida 14:30) y 17:00–24:00 (23:30). Cierra los domingos
+- 支払い: カード・電子マネー・QR決済可 / Cards, e-money and QR payments accepted / Acepta tarjeta, dinero electrónico y pago por QR
+- お知らせ: 2026〜27年の年末年始は、12月31日〜1月3日が休みの予定です / Scheduled to close December 31, 2026 – January 3, 2027 / Cierre previsto del 31 de diciembre de 2026 al 3 de enero de 2027
+- 日本語: 釜で炊いたごはんが自慢の韓国料理店。2022年に開業しました。店名に「釜めし」とありますが、具を炊き込む日本の釜めしの店ではなく、釜炊きの白米や雑穀米を、スンドゥブ（豆腐の辛い鍋）などの韓国料理と味わいます。昼は釜めし付きのセット、夜はサムギョプサル（豚バラの焼肉）や参鶏湯（サムゲタン）もあります。
+- English: A Korean restaurant, opened in 2022, that prides itself on pot-cooked rice. Despite the name, it does not serve Japanese kamameshi, where toppings are cooked in with the rice: here plain or multigrain pot rice goes with Korean dishes such as sundubu (spicy soft-tofu stew). Lunch sets come with pot rice, and dinner adds samgyeopsal (grilled pork belly) and samgyetang (ginseng chicken soup).
+- Español: Restaurante coreano, abierto en 2022, cuyo orgullo es el arroz cocido en olla. Pese al nombre, no sirve el kamameshi japonés, en el que los ingredientes se cuecen con el arroz: aquí el arroz blanco o multicereal en olla acompaña platos coreanos como el sundubu (guiso picante de tofu). Al mediodía hay menús con arroz en olla y, por la noche, también samgyeopsal (panceta a la parrilla) y samgyetang (sopa de pollo con ginseng).
+- 公式サイト: https://kamadai.com/?page_id=441
+- リンク: tokyo/ginza
+
 ### 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama
 - 県: 神奈川
 - 区分: 飲食街
