@@ -1459,15 +1459,18 @@ ${film ? `<li><a href="${up}film/"><img src="${up}assets/maps/film.svg" alt="" w
     for (const id of r.prefs) if (!links[id]) links[id] = { href: `regions/${r.key}/`, color: areaColor[r.meta.area] };
   }
   // トップページの地域一覧は折りたたまない（ユーザー要望 2026-12-23）
-  const areaHtml = site.areas.map(a => {
+  // カードが1枚だけの地方が続くところは、広い画面（iPadなど）で見出しごと2つずつ横に並べる（ユーザー要望 2026-12-31）
+  const areaSecs = site.areas.map(a => {
     const rs = topRegions.filter(r => r.meta.area === a.key);
-    if (!rs.length) return '';
-    return `<section class="area"><h2 style="border-color:${a.color}">${t3(a)}</h2><ul class="regions">` +
+    if (!rs.length) return null;
+    return { solo: rs.length === 1, html: `<section class="area"><h2 style="border-color:${a.color}">${t3(a)}</h2><ul class="regions">` +
       rs.map(r => {
         const n = r.spots.length + children(r).reduce((x, c) => x + c.spots.length, 0);
         return `<li><a href="regions/${r.key}/"><img src="assets/maps/${r.key}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(r.name)}</span><span class="cnt">${n}</span></a></li>`;
-      }).join('') + '</ul></section>';
-  }).join('');
+      }).join('') + '</ul></section>' };
+  }).filter(Boolean);
+  const areaHtml = areaSecs.map((s, i) => !s.solo ? s.html
+    : (areaSecs[i - 1]?.solo ? '' : '<div class="solos">') + s.html + (areaSecs[i + 1]?.solo ? '' : '</div>')).join('');
   // 都道府県プルダウン（地図でタップしにくい県用）
   const ROMA = 'Hokkaido,Aomori,Iwate,Miyagi,Akita,Yamagata,Fukushima,Ibaraki,Tochigi,Gunma,Saitama,Chiba,Tokyo,Kanagawa,Niigata,Toyama,Ishikawa,Fukui,Yamanashi,Nagano,Gifu,Shizuoka,Aichi,Mie,Shiga,Kyoto,Osaka,Hyogo,Nara,Wakayama,Tottori,Shimane,Okayama,Hiroshima,Yamaguchi,Tokushima,Kagawa,Ehime,Kochi,Fukuoka,Saga,Nagasaki,Kumamoto,Oita,Miyazaki,Kagoshima,Okinawa'.split(',');
   const ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
