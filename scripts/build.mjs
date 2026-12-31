@@ -655,7 +655,7 @@ const PLACE_THEMES = [
     title: { ja: '全国食べ歩き', en: 'Food Walks across Japan', es: 'Paseos gastronómicos por Japón' },
     more: [{ href: 'food/', emoji: '🍜', ja: '全国の郷土料理', en: 'Regional Dishes of Japan', es: 'Platos regionales de Japón' }, { href: 'restaurants/kyoto/', emoji: '🍽', ja: '京都のおすすめレストラン', en: 'Where to eat in Kyoto', es: 'Dónde comer en Kioto' }],
     kinds: DINING_KINDS,
-    byYomi: ['東京'], // 「- よみ:」の五十音順に並べる県（ユーザー要望 2026-12-31。県名を足せば、ほかの県にも付く）
+    byYomi: true, // 県の中を「- よみ:」の五十音順に並べる（ユーザー要望 2026-12-31）
     words: 'レストラン 飲食店 グルメエリア 飲食街 飲食店街 グルメ街 居酒屋 飲み屋街 横丁 屋台 市場 とんかつ トンカツ tonkatsu pork cutlet food street izakaya alley market restaurantes bares mercado',
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff3e6"/><path d="M4 12 Q32 20 60 12" fill="none" stroke="#5d4037" stroke-width="2.5"/><path d="M20 16v5M44 16v5" stroke="#5d4037" stroke-width="2.5"/><rect x="14" y="20" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="20" width="12" height="3.5" rx="1" fill="#333"/><ellipse cx="20" cy="33" rx="11" ry="11" fill="#d23c2f"/><ellipse cx="44" cy="33" rx="11" ry="11" fill="#d23c2f"/><path d="M10 29h20M9 33h22M10 37h20M34 29h20M33 33h22M34 37h20" stroke="#a02a20" stroke-width="1.2"/><rect x="14" y="43" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="43" width="12" height="3.5" rx="1" fill="#333"/><path d="M22 51h20q-1 8-7 9h-6q-6-1-7-9z" fill="#7a3b12"/></svg>',
     tags: [
@@ -751,7 +751,7 @@ function readPlaces(th) {
     }
   });
   for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
-  for (const c of items) if (th.byYomi?.includes(c.pref)) for (const x of [c, ...c.subs]) if (!/^[ぁ-んー]+$/.test(x.yomi || '')) errors.push(`${rel(file)} ${x.line}行目: 「${x.name.ja}」に「- よみ:」をひらがなだけで書いてください（${c.pref}は五十音順に並べるため）。`);
+  if (th.byYomi) for (const c of items) for (const x of [c, ...c.subs]) if (!/^[ぁ-んー]+$/.test(x.yomi || '')) errors.push(`${rel(file)} ${x.line}行目: 「${x.name.ja}」に「- よみ:」をひらがなだけで書いてください（県の中を五十音順に並べるため）。`);
   if (th.kinds) for (const c of items) if (!c.kind) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 区分:」がありません（${th.kinds.map(d => d.key).join(' か ')}）。`);
   return items;
 }
@@ -761,8 +761,8 @@ for (const th of PLACE_THEMES) {
   th.areas = [{ ...NATIONAL, items: [] }, ...(site.foodAreas || []).map(a => ({ ...a, prefs: prefIds('data/site.json', a.prefectures), items: [] }))];
   for (const c of th.items) { const a = c.national ? th.areas[0] : th.areas.find(a => a.prefs.includes((c.prefs || [])[0])); c.area = a?.key; if (a) a.items.push(c); }
   const byYomi = (p, q) => jaCollator.compare(p.yomi, q.yomi);
-  for (const a of th.areas) a.items.sort((p, q) => (Number(p.prefs[0]) || 99) - (Number(q.prefs[0]) || 99) || (th.byYomi?.includes(p.pref) ? byYomi(p, q) : 0));
-  for (const c of th.items) if (th.byYomi?.includes(c.pref)) c.subs.sort(byYomi);
+  for (const a of th.areas) a.items.sort((p, q) => (Number(p.prefs[0]) || 99) - (Number(q.prefs[0]) || 99) || (th.byYomi ? byYomi(p, q) : 0));
+  if (th.byYomi) for (const c of th.items) c.subs.sort(byYomi);
   th.items.forEach((c, i) => { c.id = th.idp + (i + 1); });
 }
 const placeThemes = PLACE_THEMES.filter(th => th.items.length);

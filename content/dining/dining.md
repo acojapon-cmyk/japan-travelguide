@@ -2,7 +2,7 @@
 書き方:
 ・「### 名前 / 英語 / スペイン語」で1か所。その下に:
   - 県: 東京 （都道府県名。「県」は付けない）→ 地域と県の見出しは自動で決まります
-  - よみ: 名前の読みをひらがなで （東京は必ず書く。東京だけは、この五十音順に自動で並びます。ほかの県では省略可）
+  - よみ: 名前の読みをひらがなで （必ず書く。県の中は、この五十音順に自動で並びます）
   - 区分: 飲食街 または レストラン （必ず書く。飲食街＝通り・横丁・市場・屋台村・中華街など、歩いて店を選べる場所。レストラン＝個別の店。県の中で「グルメ通り・飲食街」と「レストラン」に分かれて並びます）
   - 場所: 新宿区 / Shinjuku （市区町村名。スペイン語が英語と同じなら省略可）
   - 種類: 横丁・路地, 屋台・屋台村, 繁華街, 市場・海鮮, 中華街・各国料理, ご当地グルメ, 参道・買い食い, 夜・お酒中心, とんかつ店 （カンマ区切り）
@@ -20,12 +20,13 @@
   - 店舗一覧: URL（支店の多い店。省略可）
   - 旧URL: 前にあったページの住所（例 food/kanto/xxx。古いリンクからこの項目へ移動します。省略可）
 ・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・区分・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
-・同じ県の中は、書いた順に並びます（東京だけは「- よみ:」の五十音順なので、どこに書いてもかまいません）。閉まったら、その「###」から次の「###」の前までを消してください。
+・同じ県の中は「- よみ:」の五十音順に自動で並ぶので、どこに書いてもかまいません。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
 ・店が集まる街・通り・市場（区分: 飲食街）と、個別の店（区分: レストラン）の両方をのせるページです。名物料理そのものの説明は「全国の郷土料理」（content/food/）へ、ラーメン店は content/ramen/ へ、買い物が中心の商店街は content/shopping/ へ。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中も「- よみ:」の五十音順に並びます。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
+- よみ: がんそさっぽろらーめんよこちょう
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 札幌市 / Sapporo
@@ -42,6 +43,7 @@
 - リンク: hokkaido/sapporo
 
 ### すすきの / Susukino / Susukino
+- よみ: すすきの
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 札幌市 / Sapporo
@@ -55,6 +57,7 @@
 - リンク: hokkaido/sapporo
 
 ### 札幌 二条市場 / Nijō Market, Sapporo / Mercado Nijō de Sapporo
+- よみ: さっぽろにじょういちば
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 札幌市 / Sapporo
@@ -69,6 +72,7 @@
 - リンク: hokkaido/sapporo
 
 ### 小樽出抜小路 / Otaru Denuki-kōji / Otaru Denuki-kōji
+- よみ: おたるでぬきこうじ
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 小樽市 / Otaru
@@ -84,6 +88,7 @@
 - リンク: hokkaido/otaru
 
 ### 函館朝市 / Hakodate Morning Market / Mercado matutino de Hakodate
+- よみ: はこだてあさいち
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 函館市 / Hakodate
@@ -100,6 +105,7 @@
 - リンク: hokkaido/hakodate
 
 ### 函館ひかりの屋台 大門横丁 / Hakodate Hikari no Yatai Daimon Yokochō / Hakodate Hikari no Yatai Daimon Yokochō
+- よみ: はこだてひかりのやたいだいもんよこちょう
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 函館市 / Hakodate
@@ -113,6 +119,7 @@
 - リンク: hokkaido/hakodate
 
 ### あさひかわラーメン村 / Asahikawa Ramen Village / Aldea del Ramen de Asahikawa
+- よみ: あさひかわらーめんむら
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 旭川市 / Asahikawa
@@ -129,6 +136,7 @@
 - リンク: hokkaido/asahikawa
 
 ### 帯広 北の屋台 / Kita no Yatai, Obihiro / Kita no Yatai, Obihiro
+- よみ: おびひろきたのやたい
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 帯広市 / Obihiro
@@ -143,6 +151,7 @@
 - リンク: hokkaido/obihiro-tokachi-food
 
 ### 釧路 和商市場 / Washō Market, Kushiro / Mercado Washō de Kushiro
+- よみ: くしろわしょういちば
 - 県: 北海道
 - 区分: 飲食街
 - 場所: 釧路市 / Kushiro
@@ -159,6 +168,7 @@
 - リンク: hokkaido/kushiro-washo-market-nusamai
 
 ### 青森魚菜センター（のっけ丼） / Aomori Gyosai Center (Nokkedon) / Aomori Gyosai Center (Nokkedon)
+- よみ: あおもりぎょさいせんたー
 - 県: 青森
 - 区分: 飲食街
 - 場所: 青森市 / Aomori
@@ -175,6 +185,7 @@
 - リンク: aomori/nebuta-museum-wa-rasse
 
 ### 八戸屋台村 みろく横丁 / Miroku Yokochō, Hachinohe / Miroku Yokochō, Hachinohe
+- よみ: はちのへやたいむらみろくよこちょう
 - 県: 青森
 - 区分: 飲食街
 - 場所: 八戸市 / Hachinohe
@@ -187,6 +198,7 @@
 - 公式サイト: https://36yokocho.com/
 
 ### 八食センター / Hasshoku Center / Hasshoku Center
+- よみ: はっしょくせんたー
 - 県: 青森
 - 区分: 飲食街
 - 場所: 八戸市 / Hachinohe
@@ -200,6 +212,7 @@
 - 公式サイト: https://www.849net.com/
 
 ### 盛岡 桜山横丁 / Sakurayama Yokochō, Morioka / Sakurayama Yokochō, Morioka
+- よみ: もりおかさくらやまよこちょう
 - 県: 岩手
 - 区分: 飲食街
 - 場所: 盛岡市 / Morioka
@@ -211,6 +224,7 @@
 - リンク: iwate/morioka
 
 ### 仙台 壱弐参横丁・文化横丁 / Iroha and Bunka Yokochō, Sendai / Iroha y Bunka Yokochō, Sendai
+- よみ: せんだいいろはよこちょうぶんかよこちょう
 - 県: 宮城
 - 区分: 飲食街
 - 場所: 仙台市 / Sendai
@@ -222,6 +236,7 @@
 - リンク: miyagi/sendai-and-sites-linked-to-date-masamune
 
 ### 仙台 国分町 / Kokubunchō, Sendai / Kokubunchō, Sendai
+- よみ: せんだいこくぶんちょう
 - 県: 宮城
 - 区分: 飲食街
 - 場所: 仙台市 / Sendai
@@ -233,6 +248,7 @@
 - リンク: miyagi/sendai-and-sites-linked-to-date-masamune
 
 ### 塩釜水産物仲卸市場 / Shiogama Seafood Wholesale Market / Lonja de pescado de Shiogama
+- よみ: しおがますいさんぶつなかおろししじょう
 - 県: 宮城
 - 区分: 飲食街
 - 場所: 塩竈市 / Shiogama
@@ -248,6 +264,7 @@
 - リンク: miyagi/matsushima
 
 ### 秋田 川反 / Kawabata, Akita / Kawabata, Akita
+- よみ: あきたかわばた
 - 県: 秋田
 - 区分: 飲食街
 - 場所: 秋田市 / Akita
@@ -259,6 +276,7 @@
 - リンク: akita/senshu-park-kubota-castle
 
 ### 山形屋台村 ほっとなる横丁 / Hottonaru Yokochō, Yamagata / Hottonaru Yokochō, Yamagata
+- よみ: やまがたやたいむらほっとなるよこちょう
 - 県: 山形
 - 区分: 飲食街
 - 場所: 山形市 / Yamagata
@@ -271,6 +289,7 @@
 - 公式サイト: https://hotnaru-yokocho.jp/
 
 ### 喜多方 ラーメンのまち / Kitakata, the Ramen Town / Kitakata, la ciudad del ramen
+- よみ: きたかたらーめんのまち
 - 県: 福島
 - 区分: 飲食街
 - 場所: 喜多方市 / Kitakata
@@ -283,6 +302,7 @@
 - リンク: fukushima/kitakata
 
 ### いわき 夜明け市場 / Yoake Ichiba, Iwaki / Yoake Ichiba, Iwaki
+- よみ: いわきよあけいちば
 - 県: 福島
 - 区分: 飲食街
 - 場所: いわき市 / Iwaki
@@ -295,6 +315,7 @@
 - リンク: fukushima/aquamarine-fukushima-and-onahama
 
 ### 那珂湊おさかな市場 / Nakaminato Fish Market / Mercado de pescado de Nakaminato
+- よみ: なかみなとおさかないちば
 - 県: 茨城
 - 区分: 飲食街
 - 場所: ひたちなか市 / Hitachinaka
@@ -310,6 +331,7 @@
 - リンク: ibaraki/nakaminato-fish-market
 
 ### 水戸 宮下銀座 / Miyashita Ginza, Mito / Miyashita Ginza, Mito
+- よみ: みとみやしたぎんざ
 - 県: 茨城
 - 区分: 飲食街
 - 場所: 水戸市 / Mito
@@ -323,6 +345,7 @@
 - リンク: ibaraki/mito-and-kairaku-en
 
 ### 笠間稲荷 門前通り / Kasama Inari Monzen-dōri / Kasama Inari Monzen-dōri
+- よみ: かさまいなりもんぜんどおり
 - 県: 茨城
 - 区分: 飲食街
 - 場所: 笠間市 / Kasama
@@ -335,6 +358,7 @@
 - リンク: ibaraki/kasama
 
 ### とんかつ とんQ つくば本店 / Tonkatsu Ton-Q, Tsukuba Main Store / Tonkatsu Ton-Q (local principal de Tsukuba)
+- よみ: とんかつとんきゅうつくばほんてん
 - 県: 茨城
 - 区分: レストラン
 - 場所: つくば市 / Tsukuba
@@ -349,6 +373,7 @@
 - 公式サイト: https://ton-q.com/shop/tsukuba/
 
 ### 宇都宮餃子（来らっせ本店） / Utsunomiya Gyoza (Kirasse Main Store) / Gyoza de Utsunomiya (Kirasse)
+- よみ: うつのみやぎょうざ
 - 県: 栃木
 - 区分: 飲食街
 - 場所: 宇都宮市 / Utsunomiya
@@ -365,6 +390,7 @@
 - リンク: tochigi/utsunomiya-gyoza-and-oya
 
 ### 宇都宮屋台横丁 / Utsunomiya Yatai Yokochō / Utsunomiya Yatai Yokochō
+- よみ: うつのみややたいよこちょう
 - 県: 栃木
 - 区分: 飲食街
 - 場所: 宇都宮市 / Utsunomiya
@@ -378,6 +404,7 @@
 - リンク: tochigi/utsunomiya-gyoza-and-oya
 
 ### 宇都宮 オリオン通り / Orion-dōri, Utsunomiya / Orion-dōri, Utsunomiya
+- よみ: うつのみやおりおんどおり
 - 県: 栃木
 - 区分: 飲食街
 - 場所: 宇都宮市 / Utsunomiya
@@ -391,6 +418,7 @@
 - リンク: tochigi/utsunomiya-gyoza-and-oya
 
 ### 宇都宮 とんかつ ひやま / Tonkatsu Hiyama, Utsunomiya / Tonkatsu Hiyama (Utsunomiya)
+- よみ: うつのみやとんかつひやま
 - 県: 栃木
 - 区分: レストラン
 - 場所: 宇都宮市 / Utsunomiya
@@ -403,6 +431,7 @@
 - Español: Local especializado en una zona residencial al sur de Utsunomiya. Abre pocas horas a mediodía y por la noche; compruebe el horario antes de ir.
 
 ### 日光 とんかつ あづま / Tonkatsu Azuma, Nikkō / Tonkatsu Azuma (Nikkō)
+- よみ: にっこうとんかつあづま
 - 県: 栃木
 - 区分: レストラン
 - 場所: 日光市 / Nikkō
@@ -415,6 +444,7 @@
 - Español: En la zona de Imaichi, antes de llegar al centro de Nikkō y al santuario Tōshōgū; buena parada para comer si va en coche.
 
 ### 草津温泉 西の河原通り / Sainokawara-dōri, Kusatsu Onsen / Sainokawara-dōri, Kusatsu Onsen
+- よみ: くさつおんせんさいのかわらどおり
 - 県: 群馬
 - 区分: 飲食街
 - 場所: 草津町 / Kusatsu
@@ -427,6 +457,7 @@
 - リンク: gunma/kusatsu-onsen
 
 ### 伊香保温泉 石段街 / Ikaho Onsen Stone Steps / Escalinata de Ikaho Onsen
+- よみ: いかほおんせんいしだんがい
 - 県: 群馬
 - 区分: 飲食街
 - 場所: 渋川市 / Shibukawa
@@ -440,6 +471,7 @@
 - リンク: gunma/ikaho-onsen-and-the-stone-step-street
 
 ### 前橋 呑龍横丁 / Donryū Yokochō, Maebashi / Donryū Yokochō, Maebashi
+- よみ: まえばしどんりゅうよこちょう
 - 県: 群馬
 - 区分: 飲食街
 - 場所: 前橋市 / Maebashi
@@ -452,6 +484,7 @@
 - 公式サイト: https://donryu-yokocho.com/
 
 ### 館林 とんかつの福よし / Tonkatsu no Fukuyoshi, Tatebayashi / Tonkatsu no Fukuyoshi (Tatebayashi)
+- よみ: たてばやしとんかつのふくよし
 - 県: 群馬
 - 区分: レストラン
 - 場所: 館林市 / Tatebayashi
@@ -466,6 +499,7 @@
 - 公式サイト: https://xn--68j3e715v.net/
 
 ### 川越 菓子屋横丁 / Kashiya Yokochō (Candy Alley), Kawagoe / Kashiya Yokochō (callejón de los dulces), Kawagoe
+- よみ: かわごえかしやよこちょう
 - 県: 埼玉
 - 区分: 飲食街
 - 場所: 川越市 / Kawagoe
@@ -480,6 +514,7 @@
 - リンク: saitama/kawagoe
 
 ### 上尾 キセキ食堂 上尾本店 / Kiseki Shokudō, Ageo Main Store / Kiseki Shokudō (local principal de Ageo)
+- よみ: あげおきせきしょくどうあげおほんてん
 - 県: 埼玉
 - 区分: レストラン
 - 場所: 上尾市 / Ageo
@@ -492,6 +527,7 @@
 - Español: Lo lleva una carnicería. Conocido por sus chuletas gruesas de cerdo madurado a baja temperatura, fritas de modo que el centro queda ligeramente rosado.
 
 ### 成田山表参道（うなぎの町） / Naritasan Omotesandō, the Eel Street / Naritasan Omotesandō, la calle de la anguila
+- よみ: なりたさんおもてさんどう
 - 県: 千葉
 - 区分: 飲食街
 - 場所: 成田市 / Narita
@@ -507,6 +543,7 @@
 - リンク: chiba/naritasan-shinshoji
 
 ### 松戸 とんかつ とみた / Tonkatsu Tomita, Matsudo / Tonkatsu Tomita (Matsudo)
+- よみ: まつどとんかつとみた
 - 県: 千葉
 - 区分: レストラン
 - 場所: 松戸市 / Matsudo
@@ -520,6 +557,7 @@
 - Español: Lo lleva Chūka Soba Tomita, el local de Matsudo famoso por sus fideos tsukemen. Ofrece cerdos de marca a elegir. Está junto a la estación y admite reservas.
 
 ### 千葉 とんかつ 大倉 / Tonkatsu Ōkura, Chiba / Tonkatsu Ōkura (Chiba)
+- よみ: ちばとんかつおおくら
 - 県: 千葉
 - 区分: レストラン
 - 場所: 千葉市 / Chiba
@@ -966,6 +1004,7 @@
 - リンク: tokyo/ginza
 
 ### 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama
+- よみ: よこはまちゅうかがい
 - 県: 神奈川
 - 区分: 飲食街
 - 場所: 横浜市 / Yokohama
@@ -978,6 +1017,7 @@
 - リンク: yokohama/yokohama-chinatown
 
 ### 野毛 / Noge, Yokohama / Noge, Yokohama
+- よみ: のげ
 - 県: 神奈川
 - 区分: 飲食街
 - 場所: 横浜市 / Yokohama
@@ -992,6 +1032,7 @@
 - リンク: yokohama/sakuragicho-noge
 
 ### 横浜みなとみらい / Minato Mirai, Yokohama / Minato Mirai, Yokohama
+- よみ: よこはまみなとみらい
 - 県: 神奈川
 - 区分: 飲食街
 - 場所: 横浜市 / Yokohama
@@ -1006,6 +1047,7 @@
 - リンク: yokohama/minato-mirai-21, yokohama/yokohama-red-brick-warehouse, yokohama/yokohama-hammerhead
 
 ### 横浜駅西口（五番街・狸小路） / Yokohama Station West Side (Gobangai & Tanuki Kōji) / Lado oeste de la estación de Yokohama (Gobangai y Tanuki Kōji)
+- よみ: よこはまえきにしぐち
 - 県: 神奈川
 - 区分: 飲食街
 - 場所: 横浜市 / Yokohama
@@ -1020,6 +1062,7 @@
 - 公式サイト: https://www.city.yokohama.lg.jp/nishi/shokai/kanko/spot/tekuteku/tekutekusketch9.html
 
 ### 新横浜ラーメン博物館 / Shin-Yokohama Ramen Museum / Museo del Ramen de Shin-Yokohama
+- よみ: しんよこはまらーめんはくぶつかん
 - 県: 神奈川
 - 区分: 飲食街
 - 場所: 横浜市 / Yokohama
@@ -1034,6 +1077,7 @@
 - 公式サイト: https://www.raumen.co.jp/
 
 ### 川崎仲見世通り / Nakamise-dōri, Kawasaki / Nakamise-dōri, Kawasaki
+- よみ: かわさきなかみせどおり
 - 県: 神奈川
 - 区分: 飲食街
 - 場所: 川崎市 / Kawasaki
@@ -1048,6 +1092,7 @@
 - リンク: yokohama/kawasaki-ekimae-nakamise
 
 ### ラゾーナ川崎プラザ / Lazona Kawasaki Plaza / Lazona Kawasaki Plaza
+- よみ: らぞーなかわさきぷらざ
 - 県: 神奈川
 - 区分: 飲食街
 - 場所: 川崎市 / Kawasaki
@@ -1063,6 +1108,7 @@
 - リンク: yokohama/lazona-kawasaki
 
 ### 三崎港のまぐろ料理店街 / Misaki Port Tuna Restaurants / Restaurantes de atún del puerto de Misaki
+- よみ: みさきこうのまぐろりょうりてんがい
 - 県: 神奈川
 - 区分: 飲食街
 - 場所: 三浦市 / Miura
@@ -1075,6 +1121,7 @@
 - リンク: yokohama/misaki-fishing-port
 
 ### 横浜 上大岡 とんかつ 蒼樹 / Tonkatsu Sōju, Kamiōoka, Yokohama / Tonkatsu Sōju (Kamiōoka, Yokohama)
+- よみ: よこはまかみおおおかとんかつそうじゅ
 - 県: 神奈川
 - 区分: レストラン
 - 場所: 横浜市 / Yokohama
@@ -1087,6 +1134,7 @@
 - Español: Sirve chuletas de cerdo Hayashi SPF con arroz cocido en olla tradicional hagama. Un favorito local, a un trayecto en tren del centro de Yokohama.
 
 ### 横浜 馬車道 とんかつ 丸和 / Tonkatsu Maruwa, Bashamichi, Yokohama / Tonkatsu Maruwa (Bashamichi, Yokohama)
+- よみ: よこはまばしゃみちとんかつまるわ
 - 県: 神奈川
 - 区分: レストラン
 - 場所: 横浜市 / Yokohama
@@ -1101,6 +1149,7 @@
 - Español: Desde la barra se ve cómo fríen las chuletas en manteca de cerdo. La más popular es la gruesa de lomo; a mediodía puede haber cola.
 
 ### 横浜 日本大通り とんかつ 揚雫 / Tonkatsu Yōda, Nihon-ōdōri, Yokohama / Tonkatsu Yōda (Nihon-ōdōri, Yokohama)
+- よみ: よこはまにほんおおどおりとんかつようだ
 - 県: 神奈川
 - 区分: レストラン
 - 場所: 横浜市 / Yokohama
@@ -1116,6 +1165,7 @@
 - 公式サイト: https://sites.google.com/view/tonkatsuyoda0504/
 
 ### 横浜 泉区 とんかつ 桐の家 / Tonkatsu Kirinoya, Izumi Ward, Yokohama / Tonkatsu Kirinoya (distrito de Izumi, Yokohama)
+- よみ: よこはまいずみくとんかつきりのや
 - 県: 神奈川
 - 区分: レストラン
 - 場所: 横浜市 / Yokohama
@@ -1133,6 +1183,7 @@
 - Español: Local familiar de tonkatsu en una antigua casa rural trasladada desde Niigata. Sus gruesas chuletas se fríen dos veces, a distinta temperatura; también gusta el menú de solomillo con langostino frito.
 
 ### 甲州夢小路 / Kōshū Yume Kōji / Kōshū Yume Kōji
+- よみ: こうしゅうゆめこうじ
 - 県: 山梨
 - 区分: 飲食街
 - 場所: 甲府市 / Kōfu
@@ -1145,6 +1196,7 @@
 - リンク: yamanashi/kofu-takeda-shrine
 
 ### 松本 縄手通り / Nawate-dōri, Matsumoto / Nawate-dōri, Matsumoto
+- よみ: まつもとなわてどおり
 - 県: 長野
 - 区分: 飲食街
 - 場所: 松本市 / Matsumoto
@@ -1157,6 +1209,7 @@
 - リンク: nagano/matsumoto-castle
 
 ### 長野 権堂 / Gondō, Nagano / Gondō, Nagano
+- よみ: ながのごんどう
 - 県: 長野
 - 区分: 飲食街
 - 場所: 長野市 / Nagano
@@ -1168,6 +1221,7 @@
 - リンク: nagano/zenkoji
 
 ### 新潟 ピアBandai / Pier Bandai, Niigata / Pier Bandai, Niigata
+- よみ: にいがたぴあばんだい
 - 県: 新潟
 - 区分: 飲食街
 - 場所: 新潟市 / Niigata
@@ -1182,6 +1236,7 @@
 - リンク: niigata/niigata-city
 
 ### 新潟 古町 / Furumachi, Niigata / Furumachi, Niigata
+- よみ: にいがたふるまち
 - 県: 新潟
 - 区分: 飲食街
 - 場所: 新潟市 / Niigata
@@ -1196,6 +1251,7 @@
 - リンク: niigata/niigata-city
 
 ### 氷見 ひみ番屋街 / Himi Banya-gai / Himi Banya-gai
+- よみ: ひみひみばんやがい
 - 県: 富山
 - 区分: 飲食街
 - 場所: 氷見市 / Himi
@@ -1209,6 +1265,7 @@
 - リンク: toyama/himi
 
 ### 富山 桜木町・総曲輪 / Sakuragichō and Sōgawa, Toyama / Sakuragichō y Sōgawa, Toyama
+- よみ: とやまさくらぎちょうそうがわ
 - 県: 富山
 - 区分: 飲食街
 - 場所: 富山市 / Toyama
@@ -1219,6 +1276,7 @@
 - Español: El mayor barrio nocturno de Toyama, al este del parque del castillo. Izakaya, sushi y bares con pescado de la bahía de Toyama y sake local. También hay muchos bares con anfitrionas y clubes.
 
 ### 金沢 近江町市場 / Ōmichō Market, Kanazawa / Mercado Ōmichō de Kanazawa
+- よみ: かなざわおうみちょういちば
 - 県: 石川
 - 区分: 飲食街
 - 場所: 金沢市 / Kanazawa
@@ -1234,6 +1292,7 @@
 - リンク: ishikawa/omicho-market
 
 ### 金沢 片町・木倉町 / Katamachi and Kiguramachi, Kanazawa / Katamachi y Kiguramachi, Kanazawa
+- よみ: かなざわかたまちきぐらまち
 - 県: 石川
 - 区分: 飲食街
 - 場所: 金沢市 / Kanazawa
@@ -1245,6 +1304,7 @@
 - リンク: ishikawa/kanazawa
 
 ### ふくい屋台村 / Fukui Yatai Village / Fukui Yatai Village
+- よみ: ふくいやたいむら
 - 県: 福井
 - 区分: 飲食街
 - 場所: 福井市 / Fukui
@@ -1258,6 +1318,7 @@
 - 公式サイト: https://www.instagram.com/fukui_yataimura/
 
 ### 岐阜 玉宮（タマミヤ） / Tamamiya, Gifu / Tamamiya, Gifu
+- よみ: ぎふたまみや
 - 県: 岐阜
 - 区分: 飲食街
 - 場所: 岐阜市 / Gifu
@@ -1271,6 +1332,7 @@
 - リンク: gifu/gifu-castle-and-nagara-river-cormorant-fishing
 
 ### 飛騨高山 でこなる横丁 / Dekonaru Yokochō, Takayama / Dekonaru Yokochō, Takayama
+- よみ: ひだたかやまでこなるよこちょう
 - 県: 岐阜
 - 区分: 飲食街
 - 場所: 高山市 / Takayama
@@ -1286,6 +1348,7 @@
 - リンク: gifu/takayama
 
 ### 静岡 青葉おでん街・青葉横丁 / Aoba Oden-gai and Aoba Yokochō, Shizuoka / Aoba Oden-gai y Aoba Yokochō, Shizuoka
+- よみ: しずおかあおばおでんがいあおばよこちょう
 - 県: 静岡
 - 区分: 飲食街
 - 場所: 静岡市 / Shizuoka
@@ -1297,6 +1360,7 @@
 - リンク: shizuoka/sunpu-castle-park
 
 ### 清水魚市場 河岸の市 / Shimizu Fish Market Kashi no Ichi / Mercado de pescado de Shimizu Kashi no Ichi
+- よみ: しみずうおいちばかしのいち
 - 県: 静岡
 - 区分: 飲食街
 - 場所: 静岡市 / Shizuoka
@@ -1311,6 +1375,7 @@
 - リンク: shizuoka/shimizu-kashi-no-ichi
 
 ### 沼津港 飲食店街 / Numazu Port Restaurants / Restaurantes del puerto de Numazu
+- よみ: ぬまづこういんしょくてんがい
 - 県: 静岡
 - 区分: 飲食街
 - 場所: 沼津市 / Numazu
@@ -1325,6 +1390,7 @@
 - 公式サイト: https://numazuminato.com/
 
 ### 富士宮 お宮横丁 / Omiya Yokochō, Fujinomiya / Omiya Yokochō, Fujinomiya
+- よみ: ふじのみやおみやよこちょう
 - 県: 静岡
 - 区分: 飲食街
 - 場所: 富士宮市 / Fujinomiya
@@ -1336,6 +1402,7 @@
 - リンク: shizuoka/fujisan-hongu-sengen-taisha
 
 ### 名古屋 ほぼ栄駅一番出口のれん街 / Hobo Sakae Noren-gai, Nagoya / Hobo Sakae Noren-gai, Nagoya
+- よみ: なごやほぼさかええきいちばんでぐちのれんがい
 - 県: 愛知
 - 区分: 飲食街
 - 場所: 名古屋市 / Nagoya
@@ -1349,6 +1416,7 @@
 - リンク: aichi/nagoya-meshi
 
 ### 名古屋 大須商店街 / Ōsu Shopping District, Nagoya / Barrio comercial de Ōsu, Nagoya
+- よみ: なごやおおすしょうてんがい
 - 県: 愛知
 - 区分: 飲食街
 - 場所: 名古屋市 / Nagoya
@@ -1364,6 +1432,7 @@
 - リンク: aichi/osu-shopping-street
 
 ### 伊勢 おかげ横丁・おはらい町 / Okage Yokochō and Oharai-machi, Ise / Okage Yokochō y Oharai-machi, Ise
+- よみ: いせおかげよこちょうおはらいまち
 - 県: 三重
 - 区分: 飲食街
 - 場所: 伊勢市 / Ise
@@ -1379,6 +1448,7 @@
 - リンク: mie/oharai-machi-okage-yokocho
 
 ### 四日市 一番街・諏訪栄町 / Ichibangai and Suwa-Sakaemachi, Yokkaichi / Ichibangai y Suwa-Sakaemachi, Yokkaichi
+- よみ: よっかいちいちばんがいすわさかえまち
 - 県: 三重
 - 区分: 飲食街
 - 場所: 四日市市 / Yokkaichi
@@ -1390,6 +1460,7 @@
 - 公式サイト: https://www.kankomie.or.jp/report/716
 
 ### 彦根 夢京橋キャッスルロード / Yume-Kyōbashi Castle Road, Hikone / Yume-Kyōbashi Castle Road, Hikone
+- よみ: ひこねゆめきょうばしきゃっするろーど
 - 県: 滋賀
 - 区分: 飲食街
 - 場所: 彦根市 / Hikone
@@ -1401,6 +1472,7 @@
 - リンク: shiga/hikone-castle
 
 ### 京都 先斗町・木屋町 / Pontochō and Kiyamachi, Kyoto / Pontochō y Kiyamachi, Kioto
+- よみ: きょうとぽんとちょうきやまち
 - 県: 京都
 - 区分: 飲食街
 - 場所: 京都市 / Kyoto / Kioto
@@ -1414,6 +1486,7 @@
 - リンク: kyoto/gion-and-hanamikoji
 
 ### 京都 錦市場 / Nishiki Market, Kyoto / Mercado Nishiki de Kioto
+- よみ: きょうとにしきいちば
 - 県: 京都
 - 区分: 飲食街
 - 場所: 京都市 / Kyoto / Kioto
@@ -1428,6 +1501,7 @@
 - リンク: kyoto/nishiki-market
 
 ### 京都拉麺小路 / Kyoto Ramen Kōji / Kyoto Ramen Kōji
+- よみ: きょうとらーめんこうじ
 - 県: 京都
 - 区分: 飲食街
 - 場所: 京都市 / Kyoto / Kioto
@@ -1443,6 +1517,7 @@
 - 公式サイト: https://www.kyoto-station-building.co.jp/ramen_koji/
 
 ### 伏見酒蔵小路 / Fushimi Sakagura Kōji / Fushimi Sakagura Kōji
+- よみ: ふしみさかぐらこうじ
 - 県: 京都
 - 区分: 飲食街
 - 場所: 京都市 / Kyoto / Kioto
@@ -1456,6 +1531,7 @@
 - 公式サイト: https://fushimi-sakagura-kouji.com/
 
 ### 大阪 道頓堀・法善寺横丁 / Dōtonbori and Hōzenji Yokochō, Osaka / Dōtonbori y Hōzenji Yokochō, Osaka
+- よみ: おおさかどうとんぼりほうぜんじよこちょう
 - 県: 大阪
 - 区分: 飲食街
 - 場所: 大阪市 / Osaka
@@ -1468,6 +1544,7 @@
 - リンク: osaka/dotonbori-and-minami
 
 ### 大阪 裏なんば / Ura-Namba, Osaka / Ura-Namba, Osaka
+- よみ: おおさかうらなんば
 - 県: 大阪
 - 区分: 飲食街
 - 場所: 大阪市 / Osaka
@@ -1479,6 +1556,7 @@
 - リンク: osaka/namba-grand-kagetsu
 
 ### 大阪 黒門市場 / Kuromon Market, Osaka / Mercado Kuromon de Osaka
+- よみ: おおさかくろもんいちば
 - 県: 大阪
 - 区分: 飲食街
 - 場所: 大阪市 / Osaka
@@ -1494,6 +1572,7 @@
 - リンク: osaka/kuromon-market
 
 ### 大阪 新世界・ジャンジャン横丁 / Shinsekai and Janjan Yokochō, Osaka / Shinsekai y Janjan Yokochō, Osaka
+- よみ: おおさかしんせかいじゃんじゃんよこちょう
 - 県: 大阪
 - 区分: 飲食街
 - 場所: 大阪市 / Osaka
@@ -1506,6 +1585,7 @@
 - リンク: osaka/shinsekai-and-tsutenkaku
 
 ### 大阪 天満（裏天満） / Tenma, Osaka / Tenma, Osaka
+- よみ: おおさかてんま
 - 県: 大阪
 - 区分: 飲食街
 - 場所: 大阪市 / Osaka
@@ -1517,6 +1597,7 @@
 - リンク: osaka/osaka-tenmangu-and-tenjin-matsuri
 
 ### 大阪 新梅田食道街 / Shin-Umeda Shokudōgai, Osaka / Shin-Umeda Shokudōgai, Osaka
+- よみ: おおさかしんうめだしょくどうがい
 - 県: 大阪
 - 区分: 飲食街
 - 場所: 大阪市 / Osaka
@@ -1531,6 +1612,7 @@
 - 公式サイト: https://shinume.com/
 
 ### 大阪 お初天神通り / Ohatsu Tenjin-dōri, Osaka / Ohatsu Tenjin-dōri, Osaka
+- よみ: おおさかおはつてんじんどおり
 - 県: 大阪
 - 区分: 飲食街
 - 場所: 大阪市 / Osaka
@@ -1545,6 +1627,7 @@
 - 公式サイト: https://ohatendori.com/
 
 ### 大阪 鶴橋・大阪コリアタウン / Tsuruhashi and Osaka Korea Town / Tsuruhashi y el barrio coreano de Osaka
+- よみ: おおさかつるはしおおさかこりあたうん
 - 県: 大阪
 - 区分: 飲食街
 - 場所: 大阪市 / Osaka
@@ -1556,6 +1639,7 @@
 - 公式サイト: https://osaka-koreatown.com/
 
 ### 大阪 串の坊 大阪法善寺本店 / Kushinobō, Osaka Hōzenji Main Store / Kushinobō (local principal de Hōzenji, Osaka)
+- よみ: おおさかくしのぼうおおさかほうぜんじほんてん
 - 県: 大阪
 - 区分: レストラン
 - 場所: 大阪市 / Osaka
@@ -1576,6 +1660,7 @@
 - リンク: osaka/dotonbori-and-minami
 
 ### 神戸 南京町 / Nankinmachi (Kobe Chinatown) / Nankinmachi (barrio chino de Kobe)
+- よみ: こうべなんきんまち
 - 県: 兵庫
 - 区分: 飲食街
 - 場所: 神戸市 / Kobe
@@ -1588,6 +1673,7 @@
 - リンク: hyogo/kobe
 
 ### 神戸三宮 東門街 / Higashimon-gai, Sannomiya, Kobe / Higashimon-gai, Sannomiya, Kobe
+- よみ: こうべさんのみやひがしもんがい
 - 県: 兵庫
 - 区分: 飲食街
 - 場所: 神戸市 / Kobe
@@ -1599,6 +1685,7 @@
 - リンク: hyogo/kobe
 
 ### 明石 魚の棚商店街 / Uonotana, Akashi / Uonotana, Akashi
+- よみ: あかしうおのたなしょうてんがい
 - 県: 兵庫
 - 区分: 飲食街
 - 場所: 明石市 / Akashi
@@ -1612,6 +1699,7 @@
 - リンク: hyogo/akashi-kaikyo-bridge
 
 ### 和歌山 黒潮市場 / Kuroshio Market, Wakayama / Mercado Kuroshio de Wakayama
+- よみ: わかやまくろしおいちば
 - 県: 和歌山
 - 区分: 飲食街
 - 場所: 和歌山市 / Wakayama
@@ -1627,6 +1715,7 @@
 - リンク: wakayama/wakayama-castle
 
 ### 境港さかなセンター / Sakaiminato Fish Center / Sakaiminato Fish Center
+- よみ: さかいみなとさかなせんたー
 - 県: 鳥取
 - 区分: 飲食街
 - 場所: 境港市 / Sakaiminato
@@ -1639,6 +1728,7 @@
 - リンク: tottori/mizuki-shigeru-road
 
 ### 米子 朝日町 / Asahimachi, Yonago / Asahimachi, Yonago
+- よみ: よなごあさひまち
 - 県: 鳥取
 - 区分: 飲食街
 - 場所: 米子市 / Yonago
@@ -1650,6 +1740,7 @@
 - 公式サイト: https://www.yonago-navi.jp/yonago/shitamachi/gourmet-shopping/asahimachi/
 
 ### 出雲大社 神門通り / Shinmon-dōri, Izumo Taisha / Shinmon-dōri, Izumo Taisha
+- よみ: いずもたいしゃしんもんどおり
 - 県: 島根
 - 区分: 飲食街
 - 場所: 出雲市 / Izumo
@@ -1661,6 +1752,7 @@
 - リンク: shimane/izumo-taisha
 
 ### 松江 伊勢宮 / Isemiya, Matsue / Isemiya, Matsue
+- よみ: まつえいせみや
 - 県: 島根
 - 区分: 飲食街
 - 場所: 松江市 / Matsue
@@ -1675,6 +1767,7 @@
 - リンク: shimane/matsue-castle
 
 ### 日生 五味の市（カキの町） / Gomi no Ichi, Hinase / Gomi no Ichi, Hinase
+- よみ: ひなせごみのいち
 - 県: 岡山
 - 区分: 飲食街
 - 場所: 備前市 / Bizen
@@ -1688,6 +1781,7 @@
 - リンク: okayama/bizen-imbe
 
 ### 岡山 奉還町商店街 / Hōkanchō Shopping Street, Okayama / Calle comercial Hōkanchō, Okayama
+- よみ: おかやまほうかんちょうしょうてんがい
 - 県: 岡山
 - 区分: 飲食街
 - 場所: 岡山市 / Okayama
@@ -1699,6 +1793,7 @@
 - 公式サイト: https://www.okayama-kanko.jp/okatabi/detail_1908.html
 
 ### 広島 お好み村 / Okonomimura, Hiroshima / Okonomimura, Hiroshima
+- よみ: ひろしまおこのみむら
 - 県: 広島
 - 区分: 飲食街
 - 場所: 広島市 / Hiroshima
@@ -1712,6 +1807,7 @@
 - リンク: hiroshima/hiroshima-peace-memorial-park-and-atomic-bomb-dome
 
 ### ひろしまお好み物語 駅前ひろば / Hiroshima Okonomi Monogatari Ekimae Hiroba / Hiroshima Okonomi Monogatari Ekimae Hiroba
+- よみ: ひろしまおこのみものがたりえきまえひろば
 - 県: 広島
 - 区分: 飲食街
 - 場所: 広島市 / Hiroshima
@@ -1727,6 +1823,7 @@
 - 公式サイト: https://ekimae-hiroba.jp/
 
 ### 広島 流川・薬研堀 / Nagarekawa and Yagenbori, Hiroshima / Nagarekawa y Yagenbori, Hiroshima
+- よみ: ひろしまながれかわやげんぼり
 - 県: 広島
 - 区分: 飲食街
 - 場所: 広島市 / Hiroshima
@@ -1738,6 +1835,7 @@
 - Español: El mayor barrio nocturno de la región de Chūgoku: sardinitas y ostras del mar Interior, okonomiyaki y sake de Hiroshima. No siga a los captadores.
 
 ### 呉 蔵本通りの屋台 / Kuramoto-dōri Food Stalls, Kure / Puestos de Kuramoto-dōri, Kure
+- よみ: くれくらもとどおりのやたい
 - 県: 広島
 - 区分: 飲食街
 - 場所: 呉市 / Kure
@@ -1750,6 +1848,7 @@
 - リンク: hiroshima/kure-yamato-museum
 
 ### 下関 唐戸市場 / Karato Market, Shimonoseki / Mercado Karato de Shimonoseki
+- よみ: しものせきからといちば
 - 県: 山口
 - 区分: 飲食街
 - 場所: 下関市 / Shimonoseki
@@ -1763,6 +1862,7 @@
 - リンク: yamaguchi/shimonoseki
 
 ### 山口 湯田温泉の飲食店街 / Yuda Onsen Dining Area, Yamaguchi / Zona de restaurantes de Yuda Onsen, Yamaguchi
+- よみ: やまぐちゆだおんせんのいんしょくてんがい
 - 県: 山口
 - 区分: 飲食街
 - 場所: 山口市 / Yamaguchi
@@ -1777,6 +1877,7 @@
 - リンク: yamaguchi/yuda-onsen
 
 ### 徳島 秋田町 / Akitamachi, Tokushima / Akitamachi, Tokushima
+- よみ: とくしまあきたまち
 - 県: 徳島
 - 区分: 飲食街
 - 場所: 徳島市 / Tokushima
@@ -1788,6 +1889,7 @@
 - リンク: tokushima/awa-odori
 
 ### 高松 北浜alley / Kitahama Alley, Takamatsu / Kitahama Alley, Takamatsu
+- よみ: たかまつきたはまありー
 - 県: 香川
 - 区分: 飲食街
 - 場所: 高松市 / Takamatsu
@@ -1801,6 +1903,7 @@
 - リンク: kagawa/ritsurin-garden
 
 ### 高松 ライオン通商店街 / Lion-dōri Shopping Street, Takamatsu / Calle comercial Lion-dōri, Takamatsu
+- よみ: たかまつらいおんどおりしょうてんがい
 - 県: 香川
 - 区分: 飲食街
 - 場所: 高松市 / Takamatsu
@@ -1814,6 +1917,7 @@
 - リンク: kagawa/ritsurin-garden
 
 ### 松山 道後ハイカラ通り / Dōgo Haikara-dōri, Matsuyama / Dōgo Haikara-dōri, Matsuyama
+- よみ: まつやまどうごはいからどおり
 - 県: 愛媛
 - 区分: 飲食街
 - 場所: 松山市 / Matsuyama
@@ -1826,6 +1930,7 @@
 - リンク: ehime/dogo-onsen
 
 ### 松山 大街道・二番町 / Ōkaidō and Nibanchō, Matsuyama / Ōkaidō y Nibanchō, Matsuyama
+- よみ: まつやまおおかいどうにばんちょう
 - 県: 愛媛
 - 区分: 飲食街
 - 場所: 松山市 / Matsuyama
@@ -1837,6 +1942,7 @@
 - リンク: ehime/matsuyama-castle
 
 ### 高知 ひろめ市場 / Hirome Market, Kōchi / Mercado Hirome de Kōchi
+- よみ: こうちひろめいちば
 - 県: 高知
 - 区分: 飲食街
 - 場所: 高知市 / Kōchi
@@ -1851,6 +1957,7 @@
 - リンク: kochi/kochi-sunday-market-and-hirome-market
 
 ### 久礼大正町市場 / Kure Taishōmachi Market / Mercado Kure Taishōmachi
+- よみ: くれたいしょうまちいちば
 - 県: 高知
 - 区分: 飲食街
 - 場所: 中土佐町 / Nakatosa
@@ -1863,6 +1970,7 @@
 - Español: Pequeño mercado cubierto en un pueblo de pescadores de bonito con caña. Pruebe allí mismo la captura del día, sellada o en sashimi.
 
 ### 福岡 博多の屋台（中洲・天神・長浜） / Fukuoka's Yatai Stalls (Nakasu, Tenjin, Nagahama) / Puestos yatai de Fukuoka (Nakasu, Tenjin, Nagahama)
+- よみ: ふくおかはかたのやたい
 - 県: 福岡
 - 区分: 飲食街
 - 場所: 福岡市 / Fukuoka
@@ -1880,6 +1988,7 @@
 - 旧URL: food/kyushu/fukuoka-yatai
 
 ### 小倉 旦過市場 / Tanga Market, Kokura / Mercado Tanga de Kokura
+- よみ: こくらたんがいちば
 - 県: 福岡
 - 区分: 飲食街
 - 場所: 北九州市 / Kitakyūshū
@@ -1893,6 +2002,7 @@
 - リンク: fukuoka/kokura-castle-and-mt-sarakura
 
 ### 呼子の朝市 / Yobuko Morning Market / Mercado matutino de Yobuko
+- よみ: よぶこのあさいち
 - 県: 佐賀
 - 区分: 飲食街
 - 場所: 唐津市 / Karatsu
@@ -1908,6 +2018,7 @@
 - リンク: saga/karatsu-castle-and-yobuko
 
 ### 佐賀 愛敬町・唐人町 / Aikeimachi and Tōjinmachi, Saga / Aikeimachi y Tōjinmachi, Saga
+- よみ: さがあいけいまちとうじんまち
 - 県: 佐賀
 - 区分: 飲食街
 - 場所: 佐賀市 / Saga
@@ -1918,6 +2029,7 @@
 - Español: Zona de restaurantes en torno a la avenida principal, al sur de la estación. Aikeimachi tiene izakaya y yakitori; Tōjinmachi, bares en casas antiguas reformadas. Destacan la ternera de Saga, el calamar de Yobuko, el marisco del mar de Ariake y el ramen de Saga con huevo crudo.
 
 ### 長崎新地中華街 / Nagasaki Shinchi Chinatown / Barrio chino Shinchi de Nagasaki
+- よみ: ながさきしんちちゅうかがい
 - 県: 長崎
 - 区分: 飲食街
 - 場所: 長崎市 / Nagasaki
@@ -1931,6 +2043,7 @@
 - リンク: nagasaki/shinchi-chinatown
 
 ### 長崎 思案橋横丁 / Shianbashi Yokochō, Nagasaki / Shianbashi Yokochō, Nagasaki
+- よみ: ながさきしあんばしよこちょう
 - 県: 長崎
 - 区分: 飲食街
 - 場所: 長崎市 / Nagasaki
@@ -1946,6 +2059,7 @@
 - リンク: nagasaki/nagasaki
 
 ### つきまち長崎横丁 / Tsukimachi Nagasaki Yokochō / Tsukimachi Nagasaki Yokochō
+- よみ: つきまちながさきよこちょう
 - 県: 長崎
 - 区分: 飲食街
 - 場所: 長崎市 / Nagasaki
@@ -1962,6 +2076,7 @@
 - リンク: nagasaki/meganebashi
 
 ### 熊本 桜の馬場 城彩苑「桜の小路」 / Sakura no Kōji, Josaien, Kumamoto / Sakura no Kōji, Josaien, Kumamoto
+- よみ: くまもとさくらのばばじょうさいえんさくらのこうじ
 - 県: 熊本
 - 区分: 飲食街
 - 場所: 熊本市 / Kumamoto
@@ -1976,6 +2091,7 @@
 - リンク: kumamoto/kumamoto-castle
 
 ### 熊本 上乃裏通り / Kaminoura-dōri, Kumamoto / Kaminoura-dōri, Kumamoto
+- よみ: くまもとかみのうらどおり
 - 県: 熊本
 - 区分: 飲食街
 - 場所: 熊本市 / Kumamoto
@@ -1989,6 +2105,7 @@
 - 公式サイト: https://kumamoto-guide.jp/spots/detail/101
 
 ### 府内五番街商店街 / Funai Gobangai Shopping Street, Ōita / Calle comercial Funai Gobangai, Ōita
+- よみ: ふないごばんがいしょうてんがい
 - 県: 大分
 - 区分: 飲食街
 - 場所: 大分市 / Ōita
@@ -2004,6 +2121,7 @@
 - 公式サイト: https://funai5ave.com/
 
 ### 由布院 湯の坪街道 / Yunotsubo Kaidō, Yufuin / Yunotsubo Kaidō, Yufuin
+- よみ: ゆふいんゆのつぼかいどう
 - 県: 大分
 - 区分: 飲食街
 - 場所: 由布市 / Yufu
@@ -2015,6 +2133,7 @@
 - リンク: oita/yufuin
 
 ### 西橘通り（ニシタチ） / Nishi-Tachibana Street (Nishitachi), Miyazaki / Calle Nishi-Tachibana (Nishitachi), Miyazaki
+- よみ: にしたちばなどおり
 - 県: 宮崎
 - 区分: 飲食街
 - 場所: 宮崎市 / Miyazaki
@@ -2029,6 +2148,7 @@
 - 公式サイト: https://www.kanko-miyazaki.jp/spot/1235
 
 ### 天文館エリア / Tenmonkan Area, Kagoshima / Zona de Tenmonkan, Kagoshima
+- よみ: てんもんかんえりあ
 - 県: 鹿児島
 - 区分: 飲食街
 - 場所: 鹿児島市 / Kagoshima
@@ -2043,6 +2163,7 @@
 - リンク: kagoshima/tenmonkan
 
 ### かごっまふるさと屋台村 / Kagomma Furusato Yatai Village / Kagomma Furusato Yatai Village
+- よみ: かごっまふるさとやたいむら
 - 県: 鹿児島
 - 区分: 飲食街
 - 場所: 鹿児島市 / Kagoshima
@@ -2057,6 +2178,7 @@
 - リンク: kagoshima/kagoshima
 
 ### 那覇 第一牧志公設市場 / Makishi Public Market, Naha / Mercado público Makishi de Naha
+- よみ: なはだいいちまきしこうせついちば
 - 県: 沖縄
 - 区分: 飲食街
 - 場所: 那覇市 / Naha
@@ -2071,6 +2193,7 @@
 - リンク: okinawa/kokusai-dori-and-makishi-market
 
 ### 那覇 国際通り屋台村 / Kokusai-dōri Yatai Village, Naha / Kokusai-dōri Yatai Village, Naha
+- よみ: なはこくさいどおりやたいむら
 - 県: 沖縄
 - 区分: 飲食街
 - 場所: 那覇市 / Naha
@@ -2083,6 +2206,7 @@
 - リンク: okinawa/kokusai-dori-and-makishi-market
 
 ### 那覇 栄町市場 / Sakaemachi Market, Naha / Mercado Sakaemachi de Naha
+- よみ: なはさかえまちいちば
 - 県: 沖縄
 - 区分: 飲食街
 - 場所: 那覇市 / Naha
