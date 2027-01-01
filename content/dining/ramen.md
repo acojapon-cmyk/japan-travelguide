@@ -170,6 +170,22 @@
 - English: Open since 1964. A layer of lard keeps the rich miso soup piping hot, one of the defining flavors of Sapporo miso ramen. Mind your tongue.
 - Español: Abierto desde 1964. Una capa de manteca mantiene muy caliente la intensa sopa de miso, uno de los sabores emblemáticos de Sapporo. Cuidado, quema.
 
+### すみれ 札幌すすきの店 / Sumire, Sapporo Susukino / Sumire, Sapporo Susukino
+- よみ: すみれさっぽろすすきのてん
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 夜10時以降も営業
+- 規模: 24席 / 24 seats / 24 plazas
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: 地下鉄 すすきの駅から歩いて約1分。ピクシスビル2階 / About 1 min on foot from Susukino Station (subway), on 2F of the Pixis Building / A 1 min a pie de la estación Susukino (metro), en la 2.ª planta del edificio Pixis
+- 営業時間: 17:30〜翌0:30。決まった休みなし。変わることがあるので行く前に確認を / 17:30–0:30; no regular closing day; may change, so check before you go / 17:30–0:30; sin día de cierre fijo; puede cambiar; consulte antes de ir
+- 支払い: 交通系ICカード（Suicaなど）は使えます。カード・QR決済は不可 / Transit IC cards (such as Suica) accepted; no credit cards or QR payments / Acepta tarjetas de transporte (como Suica); no tarjetas de crédito ni QR
+- 日本語: 札幌みそラーメンの名店「すみれ」の、すすきのにある支店。ラードでおおわれた熱々の濃いみそスープを、夜に楽しめます。中の島の本店より駅に近く、観光の途中に寄りやすい店です。
+- English: The Susukino branch of Sumire, the famed Sapporo miso ramen shop. Enjoy its piping-hot, rich miso soup under a layer of lard in the evening. Closer to a station than the main shop in Nakanoshima, so it is easy to fit into a trip.
+- Español: El local de Susukino de Sumire, célebre casa de ramen de miso de Sapporo. Por la noche sirve su intensa sopa de miso, muy caliente bajo una capa de manteca. Está más cerca del metro que el local principal de Nakanoshima.
+- リンク: hokkaido/sapporo
+
 ### えびそば一幻 総本店 / Ebisoba Ichigen, Main Shop / Ebisoba Ichigen, local principal
 - よみ: えびそばいちげんそうほんてん
 - 県: 北海道
@@ -1252,6 +1268,82 @@
 - English: The shop of the late Minoru Sano, nicknamed the "Demon of Ramen." Known for carefully chosen ingredients such as Nagoya Cochin chicken and silky thin noodles.
 - Español: El local del difunto Minoru Sano, apodado el "demonio del ramen". Conocido por ingredientes selectos, como el pollo Nagoya Cochin, y fideos finos y sedosos.
 - 公式サイト: https://shinasobaya.shop-pro.jp/
+
+### 北海道ラーメン 赤レンガ / Hokkaido Ramen Akarenga
+- よみ: ほっかいどうらーめんあかれんが
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: みそ, 担々麺・辛い, とんこつ
+- 目印: 駅・電停から歩いて10分以内
+- 規模: 16席（カウンター8席、テーブル4卓） / 16 seats (8 at the counter, 4 tables) / 16 plazas (8 en la barra y 4 mesas)
+- 選んだ理由: 鶴見で約30年続く、辛いみそラーメンの店。FMヨコハマの番組でも紹介 / A spicy miso ramen shop that has served Tsurumi for some 30 years; featured by radio station FM Yokohama / Local de ramen de miso picante con unos 30 años en Tsurumi; presentado por la emisora FM Yokohama
+- アクセス: JR鶴見駅 西口から歩いて約3分。鶴見フーガ2の地下1階 / About 3 min on foot from the west exit of JR Tsurumi Station, on B1F of Tsurumi Fuga 2 / A unos 3 min a pie de la salida oeste de la estación JR Tsurumi, en el sótano 1 de Tsurumi Fuga 2
+- 営業時間: 11:15〜14:25、17:30〜20:55（日曜の夜は20:25まで）。木曜休み / 11:15–14:25, 17:30–20:55 (Sun evening to 20:25); closed Thu / 11:15–14:25, 17:30–20:55 (dom noche hasta 20:25); cierra jue
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 名物は旨辛の「味噌オロチョンラーメン」。とんこつと和風だしを合わせたスープに4種類のみそを合わせ、札幌の西山製麺の麺を使います。辛さは何段階からも選べます。2024年に駅の東側から今の場所へ移りました。
+- English: Known for "miso orochon," a savory, spicy miso ramen. The soup blends pork bone and Japanese-style stock with four kinds of miso, served with noodles from Nishiyama Seimen in Sapporo. You can choose from several levels of heat. It moved here from the east side of the station in 2024.
+- Español: Famoso por el "miso orochon", un ramen de miso sabroso y picante. La sopa une caldo de cerdo y caldo japonés con cuatro tipos de miso, con fideos de Nishiyama Seimen, de Sapporo. Hay varios niveles de picante. En 2024 se trasladó aquí desde el lado este de la estación.
+- 公式サイト: https://saipon.jp/h/ramen-akarenga/
+
+### 北ノ麺 もりうち / Kitanomen Moriuchi
+- よみ: きたのめんもりうち
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: 牛骨・カレーなど, 担々麺・辛い, しょうゆ, みそ
+- 目印: 駅・電停から歩いて10分以内
+- 規模: 21席（カウンター9席、テーブル12席） / 21 seats (9 at the counter, 12 at tables) / 21 plazas (9 en la barra y 12 en mesas)
+- 選んだ理由: 横浜ではめずらしい「札幌スパイシーラーメン」の店 / Serves "Sapporo spicy ramen," a rare find in Yokohama / Sirve "ramen especiado de Sapporo", poco común en Yokohama
+- アクセス: 京急鶴見駅から歩いて約3分、JR鶴見駅 東口から約5分 / About 3 min on foot from Keikyū Tsurumi Station, or 5 min from the east exit of JR Tsurumi Station / A unos 3 min a pie de la estación Keikyū Tsurumi o 5 min de la salida este de JR Tsurumi
+- 営業時間: 11:00〜15:00、17:00〜21:00（土日・祝日の夜は20:00まで）。火曜休み（第1・第3水曜も休むことあり） / 11:00–15:00, 17:00–21:00 (weekend and holiday evenings to 20:00); closed Tue (sometimes 1st & 3rd Wed) / 11:00–15:00, 17:00–21:00 (noches de fin de semana y festivos hasta 20:00); cierra mar (a veces 1.er y 3.er mié)
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2021年開業。札幌ラーメンとスープカレーを合わせたような「札幌スパイシーラーメン」の店です。鶏と豚のスープに和風だしと十数種類のスパイスを重ね、しょうゆ味の「さらうま」とみそ味の「こくうま」から選べます。麺は札幌の製麺所の特注です。
+- English: Open since 2021. Its "Sapporo spicy ramen" is like Sapporo ramen crossed with soup curry: chicken and pork broth with Japanese-style stock and more than ten spices. Choose soy-based "Sara-uma" or miso-based "Koku-uma." The noodles are custom-made in Sapporo.
+- Español: Abierto desde 2021. Su "ramen especiado de Sapporo" es como un cruce entre el ramen de Sapporo y el curry en sopa: caldo de pollo y cerdo con caldo japonés y más de diez especias. Elija "Sara-uma" (soja) o "Koku-uma" (miso). Los fideos se hacen por encargo en Sapporo.
+
+### すみれ 横浜店 / Sumire, Yokohama / Sumire, Yokohama
+- よみ: すみれよこはまてん
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: みそ
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 規模: 28席（カウンター8席とテーブル） / 28 seats (8 at the counter, plus tables) / 28 plazas (8 en la barra y mesas)
+- 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
+- アクセス: JR・市営地下鉄 桜木町駅から歩いて約5分（野毛） / About 5 min on foot from Sakuragichō Station (JR and subway), in Noge / A unos 5 min a pie de la estación Sakuragichō (JR y metro), en Noge
+- 営業時間: 11:00〜20:00。木曜休み / 11:00–20:00; closed Thu / 11:00–20:00; cierra jue
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- 日本語: 札幌みそラーメンの名店「すみれ」の横浜店で、2019年に開業。ラードでおおわれた熱々の濃いみそスープに、しょうがの香りと西山製麺のちぢれ麺がよく合います。飲食店の多い野毛にあります。
+- English: The Yokohama branch of Sapporo's famed miso ramen shop Sumire, open since 2019. A layer of lard keeps the rich miso soup piping hot, with a hint of ginger and curly Nishiyama Seimen noodles. It is in Noge, a lively dining quarter.
+- Español: El local de Yokohama de Sumire, célebre casa de ramen de miso de Sapporo, abierto desde 2019. Una capa de manteca mantiene muy caliente la intensa sopa de miso, con un toque de jengibre y fideos rizados de Nishiyama Seimen. Está en Noge, animado barrio de restaurantes.
+- リンク: yokohama/sakuragicho-noge
+
+### 本場札幌らーめん 麺屋 和光 / Menya Wakō (Sapporo ramen) / Menya Wakō (ramen de Sapporo)
+- よみ: ほんばさっぽろらーめんめんやわこう
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: みそ
+- 規模: カウンター10席 / 10 counter seats / 10 plazas en la barra
+- 選んだ理由: 札幌で修業した店主の、本場の札幌みそラーメン / Authentic Sapporo miso ramen by a chef who trained in Sapporo / Auténtico ramen de miso de Sapporo, de un cocinero formado allí
+- アクセス: 京急富岡駅から歩いて約20分（磯子区上中里町）。駅から遠いので、タクシーやバスが便利 / About 20 min on foot from Keikyū Tomioka Station (Kaminakazato-chō, Isogo Ward); far from the station, so a taxi or bus is handy / A unos 20 min a pie de la estación Keikyū Tomioka (Kaminakazato-chō, distrito de Isogo); queda lejos, mejor en taxi o autobús
+- 営業時間: 11:00〜14:50、18:00〜20:50（水・金は昼のみ）。月曜・第3火曜休み。変わることがあるので行く前に確認を / 11:00–14:50, 18:00–20:50 (Wed and Fri lunch only); closed Mon and 3rd Tue; may change, so check before you go / 11:00–14:50, 18:00–20:50 (mié y vie solo mediodía); cierra lun y 3.er mar; puede cambiar; consulte antes de ir
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 2008年開業。カウンターだけの小さな店です。ラードでふたをした熱々のみそスープに、いためたもやしと厚いチャーシュー、西山製麺の中太ちぢれ麺を合わせます。
+- English: Open since 2008, a small shop with counter seats only. Piping-hot miso soup sealed with lard comes with stir-fried bean sprouts, thick roast pork and curly medium-thick noodles from Nishiyama Seimen.
+- Español: Abierto desde 2008, un pequeño local solo con barra. La sopa de miso, muy caliente bajo una capa de manteca, lleva brotes de soja salteados, cerdo en lonchas gruesas y fideos rizados de Nishiyama Seimen.
+
+### 札幌ラーメン 来々軒（星川） / Rairaiken, Hoshikawa (Sapporo ramen) / Rairaiken, Hoshikawa (ramen de Sapporo)
+- よみ: さっぽろらーめんらいらいけんほしかわ
+- 県: 神奈川
+- 場所: 横浜市 / Yokohama
+- 種類: みそ, 担々麺・辛い
+- 目印: 駅・電停から歩いて10分以内, 夜10時以降も営業
+- 規模: カウンター17席 / 17 counter seats / 17 plazas en la barra
+- 選んだ理由: 星川で2005年から続く、札幌みそラーメンの店 / A Sapporo miso ramen shop serving Hoshikawa since 2005 / Local de ramen de miso de Sapporo, en Hoshikawa desde 2005
+- アクセス: 相鉄線 星川駅から歩いて約6分（保土ケ谷区川辺町） / About 6 min on foot from Hoshikawa Station (Sōtetsu Line), in Kawabe-chō, Hodogaya Ward / A unos 6 min a pie de la estación Hoshikawa (línea Sōtetsu), en Kawabe-chō, distrito de Hodogaya
+- 営業時間: 11:00〜14:30（土日・祝日は15:00まで）、18:00〜24:00。木曜休み / 11:00–14:30 (weekends and holidays to 15:00), 18:00–24:00; closed Thu / 11:00–14:30 (fines de semana y festivos hasta 15:00), 18:00–24:00; cierra jue
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: カウンターだけの、地元で親しまれている店。西山製麺のちぢれ麺を使った札幌みそラーメンと、辛い「味噌オロチョンラーメン」が看板で、餃子もあります。夜は遅くまで開いています。
+- English: A counter-only neighborhood shop. The specialties are Sapporo miso ramen with curly Nishiyama Seimen noodles and the spicy "miso orochon"; gyoza are served too. Open late into the evening.
+- Español: Un local de barrio solo con barra. Sus especialidades son el ramen de miso de Sapporo con fideos rizados de Nishiyama Seimen y el picante "miso orochon"; también hay gyoza. Abre hasta tarde.
 
 ### 厚木本丸亭 / Atsugi Honmarutei
 - よみ: あつぎほんまるてい
