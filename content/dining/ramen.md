@@ -357,6 +357,21 @@
 - 公式サイト: https://men-eiji.jp/
 - リンク: hokkaido/sapporo
 
+### 麺処 白樺山荘 真駒内本店 / Shirakaba Sansō, Makomanai Main Shop / Shirakaba Sansō, local principal de Makomanai
+- よみ: めんどころしらかばさんそうまこまないほんてん
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ, しょうゆ, 塩
+- 規模: 22席（カウンターとテーブル） / 22 seats (counter and tables) / 22 plazas (barra y mesas)
+- 選んだ理由: 札幌市の公式観光サイトが、みそラーメンで定評のある店として紹介（すすきのの支店） / Sapporo's official tourism site introduces its Susukino branch as an established name for miso ramen / La web oficial de turismo de Sapporo presenta su local de Susukino como un nombre consolidado del ramen de miso
+- アクセス: 地下鉄南北線 真駒内駅から歩いて約11分 / About 11 min on foot from Makomanai Station (Namboku subway line) / A unos 11 min a pie de la estación Makomanai (metro, línea Namboku)
+- 営業時間: 11:00〜21:00。12月31日〜1月2日は休み / 11:00–21:00; closed Dec 31–Jan 2 / 11:00–21:00; cierra del 31 de diciembre al 2 de enero
+- 支払い: カード・電子マネー・QR決済は使えません。現金を用意 / No cards, e-money or QR payments; bring cash / No acepta tarjeta, pago electrónico ni QR; lleve efectivo
+- 日本語: 1997年創業。白こうじみそと白みそを合わせた、濃厚なのにしつこくないみそラーメンが看板です。サービスのゆで卵も名物（個数は店で確認を）。すすきのの元祖さっぽろラーメン横丁（夜のみ。日曜・月曜休み）や、新千歳空港の国内線ターミナル3階にも店があります。
+- English: Founded in 1997. The signature miso ramen blends white kōji miso and white miso: rich but never heavy. The free boiled eggs are well known too (ask how many you may take). There are also branches in Susukino's Ganso Sapporo Ramen Yokochō (evenings only; closed Sun and Mon) and on 3F of the domestic terminal at New Chitose Airport.
+- Español: Fundado en 1997. Su ramen de miso estrella mezcla miso blanco de kōji y miso blanco: intenso, pero nada pesado. También son conocidos sus huevos cocidos gratis (pregunte cuántos puede tomar). Tiene locales en Ganso Sapporo Ramen Yokochō, en Susukino (solo de noche; cierra dom y lun), y en la 3.ª planta de la terminal nacional del aeropuerto New Chitose.
+- 公式サイト: http://www.shirakaba-sansou.jp/
+
 ### 蜂屋 五条創業店 / Hachiya, Gojō Original Shop / Hachiya, local original de Gojō
 - よみ: はちやごじょうそうぎょうてん
 - 県: 北海道
@@ -548,7 +563,7 @@
 - 目印: 駅・電停から歩いて10分以内
 - 選んだ理由: 「食べログ ラーメン百名店2026」に選出 / Named in Tabelog's Top 100 Ramen Shops 2026 / Elegido en los 100 mejores locales de ramen 2026 de Tabelog
 - アクセス: JR南小樽駅から歩いて約4分 / About 4 min on foot from JR Minami-Otaru Station / A unos 4 min a pie de la estación JR Minami-Otaru
-- 営業時間: 11:00〜18:30（月曜は15:00まで、土日・祝日は19:00まで）。火曜休み。午後に1時間ほど休憩あり / 11:00–18:30 (Mon to 15:00, weekends and holidays to 19:00); closed Tue; about an hour's break in the afternoon / 11:00–18:30 (lun hasta 15:00, fines de semana y festivos hasta 19:00); cierra mar; pausa de una hora por la tarde
+- 営業時間: 11:00〜15:00、16:00〜18:30（月曜は15:00まで、土日は19:00まで）。火曜休み。スープがなくなりしだい終了 / 11:00–15:00, 16:00–18:30 (Mon to 15:00, weekends to 19:00); closed Tue; closes when the soup runs out / 11:00–15:00, 16:00–18:30 (lun hasta 15:00, fines de semana hasta 19:00); cierra mar; cierra al agotarse la sopa
 - 支払い: カードは不可。PayPayは使えます / No cards; PayPay accepted / No acepta tarjeta; sí PayPay
 - 日本語: 1994年開業。半日煮込んで一晩寝かせたスープに、出す前にもう一度だしを加えて香りを立てます。小樽の街歩きの途中に寄れる人気店です。
 - English: Open since 1994. The soup is simmered for half a day, rested overnight and refreshed with more stock before serving. A popular stop while exploring Otaru.
