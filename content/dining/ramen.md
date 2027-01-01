@@ -169,6 +169,7 @@
 - 日本語: 1964年開業。表面をラードがおおい、最後まで熱い濃厚なみそスープは、札幌みそラーメンを代表する味の一つです。やけどに気をつけて。
 - English: Open since 1964. A layer of lard keeps the rich miso soup piping hot, one of the defining flavors of Sapporo miso ramen. Mind your tongue.
 - Español: Abierto desde 1964. Una capa de manteca mantiene muy caliente la intensa sopa de miso, uno de los sabores emblemáticos de Sapporo. Cuidado, quema.
+- 公式サイト: http://www.sumireya.com/
 
 ### すみれ 札幌すすきの店 / Sumire, Sapporo Susukino / Sumire, Sapporo Susukino
 - よみ: すみれさっぽろすすきのてん
@@ -184,6 +185,7 @@
 - 日本語: 札幌みそラーメンの名店「すみれ」の、すすきのにある支店。ラードでおおわれた熱々の濃いみそスープを、夜に楽しめます。中の島の本店より駅に近く、観光の途中に寄りやすい店です。
 - English: The Susukino branch of Sumire, the famed Sapporo miso ramen shop. Enjoy its piping-hot, rich miso soup under a layer of lard in the evening. Closer to a station than the main shop in Nakanoshima, so it is easy to fit into a trip.
 - Español: El local de Susukino de Sumire, célebre casa de ramen de miso de Sapporo. Por la noche sirve su intensa sopa de miso, muy caliente bajo una capa de manteca. Está más cerca del metro que el local principal de Nakanoshima.
+- 公式サイト: http://www.sumireya.com/
 - リンク: hokkaido/sapporo
 
 ### えびそば一幻 総本店 / Ebisoba Ichigen, Main Shop / Ebisoba Ichigen, local principal
@@ -1314,6 +1316,7 @@
 - 日本語: 札幌みそラーメンの名店「すみれ」の横浜店で、2019年に開業。ラードでおおわれた熱々の濃いみそスープに、しょうがの香りと西山製麺のちぢれ麺がよく合います。飲食店の多い野毛にあります。
 - English: The Yokohama branch of Sapporo's famed miso ramen shop Sumire, open since 2019. A layer of lard keeps the rich miso soup piping hot, with a hint of ginger and curly Nishiyama Seimen noodles. It is in Noge, a lively dining quarter.
 - Español: El local de Yokohama de Sumire, célebre casa de ramen de miso de Sapporo, abierto desde 2019. Una capa de manteca mantiene muy caliente la intensa sopa de miso, con un toque de jengibre y fideos rizados de Nishiyama Seimen. Está en Noge, animado barrio de restaurantes.
+- 公式サイト: http://www.sumireya.com/
 - リンク: yokohama/sakuragicho-noge
 
 ### 本場札幌らーめん 麺屋 和光 / Menya Wakō (Sapporo ramen) / Menya Wakō (ramen de Sapporo)
