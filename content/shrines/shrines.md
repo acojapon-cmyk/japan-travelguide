@@ -1133,6 +1133,15 @@ title_es: Santuarios, templos y castillos de Japón
 - Español: Templo zen Rinzai fundado en 1334, llamado "templo del bambú" por su jardín de unos 2.000 bambúes moso. Se puede tomar matcha contemplando el bosque.
 - リンク: yokohama/hokokuji
 
+### 妙本寺（鎌倉） / Myōhon-ji (Kamakura) / Myōhon-ji (Kamakura)
+- エリア: 鎌倉 / Kamakura / Kamakura
+- 種類: 寺
+- 県: 神奈川
+- 日本語: 1260年の創建と伝わる、日蓮宗の最も古い寺の一つ。北条氏に滅ぼされた武士・比企一族の屋敷跡に、生き残った比企能本が一族を弔うために建て、日蓮が開山となったとされます。大きな木造の祖師堂があります。
+- English: One of the oldest temples of the Nichiren school, said to date from 1260. Hiki Yoshimoto, a survivor of the samurai clan destroyed by the Hōjō, is said to have built it on the site of the family residence to pray for his kin, with Nichiren as founding priest. It has a large wooden Founder's Hall (Soshidō).
+- Español: Uno de los templos más antiguos de la escuela Nichiren, fundado según la tradición en 1260. Hiki Yoshimoto, superviviente del clan samurái aniquilado por los Hōjō, lo habría levantado en el solar de la residencia familiar para rezar por los suyos, con Nichiren como primer abad. Tiene un gran salón de madera del fundador (Soshidō).
+- リンク: yokohama/myohonji
+
 ### 鎌倉宮 / Kamakura-gū / Kamakura-gū
 - エリア: 鎌倉 / Kamakura / Kamakura
 - 種類: 神社

@@ -549,10 +549,11 @@ title_es: Los mejores lugares para ver cerezos en Japón
 - 県: 神奈川
 - 市町村: 鎌倉市 / Kamakura
 - 見頃: 3月下旬〜4月上旬
-- アクセス: 鎌倉駅東口から徒歩約7分 / 7-min walk from the East Exit of Kamakura Station / A 7 min a pie de la salida este de la estación de Kamakura
+- アクセス: 鎌倉駅東口から徒歩約8分 / 8-min walk from the East Exit of Kamakura Station / A 8 min a pie de la salida este de la estación de Kamakura
 - 日本語: 駅の近くなのに、森に囲まれた静かな日蓮宗の寺。大きな木造の祖師堂の前に、ソメイヨシノ、しだれ桜、八重桜が順に咲きます。桜が散るころには、ピンクのカイドウの花も見頃です。
 - English: A quiet Nichiren temple in the woods, though close to the station. Somei-yoshino, weeping and double-flowered cherries bloom in turn before its large wooden Soshidō hall, and pink crabapple blossoms follow as the cherries fall.
 - Español: Templo de la escuela Nichiren, tranquilo y rodeado de bosque aunque está cerca de la estación. Ante su gran pabellón de madera, el Soshidō, florecen por turno los Somei-yoshino, los llorones y los de flor doble, y después los manzanos ornamentales rosados.
+- リンク: yokohama/myohonji
 - 周辺: 本覚寺 / Hongaku-ji Temple / Templo Hongaku-ji | 駅から徒歩5分。しだれ桜で知られる / 5 min from the station, known for its weeping cherry / A 5 min de la estación, conocido por su cerezo llorón
 - 周辺: 由比ヶ浜 / Yuigahama Beach / Playa de Yuigahama | 鎌倉の海を散歩できる長い砂浜 / A long sandy beach for a seaside walk / Larga playa de arena para pasear junto al mar | yokohama/yuigahama
 
