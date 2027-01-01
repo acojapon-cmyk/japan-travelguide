@@ -331,6 +331,12 @@ table.trtl th.y .wa{white-space:normal}
 #calprefs[hidden], .calprefs[hidden] { display: none; }
 .prefg[data-p] + .prefg { margin-top: .5em; }
 .kindg + .kindg { margin-top: 1em; }
+.ownf { margin-top: 12px; border: 2px solid var(--c); border-radius: 10px; background: #fff; }
+.ownf > summary { padding: 9px 12px; cursor: pointer; font-weight: 700; color: var(--c); }
+.ownf > summary .l-ja { display: inline; }
+.ownf > summary .l-en, .ownf > summary .l-es { display: inline-block; margin-right: .6em; line-height: 1.4; font-size: .74rem; font-weight: 400; color: #555; }
+.ownf > .cfh, .ownf > .regnav { margin-left: 10px; margin-right: 10px; }
+.ownf > .regnav { margin-bottom: 10px; }
 .kindh { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .5em; margin: .6em 0 .3em; padding: .3em 44px .3em 0; border-bottom: 3px solid var(--c); color: var(--c); font-size: .98rem; }
 .kindh .l-en, .kindh .l-es { font-size: .74rem; font-weight: 400; color: #555; }
 .kindh .prefn { position: absolute; right: 4px; top: .35em; padding: 1px 8px; border-radius: 999px; background: var(--c); color: #fff; font-size: .74rem; font-style: normal; }

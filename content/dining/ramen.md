@@ -1,10 +1,13 @@
 <!--
+このファイルは「全国食べ歩き」のページ（/dining/）にのせるラーメン店です。ここに書いた店には、自動で「🍜 ラーメン店」の印が付き、県の中の「ラーメン店」の見出しに入ります。
 書き方:
 ・「### 店名 / 英語 / スペイン語」で1店。その下に:
+  - よみ: 店名の読みをひらがなで （必ず書く。並び順に使います）
   - 県: 東京 （都道府県名。「県」は付けない）→ 地域と県の見出しは自動で決まります
   - 場所: 新宿区 / Shinjuku （市区町村名。スペイン語が英語と同じなら省略可）
   - 種類: しょうゆ, 塩, みそ, とんこつ, 煮干し・魚介, 鶏, つけ麺, 担々麺・辛い, 牛骨・カレーなど （カンマ区切り）
   - 目印: 駅・電停から歩いて10分以内, カード・電子マネー可, 予約できる, 朝9時までに開店, 夜10時以降も営業 （カンマ区切り。当てはまるものだけ。省略可）
+  - 規模: カウンター16席など 日本語 / 英語 / スペイン語 （省略可）
   - 選んだ理由: 受賞や公式観光サイトでの紹介など 日本語 / 英語 / スペイン語
   - アクセス: 最寄り駅などからの行き方 日本語 / 英語 / スペイン語
   - 営業時間: 時間と休み 日本語 / 英語 / スペイン語
@@ -16,13 +19,14 @@
   - 公式サイト: URL（省略可。複数はカンマ区切り）
   - リンク: 観光スポット（例 tokyo/ginza。そのスポットのページにもこのページへのボタンが付きます。省略可）
 ・全国に店があるチェーンは「- 県: 全国」と書きます。ページの最初の「全国（チェーン）」にまとまります。「- 場所:」に店の数や地域、「- 店舗一覧:」に店を探せる公式ページのURLを書いてください。
-・同じ県の中は、書いた順に並びます。東京は住所順（千代田区、中央区、港区…の区の順、同じ区の中は町名の五十音順）にしているので、足すときはその位置に入れてください。閉店したら、その「###」から次の「###」の前までを消してください。
+・同じ県の中は「- よみ:」の五十音順に自動で並びます。北海道は市ごと、東京は区ごとの見出しが付き、見出しの順番は、このファイルで先に出てくる順です。東京だけは、区の中も書いた順（住所順）に並ぶので、足すときは、千代田区、中央区、港区…の区の順、同じ区の中は町名の五十音順の位置に入れてください。閉店したら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・ラーメン横丁やラーメン施設など、店が集まる場所は食べ歩きのページ（content/dining/）へ。
+・ラーメン横丁やラーメン施設など、店が集まる場所は、となりの dining.md に「区分: 飲食街」で書きます。
 ・「食べログ ラーメン百名店」は毎年12月ごろに発表されます。新しい年の版が出たら見直してください。
 -->
 
 ### 一蘭 / Ichiran
+- よみ: いちらん
 - 県: 全国
 - 場所: 北海道から沖縄まで約85店 / About 85 shops, Hokkaido to Okinawa / Unos 85 locales, de Hokkaido a Okinawa
 - 種類: とんこつ
@@ -37,6 +41,7 @@
 - 店舗一覧: https://ichiran.com/shop/
 
 ### 一風堂 / Ippudo
+- よみ: いっぷうどう
 - 県: 全国
 - 場所: 北海道から沖縄まで約155店 / About 155 shops, Hokkaido to Okinawa / Unos 155 locales, de Hokkaido a Okinawa
 - 種類: とんこつ
@@ -50,6 +55,7 @@
 - 店舗一覧: https://stores.ippudo.com/
 
 ### 天下一品 / Tenkaippin
+- よみ: てんかいっぴん
 - 県: 全国
 - 場所: 東北から沖縄まで約190店 / About 190 shops, Tōhoku to Okinawa / Unos 190 locales, de Tōhoku a Okinawa
 - 種類: 鶏
@@ -63,6 +69,7 @@
 - 店舗一覧: https://www.tenkaippin.co.jp/shop/
 
 ### 丸源ラーメン / Marugen Ramen
+- よみ: まるげんらーめん
 - 県: 全国
 - 場所: 北海道から沖縄まで約250店 / About 250 shops, Hokkaido to Okinawa / Unos 250 locales, de Hokkaido a Okinawa
 - 種類: しょうゆ
@@ -77,6 +84,7 @@
 - 店舗一覧: https://www.syodai-marugen.jp/shop/
 
 ### 来来亭 / Rairaitei
+- よみ: らいらいてい
 - 県: 全国
 - 場所: 関東から九州まで200店以上 / Over 200 shops, Kantō to Kyūshū / Más de 200 locales, de Kantō a Kyūshū
 - 種類: しょうゆ, 鶏
@@ -91,6 +99,7 @@
 - 店舗一覧: https://www.rairaitei.co.jp/store/
 
 ### ラーメン山岡家 / Ramen Yamaokaya
+- よみ: らーめんやまおかや
 - 県: 全国
 - 場所: 34都道府県に約200店 / About 200 shops in 34 prefectures / Unos 200 locales en 34 prefecturas
 - 種類: とんこつ, しょうゆ, みそ, 塩
@@ -105,6 +114,7 @@
 - 店舗一覧: https://www.yamaokaya.com/shops/
 
 ### 幸楽苑 / Kōrakuen
+- よみ: こうらくえん
 - 県: 全国
 - 場所: 東北・関東・甲信越・静岡に約360店 / About 360 shops in Tōhoku, Kantō, Kōshin'etsu and Shizuoka / Unos 360 locales en Tōhoku, Kantō, Kōshin'etsu y Shizuoka
 - 種類: しょうゆ
@@ -118,6 +128,7 @@
 - 店舗一覧: https://stores.kourakuen.co.jp/
 
 ### 町田商店 / Machida Shōten
+- よみ: まちだしょうてん
 - 県: 全国
 - 場所: 岩手から宮崎まで約200店 / About 200 shops, Iwate to Miyazaki / Unos 200 locales, de Iwate a Miyazaki
 - 種類: とんこつ, しょうゆ
@@ -131,6 +142,7 @@
 - 店舗一覧: https://shop.machidashoten.com/japan/all/
 
 ### 麺屋 彩未 / Menya Saimi
+- よみ: めんやさいみ
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ
@@ -145,6 +157,7 @@
 - 公式サイト: https://www.menya-saimi.com/
 
 ### すみれ 札幌中の島本店 / Sumire, Nakanoshima Main Shop / Sumire, local principal de Nakanoshima
+- よみ: すみれさっぽろなかのしまほんてん
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ
@@ -158,6 +171,7 @@
 - Español: Abierto desde 1964. Una capa de manteca mantiene muy caliente la intensa sopa de miso, uno de los sabores emblemáticos de Sapporo. Cuidado, quema.
 
 ### えびそば一幻 総本店 / Ebisoba Ichigen, Main Shop / Ebisoba Ichigen, local principal
+- よみ: えびそばいちげんそうほんてん
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: 煮干し・魚介, みそ, 塩, しょうゆ
@@ -173,6 +187,7 @@
 - リンク: hokkaido/sapporo
 
 ### 味の三平 / Aji no Sanpei
+- よみ: あじのさんぺい
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ
@@ -186,6 +201,7 @@
 - リンク: hokkaido/sapporo
 
 ### さっぽろ純連 札幌店 / Sapporo Junren, Sapporo Shop / Sapporo Junren, local de Sapporo
+- よみ: さっぽろじゅんれんさっぽろてん
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ
@@ -200,6 +216,7 @@
 - リンク: hokkaido/sapporo
 
 ### けやき すすきの本店 / Keyaki, Susukino Main Shop / Keyaki, local principal de Susukino
+- よみ: けやきすすきのほんてん
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ
@@ -215,6 +232,7 @@
 - リンク: hokkaido/sapporo
 
 ### らーめん信玄 南6条店 / Ramen Shingen, Minami 6-jō / Ramen Shingen, Minami 6-jō
+- よみ: らーめんしんげんみなみろくじょうてん
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ, しょうゆ, 塩, とんこつ
@@ -229,6 +247,7 @@
 - リンク: hokkaido/sapporo
 
 ### 狼スープ / Ōkami Soup
+- よみ: おおかみすーぷ
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ
@@ -244,6 +263,7 @@
 - リンク: hokkaido/sapporo
 
 ### 麺屋 雪風 すすきの店 / Menya Yukikaze, Susukino / Menya Yukikaze, Susukino
+- よみ: めんやゆきかぜすすきのてん
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ, 煮干し・魚介, 鶏
@@ -259,6 +279,7 @@
 - リンク: hokkaido/sapporo
 
 ### 喜来登 / Kiraito
+- よみ: きらいと
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ, しょうゆ, 塩
@@ -273,6 +294,7 @@
 - リンク: hokkaido/sapporo
 
 ### ラーメン札幌 一粒庵 / Ramen Sapporo Ichiryūan
+- よみ: らーめんさっぽろいちりゅうあん
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: みそ, しょうゆ, 塩
@@ -289,6 +311,7 @@
 - リンク: hokkaido/sapporo
 
 ### らーめん五丈原 本店 / Ramen Gojōgen, Main Shop / Ramen Gojōgen, local principal
+- よみ: らーめんごじょうげんほんてん
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: 塩, とんこつ, みそ
@@ -303,6 +326,7 @@
 - リンク: hokkaido/sapporo
 
 ### 札幌 凡の風 / Sapporo Bon no Kaze
+- よみ: さっぽろぼんのかぜ
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: 塩, しょうゆ, みそ, つけ麺, 鶏, 煮干し・魚介
@@ -318,6 +342,7 @@
 - リンク: hokkaido/sapporo
 
 ### MEN-EIJI HIRAGISHI BASE / Men-Eiji Hiragishi Base
+- よみ: めんえいじひらぎしべーす
 - 県: 北海道
 - 場所: 札幌市 / Sapporo
 - 種類: 煮干し・魚介, とんこつ, しょうゆ, 塩, つけ麺
@@ -333,6 +358,7 @@
 - リンク: hokkaido/sapporo
 
 ### 蜂屋 五条創業店 / Hachiya, Gojō Original Shop / Hachiya, local original de Gojō
+- よみ: はちやごじょうそうぎょうてん
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: しょうゆ, 煮干し・魚介
@@ -347,6 +373,7 @@
 - リンク: hokkaido/asahikawa
 
 ### 旭川らぅめん青葉 本店 / Asahikawa Ramen Aoba, Main Shop / Asahikawa Ramen Aoba, local principal
+- よみ: あさひかわらーめんあおばほんてん
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: しょうゆ, 煮干し・魚介
@@ -362,6 +389,7 @@
 - リンク: hokkaido/asahikawa
 
 ### らーめんや天金 四条店 / Ramen-ya Tenkin, 4-jō / Ramen-ya Tenkin, 4-jō
+- よみ: らーめんやてんきんよじょうてん
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: しょうゆ, とんこつ, みそ, 塩
@@ -377,6 +405,7 @@
 - リンク: hokkaido/asahikawa
 
 ### 梅光軒 旭川本店 / Baikōken, Asahikawa Main Shop / Baikōken, local principal de Asahikawa
+- よみ: ばいこうけんあさひかわほんてん
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: しょうゆ, 煮干し・魚介, みそ, 塩
@@ -392,6 +421,7 @@
 - リンク: hokkaido/asahikawa
 
 ### らーめん山頭火 旭川本店 / Ramen Santōka, Asahikawa Main Shop / Ramen Santōka, local principal de Asahikawa
+- よみ: らーめんさんとうかあさひかわほんてん
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: 塩, とんこつ
@@ -406,6 +436,7 @@
 - リンク: hokkaido/asahikawa
 
 ### 味特 本店 / Ajitoku, Main Shop / Ajitoku, local principal
+- よみ: あじとくほんてん
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: しょうゆ
@@ -420,6 +451,7 @@
 - リンク: hokkaido/asahikawa
 
 ### ラーメン専門 つるや / Ramen Tsuruya
+- よみ: らーめんせんもんつるや
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: しょうゆ, 煮干し・魚介, とんこつ, みそ
@@ -434,6 +466,7 @@
 - リンク: hokkaido/asahikawa
 
 ### ラーメン専門 ひまわり / Ramen Himawari
+- よみ: らーめんせんもんひまわり
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: みそ, しょうゆ, 塩, 担々麺・辛い
@@ -448,6 +481,7 @@
 - リンク: hokkaido/asahikawa
 
 ### 生姜ラーメン みづの / Shōga Ramen Mizuno
+- よみ: しょうがらーめんみづの
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: しょうゆ
@@ -461,6 +495,7 @@
 - リンク: hokkaido/asahikawa
 
 ### みそラーメンのよし乃 本店 / Miso Ramen Yoshino, Main Shop / Miso Ramen Yoshino, local principal
+- よみ: みそらーめんのよしのほんてん
 - 県: 北海道
 - 場所: 旭川市 / Asahikawa
 - 種類: みそ, 担々麺・辛い
@@ -475,6 +510,7 @@
 - リンク: hokkaido/asahikawa
 
 ### 函館麺厨房あじさい 本店 / Ajisai, Main Shop / Ajisai, local principal
+- よみ: はこだてめんちゅうぼうあじさいほんてん
 - 県: 北海道
 - 場所: 函館市 / Hakodate
 - 種類: 塩
@@ -490,6 +526,7 @@
 - リンク: hokkaido/hakodate
 
 ### 滋養軒 / Jiyōken
+- よみ: じようけん
 - 県: 北海道
 - 場所: 函館市 / Hakodate
 - 種類: 塩
@@ -504,6 +541,7 @@
 - リンク: hokkaido/hakodate
 
 ### らーめん初代 小樽本店 / Ramen Shodai, Otaru Main Shop / Ramen Shodai, local principal de Otaru
+- よみ: らーめんしょだいおたるほんてん
 - 県: 北海道
 - 場所: 小樽市 / Otaru
 - 種類: しょうゆ, みそ
@@ -519,6 +557,7 @@
 - リンク: hokkaido/otaru
 
 ### ラーメン まるひら / Ramen Maruhira
+- よみ: らーめんまるひら
 - 県: 北海道
 - 場所: 釧路市 / Kushiro
 - 種類: しょうゆ, 塩, 煮干し・魚介
@@ -531,6 +570,7 @@
 - Español: Ramen al estilo de Kushiro desde 1959, con una sopa ligera de pescado. Cierra a primera hora de la tarde; vaya temprano.
 
 ### らーめん工房 魚一 / Ramen Kōbō Uocchi
+- よみ: らーめんこうぼううおっち
 - 県: 北海道
 - 場所: 釧路市 / Kushiro
 - 種類: 煮干し・魚介, しょうゆ
@@ -544,6 +584,7 @@
 - リンク: hokkaido/kushiro-washo-market-nusamai
 
 ### 味の大王 室蘭本店 / Aji no Daiō, Muroran Main Shop / Aji no Daiō, local principal de Muroran
+- よみ: あじのだいおうむろらんほんてん
 - 県: 北海道
 - 場所: 室蘭市 / Muroran
 - 種類: 牛骨・カレーなど
@@ -558,6 +599,7 @@
 - 公式サイト: http://www.muroran-curryramen.com/?page_id=595
 
 ### 中華そば ひらこ屋 / Chūka Soba Hirakoya
+- よみ: ちゅうかそばひらこや
 - 県: 青森
 - 場所: 青森市 / Aomori
 - 種類: 煮干し・魚介, しょうゆ
@@ -572,6 +614,7 @@
 - リンク: aomori/aomori-nebuta-festival
 
 ### たかはし中華そば店 / Takahashi Chūka Soba
+- よみ: たかはしちゅうかそばてん
 - 県: 青森
 - 場所: 弘前市 / Hirosaki
 - 種類: 煮干し・魚介, しょうゆ
@@ -586,6 +629,7 @@
 - 公式サイト: https://www.takahashi-chuukasobaten.com/
 
 ### らあめん サンド / Ramen Sando
+- よみ: らあめんさんど
 - 県: 岩手
 - 場所: 盛岡市 / Morioka
 - 種類: みそ, 担々麺・辛い, つけ麺
@@ -599,6 +643,7 @@
 - リンク: iwate/morioka
 
 ### だし廊 仙台南町通り本店 / Dashirō, Sendai Minamimachi-dōri Main Shop / Dashirō, local principal de Sendai
+- よみ: だしろうせんだいみなみまちどおりほんてん
 - 県: 宮城
 - 場所: 仙台市 / Sendai
 - 種類: 塩, 煮干し・魚介
@@ -613,6 +658,7 @@
 - 公式サイト: https://www.dashiro.com/
 
 ### 元祖十文字中華そば マルタマ / Marutama, Original Jūmonji Chūka Soba / Marutama, el Jūmonji chūka soba original
+- よみ: がんそじゅうもんじちゅうかそばまるたま
 - 県: 秋田
 - 場所: 横手市 / Yokote
 - 種類: 煮干し・魚介, しょうゆ
@@ -628,6 +674,7 @@
 - リンク: akita/yokote-kamakura
 
 ### 中華そば処 琴平荘 / Kompirasō
+- よみ: ちゅうかそばどころこんぴらそう
 - 県: 山形
 - 場所: 鶴岡市 / Tsuruoka
 - 種類: しょうゆ, 塩, 煮干し・魚介
@@ -642,6 +689,7 @@
 - 公式サイト: https://soba.sanze.jp
 
 ### ケンチャンラーメン 山形 / Kenchan Ramen Yamagata
+- よみ: けんちゃんらーめんやまがた
 - 県: 山形
 - 場所: 山形市 / Yamagata
 - 種類: しょうゆ, 煮干し・魚介
@@ -655,6 +703,7 @@
 - 公式サイト: http://81sta.jp/
 
 ### 坂内食堂 / Bannai Shokudō
+- よみ: ばんないしょくどう
 - 県: 福島
 - 場所: 喜多方市 / Kitakata
 - 種類: 塩, とんこつ
@@ -670,6 +719,7 @@
 - リンク: fukushima/kitakata
 
 ### とら食堂 / Tora Shokudō
+- よみ: とらしょくどう
 - 県: 福島
 - 場所: 白河市 / Shirakawa
 - 種類: しょうゆ, 鶏
@@ -683,6 +733,7 @@
 - リンク: fukushima/shirakawa-komine-castle
 
 ### 会津山塩ラーメン うえんで 本店 / Uende, Main Shop (Aizu mountain-salt ramen) / Uende, local principal (ramen de sal de montaña)
+- よみ: あいづやまじおらーめんうえんでほんてん
 - 県: 福島
 - 場所: 会津若松市 / Aizu-Wakamatsu
 - 種類: 塩
@@ -698,6 +749,7 @@
 - リンク: fukushima/aizu-wakamatsu-and-tsuruga-castle
 
 ### 煮干中華ソバ イチカワ / Niboshi Chūka Soba Ichikawa
+- よみ: にぼしちゅうかそばいちかわ
 - 県: 茨城
 - 場所: つくば市 / Tsukuba
 - 種類: 煮干し・魚介, 塩
@@ -711,6 +763,7 @@
 - リンク: ibaraki/mount-tsukuba
 
 ### 麺屋 ようすけ / Menya Yōsuke
+- よみ: めんやようすけ
 - 県: 栃木
 - 場所: 佐野市 / Sano
 - 種類: しょうゆ
@@ -724,6 +777,7 @@
 - Español: Popular local de ramen de Sano, estilo conocido por la masa prensada con caña de bambú. Fideos irregulares cortados a mano en sopa ligera de soja. Pruebe también las gyoza.
 
 ### だるま大使 本店 / Daruma Taishi, Main Shop / Daruma Taishi, local principal
+- よみ: だるまたいしほんてん
 - 県: 群馬
 - 場所: 高崎市 / Takasaki
 - 種類: とんこつ
@@ -737,6 +791,7 @@
 - リンク: gunma/takasaki-daruma
 
 ### 頑者 本店 / Ganja, Main Shop / Ganja, local principal
+- よみ: がんじゃほんてん
 - 県: 埼玉
 - 場所: 川越市 / Kawagoe
 - 種類: つけ麺, 煮干し・魚介, とんこつ
@@ -753,6 +808,7 @@
 - リンク: saitama/kawagoe
 
 ### 中華蕎麦 とみ田 本店 / Chūka Soba Tomita, Main Shop / Chūka Soba Tomita, local principal
+- よみ: ちゅうかそばとみたほんてん
 - 県: 千葉
 - 場所: 松戸市 / Matsudo
 - 種類: つけ麺, とんこつ, 煮干し・魚介
@@ -767,6 +823,7 @@
 - 公式サイト: http://www.tomita-cocoro.jp/
 
 ### 九州じゃんがら 秋葉原本店 / Kyushu Jangara, Akihabara Main Shop / Kyushu Jangara, local principal de Akihabara
+- よみ: きゅうしゅうじゃんがらあきはばらほんてん
 - 県: 東京
 - 場所: 千代田区 / Chiyoda
 - 種類: とんこつ, みそ
@@ -783,6 +840,7 @@
 - リンク: tokyo/akihabara
 
 ### 六厘舎 東京ラーメンストリート店 / Rokurinsha, Tokyo Ramen Street
+- よみ: ろくりんしゃとうきょうらーめんすとりーとてん
 - 県: 東京
 - 場所: 千代田区 / Chiyoda
 - 種類: つけ麺, とんこつ, 煮干し・魚介
@@ -799,6 +857,7 @@
 - リンク: tokyo/tokyo-station
 
 ### ど・みそ 京橋本店 / Do-Miso, Kyōbashi Main Shop / Do-Miso, local principal de Kyōbashi
+- よみ: どみそきょうばしほんてん
 - 県: 東京
 - 場所: 中央区 / Chūō
 - 種類: みそ, 担々麺・辛い
@@ -814,6 +873,7 @@
 - リンク: tokyo/ginza
 
 ### 銀座 八五 / Ginza Hachigō
+- よみ: ぎんざはちごう
 - 県: 東京
 - 場所: 中央区 / Chūō
 - 種類: 鶏
@@ -830,9 +890,11 @@
 - リンク: tokyo/ginza
 
 ### 支那麺 はしご 銀座四丁目店 / Shinamen Hashigo, Ginza 4-chōme / Shinamen Hashigo, Ginza 4-chōme
+- よみ: しなめんはしごぎんざよんちょうめてん
 - 県: 東京
 - 場所: 中央区 / Chūō
 - 種類: 担々麺・辛い, しょうゆ
+- 規模: カウンター16席 / 16 counter seats / 16 asientos en barra
 - 目印: 駅・電停から歩いて10分以内
 - 選んだ理由: しょうゆ味のスープで食べる「だんだんめん」で親しまれる、銀座の麺の店 / A Ginza noodle house loved for its soy-based "dandanmen" / Casa de fideos de Ginza apreciada por su "dandanmen" con base de soja
 - アクセス: 地下鉄 東銀座駅から歩いて約3分（銀座4-13-1） / About 3 min on foot from Higashi-Ginza subway station (4-13-1 Ginza) / A unos 3 min a pie de la estación de metro Higashi-Ginza (4-13-1 Ginza)
@@ -844,6 +906,7 @@
 - リンク: tokyo/ginza
 
 ### つじ田 銀座店 / Tsujita, Ginza / Tsujita, Ginza
+- よみ: つじたぎんざてん
 - 県: 東京
 - 場所: 中央区 / Chūō
 - 種類: つけ麺, とんこつ, 煮干し・魚介
@@ -856,9 +919,11 @@
 - English: A popular tsukemen (dipping noodle) shop that began in Kanda-Ochanomizu, Tokyo, in 2005. Custom-made noodles are dipped in a thick soup of pork bone, chicken and seafood. The shop suggests eating the first third plain, then squeezing on sudachi citrus, and finishing with black shichimi spice. At the end, ask for "sūpu-wari" to have the leftover dip thinned with broth and drink it. Rich ramen is also served.
 - Español: Popular local de tsukemen (fideos para mojar) nacido en Kanda-Ochanomizu, Tokio, en 2005. Los fideos, hechos por encargo, se mojan en una sopa espesa de hueso de cerdo, pollo y pescado. La casa aconseja comer el primer tercio tal cual, luego exprimir el cítrico sudachi y terminar con shichimi negro. Al final, pida "sūpu-wari" para diluir con caldo la salsa restante y beberla. También hay ramen espeso.
 - 公式サイト: https://tsukemen-tsujita.com/shop/?id=0010024
+- 店舗一覧: https://tsukemen-tsujita.com/shop/
 - リンク: tokyo/ginza
 
 ### 旭川ラーメン番外地 八重洲北口店 / Asahikawa Ramen Bangaichi, Yaesu / Asahikawa Ramen Bangaichi, Yaesu
+- よみ: あさひかわらーめんばんがいちやえすきたぐちてん
 - 県: 東京
 - 場所: 中央区 / Chūō
 - 種類: しょうゆ, みそ, 煮干し・魚介
@@ -873,6 +938,7 @@
 - リンク: tokyo/tokyo-station
 
 ### 赤坂一点張 / Akasaka Ittenbari
+- よみ: あかさかいってんばり
 - 県: 東京
 - 場所: 港区 / Minato
 - 種類: みそ
@@ -887,6 +953,7 @@
 - 公式サイト: http://akasakaittenbari.com/
 
 ### 入鹿TOKYO 六本木 / Iruca Tokyo Roppongi
+- よみ: いるかとうきょうろっぽんぎ
 - 県: 東京
 - 場所: 港区 / Minato
 - 種類: しょうゆ, 鶏
@@ -901,6 +968,7 @@
 - リンク: tokyo/roppongi
 
 ### SOBA HOUSE 金色不如帰 新宿御苑本店 / Soba House Konjiki Hototogisu, Shinjuku Gyoen / Soba House Konjiki Hototogisu, Shinjuku Gyoen
+- よみ: そばはうすこんじきほととぎすしんじゅくぎょえんほんてん
 - 県: 東京
 - 場所: 新宿区 / Shinjuku
 - 種類: 塩, しょうゆ, 煮干し・魚介
@@ -916,6 +984,7 @@
 - リンク: tokyo/shinjuku-gyoen
 
 ### さっぽろ羅偉伝 高田馬場店 / Sapporo Raiden, Takadanobaba / Sapporo Raiden, Takadanobaba
+- よみ: さっぽろらいでんたかだのばばてん
 - 県: 東京
 - 場所: 新宿区 / Shinjuku
 - 種類: みそ
@@ -929,6 +998,7 @@
 - Español: Local de ramen de miso de Sapporo abierto en 2014. Una capa de manteca mantiene caliente la sopa, con fideos rizados de grosor medio y jengibre rallado. Solo barra; primero se compra un tique.
 
 ### えびそば一幻 新宿店 / Ebisoba Ichigen, Shinjuku / Ebisoba Ichigen, Shinjuku
+- よみ: えびそばいちげんしんじゅくてん
 - 県: 東京
 - 場所: 新宿区 / Shinjuku
 - 種類: 煮干し・魚介, みそ, 塩, しょうゆ
@@ -945,6 +1015,7 @@
 - リンク: tokyo/shinjuku
 
 ### 三ん寅 / Santora
+- よみ: さんとら
 - 県: 東京
 - 場所: 新宿区 / Shinjuku
 - 種類: みそ
@@ -958,6 +1029,7 @@
 - Español: Ramen de miso de Sapporo de un chef formado durante años en el célebre Sumire. Una capa de manteca mantiene muy caliente la intensa sopa, con un toque de jengibre.
 
 ### らぁめん千寿 御徒町店 / Ramen Senju, Okachimachi / Ramen Senju, Okachimachi
+- よみ: らぁめんせんじゅおかちまちてん
 - 県: 東京
 - 場所: 台東区 / Taitō
 - 種類: みそ, 塩, しょうゆ
@@ -974,6 +1046,7 @@
 - リンク: tokyo/ueno-and-ameyoko
 
 ### らーめん 福籠 / Ramen Fukurō
+- よみ: らーめんふくろう
 - 県: 東京
 - 場所: 台東区 / Taitō
 - 種類: みそ
@@ -987,6 +1060,7 @@
 - Español: Local de ramen de miso de Sapporo abierto en 2013. Una capa de manteca mantiene caliente la sopa, con fideos rizados de grosor medio de Kaikarō, fabricante de Asakusa.
 
 ### らーめん山頭火 渋谷店 / Ramen Santōka, Shibuya / Ramen Santōka, Shibuya
+- よみ: らーめんさんとうかしぶやてん
 - 県: 東京
 - 場所: 渋谷区 / Shibuya
 - 種類: 塩, とんこつ
@@ -1001,6 +1075,7 @@
 - リンク: tokyo/shibuya
 
 ### 炙り味噌らーめん 麺匠 真武咲弥 渋谷店 / Shinbusakiya, Shibuya / Shinbusakiya, Shibuya
+- よみ: あぶりみそらーめんめんしょうしんぶさきやしぶやてん
 - 県: 東京
 - 場所: 渋谷区 / Shibuya
 - 種類: みそ
@@ -1016,6 +1091,7 @@
 - リンク: tokyo/shibuya
 
 ### Japanese Soba Noodles 蔦 / Japanese Soba Noodles Tsuta
+- よみ: じゃぱにーずそばぬーどるすつた
 - 県: 東京
 - 場所: 渋谷区 / Shibuya
 - 種類: しょうゆ, 塩
@@ -1031,6 +1107,7 @@
 - 公式サイト: https://www.tsuta79.tokyo/
 
 ### 味噌麺処 花道庵 / Misomendokoro Hanamichian
+- よみ: みそめんどころはなみちあん
 - 県: 東京
 - 場所: 中野区 / Nakano
 - 種類: みそ, つけ麺
@@ -1045,6 +1122,7 @@
 - 公式サイト: https://cc-lab.jp/hanamichi/
 
 ### 味噌っ子 ふっく / Misokko Hook
+- よみ: みそっこふっく
 - 県: 東京
 - 場所: 杉並区 / Suginami
 - 種類: みそ, 担々麺・辛い
@@ -1059,6 +1137,7 @@
 - 公式サイト: https://cc-lab.jp/hook/
 
 ### Japanese Ramen 五感 / Japanese Ramen Gokan
+- よみ: じゃぱにーずらーめんごかん
 - 県: 東京
 - 場所: 豊島区 / Toshima
 - 種類: しょうゆ, 鶏
@@ -1073,6 +1152,7 @@
 - Español: Ramen de soja que resalta el sabor del pollo. Ocho asientos en barra y solo con reserva: resérvelo en cuanto tenga fechas.
 
 ### 創作麺工房 鳴龍 / Nakiryū
+- よみ: そうさくめんこうぼうなきりゅう
 - 県: 東京
 - 場所: 豊島区 / Toshima
 - 種類: 担々麺・辛い, しょうゆ, 塩
@@ -1086,6 +1166,7 @@
 - Español: Mundialmente famoso por su tantanmen: sésamo cremoso, picante de aceite de chile y un toque de pimienta de Sichuan. Solo 12 asientos; cuente con la cola.
 
 ### あさひ町内会 / Asahi Chōnaikai
+- よみ: あさひちょうないかい
 - 県: 東京
 - 場所: 板橋区 / Itabashi
 - 種類: みそ
@@ -1099,6 +1180,7 @@
 - Español: Otro local de un chef formado en Sumire, abierto en 2020. Ramen de miso intenso, con manteca, al auténtico estilo de Sapporo.
 
 ### 大島 / Ōshima
+- よみ: おおしま
 - 県: 東京
 - 場所: 江戸川区 / Edogawa
 - 種類: みそ
@@ -1112,6 +1194,7 @@
 - Español: Abierto en 2013 por un chef formado 12 años en un famoso local de Sapporo. Auténtico ramen de miso de Sapporo, servido muy caliente. Hay sillas para niños.
 
 ### らぁ麺屋 飯田商店 / Iida Shōten
+- よみ: らぁめんやいいだしょうてん
 - 県: 神奈川
 - 場所: 湯河原町 / Yugawara
 - 種類: しょうゆ, 塩, つけ麺, 鶏
@@ -1127,6 +1210,7 @@
 - 公式サイト: https://r.iidashouten.com/
 
 ### 家系総本山 吉村家 / Yoshimuraya
+- よみ: いえけいそうほんざんよしむらや
 - 県: 神奈川
 - 場所: 横浜市 / Yokohama
 - 種類: とんこつ, しょうゆ
@@ -1140,6 +1224,7 @@
 - Español: El original del ramen "Iekei" de Yokohama: sopa intensa de cerdo y soja, fideos gruesos, alga nori, espinacas y cerdo. Se elige la firmeza del fideo y la intensidad.
 
 ### 支那そばや 本店 / Shinasobaya, Main Shop / Shinasobaya, local principal
+- よみ: しなそばやほんてん
 - 県: 神奈川
 - 場所: 横浜市 / Yokohama
 - 種類: しょうゆ, 塩, 鶏
@@ -1154,6 +1239,7 @@
 - 公式サイト: https://shinasobaya.shop-pro.jp/
 
 ### 厚木本丸亭 / Atsugi Honmarutei
+- よみ: あつぎほんまるてい
 - 県: 神奈川
 - 場所: 厚木市 / Atsugi
 - 種類: 塩
@@ -1167,6 +1253,7 @@
 - Español: Famoso por su ramen claro de sal con fideos planos y ondulados, coronado con hojas de crisantemo. También gustan los wonton de gamba.
 
 ### 杭州飯店 / Kōshū Hanten
+- よみ: こうしゅうはんてん
 - 県: 新潟
 - 場所: 燕市 / Tsubame
 - 種類: しょうゆ, 煮干し・魚介
@@ -1181,6 +1268,7 @@
 - リンク: niigata/tsubame-sanjo
 
 ### らーめん いち井 / Ichii
+- よみ: らーめんいちい
 - 県: 新潟
 - 場所: 長岡市 / Nagaoka
 - 種類: 塩, 煮干し・魚介
@@ -1193,6 +1281,7 @@
 - Español: Pequeño local dedicado al ramen de sal, con un suave caldo de pez volador asado. Abre solo a mediodía; vaya temprano.
 
 ### 中華蕎麦 うゑず / Chūka Soba Wezu
+- よみ: ちゅうかそばうえず
 - 県: 山梨
 - 場所: 昭和町 / Shōwa
 - 種類: つけ麺, とんこつ, 煮干し・魚介
@@ -1206,6 +1295,7 @@
 - 公式サイト: https://sites.google.com/view/wez-kofu
 
 ### 麺道 麒麟児 / Mendō Kirinji
+- よみ: めんどうきりんじ
 - 県: 長野
 - 場所: 長野市 / Nagano
 - 種類: しょうゆ, 鶏, つけ麺
@@ -1220,6 +1310,7 @@
 - 公式サイト: https://kirinji-gp.com/
 
 ### 小麦そば 池 / Komugi Soba Ike
+- よみ: こむぎそばいけ
 - 県: 長野
 - 場所: 松本市 / Matsumoto
 - 種類: 塩, しょうゆ
@@ -1234,6 +1325,7 @@
 - リンク: nagano/matsumoto-castle
 
 ### 西町大喜 西町本店 / Nishichō Taiki, Nishichō Main Shop / Nishichō Taiki, local principal
+- よみ: にしちょうたいきにしちょうほんてん
 - 県: 富山
 - 場所: 富山市 / Toyama
 - 種類: しょうゆ
@@ -1249,6 +1341,7 @@
 - 公式サイト: https://www.nisicho-taiki.com/shop/
 
 ### 自然派らーめん 神楽 / Kagura
+- よみ: しぜんはらーめんかぐら
 - 県: 石川
 - 場所: 金沢市 / Kanazawa
 - 種類: しょうゆ, 煮干し・魚介
@@ -1262,6 +1355,7 @@
 - リンク: ishikawa/teramachi-temple-district
 
 ### まほろば 本店 / Mahoroba
+- よみ: まほろばほんてん
 - 県: 福井
 - 場所: 福井市 / Fukui
 - 種類: 鶏, 煮干し・魚介
@@ -1274,6 +1368,7 @@
 - Español: Su especialidad es una sopa blanca espumosa de pollo de corral y marisco, suave como una crema.
 
 ### まさごそば / Masago Soba
+- よみ: まさごそば
 - 県: 岐阜
 - 場所: 高山市 / Takayama
 - 種類: しょうゆ, 鶏
@@ -1288,6 +1383,7 @@
 - リンク: gifu/takayama
 
 ### らぁ麺 めん奏心 / Mensōshin
+- よみ: らぁめんめんそうしん
 - 県: 静岡
 - 場所: 島田市 / Shimada
 - 種類: 煮干し・魚介, 塩, しょうゆ
@@ -1302,6 +1398,7 @@
 - リンク: shizuoka/oigawa-railway-sumatakyo
 
 ### 中国台湾料理 味仙 今池本店 / Misen, Imaike Main Shop / Misen, local principal de Imaike
+- よみ: ちゅうごくたいわんりょうりみせんいまいけほんてん
 - 県: 愛知
 - 場所: 名古屋市 / Nagoya
 - 種類: 担々麺・辛い
@@ -1317,6 +1414,7 @@
 - リンク: aichi/nagoya-meshi
 
 ### 萬珍軒 / Manchinken
+- よみ: まんちんけん
 - 県: 愛知
 - 場所: 名古屋市 / Nagoya
 - 種類: とんこつ, しょうゆ, 塩
@@ -1332,6 +1430,7 @@
 - 公式サイト: http://manchinken.com
 
 ### 徳川町 如水 / Tokugawachō Josui
+- よみ: とくがわちょうじょすい
 - 県: 愛知
 - 場所: 名古屋市 / Nagoya
 - 種類: 塩, しょうゆ, つけ麺
@@ -1347,6 +1446,7 @@
 - リンク: aichi/tokugawa-art-museum
 
 ### らーめん 鉢ノ葦葉 / Hachinoashiha
+- よみ: らーめんはちのあしは
 - 県: 三重
 - 場所: 四日市市 / Yokkaichi
 - 種類: 塩, しょうゆ, 鶏, 煮干し・魚介
@@ -1360,6 +1460,7 @@
 - Español: Un favorito de Mie que combina caldo de pollo y pescado con fideos muy sabrosos. Solo a mediodía.
 
 ### ラーメン にっこう / Ramen Nikkō
+- よみ: らーめんにっこう
 - 県: 滋賀
 - 場所: 彦根市 / Hikone
 - 種類: 塩, 鶏
@@ -1374,6 +1475,7 @@
 - 公式サイト: http://ameblo.jp/nikkou/
 
 ### 本家 第一旭 本店 / Honke Daiichi Asahi, Main Shop / Honke Daiichi Asahi, local principal
+- よみ: ほんけだいいちあさひほんてん
 - 県: 京都
 - 場所: 京都市 / Kyoto / Kioto
 - 種類: しょうゆ, とんこつ
@@ -1388,6 +1490,7 @@
 - 公式サイト: http://www.honke-daiichiasahi.com/
 
 ### 麺屋 極鶏 一乗寺本店 / Menya Gokkei, Ichijōji Main Shop / Menya Gokkei, local principal de Ichijōji
+- よみ: めんやごっけいいちじょうじほんてん
 - 県: 京都
 - 場所: 京都市 / Kyoto / Kioto
 - 種類: 鶏
@@ -1402,6 +1505,7 @@
 - 公式サイト: https://gokkei.co.jp/
 
 ### 麺屋 猪一 離れ / Menya Inoichi Hanare
+- よみ: めんやいのいちはなれ
 - 県: 京都
 - 場所: 京都市 / Kyoto / Kioto
 - 種類: しょうゆ, 煮干し・魚介
@@ -1415,6 +1519,7 @@
 - Español: Ramen elegante, muy de Kioto, centrado en el dashi: sopa clara, como la de soja blanca, con finísimas virutas de bonito seco.
 
 ### カドヤ食堂 総本店 / Kadoya Shokudō, Main Shop / Kadoya Shokudō, local principal
+- よみ: かどやしょくどうそうほんてん
 - 県: 大阪
 - 場所: 大阪市 / Osaka
 - 種類: しょうゆ, つけ麺
@@ -1428,6 +1533,7 @@
 - Español: Uno de los locales que marcaron el ramen de Osaka, querido por su cuidado chūka soba y su aromático tsukemen.
 
 ### 燃えよ麺助 / Moeyo Mensuke
+- よみ: もえよめんすけ
 - 県: 大阪
 - 場所: 大阪市 / Osaka
 - 種類: 煮干し・魚介, しょうゆ
@@ -1442,6 +1548,7 @@
 - リンク: osaka/umeda-sky-building-floating-garden-observatory
 
 ### 麦と麺助 / Mugi to Mensuke
+- よみ: むぎとめんすけ
 - 県: 大阪
 - 場所: 大阪市 / Osaka
 - 種類: しょうゆ, 鶏
@@ -1455,6 +1562,7 @@
 - Español: Local hermano de Moeyo Mensuke, conocido por su refinado ramen de soja con sabor a faisán y pollo. Doce asientos en barra.
 
 ### ENISHI 総本店 / Enishi, Main Shop / Enishi, local principal
+- よみ: えにしそうほんてん
 - 県: 兵庫
 - 場所: 神戸市 / Kobe
 - 種類: 担々麺・辛い
@@ -1470,6 +1578,7 @@
 - リンク: hyogo/kobe
 
 ### ラーメン家 みつ葉 / Ramenya Mitsuba
+- よみ: らーめんやみつば
 - 県: 奈良
 - 場所: 奈良市 / Nara
 - 種類: とんこつ, 鶏, しょうゆ
@@ -1483,6 +1592,7 @@
 - Español: Muy querido por su sopa cremosa y batida de pollo y cerdo con soja. Diez asientos en barra, solo a mediodía.
 
 ### 井出商店 / Ide Shōten
+- よみ: いでしょうてん
 - 県: 和歌山
 - 場所: 和歌山市 / Wakayama
 - 種類: とんこつ, しょうゆ
@@ -1498,6 +1608,7 @@
 - リンク: wakayama/wakayama-castle
 
 ### 満洲味 / Masumi
+- よみ: ますみ
 - 県: 鳥取
 - 場所: 米子市 / Yonago
 - 種類: 牛骨・カレーなど, しょうゆ
@@ -1510,6 +1621,7 @@
 - Español: Fundado en 1946 y considerado la cuna del ramen de hueso de res de Tottori: sopa de soja con dulce aroma a carne.
 
 ### らーめん・とんてき 大翔 / Taishō
+- よみ: らーめんとんてきたいしょう
 - 県: 島根
 - 場所: 松江市 / Matsue
 - 種類: しょうゆ, 煮干し・魚介, 鶏
@@ -1524,6 +1636,7 @@
 - リンク: shimane/matsue-castle
 
 ### 天神そば / Tenjin Soba
+- よみ: てんじんそば
 - 県: 岡山
 - 場所: 岡山市 / Okayama
 - 種類: しょうゆ, 鶏
@@ -1538,6 +1651,7 @@
 - リンク: okayama/okayama-castle
 
 ### つたふじ / Tsutafuji
+- よみ: つたふじ
 - 県: 広島
 - 場所: 尾道市 / Onomichi
 - 種類: しょうゆ, 煮干し・魚介
@@ -1552,6 +1666,7 @@
 - リンク: hiroshima/onomichi-and-the-shimanami-kaido
 
 ### 中華そば 紅蘭 / Kōran
+- よみ: ちゅうかそばこうらん
 - 県: 山口
 - 場所: 下松市 / Kudamatsu
 - 種類: 牛骨・カレーなど, しょうゆ
@@ -1565,6 +1680,7 @@
 - 公式サイト: https://kouran1952.theshop.jp/
 
 ### 中華そば 一久 宇部新川店 / Ikkyū, Ube-Shinkawa
+- よみ: ちゅうかそばいっきゅううべしんかわてん
 - 県: 山口
 - 場所: 宇部市 / Ube
 - 種類: とんこつ
@@ -1578,6 +1694,7 @@
 - Español: Ramen de Ube con una sopa intensa solo de huesos de cerdo, que los vecinos llaman con cariño "kusa-uma" (huele, pero está rico).
 
 ### いのたに 本店 / Inotani, Main Shop / Inotani, local principal
+- よみ: いのたにほんてん
 - 県: 徳島
 - 場所: 徳島市 / Tokushima
 - 種類: とんこつ, しょうゆ
@@ -1591,6 +1708,7 @@
 - リンク: tokushima/awa-odori
 
 ### 支那そば 王王軒 本店 / Wanwanken, Main Shop / Wanwanken, local principal
+- よみ: しなそばわんわんけんほんてん
 - 県: 徳島
 - 場所: 藍住町 / Aizumi
 - 種類: とんこつ, しょうゆ
@@ -1605,6 +1723,7 @@
 - 公式サイト: http://wanwanken.com/
 
 ### はまんど / Hamando
+- よみ: はまんど
 - 県: 香川
 - 場所: 三豊市 / Mitoyo
 - 種類: 煮干し・魚介, 鶏, しょうゆ
@@ -1619,6 +1738,7 @@
 - リンク: kagawa/chichibugahama-beach
 
 ### 瓢太 / Hyōta
+- よみ: ひょうた
 - 県: 愛媛
 - 場所: 松山市 / Matsuyama
 - 種類: しょうゆ
@@ -1633,6 +1753,7 @@
 - リンク: ehime/matsuyama-castle
 
 ### 橋本食堂 / Hashimoto Shokudō
+- よみ: はしもとしょくどう
 - 県: 高知
 - 場所: 須崎市 / Susaki
 - 種類: しょうゆ, 鶏
@@ -1646,6 +1767,7 @@
 - Español: El lugar para probar el "nabeyaki ramen" de Susaki, servido hirviendo en cazuela de barro. Rompa el huevo en la sopa y termine añadiendo arroz.
 
 ### 博多一双 博多駅東本店 / Hakata Issō, Hakata-eki Higashi Main Shop / Hakata Issō, local principal
+- よみ: はかたいっそうはかたえきひがしほんてん
 - 県: 福岡
 - 場所: 福岡市 / Fukuoka
 - 種類: とんこつ
@@ -1661,6 +1783,7 @@
 - リンク: fukuoka/hakata-yatai-and-kushida-shrine
 
 ### 元祖赤のれん 節ちゃんラーメン 天神本店 / Ganso Akanoren Setchan Ramen, Tenjin / Ganso Akanoren Setchan Ramen, Tenjin
+- よみ: がんそあかのれんせっちゃんらーめんてんじんほんてん
 - 県: 福岡
 - 場所: 福岡市 / Fukuoka
 - 種類: とんこつ, しょうゆ
@@ -1675,6 +1798,7 @@
 - リンク: fukuoka/tenjin
 
 ### 丸星ラーメン / Maruboshi Ramen
+- よみ: まるぼしらーめん
 - 県: 福岡
 - 場所: 久留米市 / Kurume
 - 種類: とんこつ
@@ -1688,6 +1812,7 @@
 - Español: Un comedor sin pretensiones abierto desde 1958 en Kurume, cuna del ramen tonkotsu. Sabor tradicional de hueso de cerdo.
 
 ### ぎょらん亭 本店 / Gyorantei, Main Shop / Gyorantei, local principal
+- よみ: ぎょらんていほんてん
 - 県: 福岡
 - 場所: 北九州市 / Kitakyushu
 - 種類: とんこつ
@@ -1702,6 +1827,7 @@
 - リンク: fukuoka/kokura-castle-and-mt-sarakura
 
 ### 佐賀ラーメン いちげん。 / Saga Ramen Ichigen
+- よみ: さがらーめんいちげん
 - 県: 佐賀
 - 場所: 佐賀市 / Saga
 - 種類: とんこつ
@@ -1715,6 +1841,7 @@
 - 公式サイト: https://sagaichigen.stores.jp/
 
 ### 麺也 オールウェイズ 万屋店 / Menya Always, Yorozuya
+- よみ: めんやおーるうぇいずよろずやてん
 - 県: 長崎
 - 場所: 長崎市 / Nagasaki
 - 種類: とんこつ
@@ -1729,6 +1856,7 @@
 - リンク: nagasaki/meganebashi
 
 ### 熊本ラーメン 黒亭 本店 / Kokutei, Main Shop / Kokutei, local principal
+- よみ: くまもとらーめんこくていほんてん
 - 県: 熊本
 - 場所: 熊本市 / Kumamoto
 - 種類: とんこつ
@@ -1744,6 +1872,7 @@
 - リンク: kumamoto/kumamoto-castle
 
 ### 火の国文龍 総本店 / Hinokuni Bunryū, Main Shop / Hinokuni Bunryū, local principal
+- よみ: ひのくにぶんりゅうそうほんてん
 - 県: 熊本
 - 場所: 熊本市 / Kumamoto
 - 種類: とんこつ
@@ -1757,6 +1886,7 @@
 - 公式サイト: https://www.bunryu.com/
 
 ### ラーメン 白龍 / Hakuryū
+- よみ: らーめんはくりゅう
 - 県: 大分
 - 場所: 佐伯市 / Saiki
 - 種類: とんこつ, しょうゆ
@@ -1771,6 +1901,7 @@
 - 公式サイト: https://www.lets-begin.info/saiki/hakuryu/
 
 ### 拉麺男 / Rāmenman
+- よみ: らーめんまん
 - 県: 宮崎
 - 場所: 宮崎市 / Miyazaki
 - 種類: とんこつ
@@ -1785,6 +1916,7 @@
 - 公式サイト: http://www.rarmenman.com/index.html
 
 ### ラーメン小金太 / Kokinta
+- よみ: らーめんこきんた
 - 県: 鹿児島
 - 場所: 鹿児島市 / Kagoshima
 - 種類: とんこつ
@@ -1799,6 +1931,7 @@
 - リンク: kagoshima/tenmonkan
 
 ### 琉球新麺 通堂 小禄本店 / Ryūkyū Shinmen Tondō, Oroku Main Shop / Ryūkyū Shinmen Tondō, local principal de Oroku
+- よみ: りゅうきゅうしんめんとんどうおろくほんてん
 - 県: 沖縄
 - 場所: 那覇市 / Naha
 - 種類: とんこつ, 塩, 鶏
