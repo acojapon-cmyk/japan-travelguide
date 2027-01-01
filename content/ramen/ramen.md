@@ -829,6 +829,35 @@
 - 公式サイト: https://katsumoto-japan.com/ginza_hachigou.html
 - リンク: tokyo/ginza
 
+### 支那麺 はしご 銀座四丁目店 / Shinamen Hashigo, Ginza 4-chōme / Shinamen Hashigo, Ginza 4-chōme
+- 県: 東京
+- 場所: 中央区 / Chūō
+- 種類: 担々麺・辛い, しょうゆ
+- 目印: 駅・電停から歩いて10分以内
+- 選んだ理由: しょうゆ味のスープで食べる「だんだんめん」で親しまれる、銀座の麺の店 / A Ginza noodle house loved for its soy-based "dandanmen" / Casa de fideos de Ginza apreciada por su "dandanmen" con base de soja
+- アクセス: 地下鉄 東銀座駅から歩いて約3分（銀座4-13-1） / About 3 min on foot from Higashi-Ginza subway station (4-13-1 Ginza) / A unos 3 min a pie de la estación de metro Higashi-Ginza (4-13-1 Ginza)
+- 営業時間: 月〜土 11:00〜21:00。日曜休み / Mon–Sat 11:00–21:00; closed Sun / Lun–sáb 11:00–21:00; cierra los domingos
+- 支払い: カードや電子マネーは使えないことがあるので、現金を用意 / Cards and e-money may not be accepted; bring cash / Puede que no acepten tarjeta ni pago electrónico; lleve efectivo
+- 日本語: 担々麺を「だんだんめん」と呼ぶ、銀座で長く親しまれている麺の店の銀座四丁目店。しょうゆ味のすっきりしたスープにごまのコクとほどよい辛さを合わせた一杯で、ストレートの細麺を使います。排骨（パーコー、揚げた豚肉）、太肉（ターロー、やわらかく煮た豚バラ）、搾菜（ザーサイ）など、具を選べます。麺を頼むとごはんが無料で、卓上のたくあんと一緒に食べるのが定番です。
+- English: The Ginza 4-chōme branch of a long-loved Ginza noodle house that calls its tantanmen "dandanmen." A light soy-based soup with sesame richness and gentle heat comes with thin, straight noodles. Choose a topping such as pāko (fried pork), tārō (tender simmered pork belly) or zāsai (pickled mustard stem). Rice is free with noodles, and regulars eat it with the pickled daikon on the counter.
+- Español: Sucursal de Ginza 4-chōme de una apreciada casa de fideos de Ginza que llama "dandanmen" a su tantanmen. Sopa ligera de soja con sabor a sésamo y un picante suave, con fideos finos y rectos. Se elige la guarnición: pāko (cerdo frito), tārō (panceta tierna guisada) o zāsai (tallo de mostaza encurtido), entre otras. Con los fideos, el arroz es gratis y suele comerse con el daikon encurtido de la barra.
+- リンク: tokyo/ginza
+
+### つじ田 銀座店 / Tsujita, Ginza / Tsujita, Ginza
+- 県: 東京
+- 場所: 中央区 / Chūō
+- 種類: つけ麺, とんこつ, 煮干し・魚介
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 選んだ理由: 旅行サイト「トリップアドバイザー」の「トラベラーズチョイスアワード2026」を受賞 / Winner of a Tripadvisor Travelers' Choice Award 2026 / Premio Travelers' Choice 2026 de Tripadvisor
+- アクセス: 地下鉄 東銀座駅（A8出口）から歩いて約2分、銀座駅からも近く。銀座ヤマトビルの1階（銀座3-8-12） / About 2 min on foot from Higashi-Ginza subway station (exit A8); Ginza Station is also close. 1st floor of the Ginza Yamato Building (3-8-12 Ginza) / A unos 2 min a pie de la estación de metro Higashi-Ginza (salida A8); Ginza también está cerca. Planta baja del edificio Ginza Yamato (3-8-12 Ginza)
+- 営業時間: 平日 10:30〜22:00、土日祝 10:30〜21:30（開店は11:00とする案内もあります） / Weekdays 10:30–22:00; weekends and holidays 10:30–21:30 (some sources say it opens at 11:00) / Laborables 10:30–22:00; fines de semana y festivos 10:30–21:30 (algunas fuentes indican apertura a las 11:00)
+- 支払い: 現金か、Suicaなどの交通系電子マネーを用意 / Bring cash or a transit IC card such as Suica / Lleve efectivo o una tarjeta de transporte como Suica
+- 日本語: 2005年に東京・神田御茶ノ水で始まった、濃厚つけ麺の人気店。豚骨・鶏がら・魚介などをじっくり合わせたスープに、特注の麺をつけて食べます。店のおすすめの食べ方は、最初はそのまま、次にすだちをしぼり、最後に黒七味をふって味の変化を楽しむこと。食べ終わったら、スープ割り（残ったつけ汁をだしで割ったもの）を頼めます。濃厚らーめんもあります。
+- English: A popular tsukemen (dipping noodle) shop that began in Kanda-Ochanomizu, Tokyo, in 2005. Custom-made noodles are dipped in a thick soup of pork bone, chicken and seafood. The shop suggests eating the first third plain, then squeezing on sudachi citrus, and finishing with black shichimi spice. At the end, ask for "sūpu-wari" to have the leftover dip thinned with broth and drink it. Rich ramen is also served.
+- Español: Popular local de tsukemen (fideos para mojar) nacido en Kanda-Ochanomizu, Tokio, en 2005. Los fideos, hechos por encargo, se mojan en una sopa espesa de hueso de cerdo, pollo y pescado. La casa aconseja comer el primer tercio tal cual, luego exprimir el cítrico sudachi y terminar con shichimi negro. Al final, pida "sūpu-wari" para diluir con caldo la salsa restante y beberla. También hay ramen espeso.
+- 公式サイト: https://tsukemen-tsujita.com/shop/?id=0010024
+- リンク: tokyo/ginza
+
 ### 旭川ラーメン番外地 八重洲北口店 / Asahikawa Ramen Bangaichi, Yaesu / Asahikawa Ramen Bangaichi, Yaesu
 - 県: 東京
 - 場所: 中央区 / Chūō

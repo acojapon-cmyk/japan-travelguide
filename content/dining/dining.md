@@ -22,7 +22,7 @@
 ・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・区分・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
 ・同じ県の中は「- よみ:」の五十音順に自動で並ぶので、どこに書いてもかまいません。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・店が集まる街・通り・市場（区分: 飲食街）と、個別の店（区分: レストラン）の両方をのせるページです。名物料理そのものの説明は「全国の郷土料理」（content/food/）へ、ラーメン店は content/ramen/ へ、買い物が中心の商店街は content/shopping/ へ。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中も「- よみ:」の五十音順に並びます。東京の気軽な寿司店も、同じように「東京の手頃な人気寿司店」の1件にまとめます。
+・店が集まる街・通り・市場（区分: 飲食街）と、個別の店（区分: レストラン）の両方をのせるページです。名物料理そのものの説明は「全国の郷土料理」（content/food/）へ、ラーメン店は content/ramen/ へ（銀座のはしごとつじ田は、両方のページにのせています。直すときは両方を直してください）、買い物が中心の商店街は content/shopping/ へ。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中も「- よみ:」の五十音順に並びます。東京の気軽な寿司店も、同じように「東京の手頃な人気寿司店」の1件にまとめます。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
@@ -1168,6 +1168,58 @@
 - English: A Korean restaurant known for all-you-can-eat samgyeopsal (grilled pork belly) and vegetables. Grill pork in four seasonings, then wrap it in your pick of 18 kinds of vegetables. The premium plan adds dishes such as jijimi (savory pancake) and sundubu (spicy soft-tofu stew). Plans generally run 100 minutes, and there is a weekday lunch plan with no time limit.
 - Español: Restaurante coreano conocido por su bufé libre de samgyeopsal (panceta de cerdo a la parrilla) y verduras. Se asa carne de cuatro sabores distintos y se envuelve en las verduras que elija entre 18 tipos. El plan premium añade platos como jijimi (tortita salada) y sundubu (guiso picante de tofu). Suele durar 100 minutos y, al mediodía en días laborables, hay un plan sin límite de tiempo.
 - 公式サイト: https://ifuuginza.gorp.jp/, https://www.marronniergate.com/shop/index/117
+- リンク: tokyo/ginza
+
+### 銀座 五代目 花山うどん 銀座店 / Godaime Hanayama Udon, Ginza / Godaime Hanayama Udon (Ginza)
+- よみ: ぎんざごだいめはなやまうどんぎんざてん
+- 県: 東京
+- 区分: レストラン
+- 場所: 中央区 / Chūō
+- 種類: ご当地グルメ
+- 規模: 29席。本店は群馬県館林市。東京にはほかに日本橋店と羽田エアポートガーデン店があります / 29 seats. Main store in Tatebayashi, Gunma; other Tokyo branches in Nihonbashi and Haneda Airport Garden / 29 asientos. Local principal en Tatebayashi (Gunma); otros en Tokio en Nihonbashi y Haneda Airport Garden
+- 選んだ理由: 看板の「鬼釜」が、うどん天下一決定戦で2013〜2015年に三連覇 / Its signature "oni-gama" won Japan's Udon Tenka-ichi contest three years running, 2013–2015 / Su plato estrella, "oni-gama", ganó tres años seguidos (2013–2015) el concurso japonés Udon Tenka-ichi
+- アクセス: 地下鉄 東銀座駅（3番出口）から歩いて約1分。歌舞伎座の裏（銀座3-14-13） / About 1 min on foot from Higashi-Ginza subway station (exit 3), behind the Kabukiza Theatre (3-14-13 Ginza) / A 1 min a pie de la estación de metro Higashi-Ginza (salida 3), detrás del teatro Kabukiza (3-14-13 Ginza)
+- 営業時間: 平日 11:00〜15:30、17:30〜21:30。土日祝 11:00〜16:00 / Weekdays 11:00–15:30, 17:30–21:30; weekends and holidays 11:00–16:00 / Laborables 11:00–15:30 y 17:30–21:30; fines de semana y festivos 11:00–16:00
+- 支払い: カードと、Suicaなどの交通系電子マネーが使えます。QR決済は不可 / Cards and transit IC cards such as Suica accepted; no QR payments / Acepta tarjeta y tarjetas de transporte como Suica; no pago por QR
+- お知らせ: 予約はできず、整理券の順に入ります。2027年は、1月4日まで休みで、5日から営業します。1月21日は昼だけ、22日〜25日は店のメンテナンスで休みです / No reservations; take a numbered ticket and wait your turn. Closed through January 4, 2027, reopening January 5. Lunch only on January 21; closed January 22–25 for maintenance / Sin reservas: tome un número y espere su turno. Cerrado hasta el 4 de enero de 2027; reabre el 5. El 21 de enero, solo almuerzo; del 22 al 25, cerrado por mantenimiento
+- 日本語: 1894年に創業した、群馬県館林市のうどん店の銀座店。名物は、群馬の幅の広い麺「ひもかわ」を、さらに幅広でもちもちに仕上げた「鬼ひも川」です。ふつうの太さのうどんも選べます。カレーつけ麺や、群馬の舞茸の天ぷらもあります。
+- English: The Ginza branch of an udon house founded in Tatebayashi, Gunma, in 1894. Its specialty is oni-himokawa, an extra-wide, chewy take on Gunma's flat himokawa noodles. Regular udon is also available, and curry dipping udon and tempura of Gunma maitake mushrooms are on the menu too.
+- Español: Sucursal en Ginza de una casa de udon fundada en Tatebayashi (Gunma) en 1894. Su especialidad es el oni-himokawa, una versión extraancha y elástica de los fideos planos himokawa de Gunma. También hay udon normal, udon para mojar en curry y tempura de setas maitake de Gunma.
+- 公式サイト: https://www.hanayamaudon.co.jp/ginza/
+- 店舗一覧: https://www.hanayamaudon.co.jp/store/
+- リンク: tokyo/ginza
+
+### 銀座 支那麺 はしご 銀座四丁目店 / Shinamen Hashigo, Ginza 4-chōme / Shinamen Hashigo (Ginza 4-chōme)
+- よみ: ぎんざしなめんはしごぎんざよんちょうめてん
+- 県: 東京
+- 区分: レストラン
+- 場所: 中央区 / Chūō
+- 種類: 中華街・各国料理
+- 規模: カウンター16席 / 16 counter seats / 16 asientos en barra
+- 選んだ理由: しょうゆ味のスープで食べる「だんだんめん」で親しまれる、銀座の麺の店 / A Ginza noodle house loved for its soy-based "dandanmen" / Casa de fideos de Ginza apreciada por su "dandanmen" con base de soja
+- アクセス: 地下鉄 東銀座駅から歩いて約3分（銀座4-13-1） / About 3 min on foot from Higashi-Ginza subway station (4-13-1 Ginza) / A unos 3 min a pie de la estación de metro Higashi-Ginza (4-13-1 Ginza)
+- 営業時間: 月〜土 11:00〜21:00。日曜休み / Mon–Sat 11:00–21:00; closed Sun / Lun–sáb 11:00–21:00; cierra los domingos
+- 支払い: カードや電子マネーは使えないことがあるので、現金を用意 / Cards and e-money may not be accepted; bring cash / Puede que no acepten tarjeta ni pago electrónico; lleve efectivo
+- 日本語: 担々麺を「だんだんめん」と呼ぶ、銀座で長く親しまれている麺の店の銀座四丁目店。しょうゆ味のすっきりしたスープにごまのコクとほどよい辛さを合わせた一杯で、ストレートの細麺を使います。排骨（パーコー、揚げた豚肉）、太肉（ターロー、やわらかく煮た豚バラ）、搾菜（ザーサイ）など、具を選べます。麺を頼むとごはんが無料で、卓上のたくあんと一緒に食べるのが定番です。
+- English: The Ginza 4-chōme branch of a long-loved Ginza noodle house that calls its tantanmen "dandanmen." A light soy-based soup with sesame richness and gentle heat comes with thin, straight noodles. Choose a topping such as pāko (fried pork), tārō (tender simmered pork belly) or zāsai (pickled mustard stem). Rice is free with noodles, and regulars eat it with the pickled daikon on the counter.
+- Español: Sucursal de Ginza 4-chōme de una apreciada casa de fideos de Ginza que llama "dandanmen" a su tantanmen. Sopa ligera de soja con sabor a sésamo y un picante suave, con fideos finos y rectos. Se elige la guarnición: pāko (cerdo frito), tārō (panceta tierna guisada) o zāsai (tallo de mostaza encurtido), entre otras. Con los fideos, el arroz es gratis y suele comerse con el daikon encurtido de la barra.
+- リンク: tokyo/ginza
+
+### 銀座 つじ田 銀座店 / Tsujita, Ginza / Tsujita (Ginza)
+- よみ: ぎんざつじたぎんざてん
+- 県: 東京
+- 区分: レストラン
+- 場所: 中央区 / Chūō
+- 種類: ご当地グルメ
+- 選んだ理由: 旅行サイト「トリップアドバイザー」の「トラベラーズチョイスアワード2026」を受賞 / Winner of a Tripadvisor Travelers' Choice Award 2026 / Premio Travelers' Choice 2026 de Tripadvisor
+- アクセス: 地下鉄 東銀座駅（A8出口）から歩いて約2分、銀座駅からも近く。銀座ヤマトビルの1階（銀座3-8-12） / About 2 min on foot from Higashi-Ginza subway station (exit A8); Ginza Station is also close. 1st floor of the Ginza Yamato Building (3-8-12 Ginza) / A unos 2 min a pie de la estación de metro Higashi-Ginza (salida A8); Ginza también está cerca. Planta baja del edificio Ginza Yamato (3-8-12 Ginza)
+- 営業時間: 平日 10:30〜22:00、土日祝 10:30〜21:30（開店は11:00とする案内もあります） / Weekdays 10:30–22:00; weekends and holidays 10:30–21:30 (some sources say it opens at 11:00) / Laborables 10:30–22:00; fines de semana y festivos 10:30–21:30 (algunas fuentes indican apertura a las 11:00)
+- 支払い: 現金か、Suicaなどの交通系電子マネーを用意 / Bring cash or a transit IC card such as Suica / Lleve efectivo o una tarjeta de transporte como Suica
+- 日本語: 2005年に東京・神田御茶ノ水で始まった、濃厚つけ麺の人気店。豚骨・鶏がら・魚介などをじっくり合わせたスープに、特注の麺をつけて食べます。店のおすすめの食べ方は、最初はそのまま、次にすだちをしぼり、最後に黒七味をふって味の変化を楽しむこと。食べ終わったら、スープ割り（残ったつけ汁をだしで割ったもの）を頼めます。濃厚らーめんもあります。
+- English: A popular tsukemen (dipping noodle) shop that began in Kanda-Ochanomizu, Tokyo, in 2005. Custom-made noodles are dipped in a thick soup of pork bone, chicken and seafood. The shop suggests eating the first third plain, then squeezing on sudachi citrus, and finishing with black shichimi spice. At the end, ask for "sūpu-wari" to have the leftover dip thinned with broth and drink it. Rich ramen is also served.
+- Español: Popular local de tsukemen (fideos para mojar) nacido en Kanda-Ochanomizu, Tokio, en 2005. Los fideos, hechos por encargo, se mojan en una sopa espesa de hueso de cerdo, pollo y pescado. La casa aconseja comer el primer tercio tal cual, luego exprimir el cítrico sudachi y terminar con shichimi negro. Al final, pida "sūpu-wari" para diluir con caldo la salsa restante y beberla. También hay ramen espeso.
+- 公式サイト: https://tsukemen-tsujita.com/shop/?id=0010024
+- 店舗一覧: https://tsukemen-tsujita.com/shop/
 - リンク: tokyo/ginza
 
 ### 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama
