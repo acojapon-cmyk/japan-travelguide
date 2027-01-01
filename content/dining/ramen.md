@@ -188,6 +188,22 @@
 - 公式サイト: http://www.sumireya.com/
 - リンク: hokkaido/sapporo
 
+### 札幌真麺処 幸村 月寒本店 / Sapporo Shinmendokoro Yukimura, Tsukisamu Main Shop / Sapporo Shinmendokoro Yukimura, local principal de Tsukisamu
+- よみ: さっぽろしんめんどころゆきむらつきさむほんてん
+- 県: 北海道
+- 場所: 札幌市 / Sapporo
+- 種類: みそ, しょうゆ, 塩, とんこつ, つけ麺
+- 目印: 駅・電停から歩いて10分以内
+- 規模: 16席（カウンターとテーブル） / 16 seats (counter and tables) / 16 plazas (barra y mesas)
+- 選んだ理由: 札幌市内に3店を出す、焙煎みそだれの札幌みそラーメンの店 / A Sapporo miso ramen shop known for its roasted miso, with three locations in the city / Local de ramen de miso de Sapporo, con miso tostado y tres locales en la ciudad
+- アクセス: 地下鉄東豊線 月寒中央駅から歩いて約10分 / About 10 min on foot from Tsukisamu-chūō Station (Tōhō subway line) / A unos 10 min a pie de la estación Tsukisamu-chūō (metro, línea Tōhō)
+- 営業時間: 11:00〜15:00、17:00〜20:00。火曜は休みのことがあるので、行く前に確認を / 11:00–15:00, 17:00–20:00; sometimes closed on Tue, so check before you go / 11:00–15:00, 17:00–20:00; a veces cierra los martes; consulte antes de ir
+- 支払い: 現金のみ（ココノススキノ店はカード・電子マネー・QR決済も可） / Cash only (the COCONO SUSUKINO shop also takes cards, e-money and QR payments) / Solo efectivo (el local de COCONO SUSUKINO acepta también tarjeta, pago electrónico y QR)
+- 日本語: 「幸村」は「ゆきむら」と読みます。2016年開業。白くにごった豚骨スープに、焙煎したみそだれを合わせた札幌みそラーメンが看板です。梅塩ラーメンやつけ麺もあります。市内にはほかに西野店（西区）と、すすきのの商業施設「ココノススキノ」4階の店（11:00〜24:00、注文は23:00まで）があり、観光の途中にはすすきのの店が便利です。
+- English: Open since 2016. The signature Sapporo miso ramen blends a cloudy pork-bone soup with roasted miso. Salt ramen with pickled plum and tsukemen are served too. There are two more shops in the city: Nishino (Nishi Ward) and one on 4F of the COCONO SUSUKINO complex (11:00–24:00, last order 23:00), which is the handiest for visitors.
+- Español: Abierto desde 2016. Su ramen de miso estrella une una sopa turbia de hueso de cerdo con miso tostado. También hay ramen de sal con ciruela encurtida y tsukemen. Tiene otros dos locales en la ciudad: Nishino (distrito de Nishi) y el de la 4.ª planta del complejo COCONO SUSUKINO (11:00–24:00, último pedido a las 23:00), el más cómodo para el viajero.
+- 公式サイト: https://yukimuraramen.jimdofree.com/
+
 ### えびそば一幻 総本店 / Ebisoba Ichigen, Main Shop / Ebisoba Ichigen, local principal
 - よみ: えびそばいちげんそうほんてん
 - 県: 北海道
@@ -552,10 +568,10 @@
 - アクセス: 市電 五稜郭公園前停留場から歩いて約7分 / About 7 min on foot from Goryōkaku-kōen-mae tram stop / A unos 7 min a pie de la parada de tranvía Goryōkaku-kōen-mae
 - 営業時間: 11:00〜20:25。第4水曜休み / 11:00–20:25; closed 4th Wed / 11:00–20:25; cierra el 4.º mié
 - 支払い: カードまたは電子マネーが使えます / Cards or e-money accepted / Acepta tarjeta o pago electrónico
-- 日本語: 1930年創業。道南の昆布と、豚・鶏の骨でとった澄んだスープの函館塩ラーメン。五稜郭タワーのすぐ近くです。
-- English: Founded in 1930. Hakodate salt ramen in a clear broth of local kombu, pork and chicken bones, right by Goryōkaku Tower.
-- Español: Fundado en 1930. Ramen de sal al estilo de Hakodate, en un caldo claro de alga kombu, cerdo y pollo, junto a la torre Goryōkaku.
-- 公式サイト: http://www.ajisai.tv/
+- 日本語: 1930年創業。道南の昆布と、豚・鶏の骨でとった澄んだスープの函館塩ラーメン。五稜郭タワーのすぐ近くです。函館ではベイエリアの紅店とJR函館駅2階にも、ほかに札幌のモユクサッポロ地下2階、新千歳空港3階の「北海道ラーメン道場」にも店があります。
+- English: Founded in 1930. Hakodate salt ramen in a clear broth of local kombu, pork and chicken bones, right by Goryōkaku Tower. Other shops in Hakodate are Kurenai, in the bay area, and one on 2F of JR Hakodate Station; there are also shops on B2F of moyuk SAPPORO and in Hokkaido Ramen Dojo on 3F at New Chitose Airport.
+- Español: Fundado en 1930. Ramen de sal al estilo de Hakodate, en un caldo claro de alga kombu, cerdo y pollo, junto a la torre Goryōkaku. En Hakodate también están Kurenai, en la zona de la bahía, y el de la 2.ª planta de la estación JR Hakodate; hay otros en el sótano 2 de moyuk SAPPORO y en Hokkaido Ramen Dojo, en la 3.ª planta del aeropuerto New Chitose.
+- 公式サイト: https://ajisai.tv/shop/
 - リンク: hokkaido/hakodate
 
 ### 滋養軒 / Jiyōken
