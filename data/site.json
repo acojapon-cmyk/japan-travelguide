@@ -6,18 +6,18 @@
   },
   "areas": [
     {
-      "key": "hokkaido-tohoku",
-      "ja": "北海道・東北",
-      "en": "Hokkaido & Tōhoku",
-      "es": "Hokkaido y Tōhoku",
-      "color": "#4a90c2"
-    },
-    {
       "key": "kanto",
       "ja": "関東",
       "en": "Kantō",
       "es": "Kantō",
       "color": "#d9822b"
+    },
+    {
+      "key": "hokkaido-tohoku",
+      "ja": "北海道・東北",
+      "en": "Hokkaido & Tōhoku",
+      "es": "Hokkaido y Tōhoku",
+      "color": "#4a90c2"
     },
     {
       "key": "koshinetsu",
