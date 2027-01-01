@@ -1181,7 +1181,7 @@ if (hiking) {
   hiking.items.forEach((c, i) => { c.id = 'h' + (i + 1); });
 }
 
-// ---------- 日本のアニメ史 ----------
+// ---------- 日本のアニメ ----------
 // content/anime/history.md を読み込む（書き方はファイル先頭の説明を参照）
 function readAnime(file, def) {
   if (!fs.existsSync(file)) return null;
@@ -1235,10 +1235,10 @@ function readAnime(file, def) {
   });
   return { kind: meta.kind || 'anime', officials, file: rel(file), title: { ja: meta.title_ja || def.ja, en: meta.title_en || def.en, es: meta.title_es || def.es }, note: { ja: meta.note_ja, en: meta.note_en, es: meta.note_es }, eras: sorted };
 }
-const anime = readAnime(path.join(ROOT, 'content/anime/history.md'), { ja: '日本のアニメ史', en: 'History of Japanese Anime', es: 'Historia del anime japonés' });
+const anime = readAnime(path.join(ROOT, 'content/anime/history.md'), { ja: '日本のアニメ', en: 'Japanese Anime', es: 'Anime japonés' });
 const miyazaki = readAnime(path.join(ROOT, 'content/anime/miyazaki.md'), { ja: '宮崎駿とジブリのアニメ', en: 'Miyazaki Hayao and Studio Ghibli', es: 'Miyazaki Hayao y Studio Ghibli' });
-// 日本の映画史（実写）: content/film/history.md（アニメ史と同じ書き方＋「- 監督:」「- 受賞:」）
-// 人気アニメの聖地・ロケ地（テーマ別）: content/anime/pilgrimage.md（アニメ史と同じ書き方＋「- 舞台:」「- 観光情報:」）
+// 日本の映画史（実写）: content/film/history.md（日本のアニメと同じ書き方＋「- 監督:」「- 受賞:」）
+// 人気アニメの聖地・ロケ地（テーマ別）: content/anime/pilgrimage.md（日本のアニメと同じ書き方＋「- 舞台:」「- 観光情報:」）
 const pilgrimage = readAnime(path.join(ROOT, 'content/anime/pilgrimage.md'), { ja: '人気アニメの聖地・ロケ地', en: 'Anime Pilgrimage Spots', es: 'Lugares de peregrinación del anime' });
 const film = readAnime(path.join(ROOT, 'content/film/history.md'), { ja: '日本の映画史', en: 'History of Japanese Cinema', es: 'Historia del cine japonés' });
 if (film) film.kind = 'film';
@@ -2442,7 +2442,7 @@ ${FOLD_JS}${WORK_FOLD_JS}` }));
 
 // 聖地・ロケ地ページ: テーマのボタンを押したら、そのテーマの説明を出す
 const THEME_DESC_JS = `<script>(function(){function show(){var on=document.querySelector('.regnav button[aria-pressed="true"]');document.querySelectorAll('.themedesc').forEach(function(d){d.hidden=!on||d.dataset.t!==on.dataset.r;});}document.querySelectorAll('.regnav button').forEach(function(b){b.addEventListener('click',show);});show();})();</script>`;
-// 日本のアニメ史・宮崎駿ページ（同じ書き方・同じ見た目）、聖地・ロケ地ページ（pilgrimagePage）
+// 日本のアニメ・宮崎駿ページ（同じ書き方・同じ見た目）、聖地・ロケ地ページ（pilgrimagePage）
 // 時期ごと・作品ごとの二段の折りたたみ
 function animePage(anime, out, depth, crumbs, extraTop) {
   const up = '../'.repeat(depth);
