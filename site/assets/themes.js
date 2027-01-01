@@ -1,4 +1,4 @@
-// テーマ別ページの検索（温泉・名物料理・城・神社仏閣・歴史・アニメなどの中身を、日本語・英語・スペイン語で探せます）
+// テーマ別ページの検索（温泉・名物料理・寺社仏閣と城・歴史・アニメなどの中身を、日本語・英語・スペイン語で探せます）
 (function () {
   const q = document.getElementById('tq'), results = document.getElementById('results'), count = document.getElementById('tcount'), browse = document.getElementById('tbrowse');
   let data = null;
