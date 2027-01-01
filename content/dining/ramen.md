@@ -1212,6 +1212,21 @@
 - English: Another shop by a chef who trained at Sumire, open since 2020. Rich, lard-topped miso ramen in the true Sapporo style.
 - Español: Otro local de un chef formado en Sumire, abierto en 2020. Ramen de miso intenso, con manteca, al auténtico estilo de Sapporo.
 
+### らあめん 元 / Raamen Hajime
+- よみ: らあめんはじめ
+- 県: 東京
+- 場所: 板橋区 / Itabashi
+- 種類: 塩, 鶏, しょうゆ, つけ麺
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 規模: カウンター9席 / 9 counter seats / 9 plazas en la barra
+- 選んだ理由: 塩ラーメンで知られ、タイムアウト東京でも紹介された店 / Known for its salt ramen and featured by Time Out Tokyo / Conocido por su ramen de sal y presentado por Time Out Tokyo
+- アクセス: 地下鉄都営三田線 蓮根駅 東口から歩いて約1分 / About 1 min on foot from the east exit of Hasune Station (Toei Mita subway line) / A 1 min a pie de la salida este de la estación Hasune (metro, línea Toei Mita)
+- 営業時間: 11:30〜14:30、18:00〜21:30（土日・祝日の夜は20:30まで）。月曜休み。スープがなくなりしだい終了。夜の時間は変わることがあるので行く前に確認を / 11:30–14:30, 18:00–21:30 (weekend and holiday evenings to 20:30); closed Mon; closes when the soup runs out; evening hours may change, so check before you go / 11:30–14:30, 18:00–21:30 (noches de fin de semana y festivos hasta 20:30); cierra lun; cierra al agotarse la sopa; el horario de noche puede cambiar; consulte antes de ir
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- 日本語: 「元」と書いて「はじめ」と読みます。2009年開業。鶏の油が香る鶏のスープに、細いまっすぐな麺を合わせた「塩らあめん」が看板です。しょうゆ味やつけ麺もあります。駅のすぐ近くの、カウンターだけの小さな店です。
+- English: The name, written with the character 元, is read "Hajime." Open since 2009. The signature salt ramen pairs a chicken soup, fragrant with chicken oil, with thin straight noodles. Soy ramen and tsukemen are served too. A tiny counter-only shop right by the station.
+- Español: El nombre, escrito con el carácter 元, se lee "Hajime". Abierto desde 2009. Su ramen de sal estrella une una sopa de pollo, aromática por el aceite de pollo, con fideos finos y rectos. También hay ramen de soja y tsukemen. Un local diminuto, solo con barra, junto a la estación.
+
 ### 大島 / Ōshima
 - よみ: おおしま
 - 県: 東京
