@@ -1150,6 +1150,26 @@
 - 公式サイト: https://kamadai.com/?page_id=441
 - リンク: tokyo/ginza
 
+### 銀座 サムギョプサルと野菜 いふう マロニエゲート銀座1店 / Samgyeopsal to Yasai Ifū (Korean), Marronnier Gate Ginza 1 / Samgyeopsal to Yasai Ifū (cocina coreana, Marronnier Gate Ginza 1)
+- よみ: ぎんざさむぎょぷさるとやさいいふうまろにえげーとぎんざわんてん
+- 県: 東京
+- 区分: レストラン
+- 場所: 中央区 / Chūō
+- 種類: 中華街・各国料理
+- 規模: 60席 / 60 seats / 60 asientos
+- 客層: 子ども連れ
+- 客層の手がかり: 店の案内に、赤ちゃんから入店でき、ベビーカーも離乳食の持ち込みもよいとあります（子ども用のいすはありません） / The restaurant's listing says babies, strollers and your own baby food are welcome (there are no children's chairs) / La ficha del restaurante dice que admite bebés, carritos y comida para bebé propia (no hay sillas para niños)
+- アクセス: JR有楽町駅から歩いて約3分、地下鉄 銀座駅から約4分。マロニエゲート銀座1の11階（銀座2-2-14） / About 3 min on foot from JR Yūrakuchō Station or 4 min from Ginza subway station. 11th floor of Marronnier Gate Ginza 1 (2-2-14 Ginza) / A unos 3 min a pie de JR Yūrakuchō o 4 min de la estación de metro Ginza. Piso 11 (numeración japonesa) de Marronnier Gate Ginza 1 (2-2-14 Ginza)
+- 営業時間: 平日 11:00〜15:00（注文は14:30まで）、土日祝 11:00〜15:30（同15:00まで）。夜は毎日 17:00〜22:30（同22:00まで）。休みは不定 / Weekdays 11:00–15:00 (last order 14:30); weekends and holidays 11:00–15:30 (last order 15:00). Dinner daily 17:00–22:30 (last order 22:00). Irregular closing days / Laborables 11:00–15:00 (último pedido 14:30); fines de semana y festivos 11:00–15:30 (15:00). Cenas a diario 17:00–22:30 (22:00). Cierres irregulares
+- 予算: サムギョプサルと野菜の食べ放題 2,948円、韓国料理も付くプレミアムプラン 3,498円（税込） / All-you-can-eat samgyeopsal and vegetables ¥2,948; premium plan with other Korean dishes ¥3,498 (tax included) / Bufé libre de samgyeopsal y verduras 2.948 ¥; plan premium con otros platos coreanos 3.498 ¥ (impuestos incluidos)
+- 支払い: カード可 / Cards accepted / Acepta tarjeta
+- お知らせ: 2027年1月1日は休み、1月2日・3日の夜は21:00まで（注文は20:30まで）、4日から通常どおりです。英語のメニューはありません / Closed January 1, 2027; on January 2 and 3 dinner ends at 21:00 (last order 20:30); normal hours from January 4. There is no English menu / Cerrado el 1 de enero de 2027; los días 2 y 3 la cena termina a las 21:00 (último pedido 20:30); horario normal desde el 4. No hay menú en inglés
+- 日本語: サムギョプサル（豚バラ肉の焼肉）と野菜の食べ放題が名物の韓国料理店。味付けの違う4種類の肉を焼き、18種類の野菜から好きなものを選んで、包んで食べます。プレミアムプランでは、チヂミ（韓国風のお好み焼き）やスンドゥブ（豆腐の辛い鍋）なども食べ放題です。食べ放題は100分が目安で、平日の昼には時間制限のないプランもあります。
+- English: A Korean restaurant known for all-you-can-eat samgyeopsal (grilled pork belly) and vegetables. Grill pork in four seasonings, then wrap it in your pick of 18 kinds of vegetables. The premium plan adds dishes such as jijimi (savory pancake) and sundubu (spicy soft-tofu stew). Plans generally run 100 minutes, and there is a weekday lunch plan with no time limit.
+- Español: Restaurante coreano conocido por su bufé libre de samgyeopsal (panceta de cerdo a la parrilla) y verduras. Se asa carne de cuatro sabores distintos y se envuelve en las verduras que elija entre 18 tipos. El plan premium añade platos como jijimi (tortita salada) y sundubu (guiso picante de tofu). Suele durar 100 minutos y, al mediodía en días laborables, hay un plan sin límite de tiempo.
+- 公式サイト: https://ifuuginza.gorp.jp/, https://www.marronniergate.com/shop/index/117
+- リンク: tokyo/ginza
+
 ### 横浜中華街 / Yokohama Chinatown / Barrio chino de Yokohama
 - よみ: よこはまちゅうかがい
 - 県: 神奈川
