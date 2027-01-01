@@ -1430,8 +1430,8 @@ if (calendar) calendar.months.forEach((mo, i) => mo.events.forEach((e, j) => { e
 if (shrines) shrines.items.forEach((it, i) => { it._id = `sh${i + 1}`; });
 for (const a of [anime, miyazaki, pilgrimage, film]) if (a) a.eras.forEach((e, i) => e.works.forEach((w, j) => { w._id = `w${i + 1}-${j + 1}`; }));
 const THEMES_T = { ja: 'テーマ別', en: 'By theme', es: 'Por tema' };
-// 地域ページのいちばん下の小さなボタン。大きさは「公式サイト」ボタンと同じ（ユーザー要望 2027-01-01）
-const themeBtn = up => `<p class="offsite" style="--c:#2e7d32"><a href="${up}themes/">${t3({ ja: 'テーマ別に探す', en: 'By theme', es: 'Por tema' })} →</a></p>`;
+// 地域ページのいちばん下の小さなボタン。大きさは「公式サイト」ボタンと同じ、上に1行分の余白（ユーザー要望 2027-01-01）
+const themeBtn = up => `<p class="offsite" style="--c:#2e7d32;margin-top:2.2em"><a href="${up}themes/">${t3({ ja: 'テーマ別に探す', en: 'By theme', es: 'Por tema' })} →</a></p>`;
 const placeLi = up => th => `<li><a href="${up}${th.dir}/"><img src="${up}assets/maps/${th.dir}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(th.title)}</span><span class="cnt">${th.items.length}</span></a></li>`
 // おすすめレストラン（今は京都だけ）のボックス: 地域ページとテーマ別ページで共通。件数は店の数（予算を書いた項目。エリアの紹介は数えない）
 const restLi = up => c => `<li><a href="${up}restaurants/${c.key}/"><img src="${up}assets/maps/restaurant.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(c.title)}</span><span class="cnt">${c.genres.reduce((n, g) => n + g.items.filter(i => i.budget).length, 0)}</span></a></li>`;
