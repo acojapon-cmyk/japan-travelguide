@@ -290,7 +290,7 @@ title_es: Edificios bellos de Japón
 - 完成: 1636年
 - 分類: 伝統建築, 教会・祈りの場, 世界遺産
 - アクセス: JR・東武の日光駅から「世界遺産めぐりバス」で約10分、「表参道」下車、徒歩約5分 / About 10 min by World Heritage loop bus from JR Nikkō or Tōbu-Nikkō Station to Omotesandō, then 5 min on foot / Unos 10 min en el autobús circular del Patrimonio Mundial desde las estaciones JR Nikkō o Tōbu-Nikkō hasta Omotesandō y 5 min a pie
-- 日本語: 500を超える彫刻と金箔、極彩色で飾られた国宝の門。一日中見ていても飽きないことから「日暮の門」とも呼ばれます。詳しくは「日本の神社仏閣」のページへ。
+- 日本語: 500を超える彫刻と金箔、極彩色で飾られた国宝の門。一日中見ていても飽きないことから「日暮の門」とも呼ばれます。詳しくは「日本の寺社仏閣と城」のページへ。
 - English: A National Treasure gate covered in gold leaf, color and over 500 carvings, nicknamed the "Sunset Gate" because you could gaze at it all day. See also our Shrines & Temples page.
 - Español: Puerta declarada Tesoro Nacional, cubierta de pan de oro, colores y más de 500 tallas; la llaman "Puerta del Atardecer" porque se podría mirar todo el día. Vea también nuestra página de santuarios y templos.
 - 公式サイト: https://www.toshogu.jp/
@@ -1109,7 +1109,7 @@ title_es: Edificios bellos de Japón
 - 完成: 1609年
 - 分類: 伝統建築, 世界遺産
 - アクセス: JR姫路駅・山陽姫路駅から徒歩約20分。バスなら「大手門前」下車、徒歩約5分 / About 20 min on foot from JR Himeji or Sanyō Himeji Station; by bus, get off at Ōtemon-mae and walk 5 min / A unos 20 min a pie de las estaciones JR Himeji o Sanyō Himeji; en autobús, baje en Ōtemon-mae y camine 5 min
-- 日本語: 白いしっくいの姿から「白鷺城」と呼ばれる国宝の天守。大小の天守が渡り廊下でつながる造りは、日本の城の美しさの頂点です。ほかの城は「日本の城」のページへ。
+- 日本語: 白いしっくいの姿から「白鷺城」と呼ばれる国宝の天守。大小の天守が渡り廊下でつながる造りは、日本の城の美しさの頂点です。ほかの城は「日本の寺社仏閣と城」のページへ。
 - English: The "White Heron Castle", a National Treasure of white plaster whose main and small keeps are linked by corridors: the peak of Japanese castle design. See our Castles page for more.
 - Español: El "castillo de la Garza Blanca", Tesoro Nacional de yeso blanco con torres unidas por corredores: la cumbre de los castillos japoneses. Vea más en nuestra página de castillos.
 - 公式サイト: https://www.himejicastle.jp/

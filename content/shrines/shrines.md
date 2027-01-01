@@ -1,10 +1,11 @@
 ---
-title_ja: 日本の神社仏閣
-title_en: Shrines & Temples of Japan
-title_es: Santuarios y templos de Japón
+title_ja: 日本の寺社仏閣と城
+title_en: Shrines, Temples & Castles of Japan
+title_es: Santuarios, templos y castillos de Japón
 ---
 
 <!--
+城は、同じフォルダの castles.md に書きます（同じページの県ごとの見出しの中に「🏯 城」としてまとまります）。
 書き方:
 ・「## 見出し / 英語 / スペイン語」は、ページ上部の説明（はじめに・参拝マナーなど）。
   その下に「- 日本語: 1行」「- English: 1行」「- Español: 1行」を何行でも書けます（2行以上あると箇条書き）。
@@ -25,9 +26,9 @@ title_es: Santuarios y templos de Japón
 -->
 
 ## はじめに / Introduction / Introducción
-- 日本語: 日本には神社が約8万、お寺が約7万6千あります（宗教法人の数）。神社は日本古来の神（カミ）をまつる神道の場所、お寺は仏さまをまつる仏教の場所です。ここでは全国の代表的な神社・寺を地域別・県別に紹介します。地域の名前を押すと一覧が開きます。名前を押すと、くわしい観光スポットのページが開きます。
-- English: Japan has about 80,000 Shinto shrines and about 76,000 Buddhist temples (registered religious corporations). A shrine (jinja) is a place for the native kami of Shinto; a temple (tera) is a place for Buddhas. Here are leading shrines and temples across Japan, by region and prefecture. Tap a region to open its list. Tap a name to open its detailed spot page.
-- Español: Japón tiene unos 80.000 santuarios sintoístas y unos 76.000 templos budistas (corporaciones religiosas registradas). Un santuario (jinja) es el lugar de los kami del sintoísmo; un templo (tera) es el lugar de los budas. Aquí presentamos santuarios y templos destacados de todo Japón, por región y prefectura. Toque una región para abrir su lista. Toque un nombre para abrir la página detallada del lugar.
+- 日本語: 日本には神社が約8万、お寺が約7万6千あります（宗教法人の数）。神社は日本古来の神（カミ）をまつる神道の場所、お寺は仏さまをまつる仏教の場所です。ここでは全国の代表的な神社・寺と城を、地域別・県別に紹介します。上のボタンで、神社だけ、寺だけ、城だけを選んで見られます。地域の名前を押すと一覧が開きます。名前を押すと、くわしい観光スポットのページが開きます。
+- English: Japan has about 80,000 Shinto shrines and about 76,000 Buddhist temples (registered religious corporations). A shrine (jinja) is a place for the native kami of Shinto; a temple (tera) is a place for Buddhas. Here are leading shrines, temples and castles across Japan, by region and prefecture. Use the buttons above to see only shrines, only temples or only castles. Tap a region to open its list. Tap a name to open its detailed spot page.
+- Español: Japón tiene unos 80.000 santuarios sintoístas y unos 76.000 templos budistas (corporaciones religiosas registradas). Un santuario (jinja) es el lugar de los kami del sintoísmo; un templo (tera) es el lugar de los budas. Aquí presentamos santuarios, templos y castillos destacados de todo Japón, por región y prefectura. Con los botones de arriba puede ver solo santuarios, solo templos o solo castillos. Toque una región para abrir su lista. Toque un nombre para abrir la página detallada del lugar.
 
 ## 神社とお寺の見分け方 / Shrine or temple? / ¿Santuario o templo?
 - 日本語: 神社: 入口に鳥居があり、しめ縄や狛犬が見られます。名前は「〇〇神社」「〇〇神宮」「〇〇大社」「〇〇宮」など。神職（神主）や巫女が仕えます。
@@ -75,6 +76,29 @@ title_es: Santuarios y templos de Japón
 - Español: El goshuin es un sello caligrafiado que se recibe como prueba de la visita, no un sello de colección. Primero rece y luego pídalo en la oficina (normalmente 300–500 yenes).
 - Español: Los amuletos (omamori) y los oráculos (omikuji) son señales del vínculo con los kami o los budas, no recuerdos. Puede llevarse el omikuji o atarlo en el lugar indicado.
 - Español: Quítese los zapatos antes de entrar en un salón. Evite la ropa muy descubierta y quítese el sombrero por respeto.
+
+## お城の見方と回り方 / Visiting castles / Cómo visitar los castillos
+- 日本語: 全国の代表的な城を、北から南へ地域別・県別にまとめました。江戸時代以前の天守が今も残る「現存12天守」、そのうち国宝の5城、世界遺産の城、日本城郭協会が選んだ「日本100名城」「続日本100名城」の中から、旅行で訪ねやすい城を選んでいます。上の「🏯 城」のボタンを押すと、城だけが表示されます。国宝・現存天守などの種類でも絞り込めます。
+- 日本語: 天守（てんしゅ）は城の中心に建つ一番高い建物。江戸時代以前のものが残る「現存天守」は全国に12だけで、多くは戦後にコンクリートなどで再建されたものです。
+- 日本語: 国宝の天守は姫路城・松本城・犬山城・彦根城・松江城の5つ。
+- 日本語: 天守がなくても、石垣・堀・門・御殿などが残る城跡は見ごたえがあります。
+- 日本語: 現存天守の階段はとても急で、靴を脱いで上がる城が多いです。脱ぎやすい靴と、動きやすい服装がおすすめ。
+- 日本語: 「日本100名城」「続日本100名城」には各城にスタンプがあり、集めて回る人も多くいます。
+- 日本語: 工事や耐震対策で天守内部に入れない時期があります。出かける前に各城の公式サイトで確認してください。
+- English: Major castles across Japan, grouped by region and prefecture from north to south. We picked easy-to-visit castles from the 12 castles with original keeps, the five whose keeps are National Treasures, World Heritage castles, and the "Top 100 Japanese Castles" and "Continued Top 100" chosen by the Japan Castle Foundation. Tap the "🏯 Castle" button above to show only castles. You can also filter them by type, such as National Treasure or original keep.
+- English: The tenshu (keep) is the tallest building at the heart of a castle. Only 12 keeps built before the end of the Edo period survive; most others were rebuilt after WWII, often in concrete.
+- English: The five keeps that are National Treasures: Himeji, Matsumoto, Inuyama, Hikone and Matsue.
+- English: Even without a keep, castle ruins with stone walls, moats, gates and palaces are well worth a visit.
+- English: Stairs inside original keeps are very steep, and you often take your shoes off. Wear shoes that slip off easily and clothes you can move in.
+- English: Each of the Top 100 and Continued Top 100 castles has a stamp, and many people collect them.
+- English: Some keeps close for repairs or earthquake-proofing. Check each castle's official website before you go.
+- Español: Los principales castillos de Japón, agrupados por región y prefectura de norte a sur. Elegimos castillos fáciles de visitar entre los 12 que conservan su torre original, los cinco cuya torre es Tesoro Nacional, los castillos Patrimonio Mundial y las listas "100 castillos de Japón" y su segunda lista, de la Fundación de Castillos de Japón. Pulse el botón "🏯 Castillo" de arriba para ver solo los castillos. También puede filtrarlos por tipo, como Tesoro Nacional o torre original.
+- Español: El tenshu (torre del homenaje) es el edificio más alto, en el centro del castillo. Solo se conservan 12 torres anteriores al fin del período Edo; la mayoría de las demás se reconstruyeron tras la Segunda Guerra Mundial, a menudo en hormigón.
+- Español: Las cinco torres que son Tesoro Nacional: Himeji, Matsumoto, Inuyama, Hikone y Matsue.
+- Español: Aunque no tengan torre, las ruinas con murallas de piedra, fosos, puertas y palacios merecen la visita.
+- Español: Las escaleras de las torres originales son muy empinadas y a menudo hay que quitarse los zapatos. Lleve calzado fácil de quitar y ropa cómoda.
+- Español: Cada castillo de las dos listas de 100 tiene un sello, y mucha gente los colecciona.
+- Español: Algunas torres cierran por obras o refuerzo antisísmico. Consulte la web oficial de cada castillo antes de ir.
 
 ### 北海道神宮 / Hokkaidō Jingū / Santuario Hokkaidō Jingū
 - 種類: 神社

@@ -12,7 +12,7 @@ title_es: Edificios bellos de Japón
 - 行き方の所要時間は目安です。バスや船は季節や曜日で変わるので、出発前に時刻表を確かめてください（2026年12月に確認）。
 - 教会やお寺は祈りの場、庁舎やオフィスは働く場所です。中の撮影ができるかを確かめ、静かに見学してください。
 - 地中美術館や江之浦測候所のように、予約が必要な所があります。
-- 城と神社仏閣は、建築として特に名高いものだけをのせました。くわしくは 下のボタンから「日本の城」「日本の神社仏閣」のページへ。
+- 城と神社仏閣は、建築として特に名高いものだけをのせました。くわしくは 下のボタンから「日本の寺社仏閣と城」のページへ。
 
 ## English
 
@@ -22,7 +22,7 @@ Beautiful buildings of Japan, from traditional timber architecture and Meiji- an
 - Travel times are approximate. Buses and boats vary by season and day, so check timetables before you go (checked in December 2026).
 - Churches and temples are places of prayer, and government buildings and offices are workplaces. Check whether photos are allowed and visit quietly.
 - Some places, such as the Chichū Art Museum and Enoura Observatory, need advance booking.
-- Only castles, shrines and temples especially famous as architecture are listed here. For more, use the buttons below.
+- Only castles, shrines and temples especially famous as architecture are listed here. For more, use the button below.
 
 ## Español
 
@@ -32,4 +32,4 @@ Edificios bellos de Japón, desde la arquitectura tradicional de madera y los ed
 - Los tiempos son aproximados. Los autobuses y barcos varían según la temporada y el día: consulte los horarios antes de ir (comprobado en diciembre de 2026).
 - Las iglesias y los templos son lugares de oración, y las sedes de gobierno y oficinas son lugares de trabajo. Compruebe si se permiten fotos y guarde silencio.
 - Algunos lugares, como el Museo de Arte Chichū y el Observatorio Enoura, requieren reserva.
-- De castillos, santuarios y templos solo figuran los más famosos por su arquitectura. Vea más con los botones de abajo.
+- De castillos, santuarios y templos solo figuran los más famosos por su arquitectura. Vea más con el botón de abajo.
