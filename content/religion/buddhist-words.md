@@ -18,6 +18,7 @@ intro_es: El budismo llegó a Japón en el siglo VI y, a través de los sutras y
   - もとの意味: 日本語 / 英語 / スペイン語   ← 仏教での意味
   - 今の意味: 日本語 / 英語 / スペイン語     ← 今の日本語での意味
   - 例: 日本語の例文 / 英語訳 / スペイン語訳
+  - ひとこと: 日本語 / 英語 / スペイン語       ← 旅行者にそのまま言える短い言い方
   - リンク: 観光スポットのフォルダ名/ファイル名（カンマ区切り）
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください（言語の区切りに使うため）。
 ・言葉を追加するときは、同じグループの中の好きな場所に「###」から下をコピーして書き換えます。並び順は書いた順です。
@@ -625,10 +626,11 @@ intro_es: El budismo llegó a Japón en el siglo VI y, a través de los sutras y
 - もとの意味: 自分のした行い（業）の報いを、自分自身が受けること。良い行いにも悪い行いにも言いました。 / Receiving the results of one's own actions (karma), good or bad. / Recibir el resultado de las propias acciones (karma), buenas o malas.
 - 今の意味: 悪いことをした結果、自分が困ること。 / Suffering the consequences of one's own wrongdoing. / Sufrir las consecuencias de los propios errores.
 
-### 因果応報 / Inga ōhō (what goes around comes around) / Inga ōhō (lo que va, vuelve)
+### 因果応報 / Inga ōhō (karma: what goes around comes around) / Inga ōhō (karma: todo lo que va, vuelve)
 - 読み: いんがおうほう（inga ōhō）
-- もとの意味: 良い行いには良い結果、悪い行いには悪い結果が必ず返ってくるという教え。 / The teaching that good deeds bring good results and bad deeds bad results. / La enseñanza de que las buenas acciones traen buenos resultados y las malas, malos.
+- もとの意味: 前世や過去の行い（業＝カルマ）が原因となり、その報いが結果として現れるという教え。良い行いには良い結果（善因善果）、悪い行いには悪い結果（悪因悪果）が返ってくるとされます。「自業自得」と近い言葉で、土台には「因果・縁起」（基本用語の項）の考えがあります。 / The teaching that one's deeds (karma), in this life or a past one, are causes whose results come back in time: good deeds bring good results and bad deeds bad results. It is close to jigō jitoku (above) and rests on the idea of inga, cause and effect (see Basic Buddhist terms). / La enseñanza de que los actos (karma), de esta vida o de una anterior, son causas cuyos resultados acaban llegando: las buenas acciones traen buenos resultados y las malas, malos. Se parece a jigō jitoku (arriba) y se basa en la idea de inga, causa y efecto (ver Términos budistas básicos).
 - 今の意味: 主に、悪いことをすれば必ず報いがあるという意味で使います。 / Used mainly to mean that wrongdoing will be paid back. / Se usa sobre todo para decir que el mal se paga.
+- ひとこと: 良いことも悪いことも、自分のしたことは自分に返ってきます。 / "It's karma." "What goes around comes around." "You reap what you sow." At a temple: "In Buddhism, good deeds bring good results, and bad deeds bring bad results." / "Es el karma." "Todo lo que va, vuelve." "Se cosecha lo que se siembra." En un templo: "En el budismo, las buenas acciones traen buenos resultados y las malas acciones, malos resultados."
 
 ### 四苦八苦 / Shiku hakku (great hardship) / Shiku hakku (grandes apuros)
 - 読み: しくはっく（shiku hakku）
