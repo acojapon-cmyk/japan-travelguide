@@ -169,6 +169,7 @@
 - 日本語: 1964年開業。表面をラードがおおい、最後まで熱い濃厚なみそスープは、札幌みそラーメンを代表する味の一つです。やけどに気をつけて。
 - English: Open since 1964. A layer of lard keeps the rich miso soup piping hot, one of the defining flavors of Sapporo miso ramen. Mind your tongue.
 - Español: Abierto desde 1964. Una capa de manteca mantiene muy caliente la intensa sopa de miso, uno de los sabores emblemáticos de Sapporo. Cuidado, quema.
+- 公式サイト: http://www.sumireya.com/
 
 ### すみれ 札幌すすきの店 / Sumire, Sapporo Susukino / Sumire, Sapporo Susukino
 - よみ: すみれさっぽろすすきのてん
@@ -184,6 +185,7 @@
 - 日本語: 札幌みそラーメンの名店「すみれ」の、すすきのにある支店。ラードでおおわれた熱々の濃いみそスープを、夜に楽しめます。中の島の本店より駅に近く、観光の途中に寄りやすい店です。
 - English: The Susukino branch of Sumire, the famed Sapporo miso ramen shop. Enjoy its piping-hot, rich miso soup under a layer of lard in the evening. Closer to a station than the main shop in Nakanoshima, so it is easy to fit into a trip.
 - Español: El local de Susukino de Sumire, célebre casa de ramen de miso de Sapporo. Por la noche sirve su intensa sopa de miso, muy caliente bajo una capa de manteca. Está más cerca del metro que el local principal de Nakanoshima.
+- 公式サイト: http://www.sumireya.com/
 - リンク: hokkaido/sapporo
 
 ### えびそば一幻 総本店 / Ebisoba Ichigen, Main Shop / Ebisoba Ichigen, local principal
@@ -1210,6 +1212,21 @@
 - English: Another shop by a chef who trained at Sumire, open since 2020. Rich, lard-topped miso ramen in the true Sapporo style.
 - Español: Otro local de un chef formado en Sumire, abierto en 2020. Ramen de miso intenso, con manteca, al auténtico estilo de Sapporo.
 
+### らあめん 元 / Raamen Hajime
+- よみ: らあめんはじめ
+- 県: 東京
+- 場所: 板橋区 / Itabashi
+- 種類: 塩, 鶏, しょうゆ, つけ麺
+- 目印: 駅・電停から歩いて10分以内, カード・電子マネー可
+- 規模: カウンター9席 / 9 counter seats / 9 plazas en la barra
+- 選んだ理由: 塩ラーメンで知られ、タイムアウト東京でも紹介された店 / Known for its salt ramen and featured by Time Out Tokyo / Conocido por su ramen de sal y presentado por Time Out Tokyo
+- アクセス: 地下鉄都営三田線 蓮根駅 東口から歩いて約1分 / About 1 min on foot from the east exit of Hasune Station (Toei Mita subway line) / A 1 min a pie de la salida este de la estación Hasune (metro, línea Toei Mita)
+- 営業時間: 11:30〜14:30、18:00〜21:30（土日・祝日の夜は20:30まで）。月曜休み。スープがなくなりしだい終了。夜の時間は変わることがあるので行く前に確認を / 11:30–14:30, 18:00–21:30 (weekend and holiday evenings to 20:30); closed Mon; closes when the soup runs out; evening hours may change, so check before you go / 11:30–14:30, 18:00–21:30 (noches de fin de semana y festivos hasta 20:30); cierra lun; cierra al agotarse la sopa; el horario de noche puede cambiar; consulte antes de ir
+- 支払い: カード・電子マネー・QR決済が使えます / Cards, e-money and QR payments accepted / Acepta tarjeta, pago electrónico y QR
+- 日本語: 「元」と書いて「はじめ」と読みます。2009年開業。鶏の油が香る鶏のスープに、細いまっすぐな麺を合わせた「塩らあめん」が看板です。しょうゆ味やつけ麺もあります。駅のすぐ近くの、カウンターだけの小さな店です。
+- English: The name, written with the character 元, is read "Hajime." Open since 2009. The signature salt ramen pairs a chicken soup, fragrant with chicken oil, with thin straight noodles. Soy ramen and tsukemen are served too. A tiny counter-only shop right by the station.
+- Español: El nombre, escrito con el carácter 元, se lee "Hajime". Abierto desde 2009. Su ramen de sal estrella une una sopa de pollo, aromática por el aceite de pollo, con fideos finos y rectos. También hay ramen de soja y tsukemen. Un local diminuto, solo con barra, junto a la estación.
+
 ### 大島 / Ōshima
 - よみ: おおしま
 - 県: 東京
@@ -1314,6 +1331,7 @@
 - 日本語: 札幌みそラーメンの名店「すみれ」の横浜店で、2019年に開業。ラードでおおわれた熱々の濃いみそスープに、しょうがの香りと西山製麺のちぢれ麺がよく合います。飲食店の多い野毛にあります。
 - English: The Yokohama branch of Sapporo's famed miso ramen shop Sumire, open since 2019. A layer of lard keeps the rich miso soup piping hot, with a hint of ginger and curly Nishiyama Seimen noodles. It is in Noge, a lively dining quarter.
 - Español: El local de Yokohama de Sumire, célebre casa de ramen de miso de Sapporo, abierto desde 2019. Una capa de manteca mantiene muy caliente la intensa sopa de miso, con un toque de jengibre y fideos rizados de Nishiyama Seimen. Está en Noge, animado barrio de restaurantes.
+- 公式サイト: http://www.sumireya.com/
 - リンク: yokohama/sakuragicho-noge
 
 ### 本場札幌らーめん 麺屋 和光 / Menya Wakō (Sapporo ramen) / Menya Wakō (ramen de Sapporo)
