@@ -695,7 +695,7 @@ const PLACE_THEMES = [
     dir: 'powerspots', idp: 'ps', emoji: '✨', what: { ja: 'パワースポット', en: 'Power spot', es: 'Lugar de energía' },
     title: { ja: '日本のパワースポット', en: 'Power Spots of Japan', es: 'Lugares de energía de Japón' },
     sacred: true, // 一覧と検索では「日本の寺社仏閣と城」の次に置き、買い物・食べ物のページとは互いにボタンを出さない
-    more: [{ href: 'shrines/', emoji: '⛩', ja: '日本の寺社仏閣と城', en: 'Shrines, Temples & Castles of Japan', es: 'Santuarios, templos y castillos de Japón' }, { href: 'hiking/', emoji: '🥾', ja: '日本の登山・トレッキングコース', en: 'Hiking & Trekking Trails of Japan', es: 'Rutas de senderismo y montaña de Japón' }, { href: 'islands/', emoji: '🏝', ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' }],
+    more: [{ href: 'shrines/', emoji: '⛩', ja: '日本の寺社仏閣と城', en: 'Shrines, Temples & Castles of Japan', es: 'Santuarios, templos y castillos de Japón' }, { href: 'hiking/', emoji: '🥾', ja: '日本の登山・トレッキングコース', en: 'Hiking & Trekking Trails of Japan', es: 'Rutas de senderismo y montaña de Japón' }],
     words: 'パワースポット パワスポ 聖地 ご神木 御神木 巨石 磐座 開運 ご利益 power spot sacred energy lugar de energía sagrado',
     descHead: { ja: 'パワースポットといわれる理由', en: 'Why it is called a power spot', es: 'Por qué se considera un lugar de energía' },
     noteLabel: { ja: '気をつけること', en: 'Please note', es: 'Tenga en cuenta' },
@@ -1447,7 +1447,6 @@ ${sakura && sakura.items.length ? `<li><a href="${up}sakura/"><img src="${up}ass
 ${koyo && koyo.items.length ? `<li><a href="${up}koyo/"><img src="${up}assets/maps/koyo.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(koyo.title)}</span><span class="cnt">${koyo.items.length}</span></a></li>` : ''}
 ${ski && ski.items.length ? `<li><a href="${up}ski/"><img src="${up}assets/maps/ski.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(ski.title)}</span><span class="cnt">${ski.items.length}</span></a></li>` : ''}
 ${hiking && hiking.items.length ? `<li><a href="${up}hiking/"><img src="${up}assets/maps/hiking.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(hiking.title)}</span><span class="cnt">${hiking.items.length}</span></a></li>` : ''}
-<li><a href="${up}islands/"><img src="${up}assets/maps/islands.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' })}</span><span class="cnt">${allSpots.filter(isIsland).length}</span></a></li>
 ${calendar ? `<li><a href="${up}calendar/"><img src="${up}assets/maps/calendar.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(calendar.title)}</span><span class="cnt">${calendar.months.reduce((n, m) => n + m.events.length, 0)}</span></a></li>` : ''}
 ${religion ? `<li><a href="${up}religion/"><img src="${up}assets/maps/religion.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(religion.title)}</span><span class="cnt">${religion.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
 ${bwords ? `<li><a href="${up}religion/words/"><img src="${up}assets/maps/bwords.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(bwords.title)}</span><span class="cnt">${bwords.groups.reduce((n, g) => n + g.items.length, 0)}</span></a></li>` : ''}
@@ -1515,7 +1514,7 @@ ${areaHtml}
   const index = allSpots.map(s => ({
     u: `spots/${s.region.key}/${s.slug}/`, n: s.name, k: s.kids ? 1 : 0, ...(s.rec ? { o: 1 } : {}), r: s.region.name, g: s.region.key,
     c: areaColor[s.region.meta.area || regionByKey[s.region.parent]?.meta.area] || '',
-    t: [s.name.ja, s.name.en, s.name.es, s.region.name.ja, s.region.name.en, s.meta.keywords || '', s.rec ? 'おすすめ recommended recomendado' : '',
+    t: [s.name.ja, s.name.en, s.name.es, s.region.name.ja, s.region.name.en, s.meta.keywords || '', s.rec ? 'おすすめ recommended recomendado' : '', isIsland(s) ? '離島 島々 islands islas' : '',
       ...Object.values(s.topics).flatMap(o => Object.values(o))].map(plain).join(' '),
   }));
   const TH = { onsen: { ja: '温泉', en: 'Hot springs', es: 'Aguas termales' }, food: { ja: '名物料理', en: 'Food', es: 'Gastronomía' }, sake: { ja: '地酒', en: 'Local drinks', es: 'Bebidas locales' } };
@@ -1555,7 +1554,6 @@ ${areaHtml}
   const TT = {
     onsen: { ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' },
     food: { ja: '全国の郷土料理', en: 'Regional Dishes of Japan', es: 'Platos regionales de Japón' },
-    islands: { ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' },
   };
   for (const o of onsen) add(TT.onsen, `onsen/${o.slug}/`, o.name, o.topics);
   for (const a of foodAreas) for (const f of a.items) add(TT.food, `food/${a.key}/${f.slug}/`, f.name, [a.ja, a.en], f.topics);
@@ -1568,7 +1566,6 @@ ${areaHtml}
   if (koyo) for (const c of koyo.items) add(koyo.title, `koyo/#${c.id}`, c.name, c.pref, c.city, c.season, c.trees, c.access, KOYO_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(x => [x.name, x.desc]));
   if (ski) for (const c of ski.items) add(ski.title, `ski/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, SKI_TAGS.filter(t => c.tags.includes(t.k)).map(t => [t.ja, t.en, t.es]), c.desc);
   if (hiking) for (const c of hiking.items) add(hiking.title, `hiking/#${c.id}`, c.name, c.pref, PREF_ROMA[Number(c.prefs?.[0]) - 1], c.place, [c.level, ...HIKE_TAGS.filter(t => c.tags.includes(t.k))].filter(Boolean).map(t => [t.ja, t.en, t.es]), c.desc, c.near.map(n => [n.name, n.desc]));
-  for (const s of allSpots.filter(isIsland)) add(TT.islands, `spots/${s.region.key}/${s.slug}/`, s.name, s.region.name, s.meta.keywords, s.topics);
   if (calendar) for (const mo of calendar.months) for (const e of mo.events) add(calendar.title, `calendar/#${e._id}`, e.name, mo.name, e.place, e.date, e.desc);
   if (timeline) timeline.eras.forEach((e, i) => {
     const pg = eraPages.find(p => p.era === e.name.ja);
@@ -1683,7 +1680,7 @@ const REGION_FILTER_JS = "<script>(function(){var bs=document.querySelectorAll('
 
 // 県の選択欄: 絞り込みで隠れている県なら「すべて」に戻してから移動する
 const PREF_JUMP_JS = `<script>(function(){var s=document.getElementById('prefjump');if(!s)return;s.addEventListener('change',function(){var g=s.value&&document.getElementById(s.value);if(!g)return;if(g.hidden||g.closest('section').hidden)document.querySelectorAll('.regnav button[data-r="all"]').forEach(function(b){b.click();});var d=g.closest('details');if(d)d.open=true;g.scrollIntoView({block:'start'});s.value='';});})();</script>`;
-// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・寺社仏閣と城・離島・アニメの聖地で共通）
+// 都道府県ごとの見出しと「県へ移動」（桜・紅葉・スキー場・登山・建物・庭園・名物料理・銘酒・寺社仏閣と城・アニメの聖地で共通）
 const prefShort = id => Object.keys(prefByName).filter(n => prefByName[n] === id).sort((a, b) => a.length - b.length)[0];
 const prefName = c => {
   const rm = PREF_ROMA[Number(c.prefs[0]) - 1] || '', hk = c.pref === '北海道', ES = { Tokyo: 'Tokio', Kyoto: 'Kioto' };
@@ -1947,26 +1944,6 @@ ${foldButtons()}
 ${secs}
 ${FILM_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}${WORK_FOLD_JS}` }));
   if (errors.length) { errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
-}
-
-// 島の一覧ページ
-{
-  const isl = allSpots.filter(isIsland);
-  const prefsOf = [...new Set(isl.flatMap(x => x.region.prefs))];
-  write('assets/maps/islands.svg', mapSvg(prefsOf, { title: 'Islands', marker: false }));
-  const title = { ja: '日本の島々', en: 'Islands of Japan', es: 'Islas de Japón' };
-  // 県は、地域ページの県（複数の県にまたがる地域では、スポットの「prefecture: 静岡」を優先）
-  const items = isl.map(x => { const id = prefIds(x.file, x.meta.prefecture)[0] || x.region.prefs[0]; return { ...x, prefs: [id], pref: prefShort(id) }; })
-    .sort((p, q) => Number(p.prefs[0]) - Number(q.prefs[0]));
-  const areas = foodAreas.map(a => ({ ...a, items: items.filter(x => a.prefs.includes(x.prefs[0])) })).filter(a => a.items.length);
-  // 県ごとの一覧の下に、その県（地域）のページへのリンクを付ける
-  const cards = xs => `<ul class="spots">${xs.map(x => spotItem(x, '../')).join('')}</ul><p class="evlinks">→ ${[...new Set(xs.map(x => x.region))].map(r => `<a href="../regions/${r.key}/">${esc(r.name.ja)}の観光ページ <small>${esc(r.name.en)}</small></a>`).join(' / ')}</p>`;
-  write('islands/index.html', layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, desc: title.en, body: `<nav class="crumbs"><a href="../">${t3({ ja: 'トップ', en: 'Home', es: 'Inicio' })}</a></nav>
-<div class="head"><img class="minimap" src="../assets/maps/islands.svg" alt="" width="120" height="120"><h1>${t3(title)}</h1></div>
-${regionFilterNav(areas).replace(/<\/div>$/, `${prefJump(areas)}</div>`)}
-${foldButtons()}
-<div class="rlist">${prefSections(areas, null, { fold: true, cards })}</div>
-${REGION_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
 }
 
 // 日本史年表ページ
@@ -2295,6 +2272,9 @@ ${CROSS_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}${WORK_FOLD_JS}` }));
 
 // 旧「全国の人気ラーメン店」（/ramen/）は「全国食べ歩き」に統合した。古いリンクは、ラーメン店だけを表示した状態へ送る（#ramen12 のような店の番号も引き継ぐ）
 movedPage('ramen', 'dining/?d=d-ramen', { ja: '全国食べ歩き（ラーメン店）', en: 'Food Walks across Japan (ramen shops)' });
+
+// 旧「日本の島々」（/islands/）はなくし、島は各地域ページの「島・離島」だけに載せる（ユーザー要望 2027-01-01）。古いリンクはトップの地域一覧へ送る
+movedPage('islands', '', { ja: '日本地域別観光地ガイド（島は各地域の「島・離島」へ）', en: 'Japan Travel Guide (see Islands in each region)' });
 
 // 旧「日本の城」（/castles/）は「日本の寺社仏閣と城」に統合した。古いリンクは、城だけを表示した状態へ送る（#c12 のような城の番号も引き継ぐ）
 if (shrines && castles.length) movedPage('castles', 'shrines/?k=castle', { ja: '日本の寺社仏閣と城（城）', en: 'Shrines, Temples & Castles of Japan (castles)' });
