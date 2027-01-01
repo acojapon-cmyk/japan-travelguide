@@ -1459,7 +1459,6 @@ ${gardens && gardens.items.length ? `<li><a href="${up}gardens/"><img src="${up}
 ${placeThemes.filter(th => !isFoodTheme(th) && !th.sacred).map(placeLi(up)).join('')}
 ${anime ? `<li><a href="${up}anime/"><img src="${up}assets/maps/anime.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(anime.title)}</span><span class="cnt">${anime.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${miyazaki ? `<li><a href="${up}anime/miyazaki/"><img src="${up}assets/maps/ghibli.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(miyazaki.title)}</span><span class="cnt">${miyazaki.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
-${pilgrimage ? `<li><a href="${up}anime/pilgrimage/"><img src="${up}assets/maps/pilgrimage.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(pilgrimage.title)}</span><span class="cnt">${pilgrimage.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 ${film ? `<li><a href="${up}film/"><img src="${up}assets/maps/film.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(film.title)}</span><span class="cnt">${film.eras.reduce((n, e) => n + e.works.length, 0)}</span></a></li>` : ''}
 `;
 // トップページ
