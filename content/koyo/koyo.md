@@ -1099,6 +1099,19 @@ title_es: Los mejores lugares para ver el otoño en Japón
 - 周辺: 常寂光寺・二尊院 / Jōjakkō-ji & Nison-in / Jōjakkō-ji y Nison-in | 嵯峨野の静かな紅葉の寺。歩いてめぐれる / Quieter maple temples in Sagano, within walking distance / Templos de arces más tranquilos en Sagano, a pie
 - 周辺: kyoto/otagi-nenbutsuji | 表情ゆたかな1,200体の羅漢像 / 1,200 stone figures, each with its own expression / 1.200 figuras de piedra, cada una con su expresión
 
+### 宝厳院（嵐山） / Hōgon-in Temple (Arashiyama) / Templo Hōgon-in (Arashiyama)
+- 県: 京都
+- 市町村: 京都市 / Kyoto / Kioto
+- 見頃: 11月中旬〜11月下旬
+- 分類: 寺・神社, 庭園・公園, ライトアップ
+- アクセス: 嵐電 嵐山駅から徒歩約3分。JR嵯峨嵐山駅・阪急 嵐山駅から徒歩約10分 / 3-min walk from Arashiyama Station (Randen); 10 min from JR Saga-Arashiyama or Hankyū Arashiyama Station / A 3 min a pie de la estación Arashiyama (Randen); a 10 min de Saga-Arashiyama (JR) o Arashiyama (Hankyū)
+- 日本語: 天龍寺の塔頭（境内にある小さな寺）。嵐山を借景にした「獅子吼の庭」を、大きな岩とモミジの間を歩いてめぐります。春と秋などの特別拝観の時だけ入れます。2026年の秋は10月3日〜12月6日（庭園は大人700円）、夜のライトアップは11月13日〜12月6日の17時30分〜20時30分（受付は20時まで、1,000円）でした。
+- English: A sub-temple of Tenryū-ji. You stroll among large rocks and maples in the "Lion's Roar" garden, which borrows the Arashiyama hills as its backdrop. It opens only for special viewings, such as in spring and autumn. In autumn 2026 these ran from October 3 to December 6 (garden 700 yen for adults), with night illumination from November 13 to December 6, 17:30 to 20:30 (last entry 20:00, 1,000 yen).
+- Español: Subtemplo de Tenryū-ji. Se pasea entre grandes rocas y arces por el jardín "Rugido del León", con las colinas de Arashiyama como fondo. Solo abre en visitas especiales, como las de primavera y otoño. En otoño de 2026 fueron del 3 de octubre al 6 de diciembre (jardín, 700 yenes para adultos), con iluminación nocturna del 13 de noviembre al 6 de diciembre, de 17:30 a 20:30 (última entrada a las 20:00, 1.000 yenes).
+- 公式サイト: https://hogonin.jp/
+- リンク: kyoto/arashiyama
+- 周辺: kyoto/arashiyama-monkey-park-iwatayama | 渡月橋の先の山にあり、野生のサルと京都の町の眺めが楽しめる / Wild monkeys and city views on the hill across Togetsukyō Bridge / Monos salvajes y vistas de la ciudad en la colina al otro lado del puente Togetsukyō
+
 ### 高雄 神護寺 / Jingo-ji Temple (Takao) / Templo Jingo-ji (Takao)
 - 県: 京都
 - 市町村: 京都市 / Kyoto / Kioto
@@ -1168,16 +1181,44 @@ title_es: Los mejores lugares para ver el otoño en Japón
 ### 永観堂（禅林寺） / Eikan-dō (Zenrin-ji) / Eikan-dō (Zenrin-ji)
 - 県: 京都
 - 市町村: 京都市 / Kyoto / Kioto
-- 見頃: 11月中旬〜12月上旬
+- 見頃: 11月中旬〜11月下旬
 - 分類: 寺・神社, ライトアップ
-- アクセス: JR京都駅から市バス5系統で約35分「南禅寺・永観堂道」下車、徒歩約3分 / About 35 min by city bus no. 5 from Kyoto Station to Nanzenji-Eikandō-michi, then a 3-min walk / Unos 35 min en el autobús urbano 5 desde la estación de Kioto hasta Nanzenji-Eikandō-michi y 3 min a pie
-- 日本語: 昔から「もみじの永観堂」と呼ばれる寺。夜は放生池にライトアップされた紅葉が映ります。ふり返る姿の「みかえり阿弥陀」も必見です。
-- English: Long known as "Eikan-dō of the maples". At night the lit trees are mirrored in Hōjō Pond. See also the unusual Amida statue that looks back over its shoulder.
-- Español: Conocido desde antiguo como "el Eikan-dō de los arces". De noche los árboles iluminados se reflejan en el estanque Hōjō. Vea también la rara estatua de Amida que mira hacia atrás.
+- アクセス: JR京都駅から市バス5系統で約35分「南禅寺・永観堂道」下車、徒歩約3分（混雑する時期はこのバス停が閉まります）。地下鉄東西線 蹴上駅から徒歩約15分 / About 35 min by city bus no. 5 from Kyoto Station to Nanzenji-Eikandō-michi, then a 3-min walk (this stop closes in the busy season); 15-min walk from Keage Station (Tōzai subway line) / Unos 35 min en el autobús urbano 5 desde la estación de Kioto hasta Nanzenji-Eikandō-michi y 3 min a pie (la parada se cierra en temporada alta); a 15 min a pie de la estación Keage (metro Tōzai)
+- 日本語: 昔から「もみじの永観堂」と呼ばれる寺。夜は放生池にライトアップされた紅葉が映ります。ふり返る姿の「みかえり阿弥陀」も必見です。2026年は、昼の「秋の寺宝展」が11月11日〜12月6日（9時〜17時、受付は16時まで、1,500円）、夜のライトアップが11月20日〜12月6日（17時30分〜21時、受付は20時30分まで、中学生以上1,000円）でした。
+- English: Long known as "Eikan-dō of the maples". At night the lit trees are mirrored in Hōjō Pond. See also the unusual Amida statue that looks back over its shoulder. In 2026 the daytime autumn treasures exhibition ran from November 11 to December 6 (9:00 to 17:00, last entry 16:00, 1,500 yen), and the night illumination from November 20 to December 6 (17:30 to 21:00, last entry 20:30, 1,000 yen from junior high age).
+- Español: Conocido desde antiguo como "el Eikan-dō de los arces". De noche los árboles iluminados se reflejan en el estanque Hōjō. Vea también la rara estatua de Amida que mira hacia atrás. En 2026 la exposición diurna de tesoros de otoño fue del 11 de noviembre al 6 de diciembre (de 9:00 a 17:00, última entrada a las 16:00, 1.500 yenes) y la iluminación nocturna, del 20 de noviembre al 6 de diciembre (de 17:30 a 21:00, última entrada a las 20:30, 1.000 yenes desde secundaria).
 - 公式サイト: https://www.eikando.or.jp/
 - リンク: kyoto/eikando
 - 周辺: kyoto/nanzen-ji-and-philosopher-s-path | 大きな三門とれんがの水路閣、桜と紅葉の散歩道 / A great gate, a brick aqueduct and a canal-side walk / Gran puerta, acueducto de ladrillo y paseo junto al canal
 - 周辺: kyoto/ginkaku-ji | 白い砂の庭と苔が美しい寺 / A temple of white sand and moss gardens / Templo con jardines de arena blanca y musgo
+
+### 知恩院 / Chion-in Temple / Templo Chion-in
+- 県: 京都
+- 市町村: 京都市 / Kyoto / Kioto
+- 見頃: 11月中旬〜12月上旬
+- 分類: 寺・神社, 庭園・公園, ライトアップ
+- アクセス: 地下鉄東西線 東山駅から徒歩約8分。JR京都駅から市バス206系統で約23分「知恩院前」下車、徒歩約5分 / 8-min walk from Higashiyama Station (Tōzai subway line); about 23 min by city bus no. 206 from Kyoto Station to Chion-in-mae, then a 5-min walk / A 8 min a pie de la estación Higashiyama (metro Tōzai); unos 23 min en el autobús urbano 206 desde la estación de Kioto hasta Chion-in-mae y 5 min a pie
+- 日本語: 国宝の三門で知られる浄土宗の総本山。三門のそばの庭「友禅苑」（昼は大人300円）や、なだらかな参道「女坂」で紅葉が楽しめます。2026年の秋のライトアップは11月17日〜12月6日の17時30分〜21時30分（受付は21時まで、大人800円）で、三門のまわりや友禅苑、女坂が照らされました。
+- English: Head temple of the Jōdo school, known for its National Treasure Sanmon gate. See the maples in the Yūzen-en garden beside the gate (300 yen for adults by day) and along the gentle Onna-zaka slope. In 2026 the autumn illumination ran from November 17 to December 6, 17:30 to 21:30 (last entry 21:00, 800 yen for adults), lighting the gate area, the garden and the slope.
+- Español: Templo principal de la escuela Jōdo, conocido por su puerta Sanmon, Tesoro Nacional. Los arces se ven en el jardín Yūzen-en, junto a la puerta (300 yenes de día para adultos), y en la suave cuesta Onna-zaka. En 2026 la iluminación de otoño fue del 17 de noviembre al 6 de diciembre, de 17:30 a 21:30 (última entrada a las 21:00, 800 yenes para adultos), en la zona de la puerta, el jardín y la cuesta.
+- 公式サイト: https://www.chion-in.or.jp/
+- リンク: kyoto/chionin
+- 周辺: kyoto/shorenin | 大きなクスノキと静かな庭の寺。すぐ北どなり / A quiet garden temple with giant camphor trees, just to the north / Templo tranquilo con jardín y grandes alcanforeros, justo al norte
+- 周辺: kyoto/shogunzuka-seiryuden | 京都の町を見わたす山の上の大舞台 / A hilltop wooden stage overlooking the city / Una gran plataforma en lo alto con vistas a la ciudad
+
+### 高台寺 / Kōdai-ji Temple / Templo Kōdai-ji
+- 県: 京都
+- 市町村: 京都市 / Kyoto / Kioto
+- 見頃: 11月中旬〜11月下旬
+- 分類: 寺・神社, 庭園・公園, ライトアップ
+- アクセス: JR京都駅から市バス206系統で約15分「東山安井」下車、徒歩約7分 / About 15 min by city bus no. 206 from Kyoto Station to Higashiyama-Yasui, then a 7-min walk / Unos 15 min en el autobús urbano 206 desde la estación de Kioto hasta Higashiyama-Yasui y 7 min a pie
+- 日本語: 豊臣秀吉の妻・ねねが夫を弔うために開いた寺。風のない夜は、照らされたモミジが臥龍池に鏡のように映ります。2026年の秋の夜間特別拝観は10月23日〜12月13日、17時の点灯から22時まで（受付は21時30分まで）でした。拝観料は大人800円です。
+- English: Founded by Nene to pray for her husband, Toyotomi Hideyoshi. On still nights the lit maples are mirrored in Garyū Pond. In 2026 the autumn night opening ran from October 23 to December 13, from 17:00 to 22:00 (last entry 21:30). Admission is 800 yen for adults.
+- Español: Fundado por Nene para rezar por su esposo, Toyotomi Hideyoshi. En las noches sin viento, los arces iluminados se reflejan en el estanque Garyū. En 2026 la apertura nocturna de otoño fue del 23 de octubre al 13 de diciembre, de 17:00 a 22:00 (última entrada a las 21:30). La entrada cuesta 800 yenes para adultos.
+- 公式サイト: https://www.kodaiji.com/
+- リンク: kyoto/kodaiji
+- 周辺: 圓徳院 / Entoku-in / Entoku-in | ねねが晩年をすごした高台寺の塔頭。共通の拝観券がある / Sub-temple where Nene spent her last years; a joint ticket is sold / Subtemplo donde Nene pasó sus últimos años; hay entrada conjunta
+- 周辺: kyoto/yasaka-shrine-and-gion-festival | 祇園祭で知られる神社。歩いてすぐ / The shrine of the Gion Festival, a short walk away / El santuario del festival Gion, a un corto paseo
 
 ### 清水寺 / Kiyomizu-dera Temple / Templo Kiyomizu-dera
 - 県: 京都
@@ -1190,7 +1231,6 @@ title_es: Los mejores lugares para ver el otoño en Japón
 - Español: La plataforma de madera parece flotar sobre un mar de arces rojos; la mejor vista es desde el pabellón Okuno-in. En la apertura nocturna de otoño, un rayo azul cruza el cielo.
 - 公式サイト: https://www.kiyomizudera.or.jp/
 - リンク: kyoto/kiyomizu-dera
-- 周辺: kyoto/kodaiji | 夜の池に映る紅葉でも知られる、ねねの寺 / Nene's temple, also known for maples mirrored in its pond at night / El templo de Nene, también célebre por los arces reflejados de noche
 - 周辺: kyoto/hokanji-yasaka-pagoda | 坂道の先に立つ五重塔 / A five-story pagoda at the end of a sloping street / Pagoda de cinco pisos al final de una calle en cuesta
 
 ### 東福寺 / Tōfuku-ji Temple / Templo Tōfuku-ji
