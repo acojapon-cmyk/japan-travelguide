@@ -1430,8 +1430,8 @@ if (calendar) calendar.months.forEach((mo, i) => mo.events.forEach((e, j) => { e
 if (shrines) shrines.items.forEach((it, i) => { it._id = `sh${i + 1}`; });
 for (const a of [anime, miyazaki, pilgrimage, film]) if (a) a.eras.forEach((e, i) => e.works.forEach((w, j) => { w._id = `w${i + 1}-${j + 1}`; }));
 const THEMES_T = { ja: 'テーマ別', en: 'By theme', es: 'Por tema' };
-// 地域ページのいちばん下の小さなボタン。大きさは「公式サイト」ボタンと同じ、上に1行分の余白（ユーザー要望 2027-01-01）
-const themeBtn = up => `<p class="offsite" style="--c:#2e7d32;margin-top:2.2em"><a href="${up}themes/">${t3({ ja: 'テーマ別に探す', en: 'By theme', es: 'Por tema' })} →</a></p>`;
+// 「テーマ別に探す」の小さなボタン（トップページと、全地域ページのいちばん下）。大きさは「公式サイト」ボタンと同じ。地域ページでは上に1行分の余白（ユーザー要望 2027-01-01）
+const themeBtn = up => `<p class="offsite" style="--c:#2e7d32${up ? ';margin-top:2.2em' : ''}"><a href="${up}themes/">${t3({ ja: 'テーマ別に探す', en: 'By theme', es: 'Por tema' })} →</a></p>`;
 const placeLi = up => th => `<li><a href="${up}${th.dir}/"><img src="${up}assets/maps/${th.dir}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(th.title)}</span><span class="cnt">${th.items.length}</span></a></li>`
 // おすすめレストラン（今は京都だけ）のボックス: 地域ページとテーマ別ページで共通。件数は店の数（予算を書いた項目。エリアの紹介は数えない）
 const restLi = up => c => `<li><a href="${up}restaurants/${c.key}/"><img src="${up}assets/maps/restaurant.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(c.title)}</span><span class="cnt">${c.genres.reduce((n, g) => n + g.items.filter(i => i.budget).length, 0)}</span></a></li>`;
@@ -1505,7 +1505,7 @@ ${film ? `<li><a href="${up}film/"><img src="${up}assets/maps/film.svg" alt="" w
   <ul id="results" class="spots"></ul>
 </section>
 <div id="browse">
-<section class="themehead"><h2>🗂️ ${t3(THEMES_T)}</h2><a class="themecard" href="themes/"><span class="ic">🧭</span><span class="nm">テーマ別に探す</span><span class="ds">温泉・名物料理・寺社仏閣と城・祭り・歴史など<br><small>Explore by theme · Explorar por tema</small></span></a></section>
+<section class="themehead"><h2>🗂️ ${t3(THEMES_T)}</h2>${themeBtn('')}</section>
 <section class="bigmap">${mapSvg([], { links, title: 'Japan' })}
 <p class="small">${t3({ ja: '地図をタップして地域を選べます', en: 'Tap the map to choose a region', es: 'Toque el mapa para elegir una región' })}</p>
 ${prefSelect}</section>
