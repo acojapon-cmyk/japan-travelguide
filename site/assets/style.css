@@ -286,7 +286,7 @@ details.shg>summary h2{margin:.4em 0;border:0;padding:0;font-size:1rem}
 .themehead{margin:14px 0 8px}
 .themehead h2{border-left:none;padding:0 0 6px;border-bottom:2px solid var(--line);font-size:1.15rem}
 .themehead h2 .l-en,.themehead h2 .l-es{font-size:.8rem}
-.hometheme{--c:#1f3a6e;margin:.8em 0 1em}
+.hometheme{--c:#000;margin:.8em 0 1em}
 .hometheme a{font-size:min(1.02em,4.15vw);font-weight:700;padding:.5em 1.1em;border-radius:2em}
 /* 時代の流行ページ（昭和の流行など） */
 .eramore a.trendbtn{background:#fff3c4;color:#7a4b00;margin-left:4px}
