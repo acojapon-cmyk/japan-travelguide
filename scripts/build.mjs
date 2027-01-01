@@ -1435,14 +1435,14 @@ const themeBtn = up => `<p class="offsite" style="--c:#2e7d32${up ? ';margin-top
 const placeLi = up => th => `<li><a href="${up}${th.dir}/"><img src="${up}assets/maps/${th.dir}.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(th.title)}</span><span class="cnt">${th.items.length}</span></a></li>`
 // おすすめレストラン（今は京都だけ）のボックス: 地域ページとテーマ別ページで共通。件数は店の数（予算を書いた項目。エリアの紹介は数えない）
 const restLi = up => c => `<li><a href="${up}restaurants/${c.key}/"><img src="${up}assets/maps/restaurant.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(c.title)}</span><span class="cnt">${c.genres.reduce((n, g) => n + g.items.filter(i => i.budget).length, 0)}</span></a></li>`;
-// 並び順（ユーザー要望 2026-12-23）: 銘酒の次に「全国食べ歩き」を置く（2列表示で「全国の郷土料理」の真下）。その次におすすめレストラン。ラーメン店は食べ歩きのページの中（2027-01-01 に統合し、専用のページと入口はなくした）。検索結果の並びも同じにする
+// 「全国の銘酒」はここに出さない（ユーザー要望 2027-01-01）。入口は「全国の郷土料理」のページのボタンと、このページの語句検索
+// 並び順: 「全国の郷土料理」の次に「全国食べ歩き」を置く。その次におすすめレストラン。ラーメン店は食べ歩きのページの中（2027-01-01 に統合し、専用のページと入口はなくした）。検索結果の並びも同じにする
 // 「- アクセス（未確認）:」と書いた行き方に添える注意（登山とテーマ別ページで共通）
 const ACCESS_CHECK = { ja: '※公式サイトでは未確認です。出発前に確認してください。', en: 'Not confirmed on an official site. Check before you go.', es: 'Sin confirmar en una web oficial. Compruébelo antes de ir.' };
 const isFoodTheme = th => th.dir === 'dining';
 const themeLis = up => `${timeline ? `<li><a href="${up}history/"><img src="${up}assets/maps/history.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(timeline.title)}</span><span class="cnt">${timeline.eras.length}</span></a></li>` : ''}
 <li><a href="${up}onsen/"><img src="${up}assets/maps/onsen.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の有名温泉地', en: 'Famous hot springs', es: 'Zonas termales famosas' })}</span><span class="cnt">${onsen.length + allSpots.filter(s => /^(はい|yes|true)$/i.test(s.meta.onsen || '')).length}</span></a></li>
 <li><a href="${up}food/"><img src="${up}assets/maps/food.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3({ ja: '全国の郷土料理', en: 'Regional Dishes of Japan', es: 'Platos regionales de Japón' })}</span><span class="cnt">${foodAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>
-${sakeAreas.some(a => a.items.length) ? `<li><a href="${up}sake/"><img src="${up}assets/maps/sake.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(readIntro('content/sake/_intro.md')?.title || SAKE_TITLE)}</span><span class="cnt">${sakeAreas.reduce((n, a) => n + a.items.length, 0)}</span></a></li>` : ''}
 ${placeThemes.filter(isFoodTheme).map(placeLi(up)).join('')}
 ${restaurants.map(restLi(up)).join('')}
 ${sakura && sakura.items.length ? `<li><a href="${up}sakura/"><img src="${up}assets/maps/sakura.svg" alt="" width="64" height="64" loading="lazy"><span class="nm">${t3(sakura.title)}</span><span class="cnt">${sakura.items.length}</span></a></li>` : ''}
@@ -1762,7 +1762,8 @@ const movedPage = (old, to, name) => {
 };
 
 // 名物料理ページ・全国の銘酒ページ（同じ作り）
-const areaThemePage = ({ dir, areas, defTitle, icon }) => {
+// links: 説明の下に並べるボタン。parent: パンくずに出す上のページ
+const areaThemePage = ({ dir, areas, defTitle, icon, links = [], parent }) => {
   const intro = readIntro(`content/${dir}/_intro.md`);
   const home = t3({ ja: 'トップ', en: 'Home', es: 'Inicio' });
   const title = intro?.title || defTitle;
@@ -1773,11 +1774,11 @@ const areaThemePage = ({ dir, areas, defTitle, icon }) => {
   // 地域の中を都道府県の見出しで分ける。県をまたぐものは、書いた県それぞれに1件ずつ出す（地域の件数 count では1件と数える）
   const prefAreas = areas.filter(a => a.items.length).map(a => ({ ...a, count: a.items.length, items: a.items.flatMap(f => (f.prefs.length ? f.prefs : [null]).map(id => ({ ...f, prefs: id ? [id] : [], pref: id ? prefShort(id) : '', prefNo: Number(id) || 99 }))).sort((p, q) => p.prefNo - q.prefNo || p.order - q.order) }));
   const list = prefSections(prefAreas, (f, a) => li(a, f), { ul: true, fold: true });
-  write(`${dir}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a></nav>
+  write(`${dir}/index.html`, layout({ depth: 1, title: `${title.ja} | ${title.en} | ${title.es}`, body: `<nav class="crumbs"><a href="../">${home}</a>${parent ? ` › <a href="../${parent.dir}/">${esc(parent.title.ja)}</a>` : ''}</nav>
 <h1>${t3(title)}</h1>
 ${foodNav.replace(/<\/div>$/, `${prefJump(prefAreas)}</div>`)}
 ${intro ? `<section class="topic">${langBlocks(intro.body)}</section>` : ''}
-${dir === 'food' ? placeThemes.filter(isFoodTheme).map(th => `<p class="animelinks"><a class="btn" href="../${th.dir}/">${th.emoji} ${t3(th.title)} →</a></p>`).join('') : ''}
+${links.length ? `<p class="animelinks">${links.map(l => `<a class="btn" href="../${l.dir}/">${l.emoji} ${t3(l.title)} →</a>`).join(' ')}</p>` : ''}
 ${foldButtons()}
 <div class="rlist">${list}</div>
 ${REGION_FILTER_JS}${PREF_JUMP_JS}${FOLD_JS}` }));
@@ -1792,8 +1793,10 @@ ${topicSection(T.sights, f.topics.sights)}${topicSection(T.origin, f.topics.orig
   });
 };
 
-areaThemePage({ dir: 'food', areas: foodAreas, defTitle: { ja: '全国の郷土料理', en: 'Regional Dishes of Japan', es: 'Platos regionales de Japón' }, icon: 'Food' });
-if (sakeAreas.some(a => a.items.length)) areaThemePage({ dir: 'sake', areas: sakeAreas, defTitle: SAKE_TITLE, icon: 'Sake' });
+const FOOD_TITLE = { ja: '全国の郷土料理', en: 'Regional Dishes of Japan', es: 'Platos regionales de Japón' };
+const hasSake = sakeAreas.some(a => a.items.length);
+areaThemePage({ dir: 'food', areas: foodAreas, defTitle: FOOD_TITLE, icon: 'Food', links: [...placeThemes.filter(isFoodTheme), ...(hasSake ? [{ dir: 'sake', emoji: '🍶', title: readIntro('content/sake/_intro.md')?.title || SAKE_TITLE }] : [])] });
+if (hasSake) areaThemePage({ dir: 'sake', areas: sakeAreas, defTitle: SAKE_TITLE, icon: 'Sake', parent: { dir: 'food', title: readIntro('content/food/_intro.md')?.title || FOOD_TITLE } });
 
 // 桜・紅葉の名所ページ（content/<key>/<key>.md）
 // noRepeat: 同じ周辺観光は、ページの並び順で最初の名所にだけ出す（ユーザー要望）
