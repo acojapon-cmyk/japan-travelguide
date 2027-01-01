@@ -2,9 +2,9 @@
 title_ja: 日本の映画史
 title_en: History of Japanese Cinema
 title_es: Historia del cine japonés
-note_ja: 海外で高く評価された作品や、カンヌ・ヴェネツィア・ベルリンの三大映画祭、アカデミー賞などで受賞した作品を中心に、日本の実写映画の歩みを新しい年代から古い順に並べました。年は日本での公開年（未公開の場合は映画祭での上映年）です。🏆欄に主な受賞歴を書きました。受賞などの情報は記事を書いた時点のものです。アニメ映画は「日本のアニメ史」のページをご覧ください。
-note_en: Landmark Japanese live-action films, chosen mainly for their acclaim abroad and for awards at the "Big Three" festivals (Cannes, Venice, Berlin), the Academy Awards and others, listed by decade from newest to oldest. Years are the Japanese release (or the festival screening if not yet released). The 🏆 box lists major awards, as of writing. For animated films, see the History of Japanese Anime page.
-note_es: Películas japonesas de imagen real emblemáticas, elegidas sobre todo por su prestigio internacional y sus premios en los tres grandes festivales (Cannes, Venecia, Berlín), los Óscar y otros, ordenadas por décadas de la más reciente a la más antigua. El año es el del estreno en Japón (o el de su pase en un festival si aún no se ha estrenado). El recuadro 🏆 recoge los premios principales, según el momento de redactar. Para el cine de animación, véase la página Historia del anime japonés.
+note_ja: 海外で高く評価された作品や、カンヌ・ヴェネツィア・ベルリンの三大映画祭、アカデミー賞などで受賞した作品を中心に、日本の実写映画の歩みを新しい年代から古い順に並べました。年は日本での公開年（未公開の場合は映画祭での上映年）です。🏆欄に主な受賞歴を書きました。受賞などの情報は記事を書いた時点のものです。アニメ映画は「日本のアニメ」のページをご覧ください。
+note_en: Landmark Japanese live-action films, chosen mainly for their acclaim abroad and for awards at the "Big Three" festivals (Cannes, Venice, Berlin), the Academy Awards and others, listed by decade from newest to oldest. Years are the Japanese release (or the festival screening if not yet released). The 🏆 box lists major awards, as of writing. For animated films, see the Japanese Anime page.
+note_es: Películas japonesas de imagen real emblemáticas, elegidas sobre todo por su prestigio internacional y sus premios en los tres grandes festivales (Cannes, Venecia, Berlín), los Óscar y otros, ordenadas por décadas de la más reciente a la más antigua. El año es el del estreno en Japón (o el de su pase en un festival si aún no se ha estrenado). El recuadro 🏆 recoge los premios principales, según el momento de redactar. Para el cine de animación, véase la página Anime japonés.
 ---
 
 <!--
@@ -434,9 +434,9 @@ note_es: Películas japonesas de imagen real emblemáticas, elegidas sobre todo 
 - Español: Una periodista investiga una cinta de vídeo maldita que mata a quien la ve una semana después. La imagen de Sadako saliendo del televisor se hizo famosa en todo el mundo, y Hollywood la rehízo como The Ring en 2002.
 
 ## 2000年代　国際派の監督たち / 2000s: Internationally minded directors / Años 2000: Directores con proyección internacional
-- 日本語: 是枝裕和・河瀨直美・黒沢清らが三大映画祭の常連になりました。2002年にはアニメ映画『千と千尋の神隠し』（宮崎駿監督）がベルリンで最高賞の金熊賞を、翌年アカデミー賞の長編アニメ映画賞を受けています（「日本のアニメ史」のページを参照）。2009年には『おくりびと』が日本映画として初めてアカデミー賞の外国語映画賞を受賞しました。
-- English: Kore-eda Hirokazu, Kawase Naomi, Kurosawa Kiyoshi and others became regulars at the Big Three festivals. In 2002 Miyazaki Hayao's animated Spirited Away won Berlin's Golden Bear, and the next year the Academy Award for Best Animated Feature (see the History of Japanese Anime page). In 2009 Departures became the first Japanese film to win the Academy Award for Best Foreign Language Film.
-- Español: Kore-eda Hirokazu, Kawase Naomi, Kurosawa Kiyoshi y otros se volvieron habituales en los tres grandes festivales. En 2002 la película de animación El viaje de Chihiro, de Miyazaki Hayao, ganó el Oso de Oro de Berlín, y al año siguiente el Óscar a la mejor película de animación (véase la página Historia del anime japonés). En 2009 Despedidas fue la primera película japonesa en ganar el Óscar a la mejor película de habla no inglesa.
+- 日本語: 是枝裕和・河瀨直美・黒沢清らが三大映画祭の常連になりました。2002年にはアニメ映画『千と千尋の神隠し』（宮崎駿監督）がベルリンで最高賞の金熊賞を、翌年アカデミー賞の長編アニメ映画賞を受けています（「日本のアニメ」のページを参照）。2009年には『おくりびと』が日本映画として初めてアカデミー賞の外国語映画賞を受賞しました。
+- English: Kore-eda Hirokazu, Kawase Naomi, Kurosawa Kiyoshi and others became regulars at the Big Three festivals. In 2002 Miyazaki Hayao's animated Spirited Away won Berlin's Golden Bear, and the next year the Academy Award for Best Animated Feature (see the Japanese Anime page). In 2009 Departures became the first Japanese film to win the Academy Award for Best Foreign Language Film.
+- Español: Kore-eda Hirokazu, Kawase Naomi, Kurosawa Kiyoshi y otros se volvieron habituales en los tres grandes festivales. En 2002 la película de animación El viaje de Chihiro, de Miyazaki Hayao, ganó el Oso de Oro de Berlín, y al año siguiente el Óscar a la mejor película de animación (véase la página Anime japonés). En 2009 Despedidas fue la primera película japonesa en ganar el Óscar a la mejor película de habla no inglesa.
 
 ### たそがれ清兵衛 / The Twilight Samurai / El ocaso del samurái
 - 年: 2002
