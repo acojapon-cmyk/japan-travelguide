@@ -18,6 +18,7 @@ title_es: Paseos gastronómicos por Japón
 
 - **客層の目安**: 公式サイトの言語、キッズスペース、観光サイトの紹介など、手がかりがある所だけに付けました。印がない所も、その人たちに向かないという意味ではありません。
 - **とんかつ店（関東）**: レストランのうち、関東の人気とんかつ店は、おもに[食べログ「とんかつ百名店 2026」](https://award.tabelog.com/hyakumeiten/tonkatsu)から選び、理由は店ごとに書きました。種類の「とんかつ店」を押すと、とんかつ店だけを見られます。
+- **寿司店（東京）**: 1人1万円未満を目安に、気軽に入れる店だけを選びました。食べログの口コミの数や評価、ミシュランガイドの「ビブグルマン」を手がかりにし、理由は店ごとに書きました。
 - **夜・お酒中心**: 居酒屋やバーが多い所です。日本では、お酒は20歳になってからです。子ども連れなら、「市場・海鮮」「参道・買い食い」「ご当地グルメ」の昼の時間が行きやすいでしょう。
 
 楽しむときの約束:
@@ -43,6 +44,7 @@ Other labels:
 
 - **Who it suits**: shown only where there is a clue, such as the languages of the official site, a kids' space or a description on a tourism site. No label does not mean a place is unsuitable.
 - **Tonkatsu shops (Kantō)**: the popular pork-cutlet restaurants in the Kantō region were chosen mainly from [Tabelog's Tonkatsu Hyakumeiten 2026](https://award.tabelog.com/hyakumeiten/tonkatsu). The reason is given for each. Tap "Tonkatsu shops" under type to see only these.
+- **Sushi shops (Tokyo)**: only casual places that cost roughly under ¥10,000 per person, chosen by the number and score of Tabelog reviews or a Michelin Bib Gourmand. The reason is given for each.
 - **Evening & drinks**: mostly izakaya and bars. The legal drinking age in Japan is 20. With children, try "Markets & seafood," "Snack streets" or "Local specialties" in the daytime.
 
 Good to know:
@@ -68,6 +70,7 @@ Otras etiquetas:
 
 - **Público**: solo se indica cuando hay alguna pista, como los idiomas del sitio oficial, una zona infantil o la descripción de una web de turismo. Que no haya etiqueta no significa que el lugar no sea adecuado.
 - **Restaurantes de tonkatsu (Kantō)**: los locales populares de chuleta de cerdo empanada de la región de Kantō se eligieron sobre todo de la lista [Tonkatsu Hyakumeiten 2026 de Tabelog](https://award.tabelog.com/hyakumeiten/tonkatsu). El motivo figura en cada uno. Pulse "Restaurantes de tonkatsu" en el tipo para ver solo estos.
+- **Restaurantes de sushi (Tokio)**: solo locales informales de menos de unos 10.000 yenes por persona, elegidos por el número y la nota de sus reseñas en Tabelog o por el Bib Gourmand de Michelin. El motivo figura en cada uno.
 - **Noche y copas**: sobre todo izakaya y bares. En Japón la edad mínima para beber alcohol es de 20 años. Con niños, pruebe de día "Mercados y marisco", "Calles para picar" o "Especialidades locales".
 
 Conviene saber:

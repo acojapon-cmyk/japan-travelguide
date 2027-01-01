@@ -656,7 +656,7 @@ const PLACE_THEMES = [
     more: [{ href: 'food/', emoji: '🍜', ja: '全国の郷土料理', en: 'Regional Dishes of Japan', es: 'Platos regionales de Japón' }, { href: 'restaurants/kyoto/', emoji: '🍽', ja: '京都のおすすめレストラン', en: 'Where to eat in Kyoto', es: 'Dónde comer en Kioto' }],
     kinds: DINING_KINDS,
     byYomi: true, // 県の中を「- よみ:」の五十音順に並べる（ユーザー要望 2026-12-31）
-    words: 'レストラン 飲食店 グルメエリア 飲食街 飲食店街 グルメ街 居酒屋 飲み屋街 横丁 屋台 市場 とんかつ トンカツ tonkatsu pork cutlet food street izakaya alley market restaurantes bares mercado',
+    words: 'レストラン 飲食店 グルメエリア 飲食街 飲食店街 グルメ街 居酒屋 飲み屋街 横丁 屋台 市場 とんかつ トンカツ tonkatsu pork cutlet 寿司 すし 鮨 sushi food street izakaya alley market restaurantes bares mercado',
     icon: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff3e6"/><path d="M4 12 Q32 20 60 12" fill="none" stroke="#5d4037" stroke-width="2.5"/><path d="M20 16v5M44 16v5" stroke="#5d4037" stroke-width="2.5"/><rect x="14" y="20" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="20" width="12" height="3.5" rx="1" fill="#333"/><ellipse cx="20" cy="33" rx="11" ry="11" fill="#d23c2f"/><ellipse cx="44" cy="33" rx="11" ry="11" fill="#d23c2f"/><path d="M10 29h20M9 33h22M10 37h20M34 29h20M33 33h22M34 37h20" stroke="#a02a20" stroke-width="1.2"/><rect x="14" y="43" width="12" height="3.5" rx="1" fill="#333"/><rect x="38" y="43" width="12" height="3.5" rx="1" fill="#333"/><path d="M22 51h20q-1 8-7 9h-6q-6-1-7-9z" fill="#7a3b12"/></svg>',
     tags: [
       { k: 'yokocho', ja: '横丁・路地', en: 'Yokochō alleys', es: 'Callejones yokochō', color: '#a23b2a' },
@@ -668,6 +668,7 @@ const PLACE_THEMES = [
       { k: 'stroll', ja: '参道・買い食い', en: 'Snack streets', es: 'Calles para picar', color: '#00695c' },
       { k: 'night', ja: '夜・お酒中心', en: 'Evening & drinks', es: 'Noche y copas', color: '#37474f' },
       { k: 'tonkatsu', ja: 'とんかつ店', en: 'Tonkatsu shops', es: 'Restaurantes de tonkatsu', color: '#b23a00' },
+      { k: 'sushi', ja: '寿司店', en: 'Sushi shops', es: 'Restaurantes de sushi', color: '#ad1457' },
     ],
   },
   {
@@ -719,7 +720,7 @@ function readPlaces(th) {
   const raw = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
   const tri = t => { const [ja, en, es] = t.split(/\s+\/\s+/); return { ja: ja?.trim(), en: (en || ja)?.trim(), es: (es || en || ja)?.trim() }; };
   const LK = { '日本語': 'ja', 'english': 'en', 'español': 'es' };
-  const TRI = { '場所': 'place', '規模': 'size', '客層の手がかり': 'hint', 'アクセス': 'access', 'お知らせ': 'note', '選んだ理由': 'reason', '営業時間': 'hours', '支払い': 'pay' };
+  const TRI = { '場所': 'place', '規模': 'size', '客層の手がかり': 'hint', 'アクセス': 'access', 'お知らせ': 'note', '選んだ理由': 'reason', '営業時間': 'hours', '予算': 'budget', '支払い': 'pay' };
   const blank = (name, n) => ({ name: tri(name), desc: {}, links: [], tags: [], who: [], urls: [], shops: [], subs: [], line: n + 1 });
   const items = []; let it = null;
   // コメントは行数を変えずに消す（エラーの行番号を合わせるため）
@@ -747,7 +748,7 @@ function readPlaces(th) {
       else if (k === (th.marks?.key || '客層')) it.who = pick(whoTags(th));
       else if (k === 'リンク') it.links = list();
       else if (k === '公式サイト' || k === '店舗一覧') { const us = list(); it[k === '店舗一覧' ? 'shops' : 'urls'] = us; us.forEach(u => { if (!/^https?:\/\/[^\s]+$/.test(u)) errors.push(`${where}: ${k}のURL「${u}」は http:// か https:// で始めてください。`); }); }
-      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/種類/規模/${th.marks?.key || '客層/客層の手がかり'}/選んだ理由/アクセス/アクセス（未確認）/営業時間/支払い/お知らせ/日本語/English/Español/公式サイト/店舗一覧/リンク/よみ/旧URL${th.kinds ? '/区分' : ''}）。`);
+      else errors.push(`${where}: 「${k}」はここでは使えません（県/場所/種類/規模/${th.marks?.key || '客層/客層の手がかり'}/選んだ理由/アクセス/アクセス（未確認）/営業時間/予算/支払い/お知らせ/日本語/English/Español/公式サイト/店舗一覧/リンク/よみ/旧URL${th.kinds ? '/区分' : ''}）。`);
     }
   });
   for (const c of items) if (!c.pref) errors.push(`${rel(file)} ${c.line}行目: 「${c.name.ja}」に「- 県:」がありません。`);
@@ -2293,7 +2294,7 @@ ${group('w', th.marks?.filter || { ja: '客層の目安で絞り込む', en: 'Fi
   // 開くと見える所。「####」でまとめた店（subs）は、その中でもう一段折りたたむ
   const detail = c => {
     const links = c.links.map(k => { const s = spotBy[k]; if (!s) { errors.push(`${file} ${c.line}行目（${c.name.ja}）: リンク先「${k}」の観光スポットが見つかりません。`); return ''; } return `<a href="../spots/${k}/">${esc(s.name.ja)}</a>`; }).filter(Boolean);
-    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '規模', en: 'Size', es: 'Tamaño' }, c.size) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access, c.accessCheck && ACCESS_CHECK) + row({ ja: '営業時間', en: 'Hours', es: 'Horario' }, c.hours) + row({ ja: '支払い', en: 'Payment', es: 'Pago' }, c.pay) + row({ ja: '選んだ理由', en: 'Why it is listed', es: 'Por qué está aquí' }, c.reason) + row(th.noteLabel || { ja: 'お知らせ', en: 'Notice', es: 'Aviso' }, c.note);
+    const dl = row({ ja: '場所', en: 'Location', es: 'Ubicación' }, place(c)) + row({ ja: '規模', en: 'Size', es: 'Tamaño' }, c.size) + row({ ja: '行き方', en: 'Access', es: 'Cómo llegar' }, c.access, c.accessCheck && ACCESS_CHECK) + row({ ja: '営業時間', en: 'Hours', es: 'Horario' }, c.hours) + row({ ja: '予算の目安', en: 'Budget', es: 'Presupuesto' }, c.budget) + row({ ja: '支払い', en: 'Payment', es: 'Pago' }, c.pay) + row({ ja: '選んだ理由', en: 'Why it is listed', es: 'Por qué está aquí' }, c.reason) + row(th.noteLabel || { ja: 'お知らせ', en: 'Notice', es: 'Aviso' }, c.note);
     return `${th.descHead ? `<p class="deschead">${t3(th.descHead)}</p>` : ''}<div class="evd">${para(c.desc)}</div>${c.who.length ? `<div class="whobox"><p class="whoh">${t3(th.marks?.head || { ja: '客層の目安', en: 'Who it suits', es: 'Público' })}</p><p class="tags">${whoTags(th).filter(t => c.who.includes(t.k)).map(who).join('')}</p>${c.hint ? para(c.hint) : ''}</div>` : ''}<dl class="rdl">${dl}</dl>${c.subs.length ? `<div class="subs">${c.subs.map(x => `<div class="sub"><details class="wfold"><summary><div><h4>${t3(x.name)}</h4>${infoLine('📍', x.place)}</div></summary>${detail({ ...x, pref: c.pref, prefs: c.prefs })}</details></div>`).join('')}</div>` : ''}${c.urls.length ? `<p class="offsite">${c.urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '公式サイト', en: 'Official site', es: 'Sitio oficial' })} ↗</a>`).join('')}</p>` : ''}${c.shops.length ? `<p class="offsite">${c.shops.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${t3({ ja: '店舗一覧', en: 'Find a branch', es: 'Buscar un local' })} ↗</a>`).join('')}</p>` : ''}${links.length ? `<p class="evlinks">→ ${links.join(' / ')}</p>` : ''}`;
   };
   const card = c => `<article class="ev rel pl" id="${c.id}"${c.kind ? ` style="--c:${c.kind.color}"` : ''} data-k="${[c.area, ...(c.kind ? [c.kind.k] : []), ...c.tags, ...c.who].join(' ')}"><details class="wfold"><summary><div><h3>${t3(c.name)}</h3>${c.place ? `<p class="small wplace">📍 ${esc(c.place.ja)}${c.place.en !== c.place.ja ? ` / ${esc(c.place.en)}` : ''}</p>` : ''}${c.tags.length ? `<p class="tags">${c.kind ? `<em class="tag kind">${c.kind.emoji} ${esc(c.kind.key)}</em>` : ''}${th.tags.filter(t => c.tags.includes(t.k)).map(tag).join('')}</p>` : ''}</div></summary>${detail(c)}</details></article>`;

@@ -5,12 +5,12 @@
   - よみ: 名前の読みをひらがなで （必ず書く。県の中は、この五十音順に自動で並びます）
   - 区分: 飲食街 または レストラン （必ず書く。飲食街＝通り・横丁・市場・屋台村・中華街など、歩いて店を選べる場所。レストラン＝個別の店。県の中で「グルメ通り・飲食街」と「レストラン」に分かれて並びます）
   - 場所: 新宿区 / Shinjuku （市区町村名。スペイン語が英語と同じなら省略可）
-  - 種類: 横丁・路地, 屋台・屋台村, 繁華街, 市場・海鮮, 中華街・各国料理, ご当地グルメ, 参道・買い食い, 夜・お酒中心, とんかつ店 （カンマ区切り）
+  - 種類: 横丁・路地, 屋台・屋台村, 繁華街, 市場・海鮮, 中華街・各国料理, ご当地グルメ, 参道・買い食い, 夜・お酒中心, とんかつ店, 寿司店 （カンマ区切り）
   - 規模: 約80店 / About 80 places / Unos 80 locales （省略可）
   - 客層: 10代・20代, 30代以上, シニア, 子ども連れ, 女性, 男性, 海外からの旅行者 （カンマ区切り。手がかりがあるときだけ。省略可）
   - 客層の手がかり: そう考えた理由 日本語 / 英語 / スペイン語 （公式サイトの言語、キッズスペースなど。省略可）
   - アクセス: 最寄り駅などからの行き方 日本語 / 英語 / スペイン語
-  - 選んだ理由・営業時間・支払い: 店をのせるとき（とんかつ店）に使う 日本語 / 英語 / スペイン語 （省略可）
+  - 選んだ理由・営業時間・予算・支払い: 店をのせるときに使う 日本語 / 英語 / スペイン語 （省略可）
   - お知らせ: 営業時間・休み・工事など 日本語 / 英語 / スペイン語 （省略可）
   - 日本語: 説明
   - English: 説明
@@ -22,7 +22,7 @@
 ・何店かを1つの項目にまとめるときは、「###」の項目のすぐ下に「#### 店名 / 英語 / スペイン語」で1店ずつ書きます（例: 東京の人気とんかつ店）。県・区分・種類・客層は「###」にだけ書き、場所・行き方・営業時間・説明・公式サイトなどは店ごとに書きます。
 ・同じ県の中は「- よみ:」の五十音順に自動で並ぶので、どこに書いてもかまいません。閉まったら、その「###」から次の「###」の前までを消してください。
 ・本文の中では「 / 」（前後に空白のあるスラッシュ）を使わないでください。
-・店が集まる街・通り・市場（区分: 飲食街）と、個別の店（区分: レストラン）の両方をのせるページです。名物料理そのものの説明は「全国の郷土料理」（content/food/）へ、ラーメン店は content/ramen/ へ、買い物が中心の商店街は content/shopping/ へ。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中も「- よみ:」の五十音順に並びます。
+・店が集まる街・通り・市場（区分: 飲食街）と、個別の店（区分: レストラン）の両方をのせるページです。名物料理そのものの説明は「全国の郷土料理」（content/food/）へ、ラーメン店は content/ramen/ へ、買い物が中心の商店街は content/shopping/ へ。店舗の多い店は本店など代表の1件にまとめ、「- 店舗一覧: URL」を付けます。東京のとんかつ店は、日本橋の一 HAJIMEと蒲田の檍のほかは「東京の人気とんかつ店」の1件にまとめ、その中も「- よみ:」の五十音順に並びます。東京の気軽な寿司店も、同じように「東京の手頃な人気寿司店」の1件にまとめます。
 -->
 
 ### 元祖さっぽろラーメン横丁 / Ganso Sapporo Ramen Yokochō (Ramen Alley) / Ganso Sapporo Ramen Yokochō (Callejón del Ramen)
@@ -887,6 +887,153 @@
 - 日本語: 学生街に近い高田馬場の人気店。開くのは週に3日、夜だけなので、曜日を確かめてから行きましょう。
 - English: A popular shop in Takadanobaba, near the student district. It opens only three evenings a week, so check the day before you go.
 - Español: Local popular de Takadanobaba, cerca del barrio universitario. Solo abre tres noches por semana; compruebe el día antes de ir.
+
+### 東京の手頃な人気寿司店 / Popular, Affordable Sushi in Tokyo / Sushi popular y asequible en Tokio
+- よみ: とうきょうのてごろなにんきすしてん
+- 県: 東京
+- 区分: レストラン
+- 場所: 千代田区・台東区・江東区など / Chiyoda, Taitō, Kōtō and other wards / Chiyoda, Taitō, Kōtō y otros distritos
+- 種類: 寿司店
+- 規模: 9店 / 9 shops / 9 locales
+- 予算: 1人1,000円台から、高い店でも1万円未満（2026年12月に調べた目安。食べる量で変わります） / From the ¥1,000s to under ¥10,000 per person (a guide checked in December 2026; it depends on how much you eat) / Desde unos 1.000 yenes hasta menos de 10.000 por persona (orientativo, diciembre de 2026; depende de cuánto coma)
+- 日本語: 何万円もする高級店ではなく、気軽に入れる人気の寿司店を9店まとめました。回転寿司、立ち食い寿司、市場の寿司、町の寿司店があります。店の名前を押すと、行き方・営業時間・予算などが開きます。昼と夜の食事の時間は混みやすいので、時間をずらすのがおすすめです。
+- English: Nine popular sushi shops that are easy to walk into, not the kind that costs tens of thousands of yen: conveyor-belt, standing, market and neighborhood sushi. Tap a shop name for access, hours, budget and more. Mealtimes get busy, so try to go a little earlier or later.
+- Español: Nueve locales populares de sushi a los que se entra sin complicaciones, no de los que cuestan decenas de miles de yenes: cinta giratoria, barra de pie, mercado y barrio. Pulse un nombre para ver cómo llegar, el horario, el presupuesto y más. A las horas de comer hay mucha gente; mejor ir un poco antes o después.
+
+#### 丸の内 回転寿司 根室花まる KITTE丸の内店 / Nemuro Hanamaru, KITTE Marunouchi (conveyor belt) / Nemuro Hanamaru, KITTE Marunouchi (cinta giratoria)
+- よみ: まるのうちかいてんずしねむろはなまるきってまるのうちてん
+- 場所: 千代田区 / Chiyoda
+- 選んだ理由: 食べログの口コミが約1,800件ある人気の回転寿司（評価3.54、2026年12月） / A popular conveyor-belt shop with about 1,800 Tabelog reviews (rated 3.54, December 2026) / Popular local de cinta con unas 1.800 reseñas en Tabelog (nota 3,54, diciembre de 2026)
+- アクセス: JR東京駅の丸の内南口から歩いて約1分、KITTE丸の内の5階 / About 1 min on foot from the Marunouchi South Exit of JR Tokyo Station, on the 5th floor of KITTE Marunouchi / A 1 min a pie de la salida Marunouchi Sur de la estación JR de Tokio, en la 5.ª planta de KITTE Marunouchi
+- 営業時間: 11:00〜22:00（注文は21:30まで）。休みはKITTEに合わせます / 11:00–22:00 (last order 21:30). Closes when KITTE is closed / 11:00–22:00 (último pedido 21:30). Cierra cuando cierra KITTE
+- 予算: 1人2,000〜3,000円くらい / About ¥2,000–3,000 per person / Unos 2.000–3.000 yenes por persona
+- 支払い: カード・電子マネー可 / Cards and e-money accepted / Acepta tarjeta y dinero electrónico
+- お知らせ: 席の予約はできません。満席のときは店頭の機械で番号の紙を取り、呼ばれたら15分以内に戻ります。混んでいる日は早めに受付が終わることがあります / No seat reservations. When full, take a number from the machine at the entrance and return within 15 minutes of being called. On busy days the waiting list may close early / No admite reservas. Si está lleno, saque un número en la máquina de la entrada y vuelva antes de 15 minutos cuando le llamen. Los días de mucha gente la lista puede cerrarse antes
+- 日本語: 北海道の根室から始まった回転寿司。東京駅のすぐ前なので、新幹線の前後にも寄れます。待っている間はKITTEの中を見て回れます。東京には、新宿や池袋などの回転寿司と、八重洲や錦糸町などの立食い寿司もあります。
+- English: A conveyor-belt chain that began in Nemuro, Hokkaido. It is right in front of Tokyo Station, handy before or after a Shinkansen ride, and you can look around KITTE while you wait. Tokyo also has conveyor-belt branches in Shinjuku, Ikebukuro and elsewhere, and standing branches in Yaesu, Kinshichō and other places.
+- Español: Cadena de sushi en cinta nacida en Nemuro, Hokkaido. Está frente a la estación de Tokio, ideal antes o después del Shinkansen, y puede pasear por KITTE mientras espera. En Tokio hay también locales de cinta en Shinjuku e Ikebukuro, entre otros, y barras de pie en Yaesu, Kinshichō y más.
+- 公式サイト: https://www.sushi-hanamaru.com/store/details/s11.html
+- 店舗一覧: https://www.sushi-hanamaru.com/store/area.html
+- リンク: tokyo/tokyo-station
+
+#### 表参道 廻転鮨 銀座おのでら 本店 / Kaitensushi Ginza Onodera, Main Store, Omotesandō (conveyor belt) / Kaitensushi Ginza Onodera, local principal, Omotesandō (cinta giratoria)
+- よみ: おもてさんどうかいてんずしぎんざおのでらほんてん
+- 場所: 渋谷区 / Shibuya
+- 選んだ理由: 高級寿司店「銀座おのでら」の回転寿司。食べログの口コミは約1,500件（評価3.49、2026年12月） / The conveyor-belt shop of the upscale Ginza Onodera, with about 1,500 Tabelog reviews (rated 3.49, December 2026) / El local de cinta del exclusivo Ginza Onodera, con unas 1.500 reseñas en Tabelog (nota 3,49, diciembre de 2026)
+- アクセス: 地下鉄 表参道駅のA1出口から歩いて約1分 / About 1 min on foot from exit A1 of Omotesandō subway station / A 1 min a pie de la salida A1 de la estación de metro Omotesandō
+- 営業時間: 10:30〜22:30（入店は21:30まで。混む日は早く受付を終えることもあります） / 10:30–22:30 (last entry 21:30, or earlier on busy days) / 10:30–22:30 (última entrada 21:30, o antes si hay mucha gente)
+- 予算: 1人4,000〜5,000円くらい。まぐろの大トロなど高いネタを多く頼むと、1万円を超えることもあります / About ¥4,000–5,000 per person; it can pass ¥10,000 if you order many premium pieces such as fatty tuna / Unos 4.000–5.000 yenes por persona; puede superar los 10.000 si pide muchas piezas caras, como el atún graso
+- 支払い: カード・電子マネー・PayPay可 / Cards, e-money and PayPay accepted / Acepta tarjeta, dinero electrónico y PayPay
+- お知らせ: 予約はできません / No reservations / No admite reservas
+- 日本語: 高級店の味を、皿ごとの値段で気軽に試せる店。食べる前に皿の値段を確かめると安心です。表参道や原宿の買い物の途中に寄れます。
+- English: A relaxed way to try an upscale sushi house, paying by the plate. Check the price of each plate as you go. Easy to combine with shopping in Omotesandō and Harajuku.
+- Español: Una forma relajada de probar la cocina de una casa de sushi exclusiva, pagando por plato. Fíjese en el precio de cada uno. Fácil de combinar con las compras en Omotesandō y Harajuku.
+- リンク: tokyo/omotesando-hills
+
+#### 梅ヶ丘 寿司の美登利 総本店 / Sushi no Midori, Main Store, Umegaoka / Sushi no Midori, local principal, Umegaoka
+- よみ: うめがおかすしのみどりそうほんてん
+- 場所: 世田谷区 / Setagaya
+- 規模: 128席 / 128 seats / 128 asientos
+- 選んだ理由: 番号の紙を配って案内する人気店。総本店の食べログの口コミは約1,000件（評価3.53、2026年12月） / A favorite that hands out numbered tickets; the main store has about 1,000 Tabelog reviews (rated 3.53, December 2026) / Muy solicitado, con turnos numerados; el local principal tiene unas 1.000 reseñas en Tabelog (nota 3,53, diciembre de 2026)
+- アクセス: 小田急線 梅ヶ丘駅の南口から歩いて約1分 / About 1 min on foot from the south exit of Umegaoka Station (Odakyū Line) / A 1 min a pie de la salida sur de la estación de Umegaoka (línea Odakyū)
+- 営業時間: 平日 11:00〜14:30、17:00〜21:00。土日祝 11:00〜21:00（注文は閉店の30分前まで）。1月1日休み / Weekdays 11:00–14:30, 17:00–21:00; weekends and holidays 11:00–21:00 (last order 30 min before closing). Closed January 1 / Laborables 11:00–14:30 y 17:00–21:00; fines de semana y festivos 11:00–21:00 (último pedido 30 min antes del cierre). Cierra el 1 de enero
+- 予算: 1人2,000〜4,000円くらい / About ¥2,000–4,000 per person / Unos 2.000–4.000 yenes por persona
+- 支払い: カード・交通系電子マネー可 / Cards and transit IC cards accepted / Acepta tarjeta y tarjetas de transporte
+- お知らせ: 番号の紙は10:00から店頭の機械で配ります。17:00からの席は予約もできます。2月は梅まつりで混み、平日の昼は予約できない期間があります / Numbered tickets are issued from a machine at the entrance from 10:00. Seats from 17:00 can also be reserved. February is busy with the plum festival, and weekday lunch bookings are suspended for part of the month / Los turnos se sacan en la máquina de la entrada desde las 10:00. Desde las 17:00 también se puede reservar. En febrero hay mucha gente por el festival de los ciruelos y parte del mes no se reservan comidas entre semana
+- 日本語: 住宅街の駅前にある、町の寿司店の総本店。観光の途中なら、渋谷店（渋谷マークシティ4階）や銀座店（新橋駅から歩いて約5分）が便利です。赤坂、玉川、吉祥寺にも店があり、日本橋とエチカ池袋には立ち食いの店もあります。
+- English: The main store of a neighborhood sushi house, by a station in a residential area. For sightseers, the Shibuya branch (4th floor, Shibuya Mark City) and the Ginza branch (about 5 min on foot from Shimbashi Station) are handier. There are also branches in Akasaka, Tamagawa and Kichijōji, and standing counters in Nihonbashi and at Echika Ikebukuro.
+- Español: Local principal de una casa de sushi de barrio, junto a la estación de una zona residencial. Para hacer turismo son más cómodos el de Shibuya (4.ª planta de Shibuya Mark City) y el de Ginza (a unos 5 min a pie de la estación de Shimbashi). También hay en Akasaka, Tamagawa y Kichijōji, y barras de pie en Nihonbashi y Echika Ikebukuro.
+- 公式サイト: https://www.sushinomidori.co.jp/shop/honkan
+- 店舗一覧: https://www.sushinomidori.co.jp/shop-list/
+
+#### 上野 立喰寿司 佐渡弁慶 / Sado Benkei, Ueno Station (standing) / Sado Benkei, estación de Ueno (de pie)
+- よみ: うえのたちぐいずしさどべんけい
+- 場所: 台東区 / Taitō
+- 規模: 立ち席 約13人 / Standing room for about 13 / De pie, unas 13 personas
+- 選んだ理由: 2025年4月に開業し、食べログの口コミがすでに約450件ある駅の中の店（評価3.49、2026年12月） / A shop inside the station that opened in April 2025 and already has about 450 Tabelog reviews (rated 3.49, December 2026) / Local dentro de la estación, abierto en abril de 2025 y ya con unas 450 reseñas en Tabelog (nota 3,49, diciembre de 2026)
+- アクセス: JR上野駅の改札の中、3階のエキュート上野 / Inside the ticket gates of JR Ueno Station, 3rd floor, ecute Ueno / Dentro de los torniquetes de la estación JR Ueno, 3.ª planta, ecute Ueno
+- 営業時間: 月〜土 10:00〜22:00、日・祝 10:00〜21:00（注文は閉店の30分前まで） / Mon–Sat 10:00–22:00; Sun and holidays 10:00–21:00 (last order 30 min before closing) / Lun–sáb 10:00–22:00; dom y festivos 10:00–21:00 (último pedido 30 min antes del cierre)
+- 予算: 昼は1人1,000円台、夜は2,000円台 / In the ¥1,000s for lunch and the ¥2,000s for dinner, per person / De 1.000 a 2.000 yenes a mediodía y de 2.000 a 3.000 por la noche, por persona
+- 支払い: カード・電子マネー・QR決済可 / Cards, e-money and QR payments accepted / Acepta tarjeta, dinero electrónico y pago por QR
+- お知らせ: 予約はできません。英語・中国語・韓国語のメニューがあります。改札の外から行くときは、JRの切符か入場券が必要です / No reservations. Menus in English, Chinese and Korean. From outside the gates you need a JR ticket or a platform ticket / No admite reservas. Menú en inglés, chino y coreano. Desde fuera de los torniquetes necesita un billete de JR o de andén
+- 日本語: 新潟県の佐渡の魚と、佐渡産コシヒカリを使う立ち食い寿司。1貫から頼めるので、電車の乗りかえの間に少しだけ食べることもできます。
+- English: Standing sushi made with fish and Koshihikari rice from Sado Island, Niigata. You can order by the piece, so it works even for a quick bite between trains.
+- Español: Sushi de pie con pescado y arroz Koshihikari de la isla de Sado (Niigata). Se pide por piezas, así que sirve incluso para picar algo entre trenes.
+- 公式サイト: https://sado-benkei.com/tachigui-ueno/
+- リンク: tokyo/ueno-and-ameyoko
+
+#### 虎ノ門ヒルズ 立喰すし魚河岸 山治 / Uogashi Yamaharu, Toranomon Hills (standing) / Uogashi Yamaharu, Toranomon Hills (de pie)
+- よみ: とらのもんひるずたちぐいすしうおがしやまはる
+- 場所: 港区 / Minato
+- 規模: 立ち席 12人 / Standing room for 12 / De pie, 12 personas
+- 選んだ理由: 食べログの評価3.54、口コミ約560件（2026年12月）の立ち食い寿司 / Standing sushi rated 3.54 on Tabelog, with about 560 reviews (December 2026) / Sushi de pie con nota 3,54 en Tabelog y unas 560 reseñas (diciembre de 2026)
+- アクセス: 地下鉄日比谷線 虎ノ門ヒルズ駅に直結、ステーションタワーの地下2階 / Directly connected to Toranomon Hills Station (Hibiya Line), basement 2 of the Station Tower / Conectado con la estación Toranomon Hills (línea Hibiya), 2.º sótano de la Station Tower
+- 営業時間: 11:00〜14:30（注文は14:00まで）、17:00〜23:00（同22:00まで）。日・祝の夜は22:00まで（同21:00まで） / 11:00–14:30 (last order 14:00), 17:00–23:00 (last order 22:00). Sun and holiday evenings until 22:00 (last order 21:00) / 11:00–14:30 (último pedido 14:00) y 17:00–23:00 (22:00). Noches de domingo y festivo hasta las 22:00 (21:00)
+- 予算: 昼は1人1,500〜2,500円、夜は2,500〜5,000円くらい / About ¥1,500–2,500 for lunch and ¥2,500–5,000 for dinner, per person / Unos 1.500–2.500 yenes a mediodía y 2.500–5.000 por la noche, por persona
+- 支払い: 現金は使えません。カード・電子マネー・QR決済で払います / No cash. Pay by card, e-money or QR / No acepta efectivo; solo tarjeta, dinero electrónico o QR
+- お知らせ: 予約はできません。英語のメニューあり。寿司飯がなくなると早く閉まります / No reservations. English menu available. Closes early if the sushi rice runs out / No admite reservas. Menú en inglés. Cierra antes si se acaba el arroz
+- 日本語: 魚の会社「魚河岸 山治」が手がける、初めての寿司店。新しい高層ビルの地下の食事街「T-MARKET」にあり、ひとりでも入りやすい店です。
+- English: The first sushi shop run by the fish dealer Uogashi Yamaharu. It is in T-MARKET, the food hall beneath a new skyscraper, and is comfortable for solo diners.
+- Español: El primer local de sushi de la pescadería Uogashi Yamaharu. Está en T-MARKET, la zona gastronómica bajo un rascacielos nuevo, y es cómodo para ir solo.
+- 公式サイト: https://www.toranomonhills.com/gourmet_shops/3582.html
+- リンク: tokyo/toranomon-hills
+
+#### 笹塚 立食い鮨 鮨川 / Tachiguisushi Sushikawa, Sasazuka (standing) / Tachiguisushi Sushikawa, Sasazuka (de pie)
+- よみ: ささづかたちぐいずしすしかわ
+- 場所: 渋谷区 / Shibuya
+- 選んだ理由: ミシュランガイド2026で、値段以上の満足が得られる店「ビブグルマン」に選ばれた店 / A Bib Gourmand (good value for money) in the 2026 Michelin Guide / Bib Gourmand (buena relación calidad-precio) en la Guía Michelin 2026
+- アクセス: 京王線 笹塚駅の北口から歩いて約8分 / About 8 min on foot from the north exit of Sasazuka Station (Keiō Line) / A unos 8 min a pie de la salida norte de la estación de Sasazuka (línea Keiō)
+- 営業時間: 17:00〜22:00。土日は12:00〜15:00も営業。休みは不定 / 17:00–22:00; also 12:00–15:00 on Sat and Sun. Irregular closing days / 17:00–22:00; sáb y dom también 12:00–15:00. Cierres irregulares
+- 予算: 夜は1人7,000〜1万円くらい、昼は5,000円台。この9店の中では高めです / About ¥7,000–10,000 for dinner and in the ¥5,000s for lunch, per person; the priciest of these nine / Unos 7.000–10.000 yenes por la noche y 5.000–6.000 a mediodía, por persona; el más caro de los nueve
+- 支払い: カード・QR決済可 / Cards and QR payments accepted / Acepta tarjeta y pago por QR
+- お知らせ: 予約できます / Reservations accepted / Admite reservas
+- 日本語: 江戸時代の屋台のように、立ったまま握り寿司を食べる店。つまみはなく、握りを1貫から好きに選べます。酢でしめるなど、昔ながらの江戸前の仕事を味わえます。
+- English: Nigiri eaten standing, as at the stalls of the Edo period. There are no side dishes; you choose nigiri piece by piece, prepared with traditional Edo-style techniques.
+- Español: Nigiri de pie, como en los puestos del periodo Edo. No hay entrantes: se eligen los nigiri pieza a pieza, preparados con técnicas tradicionales de Edo.
+- 公式サイト: https://tachiguisushi-sushikawa.com/
+
+#### 立石 栄寿司 / Sakaezushi, Tateishi (standing) / Sakaezushi, Tateishi (de pie)
+- よみ: たていしさかえずし
+- 場所: 葛飾区 / Katsushika
+- 選んだ理由: 食べログの評価3.56、口コミ約850件（2026年12月）。開店前から行列ができる下町の店 / Rated 3.56 on Tabelog with about 850 reviews (December 2026); locals line up before it opens / Nota 3,56 en Tabelog y unas 850 reseñas (diciembre de 2026); hay cola antes de abrir
+- アクセス: 京成押上線 京成立石駅の南口から歩いて約1分 / About 1 min on foot from the south exit of Keisei-Tateishi Station (Keisei Oshiage Line) / A 1 min a pie de la salida sur de la estación Keisei-Tateishi (línea Keisei Oshiage)
+- 営業時間: 11:00から、ネタがなくなるまで。木曜休み（ほかに休む日もあり） / From 11:00 until the fish runs out. Closed Thu and some other days / Desde las 11:00 hasta agotar el pescado. Cierra los jueves y algún otro día
+- 予算: 1人2,000円台 / In the ¥2,000s per person / De 2.000 a 3.000 yenes por persona
+- 支払い: 現金のみ / Cash only / Solo efectivo
+- お知らせ: 予約はできません。店の中の撮影は禁止です。2026年秋の口コミでは、土曜に2時間近く並んだ人もいるので、平日が安心です。駅の南口では再開発が進む予定なので、行く前に最新の様子を確かめてください / No reservations and no photos inside. In autumn 2026 one reviewer waited almost two hours on a Saturday, so weekdays are safer. Redevelopment is planned south of the station; check the latest situation before you go / No admite reservas y no se permiten fotos dentro. En otoño de 2026 una reseña habla de casi dos horas de cola un sábado; mejor entre semana. Hay un plan de reurbanización al sur de la estación; infórmese antes de ir
+- 日本語: 1958年開業の立ち食い寿司。カウンターに立ち、職人に食べたいネタを伝えて握ってもらいます。観光地から少し離れた、下町のふだんの味です。食べ終わったら、待っている人に場所をゆずりましょう。
+- English: A standing sushi bar open since 1958. Stand at the counter and tell the chef what you would like. It is an everyday taste of old Tokyo, a little away from the tourist areas. When you finish, make room for those waiting.
+- Español: Barra de sushi de pie abierta desde 1958. Se pide al cocinero lo que uno quiere desde el mostrador. Es el sabor cotidiano del Tokio popular, algo apartado de las zonas turísticas. Al terminar, deje sitio a quienes esperan.
+
+#### 築地 すし大 本館 / Tsukiji Sushidai Honkan / Tsukiji Sushidai Honkan
+- よみ: つきじすしだいほんかん
+- 場所: 中央区 / Chūō
+- 規模: 40席 / 40 seats / 40 asientos
+- 選んだ理由: 食べログの口コミが約1,500件あり、同サイトの「百名店」にも2021年に選ばれた店（評価3.52、2026年12月） / About 1,500 Tabelog reviews (rated 3.52, December 2026), and listed in the site's Hyakumeiten (100 Best) in 2021 / Unas 1.500 reseñas en Tabelog (nota 3,52, diciembre de 2026) e incluido en su lista Hyakumeiten (100 mejores) en 2021
+- アクセス: 地下鉄日比谷線 築地駅のA1出口から歩いて約5分 / About 5 min on foot from exit A1 of Tsukiji Station (Hibiya Line) / A unos 5 min a pie de la salida A1 de la estación Tsukiji (línea Hibiya)
+- 営業時間: 昼は10:30から、なくなり次第終わり。夜は22:00まで（注文は21:30まで）。年末年始休み / Lunch from 10:30 until sold out; dinner until 22:00 (last order 21:30). Closed over New Year / Comida desde las 10:30 hasta agotar existencias; cena hasta las 22:00 (último pedido 21:30). Cierra en Año Nuevo
+- 予算: 昼は1人2,000円台、夜は5,000円台 / In the ¥2,000s for lunch and the ¥5,000s for dinner, per person / De 2.000 a 3.000 yenes a mediodía y de 5.000 a 6.000 por la noche, por persona
+- 支払い: カード可（VISA・Master）。電子マネー・QR決済は使えません / Visa and Mastercard accepted; no e-money or QR payments / Acepta Visa y Mastercard; no dinero electrónico ni QR
+- お知らせ: 予約できるのは夜のテーブル席だけで、日曜は予約できません / Only dinner table seats can be reserved, and not on Sundays / Solo se reservan mesas para la cena, y no los domingos
+- 日本語: 築地場外市場の近くで、昼も夜も寿司を食べられる店。豊洲市場にある「寿司大」とは名前が似ていますが、場所が違うので、地図で探すときは気をつけましょう。
+- English: Sushi for lunch or dinner near Tsukiji Outer Market. Don't confuse it on the map with the similarly named Sushidai inside Toyosu Market, which is in a different place.
+- Español: Sushi a mediodía o por la noche cerca del mercado exterior de Tsukiji. No lo confunda en el mapa con Sushidai, de nombre parecido, que está dentro del mercado de Toyosu.
+- リンク: tokyo/tsukiji-outer-market
+
+#### 豊洲市場 大和寿司 / Daiwa Sushi, Toyosu Market / Daiwa Sushi, mercado de Toyosu
+- よみ: とよすしじょうだいわずし
+- 場所: 江東区 / Kōtō
+- 規模: 26席（カウンターだけ） / 26 counter seats / 26 asientos en barra
+- 選んだ理由: 築地から移った市場の人気店。食べログの評価3.63、口コミ約900件（2026年12月） / A market favorite that moved here from Tsukiji; rated 3.63 on Tabelog with about 900 reviews (December 2026) / Clásico del mercado trasladado desde Tsukiji; nota 3,63 en Tabelog y unas 900 reseñas (diciembre de 2026)
+- アクセス: ゆりかもめ 市場前駅から歩いて約3分、豊洲市場5街区の青果棟1階 / About 3 min on foot from Shijō-mae Station (Yurikamome line), 1st floor of the Fruit and Vegetable Building (Block 5) / A unos 3 min a pie de la estación Shijō-mae (línea Yurikamome), planta baja del edificio de frutas y verduras (bloque 5)
+- 営業時間: 6:00ごろ〜13:00。日曜・祝日と市場の休みの日は休み / From about 6:00 to 13:00. Closed Sun, holidays and market closing days / Desde las 6:00 aprox. hasta las 13:00. Cierra domingos, festivos y días de cierre del mercado
+- 予算: 1人6,000円くらいから（おまかせ） / From about ¥6,000 per person (chef's choice set) / Desde unos 6.000 yenes por persona (selección del chef)
+- 支払い: カード・交通系電子マネー・PayPay可 / Cards, transit IC cards and PayPay accepted / Acepta tarjeta, tarjetas de transporte y PayPay
+- お知らせ: 予約はできません。水曜などに市場が休む日があるので、豊洲市場のカレンダーを確かめてから行きましょう / No reservations. The market closes on some Wednesdays and other days, so check the Toyosu Market calendar first / No admite reservas. El mercado cierra algunos miércoles y otros días; consulte antes su calendario
+- 日本語: 市場の中で、朝早くから握りたてを食べられる店。職人が選んだネタを順に握る「おまかせ」が中心です。市場の見学と合わせて、朝ごはんにどうぞ。
+- English: Freshly made sushi from early morning inside the market. Most people order the omakase, a set of pieces chosen by the chef. Pair a market visit with a sushi breakfast.
+- Español: Sushi recién hecho desde primera hora dentro del mercado. Lo habitual es el omakase, una selección del chef. Combine la visita al mercado con un desayuno de sushi.
+- リンク: tokyo/odaiba-and-toyosu
 
 ### 日本橋とんかつ 一 HAJIME 日本橋本店 / Nihonbashi Tonkatsu Hajime, Main Store / Nihonbashi Tonkatsu Hajime (local principal)
 - よみ: にほんばしとんかつはじめにほんばしほんてん
